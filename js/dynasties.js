@@ -66,7 +66,7 @@ window.DYNASTIES = [
     "The Parthian or Arsacid Empire (247 BCE – 224 CE), founded by the nomadic Parni chief Arsaces I, ruled Iran for almost five centuries. Masters of mounted archery, the Parthians controlled the Silk Road and held Rome at bay — annihilating Crassus at Carrhae in 53 BCE.",
     "Ruling a loose, feudal realm from Ctesiphon, the Arsacids blended Iranian and Hellenistic culture until they were overthrown by the Sasanians in 224 CE."
    ] },
- { id:"persis", era:"par", group:"Ancient empires", name:"Kingdom of Persis", years:"c. 205 BCE – 224 CE", start:-205, end:224,
+ { id:"persis", era:"par", group:"Ancient empires", name:"Kingdom of Persis", years:"c. 220 BCE – 224 CE", start:-220, end:224,
    color:"#1f7a6d", capital:"Istakhr", eraYear:-50, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Kingdom_of_Pars",
    map:"", coins:[],
@@ -316,7 +316,7 @@ window.DYNASTIES = [
   var DT = [
    {id:"gutian",eras:["bronze"],s:-2220,e:-2109,kw:["Gutian"]},
    {id:"marhashi",eras:["bronze"],s:-2600,e:-2020,kw:["Marhashi"]},
-   {id:"persis",eras:["par"],s:-205,e:224,kw:["Persis","Frataraka"]},
+   {id:"persis",eras:["hel","par"],s:-220,e:224,kw:["Persis","Frataraka"]},
    {id:"elymais",eras:["par"],s:-147,e:224,kw:["Elymais","Kamnaskires"]},
    {id:"characene",eras:["par"],s:-127,e:222,kw:["Characene","Hyspaosines"]},
    {id:"adiabene",eras:["par"],s:-160,e:224,kw:["Adiabene","Izates"]},

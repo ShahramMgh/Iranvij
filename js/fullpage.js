@@ -243,7 +243,7 @@ function render(){
      (er?'<span class="panel-era" style="background:'+er.color+'">'+esc(HV.eraShort(er.name))+'</span>':'')+
      '<div class="fp-date">'+esc(v.d)+'</div><h1>'+esc(v.t)+'</h1>'+
      (v.p?'<div class="fp-place">'+esc(v.p)+'</div>':'')+'<div class="tags">'+tags+'</div></div></header>';
-  if(hero&&hero.credit)h+='<p class="fp-credit">'+esc(hero.credit)+(hero.file?' — via Wikimedia Commons':'')+'</p>';
+  if(hero&&hero.credit)h+='<p class="fp-credit">'+esc(hero.credit)+(hero.file&&!/Wikimedia Commons/.test(hero.credit)?' — via Wikimedia Commons':'')+'</p>';
   h+='<p class="fp-lead">'+esc(v.x)+'</p>';
   if(editing){
     h+='<div class="fp-toolbar" id="fpTools">'+
