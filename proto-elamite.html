@@ -1,0 +1,2533 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proto-Elamite Script Reference — The Iranian Heritage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/redesign.css?v=19">
+<style>
+/* ── Proto-Elamite page ──────────────────────────────────────── */
+.pe-hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2rem,5vw,4rem) 1.25rem clamp(1.6rem,3.5vw,3rem);
+  border-bottom:1px solid var(--rule);
+  background:
+    radial-gradient(120% 85% at 90% -20%, var(--tint-gold), transparent 55%),
+    radial-gradient(120% 95% at -5% -10%, var(--tint-lapis), transparent 55%),
+    linear-gradient(180deg, var(--surface2), var(--bg) 88%);
+}
+.pe-hero-motif{
+  position:absolute;inset:0;background-image:var(--star);
+  background-size:66px 66px;opacity:.45;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.65),transparent 58%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.65),transparent 58%);
+}
+.pe-hero .wrap{position:relative;z-index:1;max-width:840px}
+.pe-title{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5vw,3.2rem);line-height:1.04;
+  margin:.3rem 0 0;letter-spacing:.01em;color:var(--ink);
+}
+.pe-title span{
+  display:block;font-size:.36em;color:var(--muted);
+  margin-top:.65rem;letter-spacing:.025em;line-height:1.45;
+}
+.pe-lead{
+  max-width:72ch;font-size:1.05rem;line-height:1.65;
+  color:var(--ink);margin:1.1rem 0 0;
+}
+.pe-stats{display:flex;flex-wrap:wrap;gap:.65rem;margin:1.55rem 0 0}
+.pe-stat{
+  background:color-mix(in srgb,var(--surface2) 88%,transparent);
+  border:1px solid var(--rule);border-top:2px solid var(--gold);
+  border-radius:var(--r-md);padding:.5rem .9rem;min-width:108px;
+}
+.pe-stat b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1;color:var(--ink)}
+.pe-stat span{display:block;margin-top:.2rem;font-size:.74rem;color:var(--muted);letter-spacing:.02em}
+
+/* sections */
+.pe-section{padding:clamp(2rem,4vw,3.5rem) 0;border-bottom:1px solid var(--rule)}
+.pe-section:last-of-type{border-bottom:none}
+.pe-section-head{margin-bottom:1.7rem}
+.pe-section-head h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(1.4rem,3vw,1.85rem);margin:0 0 .4rem;
+  letter-spacing:.01em;color:var(--ink);
+}
+.pe-section-head p{max-width:82ch;color:var(--muted);font-size:.95rem;line-height:1.62;margin:0}
+.pe-section-head p cite{font-style:italic}
+
+/* sign grid */
+.sign-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
+@media(max-width:480px){.sign-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.7rem}}
+
+/* sign card */
+.sign-card{
+  background:color-mix(in srgb,var(--surface2) 55%,#cdb986 45%);
+  border:1px solid color-mix(in srgb,var(--rule) 60%,#b09450 40%);
+  border-radius:var(--r-md);overflow:hidden;
+  transition:box-shadow .14s;
+}
+.sign-card:hover{box-shadow:var(--shadow-1)}
+
+/* clay tile */
+.sign-tablet{
+  display:flex;align-items:center;justify-content:center;
+  aspect-ratio:1;padding:1rem;
+  background:linear-gradient(145deg,#d6c28c 0%,#c4a866 100%);
+  border-bottom:1px solid #b09050;
+  position:relative;
+}
+.sign-tablet::after{
+  content:'';position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.sign-tablet svg{width:72px;height:72px;color:#2e1e08;position:relative;z-index:1}
+.sign-tablet.impressed svg{filter:drop-shadow(0 2px 4px rgba(46,30,8,.45))}
+:root[data-theme="dark"] .sign-tablet{background:linear-gradient(145deg,#6a5028 0%,#58401a 100%);border-bottom-color:#3e2a08}
+:root[data-theme="dark"] .sign-tablet svg{color:#f2dea8}
+:root[data-theme="dark"] .sign-card{background:color-mix(in srgb,var(--surface2) 55%,#5a4018 45%);border-color:color-mix(in srgb,var(--rule) 60%,#6a4a20 40%)}
+
+/* sign meta */
+.sign-info{padding:.6rem .75rem .8rem}
+.sign-id{font-family:var(--display);font-size:1rem;color:var(--gold);letter-spacing:.04em;display:block}
+.sign-label{font-size:.88rem;font-weight:500;color:var(--ink);display:block;margin-top:.1rem;line-height:1.3}
+.sign-note{font-size:.76rem;color:var(--muted);display:block;margin-top:.25rem;line-height:1.42;font-style:italic}
+
+/* category divider */
+.sign-category{
+  grid-column:1/-1;font-family:var(--display);font-size:.76rem;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  padding:.55rem 0 .15rem;border-top:1px solid var(--rule);margin-top:.3rem;
+}
+.sign-category:first-child{border-top:none;margin-top:0;padding-top:0}
+
+/* info box */
+.pe-infobox{
+  background:color-mix(in srgb,var(--lapis) 9%,var(--surface2));
+  border-left:3px solid var(--lapis);border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:.85rem 1.15rem;margin:0 0 1.6rem;
+  font-size:.91rem;line-height:1.62;max-width:76ch;
+}
+.pe-infobox b{color:var(--lapis)}
+
+/* source */
+.pe-source{
+  font-size:.82rem;color:var(--muted);line-height:1.72;
+  border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:.2rem;max-width:90ch;
+}
+.pe-source a{color:var(--lapis)}
+
+/* ── Knowledge sections ──────────────────────────────────── */
+
+/* Tablet anatomy diagram */
+.pe-anatomy{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin:1.6rem 0}
+@media(max-width:600px){.pe-anatomy{grid-template-columns:1fr}}
+.pe-tablet-face{
+  background:linear-gradient(160deg,#d8c48c 0%,#c1a560 100%);
+  border:1px solid #b09050;border-radius:6px;padding:1.1rem;
+  position:relative;
+}
+.pe-tablet-face-label{
+  font-size:.71rem;letter-spacing:.08em;text-transform:uppercase;
+  color:#7a5a20;font-family:var(--display);margin-bottom:.7rem;
+  border-bottom:1px solid rgba(120,80,20,.25);padding-bottom:.35rem;
+}
+.pe-tablet-face svg{width:100%;height:auto}
+:root[data-theme="dark"] .pe-tablet-face{
+  background:linear-gradient(160deg,#6a5028 0%,#56401a 100%);
+  border-color:#7a6030;
+}
+:root[data-theme="dark"] .pe-tablet-face-label{color:#c0a060}
+.pe-anatomy-note{
+  grid-column:1/-1;font-size:.85rem;color:var(--muted);line-height:1.72;
+  background:color-mix(in srgb,var(--surface2) 70%,transparent);
+  border-left:3px solid var(--rule);padding:.7rem 1rem;border-radius:0 var(--r-sm) var(--r-sm) 0;
+}
+
+/* Numerical systems tables */
+.pe-num-wrap{display:flex;flex-direction:column;gap:1.8rem;margin:1.4rem 0}
+.pe-num-system{}
+.pe-num-system-title{
+  font-family:var(--display);font-size:1rem;font-weight:400;letter-spacing:.02em;
+  color:var(--ink);border-bottom:2px solid var(--lapis);padding-bottom:.35rem;
+  margin:0 0 .8rem;display:flex;align-items:baseline;gap:.8rem;
+}
+.pe-num-system-title .sys-tag{
+  font-size:.72rem;font-weight:700;letter-spacing:.06em;
+  background:color-mix(in srgb,var(--lapis) 14%,transparent);
+  color:var(--lapis);padding:.12em .55em;border-radius:3px;
+}
+.pe-num-table{width:100%;border-collapse:collapse;font-size:.875rem}
+.pe-num-table th{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+  font-family:var(--display);font-weight:400;font-size:.82rem;letter-spacing:.02em;
+  padding:.45rem .7rem;text-align:left;border-bottom:2px solid var(--rule);
+}
+.pe-num-table td{padding:.4rem .7rem;border-bottom:1px solid var(--rule);vertical-align:middle}
+.pe-num-table tr:last-child td{border-bottom:none}
+.pe-num-table tr:nth-child(even) td{background:color-mix(in srgb,var(--surface2) 50%,transparent)}
+.pe-num-table .sign-col{width:52px;text-align:center}
+.pe-num-table .sign-col svg{width:36px;height:36px;display:inline-block;vertical-align:middle;color:#2e1e08}
+:root[data-theme="dark"] .pe-num-table .sign-col svg{color:#f2dea8}
+.pe-num-value{font-weight:700;font-size:.95rem;font-family:var(--display);color:var(--lapis)}
+.pe-num-chain{
+  font-size:.8rem;color:var(--muted);margin-top:.4rem;line-height:1.5;
+  font-family:monospace;
+}
+.pe-num-chain span{color:var(--gold);font-weight:700}
+
+/* Account reconstruction boxes */
+.pe-account-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem;margin:1.4rem 0}
+.pe-account{
+  border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden;
+  font-size:.875rem;
+}
+.pe-account-head{
+  background:linear-gradient(145deg,#d8c48c 0%,#c1a560 100%);
+  padding:.5rem .85rem;font-family:var(--display);font-size:.85rem;
+  letter-spacing:.02em;color:#5a3a0a;border-bottom:1px solid #b09050;
+}
+:root[data-theme="dark"] .pe-account-head{
+  background:linear-gradient(145deg,#6a5028 0%,#56401a 100%);color:#e0c07a;
+  border-bottom-color:#7a6030;
+}
+.pe-account-body{padding:.65rem .85rem;line-height:1.72}
+.pe-account-body .entry{
+  display:flex;align-items:baseline;gap:.5rem;
+  border-bottom:1px dashed var(--rule);padding:.25rem 0;
+}
+.pe-account-body .entry:last-of-type{border-bottom:none}
+.pe-account-body .entry .sign-ref{
+  font-family:var(--display);font-size:.78rem;color:var(--lapis);flex-shrink:0;min-width:2.5rem;
+}
+.pe-account-body .entry .num{font-weight:700;flex-shrink:0;min-width:2rem;text-align:right}
+.pe-account-body .entry .meaning{color:var(--muted);font-size:.82rem}
+.pe-account-total{
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border-top:2px solid var(--rule);padding:.45rem .85rem;
+  display:flex;justify-content:space-between;align-items:baseline;
+  font-size:.82rem;
+}
+.pe-account-total strong{font-family:var(--display);letter-spacing:.02em}
+
+/* N57 callout and info boxes */
+.pe-callout{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:color-mix(in srgb,var(--lapis) 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 18%,var(--rule));
+  border-radius:var(--r-sm);padding:.9rem 1.1rem;margin:.8rem 0 1.2rem;
+  font-size:.875rem;line-height:1.68;
+}
+.pe-callout .callout-sign svg{width:48px;height:48px;color:var(--lapis)}
+.pe-callout h4{margin:0 0 .3rem;font-family:var(--display);font-size:.95rem;font-weight:400;color:var(--lapis)}
+.pe-callout p{margin:0;color:var(--muted)}
+.pe-callout.warn{
+  background:color-mix(in srgb,var(--gold) 8%,var(--surface2));
+  border-color:color-mix(in srgb,var(--gold) 25%,var(--rule));
+}
+.pe-callout.warn h4{color:var(--gold)}
+.pe-callout.warn .callout-sign svg{color:var(--gold)}
+
+/* Status known / unknown */
+.pe-status-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin:1.2rem 0}
+@media(max-width:560px){.pe-status-grid{grid-template-columns:1fr}}
+.pe-status-box{border-radius:var(--r-sm);padding:.85rem 1rem;font-size:.875rem;line-height:1.7}
+.pe-status-box.known{
+  background:color-mix(in srgb,#2a7a2a 9%,var(--surface2));
+  border:1px solid color-mix(in srgb,#2a7a2a 22%,var(--rule));
+}
+.pe-status-box.unknown{
+  background:color-mix(in srgb,#8a2020 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,#8a2020 18%,var(--rule));
+}
+.pe-status-box h4{margin:0 0 .55rem;font-family:var(--display);font-weight:400;font-size:.93rem}
+.pe-status-box.known h4{color:#2a7a2a}
+.pe-status-box.unknown h4{color:#8a2020}
+:root[data-theme="dark"] .pe-status-box.known h4{color:#5dc85d}
+:root[data-theme="dark"] .pe-status-box.unknown h4{color:#e07070}
+.pe-status-box ul{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.28rem}
+.pe-status-box li{color:var(--muted)}
+
+/* Sites & Chronology */
+.pe-sites-table{width:100%;border-collapse:collapse;font-size:.875rem;margin:1rem 0}
+.pe-sites-table th{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+  font-family:var(--display);font-weight:400;font-size:.82rem;letter-spacing:.02em;
+  padding:.45rem .75rem;text-align:left;border-bottom:2px solid var(--rule);
+}
+.pe-sites-table td{padding:.42rem .75rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.pe-sites-table tr:nth-child(even) td{background:color-mix(in srgb,var(--surface2) 55%,transparent)}
+.pe-sites-table .site-name{font-weight:600;white-space:nowrap}
+.pe-sites-table .pct-bar{
+  display:inline-block;height:8px;border-radius:4px;
+  background:var(--lapis);opacity:.55;margin-right:.5rem;vertical-align:middle;
+}
+
+.pe-phases{display:flex;flex-direction:column;gap:.6rem;margin:1.2rem 0}
+.pe-phase{
+  display:grid;grid-template-columns:8rem 1fr;gap:.8rem;align-items:start;
+  border-left:3px solid var(--rule);padding:.6rem .85rem;
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  background:color-mix(in srgb,var(--surface2) 55%,transparent);
+  font-size:.875rem;line-height:1.65;
+}
+.pe-phase .phase-date{font-family:var(--display);font-size:.92rem;color:var(--lapis);font-weight:400}
+.pe-phase:nth-child(1){border-left-color:var(--gold)}
+.pe-phase:nth-child(2){border-left-color:color-mix(in srgb,var(--lapis) 70%,var(--gold))}
+.pe-phase:nth-child(3){border-left-color:var(--lapis)}
+.pe-phase:nth-child(4){border-left-color:var(--muted)}
+
+/* Anthroponomical sequences */
+.pe-anth-stats{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0 1.4rem}
+.pe-anth-stat{
+  flex:1;min-width:120px;text-align:center;
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-sm);padding:.7rem .5rem;
+}
+.pe-anth-stat b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:400;color:var(--ink)}
+.pe-anth-stat span{font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+.pe-seq-example{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:color-mix(in srgb,var(--surface2) 70%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-sm);padding:.3rem .6rem;
+  margin:.15rem;font-size:.82rem;vertical-align:middle;
+}
+.pe-seq-example .seq-sign{
+  font-family:var(--display);color:var(--lapis);font-size:.88rem;
+  background:color-mix(in srgb,var(--lapis) 10%,transparent);
+  padding:.1em .35em;border-radius:3px;
+}
+.pe-seq-example .seq-sep{color:var(--muted)}
+
+/* 2-col prose */
+.pe-2col{columns:2;column-gap:2rem;font-size:.92rem;line-height:1.75}
+@media(max-width:640px){.pe-2col{columns:1}}
+
+/* ── Integrated Bibliography ─────────────────────────────── */
+#references .pe-section-head{margin-bottom:1.6rem}
+#references .pe-section-head p{max-width:80ch;color:var(--muted);font-size:.92rem;line-height:1.65;margin-top:.5rem}
+
+/* Five Essential Works keybox */
+.ref-keybox{
+  background:color-mix(in srgb,var(--gold) 10%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--gold) 35%,var(--rule));
+  border-left:4px solid var(--gold);
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:1.1rem 1.3rem 1.2rem;
+  margin:0 0 2rem;
+}
+.ref-keybox-title{
+  font-family:var(--display);font-size:1rem;font-weight:400;
+  color:var(--gold);letter-spacing:.03em;margin:0 0 .75rem;
+}
+.ref-keylist{padding-left:1.25rem;margin:0;display:flex;flex-direction:column;gap:.55rem}
+.ref-keylist li{font-size:.89rem;line-height:1.62}
+
+/* Collapsible groups */
+.ref-group{
+  border:1px solid var(--rule);
+  border-radius:var(--r-sm);
+  margin-bottom:.85rem;
+  overflow:hidden;
+}
+.ref-group[open]>.ref-group-title{
+  background:color-mix(in srgb,var(--lapis) 7%,var(--surface));
+  border-bottom:1px solid var(--rule);
+}
+.ref-group-title{
+  list-style:none;
+  padding:.8rem 1.1rem;
+  font-family:var(--display);font-size:.97rem;font-weight:400;
+  cursor:pointer;
+  display:flex;align-items:center;gap:.5rem;
+  background:var(--surface);
+  color:var(--ink);
+  user-select:none;
+}
+.ref-group-title::-webkit-details-marker{display:none}
+.ref-group-title::before{
+  content:'▶';font-size:.65em;color:var(--muted);
+  transition:transform .18s ease;flex-shrink:0;
+}
+.ref-group[open]>.ref-group-title::before{transform:rotate(90deg)}
+
+/* Entries list */
+.ref-entries{
+  padding:.75rem 1.1rem 1rem;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.ref-entry{
+  font-size:.875rem;line-height:1.68;
+  padding:.5rem .7rem;
+  border-left:2px solid var(--rule);
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+}
+.ref-auth{font-weight:600;color:var(--ink)}
+.ref-note{
+  display:block;margin-top:.25rem;
+  font-size:.82rem;color:var(--muted);font-style:italic;
+}
+.ref-site-label{
+  font-family:var(--display);font-size:.88rem;letter-spacing:.04em;
+  color:var(--lapis);margin:.7rem 0 .3rem;text-transform:uppercase;font-weight:400;
+}
+
+/* Tags */
+.ref-tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;
+  padding:.1em .42em;border-radius:3px;vertical-align:.12em;
+  line-height:1.5;
+}
+.ref-tag.oa{background:color-mix(in srgb,#2a7a2a 15%,transparent);color:#2a7a2a}
+.ref-tag.new{background:color-mix(in srgb,var(--lapis) 14%,transparent);color:var(--lapis)}
+:root[data-theme="dark"] .ref-tag.oa{background:color-mix(in srgb,#5dc85d 18%,transparent);color:#5dc85d}
+:root[data-theme="dark"] .ref-tag.new{background:color-mix(in srgb,#8aabdc 18%,transparent);color:#8aabdc}
+
+/* dark-mode overrides for ref section */
+:root[data-theme="dark"] .ref-keybox{
+  background:color-mix(in srgb,var(--gold) 8%,var(--surface2));
+  border-color:color-mix(in srgb,var(--gold) 25%,var(--rule));
+}
+:root[data-theme="dark"] .ref-group{border-color:var(--rule)}
+:root[data-theme="dark"] .ref-group[open]>.ref-group-title{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+}
+:root[data-theme="dark"] .ref-entry{
+  background:color-mix(in srgb,var(--surface2) 40%,transparent);
+}
+
+/* ── Transcription Workshop ──────────────────────────────── */
+.pe-atf{
+  background:color-mix(in srgb,var(--ink) 3%,var(--surface2));
+  border:1px solid var(--rule);border-left:3px solid var(--lapis);
+  border-radius:var(--r-sm);padding:1rem 1.3rem;
+  font-family:'Courier New',Courier,monospace;font-size:.82rem;
+  line-height:1.75;color:var(--ink);overflow-x:auto;white-space:pre;
+  margin:.5rem 0 1rem;tab-size:2;
+}
+.atf-header{color:var(--lapis);font-weight:700}
+.atf-zone{color:color-mix(in srgb,var(--gold) 80%,var(--ink));font-weight:700}
+.atf-sign{color:var(--ink);font-weight:600}
+.atf-num{color:color-mix(in srgb,#6a2a6a 80%,var(--ink))}
+:root[data-theme="dark"] .atf-num{color:#d090d0}
+.atf-annot{color:var(--muted);font-style:italic}
+.atf-dead{color:#c44}
+.pe-atf-legend{
+  display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.78rem;
+  margin:.2rem 0 1.2rem;
+}
+.pe-atf-legend span{display:flex;align-items:center;gap:.3rem;color:var(--muted)}
+.pe-atf-legend b{font-size:.78rem;border-radius:2px;padding:.05em .35em}
+.pe-tablet-diagram{
+  background:linear-gradient(160deg,#e2ce94,#c8a860);
+  border:1.5px solid #8a6a20;border-radius:18px;
+  display:flex;align-items:center;justify-content:center;
+  padding:.5rem;
+}
+:root[data-theme="dark"] .pe-tablet-diagram{
+  background:linear-gradient(160deg,#5a4418,#402e0a);
+  border-color:#8a6a30;
+}
+.pe-notation-table td code{
+  font-family:'Courier New',monospace;font-size:.8rem;
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface2));
+  color:var(--lapis);padding:.08em .35em;border-radius:3px;white-space:nowrap;
+}
+</style>
+<link rel="stylesheet" href="css/tile.css?v=12">
+</head>
+<body>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">میراث ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#tablet-anatomy">Tablet</a>
+      <a href="#counting-systems">Numbers</a>
+      <a href="#tablet-content">Content</a>
+      <a href="#transcriptions">Transcriptions</a>
+      <a href="#decipherment">Decipherment</a>
+      <a href="proto-elamite-signlist.html">Sign List →</a>
+      <a href="proto-elamite-tablets.html">Corpus →</a>
+      <a href="elamite.html">Elamite →</a>
+      <a href="explore.html">← Atlas</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="pe-hero">
+  <div class="pe-hero-motif" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Writing Systems · Iranian Plateau · c. 3200–2900 BCE</p>
+    <h1 class="pe-title">Proto-Elamite Script
+      <span>The world's oldest large-scale undeciphered writing system</span>
+    </h1>
+    <p class="pe-lead">Proto-Elamite (PE) writing appeared on the Iranian Plateau contemporaneously with proto-cuneiform in Mesopotamia, making it one of the world's two earliest writing systems. Used exclusively for administrative accounting, it recorded livestock, cereals, workers and goods. Despite more than a century of study, the ~1,900 non-numerical signs remain largely undeciphered — but the numerical subsystem is fully understood, the tablet structure is clear, and the subject matter of most tablets can be confidently identified. This page gathers everything currently known: sign catalogue, all four counting systems, reconstructed account types, anthroponomical sequences, site distribution, and a comprehensive integrated bibliography.</p>
+    <div class="pe-stats">
+      <div class="pe-stat"><b>~3200</b><span>BCE — earliest tablets</span></div>
+      <div class="pe-stat"><b>~1900</b><span>distinct signs catalogued</span></div>
+      <div class="pe-stat"><b>1760+</b><span>tablets known · 2016</span></div>
+      <div class="pe-stat"><b>88%</b><span>of tablets from Susa</span></div>
+      <div class="pe-stat"><b>4</b><span>counting systems deciphered</span></div>
+      <div class="pe-stat"><b>515</b><span>anthroponomical sequences</span></div>
+    </div>
+    <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.1rem">
+      <a href="proto-elamite-signlist.html" style="display:inline-flex;align-items:center;gap:.4rem;padding:.45rem 1rem;background:var(--lapis);color:#fff;border-radius:var(--r-sm);font-family:var(--display);font-size:.88rem;text-decoration:none">Complete Sign Catalogue (all ~1,900) →</a>
+      <a href="proto-elamite-tablets.html" style="display:inline-flex;align-items:center;gap:.4rem;padding:.45rem 1rem;background:color-mix(in srgb,var(--lapis) 12%,var(--surface2));color:var(--lapis);border:1px solid color-mix(in srgb,var(--lapis) 25%,var(--rule));border-radius:var(--r-sm);font-family:var(--display);font-size:.88rem;text-decoration:none">Tablet Corpus &amp; 3D/RTI Images →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════════════ §1 Most Frequent Signs ══════════════════════ -->
+<section class="pe-section">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Most Frequent Non-Numerical Signs</h2>
+    <p>The 18 highest-frequency signs in the known PE corpus, from Dahl (2002, table 3) as reproduced in <cite>Desset 2016, Fig. 3</cite>. Signs are labelled <b>M</b> + number (Meriggi 1974 catalogue). The three most used: M218 (453 occurrences), M388 (528) and M288 (709).</p>
+  </div>
+
+  <div class="pe-infobox">
+    <b>Naming conventions:</b> Non-numerical signs → <b>M</b> + number (Meriggi). Numerical signs → <b>N</b> + number (Damerow &amp; Englund 1987). Composite signs → e.g. M36 + N14. Graphical variants append a latin letter (M343h, M393f…).
+  </div>
+
+  <div class="sign-grid">
+
+    <!-- M1 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="12" y1="50" x2="88" y2="50" stroke-width="5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M1</span>
+        <span class="sign-label">Single dash</span>
+        <span class="sign-note">Simple horizontal incised stroke; one of the most elementary PE marks</span>
+      </div>
+    </div>
+
+    <!-- M9 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="12" y1="39" x2="88" y2="39" stroke-width="5"/>
+          <line x1="12" y1="61" x2="88" y2="61" stroke-width="5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M9</span>
+        <span class="sign-label">Double dash</span>
+        <span class="sign-note">Two parallel horizontal strokes</span>
+      </div>
+    </div>
+
+    <!-- M32 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 20 22 L 78 22 L 78 78" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M32</span>
+        <span class="sign-label">Angle bracket — Γ</span>
+        <span class="sign-note">Right-angle stroke; probable organisational or category marker</span>
+      </div>
+    </div>
+
+    <!-- M36 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="4"/>
+          <line x1="14" y1="50" x2="86" y2="50" stroke-width="4"/>
+          <line x1="14" y1="38" x2="14" y2="62" stroke-width="4"/>
+          <line x1="86" y1="38" x2="86" y2="62" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M36</span>
+        <span class="sign-label">Container</span>
+        <span class="sign-note">Cross with end-stops; represents a vessel/storage container — base for many composite signs</span>
+      </div>
+    </div>
+
+    <!-- M36-AD -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="4"/>
+          <line x1="14" y1="50" x2="86" y2="50" stroke-width="4"/>
+          <line x1="14" y1="38" x2="14" y2="62" stroke-width="4"/>
+          <line x1="86" y1="38" x2="86" y2="62" stroke-width="4"/>
+          <circle cx="66" cy="28" r="7" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M36-AD</span>
+        <span class="sign-label">Container + dot</span>
+        <span class="sign-note">M36 with an added bullet-mark qualifying the container's content or type</span>
+      </div>
+    </div>
+
+    <!-- M36-TA -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="4"/>
+          <line x1="14" y1="50" x2="86" y2="50" stroke-width="4"/>
+          <line x1="14" y1="38" x2="14" y2="62" stroke-width="4"/>
+          <line x1="86" y1="38" x2="86" y2="62" stroke-width="4"/>
+          <rect x="58" y="20" width="18" height="18" stroke-width="2.5"/>
+          <line x1="58" y1="29" x2="76" y2="29" stroke-width="1.8"/>
+          <line x1="67" y1="20" x2="67" y2="38" stroke-width="1.8"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M36-TA</span>
+        <span class="sign-label">Container + cross-mark</span>
+        <span class="sign-note">M36 with a small hatched qualifier inserted above the horizontal</span>
+      </div>
+    </div>
+
+    <!-- M54 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M 8 55 C 22 26 38 26 50 50 C 62 74 78 74 92 50" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M54</span>
+        <span class="sign-label">Wave / undulation</span>
+        <span class="sign-note">Double sinusoidal wave; used both independently and as a composite qualifier (M54 + M393f + M54)</span>
+      </div>
+    </div>
+
+    <!-- M66 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 20 26 L 80 26 L 20 74 L 80 74" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M66</span>
+        <span class="sign-label">Z-stroke</span>
+        <span class="sign-note">Angular Z: two horizontals joined by a diagonal; among the most common abstract PE signs</span>
+      </div>
+    </div>
+
+    <!-- M157 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 74 16 L 26 16 L 26 84 L 74 84" stroke-width="4.5"/>
+          <line x1="26" y1="50" x2="64" y2="50" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M157</span>
+        <span class="sign-label">Open bracket</span>
+        <span class="sign-note">Half-rectangle with interior crossbar; possible category frame or container marker</span>
+      </div>
+    </div>
+
+    <!-- M218 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 50 14 L 86 50 L 50 86 L 14 50 Z" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M218</span>
+        <span class="sign-label">Diamond / lozenge</span>
+        <span class="sign-note">453 occurrences; probable qualifier for livestock or commodity type</span>
+      </div>
+    </div>
+
+    <!-- M288 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <rect x="12" y="22" width="76" height="56" rx="3" stroke-width="4"/>
+          <line x1="12" y1="41" x2="88" y2="41" stroke-width="3"/>
+          <line x1="12" y1="60" x2="88" y2="60" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M288</span>
+        <span class="sign-label">Cereals / barley</span>
+        <span class="sign-note">Most frequent PE sign (709 occ.); divided rectangle compared to proto-cuneiform ŠE (barley). Used with the capacity system.</span>
+      </div>
+    </div>
+
+    <!-- M297 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 72 16 L 28 16 L 28 84 L 72 84" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M297</span>
+        <span class="sign-label">C-bracket</span>
+        <span class="sign-note">Open-sided rectangle; used as a framing/grouping sign or container variant</span>
+      </div>
+    </div>
+
+    <!-- M305 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 56 20 L 18 20 L 18 80 L 56 80" stroke-width="4"/>
+          <path d="M 56 20 L 84 50 L 56 80" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M305</span>
+        <span class="sign-label">Bracket + triangle</span>
+        <span class="sign-note">Bracket frame with attached triangular element; composite administrative sign</span>
+      </div>
+    </div>
+
+    <!-- M346 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <ellipse cx="44" cy="50" rx="28" ry="22" stroke-width="4"/>
+          <path d="M 70 44 C 82 36 86 46 82 54" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M346</span>
+        <span class="sign-label">Ewe / female sheep</span>
+        <span class="sign-note">Oval body with projecting curve; compared to proto-cuneiform UDU (sheep)</span>
+      </div>
+    </div>
+
+    <!-- M371 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" stroke="currentColor" stroke-linecap="round">
+          <circle cx="30" cy="50" r="18" fill="currentColor" opacity="0.82" stroke="none"/>
+          <line x1="48" y1="50" x2="54" y2="50" stroke-width="3.5" fill="none"/>
+          <circle cx="66" cy="50" r="11" fill="currentColor" opacity="0.82" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M371</span>
+        <span class="sign-label">Large–small disc</span>
+        <span class="sign-note">Two impressed circles; the size ratio carries semantic weight</span>
+      </div>
+    </div>
+
+    <!-- M387 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <ellipse cx="46" cy="50" rx="34" ry="17" stroke-width="4"/>
+          <circle cx="33" cy="50" r="5" fill="currentColor" stroke="none"/>
+          <circle cx="54" cy="50" r="5" fill="currentColor" stroke="none"/>
+          <path d="M 78 40 L 86 35 M 78 60 L 86 65" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M387</span>
+        <span class="sign-label">Worker (type)</span>
+        <span class="sign-note">Elongated oval with two internal dots and forked tail; 2nd most frequent sign (528 occ.)</span>
+      </div>
+    </div>
+
+    <!-- M388 -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <ellipse cx="30" cy="50" rx="19" ry="15" stroke-width="4"/>
+          <ellipse cx="66" cy="50" rx="19" ry="15" stroke-width="4"/>
+          <circle cx="30" cy="50" r="6" fill="currentColor" stroke="none"/>
+          <circle cx="66" cy="50" r="6" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M388</span>
+        <span class="sign-label">Male worker / slave</span>
+        <span class="sign-note">Two eye-ovals with central dots; compared to proto-cuneiform KUR (male slave). 3rd most frequent (528 occ.)</span>
+      </div>
+    </div>
+
+  </div><!-- /sign-grid -->
+</div>
+</section>
+
+<!-- ══════════════════════ §2 Numerical Signs ══════════════════════ -->
+<section class="pe-section">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Numerical Value Signs</h2>
+    <p>Numerical signs (labelled <b>N</b>) were <em>impressed</em> into the clay rather than incised, giving them a sunken appearance shown here with filled forms. PE tablets use at least four parallel counting systems: a <b>decimal system</b> (animals, low-status humans), a <b>bisexagesimal</b> and <b>sexagesimal system</b> (rations, objects), and a <b>capacity system</b> (grain volumes). The same sign can have different values depending on the system (e.g. N51 = 1,000 in decimal but 120 in bisexagesimal). Source: <cite>Desset 2016, Fig. 10</cite>; Friberg 1978–1979; Damerow &amp; Englund 1987.</p>
+  </div>
+
+  <div class="sign-grid">
+
+    <div class="sign-category">Decimal System · counting animals &amp; low-status humans (×10 each step)</div>
+
+    <!-- N1 -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <path d="M 36 74 L 50 26 L 64 74 Z" fill="currentColor" opacity="0.78" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N1</span>
+        <span class="sign-label">Unit = 1</span>
+        <span class="sign-note">Smallest impressed wedge; the base unit in the decimal (and other) systems</span>
+      </div>
+    </div>
+
+    <!-- N14 -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <circle cx="50" cy="50" r="19" fill="currentColor" opacity="0.78" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N14</span>
+        <span class="sign-label">Unit = 10</span>
+        <span class="sign-note">Small impressed circle; 10 N1 = 1 N14</span>
+      </div>
+    </div>
+
+    <!-- N24 -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <!-- D-shape: flat left, rounded right -->
+          <path d="M 30 18 L 30 82 C 30 82 84 74 84 50 C 84 26 30 18 30 18 Z" fill="currentColor" opacity="0.78" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N24</span>
+        <span class="sign-label">Unit = 100</span>
+        <span class="sign-note">Impressed D-shape (round stylus end pushed sideways into clay); 10 N14 = 1 N24</span>
+      </div>
+    </div>
+
+    <!-- N34 -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <circle cx="50" cy="50" r="34" fill="currentColor" opacity="0.78" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N34</span>
+        <span class="sign-label">Unit = 1,000</span>
+        <span class="sign-note">Large impressed circle; the largest discrete unit in the decimal system</span>
+      </div>
+    </div>
+
+    <div class="sign-category">Capacity System · measuring grain &amp; liquids by volume</div>
+
+    <!-- N45 (largest capacity) -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <circle cx="50" cy="50" r="40" fill="currentColor" opacity="0.65" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N45</span>
+        <span class="sign-label">Capacity · largest</span>
+        <span class="sign-note">Largest impressed circle in the capacity system; highest volume unit</span>
+      </div>
+    </div>
+
+    <!-- N39 (capacity D-shape) -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <path d="M 26 16 L 26 84 C 26 84 80 76 80 50 C 80 24 26 16 26 16 Z" fill="currentColor" opacity="0.65" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N39</span>
+        <span class="sign-label">Capacity · medium</span>
+        <span class="sign-note">D-shape impression; an intermediate volume unit in the capacity system</span>
+      </div>
+    </div>
+
+    <!-- N8 (small capacity circle) -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <circle cx="50" cy="50" r="15" fill="currentColor" opacity="0.78" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N8</span>
+        <span class="sign-label">Capacity · small</span>
+        <span class="sign-note">Smallest circle in the capacity system; the most common sub-unit for grain measurement</span>
+      </div>
+    </div>
+
+    <!-- N30e (rosette — highest capacity) -->
+    <div class="sign-card">
+      <div class="sign-tablet impressed">
+        <svg viewBox="0 0 100 100" stroke="currentColor">
+          <circle cx="50" cy="50" r="11" fill="currentColor" opacity="0.82" stroke="none"/>
+          <circle cx="50" cy="26" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+          <circle cx="50" cy="74" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+          <circle cx="28" cy="38" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+          <circle cx="72" cy="38" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+          <circle cx="28" cy="62" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+          <circle cx="72" cy="62" r="9"  fill="currentColor" opacity="0.72" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">N30e</span>
+        <span class="sign-label">Rosette · cluster</span>
+        <span class="sign-note">Seven-circle rosette; the highest-value sign in the capacity accounting system (c. 3,600 litres)</span>
+      </div>
+    </div>
+
+  </div><!-- /numerical grid -->
+</div>
+</section>
+
+<!-- ══════════════════════ §3 Semantic Categories ══════════════════════ -->
+<section class="pe-section">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Signs by Semantic Category</h2>
+    <p>Selected signs grouped by probable semantic field, identified through sequence analysis and comparison with contemporary proto-cuneiform signs. Source: <cite>Desset 2016, Figs. 6, 7, 9, 12, 14</cite>; Dahl 2005; Englund 2004.</p>
+  </div>
+
+  <div class="sign-grid">
+
+    <!-- ─ Caprinae ─ -->
+    <div class="sign-category">Caprinae · goats &amp; sheep — counted with the decimal system</div>
+
+    <!-- M362 nanny goat -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="3.5"/>
+          <line x1="12" y1="50" x2="88" y2="50" stroke-width="3.5"/>
+          <line x1="20" y1="20" x2="80" y2="80" stroke-width="3.5"/>
+          <line x1="80" y1="20" x2="20" y2="80" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M362</span>
+        <span class="sign-label">Nanny goat</span>
+        <span class="sign-note">8-pointed asterisk; first sign in the standard Susian caprinae sequence</span>
+      </div>
+    </div>
+
+    <!-- M367 billy goat -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="3.5"/>
+          <line x1="17" y1="30" x2="83" y2="70" stroke-width="3.5"/>
+          <line x1="83" y1="30" x2="17" y2="70" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M367</span>
+        <span class="sign-label">Billy goat</span>
+        <span class="sign-note">6-pointed star; second in the caprinae sequence; male counterpart to M362</span>
+      </div>
+    </div>
+
+    <!-- M346 ewe (also in §1) -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <ellipse cx="43" cy="50" rx="28" ry="22" stroke-width="4"/>
+          <path d="M 69 44 C 82 36 86 46 82 54" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M346</span>
+        <span class="sign-label">Ewe</span>
+        <span class="sign-note">Oval with curving extension; female adult in the caprinae sequence</span>
+      </div>
+    </div>
+
+    <!-- M6 sheep/ram -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="12" x2="50" y2="88" stroke-width="5.5"/>
+          <line x1="12" y1="50" x2="88" y2="50" stroke-width="5.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M6</span>
+        <span class="sign-label">Sheep / ram</span>
+        <span class="sign-note">Simple plus-cross; compared to proto-cuneiform MAS (male kid/goat)</span>
+      </div>
+    </div>
+
+    <!-- ─ Humans ─ -->
+    <div class="sign-category">Humans · a social-status hierarchy (hypothetical complete sequence per Desset 2016, Fig. 9)</div>
+
+    <!-- M317 high-status -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 20 78 L 80 78 L 65 22 L 35 22 Z" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M317</span>
+        <span class="sign-label">High-status person</span>
+        <span class="sign-note">Trapezoid; leads the human-signs sequence; probably a high-ranking individual counted with the sexagesimal system</span>
+      </div>
+    </div>
+
+    <!-- M54 (wave — also appears in human sequence) -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M 8 55 C 22 26 38 26 50 50 C 62 74 78 74 92 50" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M54</span>
+        <span class="sign-label">Wave (in human sequence)</span>
+        <span class="sign-note">The wave sign also appears consistently as the second sign in the human status sequence</span>
+      </div>
+    </div>
+
+    <!-- M72 female worker -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="50" x2="72" y2="50" stroke-width="4.5"/>
+          <path d="M 72 50 L 54 30 M 72 50 L 54 70" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M72</span>
+        <span class="sign-label">Female worker</span>
+        <span class="sign-note">Right-pointing arrow; compared to proto-cuneiform SAL (female slave); counted with the decimal system</span>
+      </div>
+    </div>
+
+    <!-- M388 male worker (also in §1) -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <ellipse cx="30" cy="50" rx="19" ry="15" stroke-width="4"/>
+          <ellipse cx="66" cy="50" rx="19" ry="15" stroke-width="4"/>
+          <circle cx="30" cy="50" r="6" fill="currentColor" stroke="none"/>
+          <circle cx="66" cy="50" r="6" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M388</span>
+        <span class="sign-label">Male worker</span>
+        <span class="sign-note">Double eye-oval; compared to proto-cuneiform KUR (male slave); decimal-counted</span>
+      </div>
+    </div>
+
+    <!-- M370b child -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <circle cx="50" cy="50" r="16" stroke-width="3.5"/>
+          <line x1="50" y1="12" x2="50" y2="34" stroke-width="3.5"/>
+          <line x1="50" y1="66" x2="50" y2="88" stroke-width="3.5"/>
+          <line x1="12" y1="50" x2="34" y2="50" stroke-width="3.5"/>
+          <line x1="66" y1="50" x2="88" y2="50" stroke-width="3.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M370b</span>
+        <span class="sign-label">Child / juvenile</span>
+        <span class="sign-note">Small circle with projecting arms; compared to proto-cuneiform TUR (child, <em>dumu</em>). Composites M370b+M388 = boy, M370b+M72 = girl</span>
+      </div>
+    </div>
+
+    <!-- ─ Containers ─ -->
+    <div class="sign-category">Containers · vessel types M260–M283 — compared to proto-cuneiform DUG / KAŠ</div>
+
+    <!-- M260-range: diamond vessel -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 50 12 L 86 50 L 50 88 L 14 50 Z" stroke-width="4"/>
+          <circle cx="50" cy="50" r="8" fill="currentColor" opacity="0.75" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M261</span>
+        <span class="sign-label">Vessel · diamond</span>
+        <span class="sign-note">Lozenge with interior mark; range M260–M283 encodes vessel type — quality or quantity is inserted numerically inside M36</span>
+      </div>
+    </div>
+
+    <!-- Oval vessel with partition -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 16 50 C 16 28 84 28 84 50 C 84 72 16 72 16 50 Z" stroke-width="4"/>
+          <path d="M 16 50 L 6 36 M 16 50 L 6 64" stroke-width="3"/>
+          <line x1="36" y1="34" x2="36" y2="66" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M270</span>
+        <span class="sign-label">Vessel · oval</span>
+        <span class="sign-note">Elongated oval with forked tail and internal partition line; a specific vessel sub-type</span>
+      </div>
+    </div>
+
+    <!-- ─ Varia ─ -->
+    <div class="sign-category">Varia · agricultural, institutional &amp; composite signs</div>
+
+    <!-- M56 plough/area -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="10" x2="50" y2="66" stroke-width="4.5"/>
+          <line x1="12" y1="36" x2="88" y2="36" stroke-width="4.5"/>
+          <path d="M 50 66 L 28 90 M 50 66 L 72 90" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M56</span>
+        <span class="sign-label">Agricultural area</span>
+        <span class="sign-note">Compared to proto-cuneiform APIN (plough), but M56 likely marks a specific agricultural area — a "metonymogram" not a direct pictograph</span>
+      </div>
+    </div>
+
+    <!-- M136 hairy triangle -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 50 10 L 90 84 L 10 84 Z" stroke-width="4"/>
+          <!-- "hair" extending from the three edges -->
+          <line x1="26" y1="84" x2="18" y2="96" stroke-width="2.5"/>
+          <line x1="50" y1="84" x2="50" y2="96" stroke-width="2.5"/>
+          <line x1="74" y1="84" x2="82" y2="96" stroke-width="2.5"/>
+          <line x1="25" y1="62" x2="14" y2="56" stroke-width="2"/>
+          <line x1="75" y1="62" x2="86" y2="56" stroke-width="2"/>
+          <line x1="36" y1="38" x2="27" y2="32" stroke-width="2"/>
+          <line x1="64" y1="38" x2="73" y2="32" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M136</span>
+        <span class="sign-label">"Hairy triangle"</span>
+        <span class="sign-note">Triangle with projecting strokes; appears in tablet introductions; M136g (variant with interior mark) linked to the ruler of Susa's seal (Desset 2016, Fig. 14)</span>
+      </div>
+    </div>
+
+    <!-- M124 (female status marker) -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Arrow pointing left (left-facing version) -->
+          <line x1="88" y1="50" x2="28" y2="50" stroke-width="4.5"/>
+          <path d="M 28 50 L 46 30 M 28 50 L 46 70" stroke-width="4.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M124</span>
+        <span class="sign-label">Status marker (female?)</span>
+        <span class="sign-note">Left-pointing arrow; pairs with M388 in human-status sequences; probable specific social or legal category</span>
+      </div>
+    </div>
+
+    <!-- M46 star/asterisk (from human sequence Fig. 9) -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="50" y1="10" x2="50" y2="90" stroke-width="4"/>
+          <line x1="13" y1="28" x2="87" y2="72" stroke-width="4"/>
+          <line x1="87" y1="28" x2="13" y2="72" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M46</span>
+        <span class="sign-label">Star / asterisk</span>
+        <span class="sign-note">6-pointed star; appears in the hypothetical complete human-signs sequence (Desset 2016, Fig. 9)</span>
+      </div>
+    </div>
+
+    <!-- M362 + M59 composite example -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">
+          <!-- Star background (M362 base) -->
+          <line x1="50" y1="14" x2="50" y2="86" stroke-width="3" opacity="0.7"/>
+          <line x1="14" y1="50" x2="86" y2="50" stroke-width="3" opacity="0.7"/>
+          <line x1="22" y1="22" x2="78" y2="78" stroke-width="3" opacity="0.7"/>
+          <line x1="78" y1="22" x2="22" y2="78" stroke-width="3" opacity="0.7"/>
+          <!-- M59 inserted small circle -->
+          <circle cx="50" cy="50" r="11" fill="currentColor" opacity="0.8" stroke="none"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">M362 + M59</span>
+        <span class="sign-label">Composite · goat qualifier</span>
+        <span class="sign-note">Example composite: star-sign (M362) with inserted small circle (M59). Qualifying signs could be enclosed inside or sandwiched around the base sign.</span>
+      </div>
+    </div>
+
+  </div><!-- /semantic grid -->
+</div>
+</section>
+
+<!-- ══════════════════════ §4 Tablet Anatomy ══════════════════════ -->
+<section class="pe-section" id="tablet-anatomy">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>How a Tablet Works</h2>
+    <p>Proto-Elamite tablets are oblong lumps of clay, typically 5–15 cm tall, with a height-to-width ratio of roughly 2:3. They were written with a pointed stylus (incising) or a blunt reed tip (impressing). Both sides were used, and the tablet was rotated 180° around its vertical axis to record the total on the reverse. All ~1,760 known tablets follow the same three-part structure.</p>
+  </div>
+
+  <div class="pe-anatomy">
+
+    <!-- Obverse -->
+    <div class="pe-tablet-face">
+      <div class="pe-tablet-face-label">Obverse (front) — reading direction: left → right, top → bottom</div>
+      <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="color:#3a2000">
+        <!-- tablet outline -->
+        <rect x="10" y="10" width="180" height="260" rx="8" fill="rgba(210,175,90,.18)" stroke="#8a6020" stroke-width="1.5"/>
+        <!-- Heading zone -->
+        <rect x="18" y="18" width="164" height="52" rx="4" fill="rgba(120,80,20,.09)" stroke="#8a6020" stroke-width="1" stroke-dasharray="3,2"/>
+        <text x="100" y="33" text-anchor="middle" font-size="8" fill="#8a6020" font-family="Vazirmatn,sans-serif">HEADING / COLOPHON</text>
+        <text x="100" y="44" text-anchor="middle" font-size="7" fill="#8a6020">(seal area · no numerals)</text>
+        <!-- Seal impression sketch -->
+        <ellipse cx="52" cy="52" rx="18" ry="10" fill="none" stroke="#8a6020" stroke-width="1.2"/>
+        <ellipse cx="52" cy="52" rx="12" ry="6" fill="none" stroke="#8a6020" stroke-width=".8"/>
+        <!-- Entry 1 -->
+        <line x1="18" y1="80" x2="182" y2="80" stroke="#8a6020" stroke-width=".6"/>
+        <text x="26" y="97" font-size="8" fill="#3a2000" font-family="Vazirmatn,sans-serif">M362</text>
+        <!-- sheep sign schematic -->
+        <circle cx="65" cy="93" r="8" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="57" y1="93" x2="73" y2="93" stroke="#3a2000" stroke-width="1.5"/>
+        <text x="100" y="90" font-size="7" fill="#8a6020" font-family="Alegreya,serif">ideogram</text>
+        <!-- numeral wedges -->
+        <rect x="98" y="95" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="105" y="95" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="112" y="95" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <circle cx="130" cy="99" r="5.5" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <text x="100" y="113" font-size="7" fill="#8a6020">N1 N1 N1 + N14  =  13</text>
+        <!-- Entry 2 -->
+        <line x1="18" y1="122" x2="182" y2="122" stroke="#8a6020" stroke-width=".6"/>
+        <text x="26" y="138" font-size="8" fill="#3a2000" font-family="Vazirmatn,sans-serif">M288</text>
+        <!-- cereal sign schematic -->
+        <rect x="57" y="129" width="20" height="12" rx="2" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="57" y1="135" x2="77" y2="135" stroke="#3a2000" stroke-width="1"/>
+        <rect x="98" y="130" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="105" y="130" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <circle cx="122" cy="134" r="5.5" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <circle cx="122" cy="134" r="2" fill="#3a2000" opacity=".3" stroke="none"/>
+        <text x="100" y="148" font-size="7" fill="#8a6020">N1 N1 + N24  =  102</text>
+        <!-- Entry 3 -->
+        <line x1="18" y1="158" x2="182" y2="158" stroke="#8a6020" stroke-width=".6"/>
+        <text x="26" y="174" font-size="8" fill="#3a2000" font-family="Vazirmatn,sans-serif">M317</text>
+        <!-- human sign schematic -->
+        <circle cx="66" cy="163" r="4" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="66" y1="167" x2="66" y2="175" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="61" y1="170" x2="71" y2="170" stroke="#3a2000" stroke-width="1.5"/>
+        <rect x="98" y="165" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="105" y="165" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="112" y="165" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="119" y="165" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="126" y="165" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <text x="100" y="184" font-size="7" fill="#8a6020">N1 × 5  =  5</text>
+        <!-- bottom -->
+        <line x1="18" y1="200" x2="182" y2="200" stroke="#8a6020" stroke-width=".6"/>
+        <text x="100" y="225" text-anchor="middle" font-size="7.5" fill="#8a6020" font-family="Vazirmatn,sans-serif">additional entries…</text>
+        <text x="100" y="240" text-anchor="middle" font-size="7" fill="#8a6020">(each entry = one transaction)</text>
+        <!-- arrows -->
+        <text x="185" y="99" font-size="9" fill="#8a6020">←</text>
+        <text x="185" y="136" font-size="9" fill="#8a6020">←</text>
+        <text x="185" y="172" font-size="9" fill="#8a6020">←</text>
+      </svg>
+    </div>
+
+    <!-- Reverse -->
+    <div class="pe-tablet-face">
+      <div class="pe-tablet-face-label">Reverse (back, rotated 180°) — total always here</div>
+      <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="color:#3a2000">
+        <rect x="10" y="10" width="180" height="260" rx="8" fill="rgba(210,175,90,.18)" stroke="#8a6020" stroke-width="1.5"/>
+        <!-- total zone -->
+        <rect x="18" y="18" width="164" height="110" rx="4" fill="rgba(120,80,20,.09)" stroke="#8a6020" stroke-width="1" stroke-dasharray="3,2"/>
+        <text x="100" y="34" text-anchor="middle" font-size="8" fill="#8a6020" font-family="Vazirmatn,sans-serif">TOTAL (grand sum of obverse)</text>
+        <!-- total signs: combined numerals -->
+        <text x="26" y="58" font-size="8" fill="#3a2000" font-family="Vazirmatn,sans-serif">M362</text>
+        <circle cx="65" cy="54" r="8" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="57" y1="54" x2="73" y2="54" stroke="#3a2000" stroke-width="1.5"/>
+        <!-- sum numerals: 2×N14 + 3×N1 = 23 -->
+        <circle cx="97" cy="54" r="5.5" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <circle cx="109" cy="54" r="5.5" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <rect x="122" y="50" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="129" y="50" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="136" y="50" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <text x="100" y="73" font-size="7" fill="#8a6020">N14 N14 + N1 N1 N1  =  23</text>
+        <!-- total M288 -->
+        <text x="26" y="95" font-size="8" fill="#3a2000" font-family="Vazirmatn,sans-serif">M288</text>
+        <rect x="57" y="86" width="20" height="12" rx="2" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <line x1="57" y1="92" x2="77" y2="92" stroke="#3a2000" stroke-width="1"/>
+        <circle cx="97" cy="92" r="5.5" fill="none" stroke="#3a2000" stroke-width="1.5"/>
+        <circle cx="97" cy="92" r="2" fill="#3a2000" opacity=".3" stroke="none"/>
+        <rect x="109" y="88" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <rect x="116" y="88" width="4" height="8" rx="1" fill="#3a2000" opacity=".7"/>
+        <text x="100" y="110" font-size="7" fill="#8a6020">N24 + N1 N1  =  102</text>
+        <!-- seal zone -->
+        <rect x="18" y="140" width="164" height="110" rx="4" fill="rgba(120,80,20,.07)" stroke="#8a6020" stroke-width="1" stroke-dasharray="3,2"/>
+        <text x="100" y="157" text-anchor="middle" font-size="8" fill="#8a6020" font-family="Vazirmatn,sans-serif">SEAL IMPRESSION (applied after writing)</text>
+        <!-- seal cylinder roll impression sketch -->
+        <rect x="35" y="165" width="130" height="70" rx="3" fill="rgba(120,80,20,.06)" stroke="#8a6020" stroke-width="1"/>
+        <!-- abstract seal pattern -->
+        <circle cx="70" cy="200" r="16" fill="none" stroke="#3a2000" stroke-width="1.2" opacity=".6"/>
+        <circle cx="70" cy="200" r="8" fill="none" stroke="#3a2000" stroke-width="1" opacity=".5"/>
+        <line x1="54" y1="200" x2="86" y2="200" stroke="#3a2000" stroke-width="1" opacity=".5"/>
+        <line x1="70" y1="184" x2="70" y2="216" stroke="#3a2000" stroke-width="1" opacity=".5"/>
+        <path d="M110 185 C120 195 130 185 140 195 C130 205 120 215 110 205 Z" fill="rgba(50,30,10,.1)" stroke="#3a2000" stroke-width="1" opacity=".6"/>
+        <text x="100" y="245" text-anchor="middle" font-size="7" fill="#8a6020">Cylinder seal identifies authority/owner</text>
+        <text x="100" y="256" text-anchor="middle" font-size="7" fill="#8a6020">Impressed after text was complete</text>
+      </svg>
+    </div>
+
+    <div class="pe-anatomy-note">
+      <strong>Reading direction:</strong> Signs are written from left to right in horizontal registers, top to bottom. Numbers follow their ideogram directly. The tablet is then flipped 180° around the vertical axis — the bottom becomes the new top — and the total is written on what is now the upper portion. The seal is pressed last, partly overlapping the total, confirming the account is closed.
+    </div>
+  </div>
+
+  <!-- Entry formula -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.6rem 0 .7rem;color:var(--ink)">The Entry Formula</h3>
+  <p style="font-size:.92rem;line-height:1.72;max-width:80ch;color:var(--muted)">Every accounting entry follows the same pattern: <strong style="color:var(--ink)">[commodity ideogram] + [quantity numeral(s)]</strong>. Multiple commodity types can appear on a single tablet. The heading (colophon) identifies the tablet's topic but never contains numerals — it may carry a seal impression, a date sign, or an institutional identifier. Some tablets show <strong style="color:var(--ink)">sub-totals</strong> mid-obverse before the grand total on the reverse; these allow verification that the arithmetic is internally consistent — and modern scholars have confirmed it is, giving us confidence in the numerical decipherment.</p>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §5 The Four Counting Systems ══════════════════════ -->
+<section class="pe-section" id="counting-systems">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>The Four Counting Systems</h2>
+    <p>The numerical subsystem is the only part of Proto-Elamite that has been substantially deciphered. Different commodities were counted with different bases — a system identical in principle to the contemporaneous proto-cuneiform texts from Uruk, suggesting both administrative traditions share a common origin. The decipherment was achieved by Jöran Friberg (1978–79) and systematised by Damerow &amp; Englund (1987). Signs are physically <em>impressed</em> into the clay, not incised.</p>
+  </div>
+
+  <div class="pe-num-wrap">
+
+    <!-- ── Decimal System ── -->
+    <div class="pe-num-system">
+      <h3 class="pe-num-system-title">Decimal System <span class="sys-tag">D</span></h3>
+      <p style="font-size:.87rem;color:var(--muted);margin:.2rem 0 .8rem;max-width:72ch">Used to count <strong>animals</strong> and <strong>low-status human workers</strong>. The only true base-10 system in the repertoire and the one most familiar to modern readers. Friberg demonstrated its decimal character by showing that 10 small cones equal one circle.</p>
+      <table class="pe-num-table">
+        <thead><tr><th class="sign-col">Sign</th><th>Designation</th><th>Value</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor"><polygon points="18,8 10,28 26,28" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N01</td><td class="pe-num-value">1</td><td>Small impressed cone (wedge). The unit.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></td>
+            <td>N14</td><td class="pe-num-value">10</td><td>Small circle. Ten units.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="none" stroke="currentColor" stroke-width="2.8"/></svg></td>
+            <td>N45</td><td class="pe-num-value">100</td><td>Large circle. One hundred.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="currentColor" opacity=".8" stroke="none"/></svg></td>
+            <td>N34</td><td class="pe-num-value">1,000</td><td>Large filled circle. One thousand.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N48</td><td class="pe-num-value">10,000</td><td>Very large filled circle. Ten thousand.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="pe-num-chain">Multiplication chain: <span>N01</span> × 10 → <span>N14</span> × 10 → <span>N45</span> × 10 → <span>N34</span> × 10 → <span>N48</span></p>
+    </div>
+
+    <!-- ── Bisexagesimal System ── -->
+    <div class="pe-num-system">
+      <h3 class="pe-num-system-title">Bisexagesimal System <span class="sys-tag">B</span></h3>
+      <p style="font-size:.87rem;color:var(--muted);margin:.2rem 0 .8rem;max-width:72ch">Used to count <strong>discrete grain products</strong> (bread, malt, groats) distributed as individual rations. The base alternates ×10, ×6, ×2. The same system appears in proto-cuneiform texts for counting grain rations to temple workers — the strongest evidence for a shared administrative tradition.</p>
+      <table class="pe-num-table">
+        <thead><tr><th class="sign-col">Sign</th><th>Designation</th><th>Value</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor"><polygon points="18,8 10,28 26,28" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N01</td><td class="pe-num-value">1</td><td>Small cone. Unit ration.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></td>
+            <td>N14</td><td class="pe-num-value">10</td><td>Small circle. Ten units.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="currentColor" opacity=".8" stroke="none"/></svg></td>
+            <td>N34</td><td class="pe-num-value">60</td><td>Filled circle. Sixty.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="currentColor" opacity=".75" stroke="none"/><circle cx="18" cy="18" r="7" fill="rgba(255,255,255,.3)" stroke="none"/></svg></td>
+            <td>N51</td><td class="pe-num-value">120</td><td>Large filled circle with inner ring. 120 = 60×2.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="pe-num-chain">Multiplication chain: <span>N01</span> × 10 → <span>N14</span> × 6 → <span>N34</span> × 2 → <span>N51</span></p>
+    </div>
+
+    <!-- ── Sexagesimal System ── -->
+    <div class="pe-num-system">
+      <h3 class="pe-num-system-title">Sexagesimal System <span class="sys-tag">S</span></h3>
+      <p style="font-size:.87rem;color:var(--muted);margin:.2rem 0 .8rem;max-width:72ch">Alternating ×10 and ×6 base. Likely used for <strong>counting people</strong> (particularly higher-status workers) and some commodities. Parallels the primary Mesopotamian counting system that eventually became the base-60 system still used for time and angles today.</p>
+      <table class="pe-num-table">
+        <thead><tr><th class="sign-col">Sign</th><th>Designation</th><th>Value</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></td>
+            <td>N08a</td><td class="pe-num-value">½</td><td>Small thin circle. Half-unit.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor"><polygon points="18,8 10,28 26,28" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N01</td><td class="pe-num-value">1</td><td>Small cone.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></td>
+            <td>N14</td><td class="pe-num-value">10</td><td>Small circle.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="currentColor" opacity=".8" stroke="none"/></svg></td>
+            <td>N34</td><td class="pe-num-value">60</td><td>Filled circle.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></td>
+            <td>N48</td><td class="pe-num-value">600</td><td>Double circle.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N45</td><td class="pe-num-value">3,600</td><td>Large filled circle.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="pe-num-chain">Multiplication chain: <span>N08a</span> × 2 → <span>N01</span> × 10 → <span>N14</span> × 6 → <span>N34</span> × 10 → <span>N48</span> × 6 → <span>N45</span></p>
+    </div>
+
+    <!-- ── Capacity System ── -->
+    <div class="pe-num-system">
+      <h3 class="pe-num-system-title">Capacity System <span class="sys-tag">C</span></h3>
+      <p style="font-size:.87rem;color:var(--muted);margin:.2rem 0 .8rem;max-width:72ch">The most complex system. Used for <strong>volumes of grain</strong> (barley, emmer wheat) and liquids. Signs differ in shape — D-shapes and impressed circles with interior marks — distinguishing it visually from the counting systems. The multiplier chain involves ×2, ×2, ×3, ×2, ×5, ×6, ×10 steps. Friberg's 1978–79 decipherment of this system was the intellectual breakthrough that unlocked the rest.</p>
+      <table class="pe-num-table">
+        <thead><tr><th class="sign-col">Sign</th><th>Designation</th><th>Relative value</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><path d="M18 10 A8 8 0 0 1 26 18 L18 18 Z" fill="currentColor" opacity=".7" stroke="none"/></svg></td>
+            <td>N39c</td><td class="pe-num-value">1/360</td><td>Tiny impressed D-shape. Smallest capacity unit.</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><path d="M14 10 A8 8 0 0 1 22 18 L14 18 Z" fill="currentColor" opacity=".6" stroke="none"/></svg></td>
+            <td>N30d</td><td class="pe-num-value">1/180</td><td>Small D-shape (×2 N39c).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><path d="M10 10 A12 12 0 0 1 22 18 L10 18 Z" fill="currentColor" opacity=".65" stroke="none"/></svg></td>
+            <td>N30c</td><td class="pe-num-value">1/90</td><td>Medium D-shape (×2 N30d).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><path d="M8 8 A14 14 0 0 1 22 18 L8 18 Z" fill="currentColor" opacity=".7" stroke="none"/></svg></td>
+            <td>N24</td><td class="pe-num-value">1/30</td><td>Large D-shape (×3 N30c).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="2"/><line x1="18" y1="10" x2="18" y2="26" stroke="currentColor" stroke-width="1.5"/></svg></td>
+            <td>N39b</td><td class="pe-num-value">1/15</td><td>Circle with vertical stroke (×2 N24).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor"><polygon points="18,8 10,28 26,28" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N01</td><td class="pe-num-value">1/3</td><td>Small cone (×5 N39b).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></td>
+            <td>N14</td><td class="pe-num-value">2</td><td>Small circle (×6 N01).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="none" stroke="currentColor" stroke-width="2.8"/></svg></td>
+            <td>N45</td><td class="pe-num-value">20</td><td>Large circle (×10 N14).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="currentColor" opacity=".8" stroke="none"/></svg></td>
+            <td>N34</td><td class="pe-num-value">60</td><td>Filled circle (×3 N45).</td>
+          </tr>
+          <tr>
+            <td class="sign-col"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" fill="currentColor" opacity=".75" stroke="none"/></svg></td>
+            <td>N48</td><td class="pe-num-value">600</td><td>Large filled circle (×10 N34). Largest grain unit.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="pe-num-chain">Multiplication chain (smallest → largest): <span>N39c</span> ×2 → <span>N30d</span> ×2 → <span>N30c</span> ×3 → <span>N24</span> ×2 → <span>N39b</span> ×5 → <span>N01</span> ×6 → <span>N14</span> ×10 → <span>N45</span> ×3 → <span>N34</span> ×10 → <span>N48</span></p>
+    </div>
+
+  </div><!-- /num-wrap -->
+
+  <div class="pe-callout">
+    <div class="callout-sign"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="24" cy="24" r="18"/><line x1="24" y1="15" x2="24" y2="26"/><circle cx="24" cy="31" r="1.5" fill="currentColor"/></svg></div>
+    <div>
+      <h4>Why the numerical decipherment works</h4>
+      <p>Tablets regularly verify themselves: the sub-totals and grand totals on the reverse must equal the sum of individual entries. Because this internal consistency holds in both counting systems and capacity systems, scholars can be confident the numerical values are correct — independent of any language identification. This self-checking property is what allowed Friberg, and later Damerow &amp; Englund, to crack the numerical code from structure alone.</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §6 What the Tablets Record ══════════════════════ -->
+<section class="pe-section" id="tablet-content">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>What the Tablets Record</h2>
+    <p>Although the language is undeciphered, the <em>subject matter</em> of most tablets can be identified with confidence from the ideograms present, the numerical system used, and comparison with contemporaneous proto-cuneiform texts that cover the same administrative topics. Proto-Elamite tablets record exactly what you would expect from a Bronze Age palace economy.</p>
+  </div>
+
+  <!-- Reconstructed account examples -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:0 0 .8rem;color:var(--ink)">Reconstructed Account Types</h3>
+  <div class="pe-account-grid">
+
+    <div class="pe-account">
+      <div class="pe-account-head">Livestock account · Caprinae (sheep &amp; goats)</div>
+      <div class="pe-account-body">
+        <div class="entry"><span class="sign-ref">M362</span><span class="num">230</span><span class="meaning">adult female sheep</span></div>
+        <div class="entry"><span class="sign-ref">M367</span><span class="num">85</span><span class="meaning">adult male goat (billy)</span></div>
+        <div class="entry"><span class="sign-ref">M346</span><span class="num">47</span><span class="meaning">young caprinae</span></div>
+        <div class="entry"><span class="sign-ref">M362+N57</span><span class="num">12</span><span class="meaning">dead / missing sheep</span></div>
+      </div>
+      <div class="pe-account-total"><span>Grand total on reverse</span><strong>374 – 12 dead = 362</strong></div>
+    </div>
+
+    <div class="pe-account">
+      <div class="pe-account-head">Grain account · Cereals (capacity system C)</div>
+      <div class="pe-account-body">
+        <div class="entry"><span class="sign-ref">M288</span><span class="num">N45×2</span><span class="meaning">barley — 40 capacity units</span></div>
+        <div class="entry"><span class="sign-ref">M288b</span><span class="num">N14×3</span><span class="meaning">emmer wheat — 6 units</span></div>
+        <div class="entry"><span class="sign-ref">M1</span><span class="num">N01×5</span><span class="meaning">vessel contents — 1⅔ units</span></div>
+      </div>
+      <div class="pe-account-total"><span>Reverse total</span><strong>≈ 47⅔ capacity units</strong></div>
+    </div>
+
+    <div class="pe-account">
+      <div class="pe-account-head">Worker / ration account · Human signs (bisexagesimal)</div>
+      <div class="pe-account-body">
+        <div class="entry"><span class="sign-ref">M317</span><span class="num">12</span><span class="meaning">high-status adult males</span></div>
+        <div class="entry"><span class="sign-ref">M388</span><span class="num">60</span><span class="meaning">low-status workers (male)</span></div>
+        <div class="entry"><span class="sign-ref">M72</span><span class="num">30</span><span class="meaning">low-status workers (female)</span></div>
+        <div class="entry"><span class="sign-ref">M124</span><span class="num">18</span><span class="meaning">work-team leader category?</span></div>
+      </div>
+      <div class="pe-account-total"><span>Total workers accounted</span><strong>120 persons</strong></div>
+    </div>
+
+    <div class="pe-account">
+      <div class="pe-account-head">Multi-commodity account · Susa-type tablet</div>
+      <div class="pe-account-body">
+        <div class="entry"><span class="sign-ref">M362</span><span class="num">45</span><span class="meaning">sheep</span></div>
+        <div class="entry"><span class="sign-ref">M288</span><span class="num">N14×6</span><span class="meaning">grain — 12 cap. units</span></div>
+        <div class="entry"><span class="sign-ref">M261</span><span class="num">8</span><span class="meaning">containers / jars</span></div>
+        <div class="entry"><span class="sign-ref">M36</span><span class="num">3</span><span class="meaning">a key institutional sign</span></div>
+      </div>
+      <div class="pe-account-total"><span>Seal on reverse</span><strong>authority confirmed</strong></div>
+    </div>
+
+  </div>
+
+  <p style="font-size:.82rem;color:var(--muted);margin:.2rem 0 1.4rem;font-style:italic">Note: the numbers in the examples above are illustrative. Real tablet values from Susa commonly reach thousands for grain and hundreds for livestock. The types of transactions and the sign combinations shown reflect actual patterns documented in the CDLI corpus.</p>
+
+  <!-- N57 callout -->
+  <div class="pe-callout">
+    <div class="callout-sign"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="12"/><line x1="12" y1="12" x2="36" y2="36" stroke-width="2.5"/></svg></div>
+    <div>
+      <h4>N57 — the dead / absent marker</h4>
+      <p>When the sign <strong>N57</strong> (a small impressed circle with a cross stroke) is placed after an ideogram, it qualifies that category as "dead," "missing," or "removed." A tablet recording 350 sheep with a sub-entry of "M362 + N57 = 12" means 12 sheep have died or been culled. The total on the reverse equals the live count. This "negative" accounting practice exactly parallels proto-cuneiform dead-animal notation — strong evidence for a shared scribal tradition.</p>
+    </div>
+  </div>
+
+  <!-- Seal callout -->
+  <div class="pe-callout">
+    <div class="callout-sign"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="10" width="28" height="28" rx="4"/><circle cx="24" cy="24" r="7"/><line x1="10" y1="24" x2="17" y2="24"/><line x1="31" y1="24" x2="38" y2="24"/></svg></div>
+    <div>
+      <h4>The cylinder seal as institutional signature</h4>
+      <p>Almost all PE tablets carry a seal impression on the reverse, applied over the total after the account was closed. Cylinder seals (rolled across the clay) were personal property — identifiable marks of an institution, official, or scribe. Because the seal was applied last, its presence confirms the account was considered complete and authorised. Seal studies (Pittman 1997, 2006) show that some seals appear repeatedly across hundreds of tablets from the same archive, allowing scholars to reconstruct administrative hierarchies even without reading the text.</p>
+    </div>
+  </div>
+
+  <!-- The livestock community at Susa -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.6rem 0 .7rem;color:var(--ink)">The Livestock Community of Susa — A Case Study</h3>
+  <p style="font-size:.92rem;line-height:1.75;max-width:84ch;color:var(--muted)">Over <strong style="color:var(--ink)">1,500 Proto-Elamite tablets from Susa</strong> deal with animal herding, making it the best-documented aspect of the administrative system. Jacob Dahl's analysis (2005) of this corpus established the following:</p>
+  <ul style="font-size:.9rem;line-height:1.75;color:var(--muted);max-width:80ch;padding-left:1.3rem;margin:.5rem 0 1rem">
+    <li>The <strong style="color:var(--ink)">caprinae sign sequence</strong> (M362 → M367 → M346 → M417 → M6) records different age and sex categories of sheep and goats, from adult ewes to young kids, mirroring proto-cuneiform livestock categories exactly.</li>
+    <li>Tablets can be classified as <strong style="color:var(--ink)">"incoming"</strong> (animals delivered to an institution) or <strong style="color:var(--ink)">"outgoing"</strong> (animals distributed), based on structural differences in the heading zone.</li>
+    <li>Some tablets record <strong style="color:var(--ink)">daily or periodic ration distributions</strong> — small numbers of animals per entry, consistent with slaughter accounts or distribution to households.</li>
+    <li>The <strong style="color:var(--ink)">dead-animal notation</strong> (N57 marker) appears in approximately 8% of livestock entries, suggesting routine mortality records were kept.</li>
+    <li>Tablet totals range from a few animals to several thousand, implying the PE economy managed <strong style="color:var(--ink)">large centralised herds</strong> — comparable in scale to the Uruk temple economy.</li>
+  </ul>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §7 Transcription Workshop ══════════════════════ -->
+<section class="pe-section" id="transcriptions">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Reading Tablet Transcriptions</h2>
+    <p>The Cuneiform Digital Library Initiative (CDLI) uses <strong>Archival Text Format (ATF)</strong> to publish machine-readable transliterations of every PE tablet. Understanding ATF is the essential tool for working directly with the corpus — searching by sign, comparing accounts across sites, or attempting computational decipherment.</p>
+  </div>
+
+  <!-- Notation table -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:0 0 .7rem;color:var(--ink)">ATF Notation — Key Conventions for Proto-Elamite</h3>
+  <div class="table-scroll" style="margin-bottom:1.4rem">
+  <table class="pe-sites-table pe-notation-table">
+    <thead><tr><th>Form</th><th>What it means</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><code>M288</code></td><td>A PE non-numerical sign (Meriggi M-number)</td><td><code>M362</code> = nanny goat sign</td></tr>
+      <tr><td><code>3(N14)</code></td><td>Three counts of numerical sign N14 (= 30 decimal units)</td><td><code>1(N45) 4(N14) 7(N01)</code> = 147</td></tr>
+      <tr><td><code>|M36+N14|</code></td><td>Composite sign: M36 containing N14</td><td><code>|M362+M59|</code> = qualified M362</td></tr>
+      <tr><td><code>N57 M362</code></td><td>N57 (dead/absent marker) preceding the ideogram it qualifies</td><td>= 3 dead nanny goats: <code>N57 M362 3(N01)</code></td></tr>
+      <tr><td><code>M362#</code></td><td># = sign visible but damaged on the clay</td><td><code>M288?</code> = reading uncertain</td></tr>
+      <tr><td><code>[...]</code></td><td>Gap: text missing where tablet is broken</td><td><code>[...] M346 2(N01)</code></td></tr>
+      <tr><td><code>@obverse / @reverse</code></td><td>Face of the tablet; totals are always on the reverse</td><td>Tablet turned 180° for the total</td></tr>
+      <tr><td><code>@column 1</code></td><td>Physical column on the tablet face</td><td>PE tablets have 1–4 columns per face</td></tr>
+      <tr><td><code>#atf: lang qpn</code></td><td>Language code: <em>qpn</em> = Proto-Elamite</td><td><code>lang qpc</code> = Proto-Cuneiform (different sign set)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- PE vs PC warning box -->
+  <div class="pe-callout" style="margin-bottom:1.8rem">
+    <strong>Proto-Elamite vs Proto-Cuneiform notation</strong> — Both writing systems were active simultaneously c. 3200–2900 BCE and share the <em>numerical</em> sign set (N01, N14, N45, N57…). But their non-numerical signs are entirely separate inventories. <strong>Proto-Cuneiform</strong> uses Uruk sign-list names from the ZATU catalogue: <em>NI, BIR, LAGAB, GA₂, ME, ŠU₂, SUKKAL, UNUG, NAM₂, DIB, DUR₂</em> etc. <strong>Proto-Elamite</strong> uses Meriggi M-numbers: <em>M288, M362, M36, M54</em> etc. If you see sign names like LAGAB or GA₂ in a CDLI transcript, it is proto-cuneiform (<code>lang qpc</code>), not PE. The two scripts have never been found on the same site.
+  </div>
+
+  <!-- Colour legend for ATF blocks -->
+  <div class="pe-atf-legend">
+    <span><b style="background:color-mix(in srgb,var(--lapis) 10%,transparent);color:var(--lapis)">&amp;P…</b> Tablet header (CDLI P-number)</span>
+    <span><b style="background:color-mix(in srgb,var(--gold) 10%,transparent);color:color-mix(in srgb,var(--gold) 80%,#555)">@zone</b> Structural zone (obverse, reverse, column)</span>
+    <span><b style="background:color-mix(in srgb,var(--ink) 6%,transparent);color:var(--ink)">M362</b> Non-numerical sign</span>
+    <span><b style="background:color-mix(in srgb,#6a2a6a 8%,transparent);color:#6a2a6a">3(N14)</b> Numerical count</span>
+    <span><b style="background:color-mix(in srgb,#c44 8%,transparent);color:#c44">N57</b> Dead/absent marker</span>
+    <span><b style="color:var(--muted);font-style:italic">— comment</b> Editorial annotation</span>
+  </div>
+
+  <!-- Example 1: Caprinae account -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:.2rem 0 .7rem;color:var(--ink)">Example 1 — Caprinae Account (Susa, c. 3100–3000 BCE)</h3>
+  <p style="font-size:.88rem;color:var(--muted);max-width:82ch;line-height:1.68;margin:0 0 .6rem">The most common tablet type at Susa. The caprinae sequence (M362 nanny goat → M367 billy goat → M346 ewe → M6 ram) records sheep and goats by age and sex category, each followed by a decimal number. Dead animals are marked with N57. The total on the reverse subsumes all categories under M362.</p>
+  <div class="pe-2col" style="gap:1.6rem;align-items:start">
+    <div class="pe-tablet-diagram" style="min-width:0;flex:0 0 auto;width:clamp(180px,38%,260px)">
+      <svg viewBox="0 0 240 290" style="width:100%">
+        <!-- Tablet body -->
+        <rect x="14" y="10" width="212" height="270" rx="20" fill="#d8c082" stroke="#8a6420" stroke-width="3"/>
+        <!-- Column divider -->
+        <line x1="120" y1="10" x2="120" y2="280" stroke="#8a6420" stroke-width="1.5"/>
+        <!-- Row dividers -->
+        <line x1="14" y1="62" x2="226" y2="62" stroke="#8a6420" stroke-width="1"/>
+        <line x1="14" y1="114" x2="226" y2="114" stroke="#8a6420" stroke-width="1"/>
+        <line x1="14" y1="166" x2="226" y2="166" stroke="#8a6420" stroke-width="1"/>
+        <line x1="14" y1="218" x2="226" y2="218" stroke="#8a6420" stroke-width="1"/>
+        <!-- Reverse band label -->
+        <rect x="14" y="218" width="212" height="62" rx="0" fill="#c8a050" opacity=".25"/>
+        <text x="67" y="234" font-family="serif" font-size="8.5" fill="#7a5820" font-style="italic">reverse (totals)</text>
+
+        <!-- Row 1: M362 + 3(N14) 2(N01) = 32 nanny goats -->
+        <!-- M362: lollipop -->
+        <circle cx="66" cy="36" r="14" fill="none" stroke="#3a2008" stroke-width="2.5"/>
+        <line x1="66" y1="50" x2="66" y2="59" stroke="#3a2008" stroke-width="2.5"/>
+        <!-- Numbers: 3 hollow circles (N14) + 2 filled dots (N01) -->
+        <circle cx="138" cy="36" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="154" cy="36" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="170" cy="36" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="188" cy="32" r="4" fill="#3a2008" opacity=".85"/>
+        <circle cx="188" cy="43" r="4" fill="#3a2008" opacity=".85"/>
+        <!-- Label -->
+        <text x="14" y="8" font-family="serif" font-size="7.5" fill="#7a5820">nanny</text>
+
+        <!-- Row 2: M367 + 1(N14) 7(N01) = 17 billy goats -->
+        <circle cx="66" cy="88" r="13" fill="none" stroke="#3a2008" stroke-width="2.5"/>
+        <line x1="61" y1="76" x2="66" y2="82" stroke="#3a2008" stroke-width="2"/>
+        <line x1="71" y1="76" x2="66" y2="82" stroke="#3a2008" stroke-width="2"/>
+        <!-- 1 N14 + 7 N01 -->
+        <circle cx="138" cy="88" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="153" cy="81" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="163" cy="81" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="173" cy="81" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="153" cy="91" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="163" cy="91" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="173" cy="91" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="183" cy="88" r="3.5" fill="#3a2008" opacity=".85"/>
+
+        <!-- Row 3: M346 (ewe) + 2(N14) 4(N01) = 24 -->
+        <!-- M346: cross with bar-ends -->
+        <line x1="66" y1="128" x2="66" y2="158" stroke="#3a2008" stroke-width="2.5"/>
+        <line x1="52" y1="143" x2="80" y2="143" stroke="#3a2008" stroke-width="2.5"/>
+        <line x1="59" y1="128" x2="73" y2="128" stroke="#3a2008" stroke-width="2"/>
+        <line x1="59" y1="158" x2="73" y2="158" stroke="#3a2008" stroke-width="2"/>
+        <!-- 2 N14 + 4 N01 -->
+        <circle cx="138" cy="143" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="154" cy="143" r="7.5" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <circle cx="170" cy="137" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="181" cy="137" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="170" cy="148" r="3.5" fill="#3a2008" opacity=".85"/>
+        <circle cx="181" cy="148" r="3.5" fill="#3a2008" opacity=".85"/>
+
+        <!-- Row 4: N57 M362 + 3(N01) = 3 dead nanny goats -->
+        <!-- N57: circle with X -->
+        <circle cx="44" cy="192" r="11" fill="none" stroke="#c44" stroke-width="2"/>
+        <line x1="36" y1="184" x2="52" y2="200" stroke="#c44" stroke-width="2"/>
+        <line x1="52" y1="184" x2="36" y2="200" stroke="#c44" stroke-width="2"/>
+        <!-- M362 small -->
+        <circle cx="74" cy="189" r="9" fill="none" stroke="#3a2008" stroke-width="2"/>
+        <line x1="74" y1="198" x2="74" y2="205" stroke="#3a2008" stroke-width="2"/>
+        <!-- 3 N01 -->
+        <circle cx="138" cy="192" r="4" fill="#c44" opacity=".8"/>
+        <circle cx="149" cy="192" r="4" fill="#c44" opacity=".8"/>
+        <circle cx="160" cy="192" r="4" fill="#c44" opacity=".8"/>
+        <text x="130" y="208" font-family="serif" font-size="7" fill="#c44">dead</text>
+
+        <!-- Reverse total: M362 8(N14) 4(N01) = 84 total -->
+        <circle cx="50" cy="254" r="12" fill="none" stroke="#3a2008" stroke-width="2.5"/>
+        <line x1="50" y1="266" x2="50" y2="274" stroke="#3a2008" stroke-width="2.5"/>
+        <!-- 8 small N14 (show 4+4) -->
+        <text x="70" y="250" font-family="Courier New,monospace" font-size="8.5" fill="#3a2008">8(N14) 4(N01)</text>
+        <!-- Seal impression circle -->
+        <ellipse cx="194" cy="255" rx="22" ry="17" fill="none" stroke="#8a6420" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <text x="194" y="259" font-family="serif" font-size="7.5" fill="#8a6420" text-anchor="middle">seal</text>
+      </svg>
+    </div>
+    <div style="min-width:0;flex:1">
+<pre class="pe-atf"><span class="atf-header">&amp;P999001 = Susa caprinae account [reconstructed after Dahl 2005]</span>
+<span class="atf-header">#atf: lang qpn</span>
+<span class="atf-zone">@tablet</span>
+<span class="atf-zone">@obverse</span>
+<span class="atf-sign">M362</span> <span class="atf-num">3(N14) 2(N01)</span>       <span class="atf-annot">— 32 nanny goats</span>
+<span class="atf-sign">M367</span> <span class="atf-num">1(N14) 7(N01)</span>       <span class="atf-annot">— 17 billy goats</span>
+<span class="atf-sign">M346</span> <span class="atf-num">2(N14) 4(N01)</span>       <span class="atf-annot">— 24 ewes</span>
+<span class="atf-sign">M6</span>   <span class="atf-num">8(N01)</span>             <span class="atf-annot">— 8 rams</span>
+<span class="atf-dead">N57</span>  <span class="atf-sign">M362</span> <span class="atf-num">3(N01)</span>      <span class="atf-annot">— 3 dead nanny goats</span>
+<span class="atf-zone">@reverse</span>
+<span class="atf-sign">M362</span> <span class="atf-num">8(N14) 4(N01)</span>       <span class="atf-annot">— total: 84</span></pre>
+      <div style="font-size:.8rem;line-height:1.65;color:var(--muted);margin-top:.5rem">
+        <p style="margin:.2rem 0"><strong style="color:var(--ink)">Decimal arithmetic:</strong> 32 + 17 + 24 + 8 + 3 = 84 total. The reverse total (8×10 + 4 = 84) is written under M362, which subsumes all caprinae categories. Dead animals (N57) are included in the total count.</p>
+        <p style="margin:.4rem 0"><strong style="color:var(--ink)">Decimal system values:</strong> N01 = 1 · N14 = 10 · N45 = 100 · N34 = 1,000</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Example 2: Workers & rations -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.8rem 0 .6rem;color:var(--ink)">Example 2 — Workers &amp; Cereal Rations (MDP 17 n° 45, Susa, c. 3100–3000 BCE)</h3>
+  <p style="font-size:.88rem;color:var(--muted);max-width:82ch;line-height:1.68;margin:0 0 .6rem">This Susian tablet records 591 male workers (M388) across seven administrative groups, each receiving a cereal ration (M288). Ration ratio: 1 M388/M54 team = 0.5 N1 M288 per person — interpreted as a bi-monthly cereal salary (Desset 2016; Dahl 2005). Figures: 94, 69, 147, 44, 50, 112, 75 workers = 591 total.</p>
+<pre class="pe-atf"><span class="atf-header">&amp;P008532 = MDP 17, 45 [Susa — workers wages tablet]</span>
+<span class="atf-header">#atf: lang qpn</span>
+<span class="atf-zone">@tablet</span>
+<span class="atf-zone">@obverse</span>
+<span class="atf-zone">@column 1</span>  <span class="atf-annot">— introduction: denomination of accounted persons</span>
+1. <span class="atf-sign">M388</span>
+<span class="atf-zone">@column 2</span>  <span class="atf-annot">— entries: [group size] [cereal ration] (ratio 1:0.5)</span>
+1. <span class="atf-num">9(N14) 4(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">4(N14) 7(N01)</span>   <span class="atf-annot">— 94 workers · 47 N1 cereal</span>
+2. <span class="atf-num">6(N14) 9(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">3(N14) 4(N01)</span>   <span class="atf-annot">— 69 workers · 34 N1 cereal</span>
+3. <span class="atf-num">1(N45) 4(N14) 7(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">7(N14) 3(N01)</span>   <span class="atf-annot">— 147 workers · 73 N1 cereal</span>
+4. <span class="atf-num">4(N14) 4(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">2(N14) 2(N01)</span>   <span class="atf-annot">— 44 workers · 22 N1 cereal</span>
+5. <span class="atf-num">5(N14)</span>         <span class="atf-sign">M288</span> <span class="atf-num">2(N14) 5(N01)</span>   <span class="atf-annot">— 50 workers · 25 N1 cereal</span>
+6. <span class="atf-num">1(N45) 1(N14) 2(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">5(N14) 6(N01)</span>   <span class="atf-annot">— 112 workers · 56 N1 cereal</span>
+7. <span class="atf-num">7(N14) 5(N01)</span>  <span class="atf-sign">M288</span> <span class="atf-num">3(N14) 7(N01)</span>   <span class="atf-annot">— 75 workers · 37 N1 cereal</span>
+<span class="atf-zone">@reverse</span>  <span class="atf-annot">— total (decimal system; seal impression applied)</span>
+1. <span class="atf-num">5(N45) 9(N14) 1(N01)</span>  <span class="atf-sign">M388</span>           <span class="atf-annot">— 591 workers total</span></pre>
+  <div style="font-size:.8rem;line-height:1.68;color:var(--muted);margin-top:.4rem;max-width:82ch">
+    <p style="margin:.2rem 0"><strong style="color:var(--ink)">Verification:</strong> 94+69+147+44+50+112+75 = 591. In decimal: 5(N45)+9(N14)+1(N01) = 500+90+1 = 591 ✓</p>
+    <p style="margin:.3rem 0"><strong style="color:var(--ink)">Why decimal?</strong> Workers (M388) are counted with the decimal system — the same system used for animals (M362, M346, M6) — implying scribes categorised low-status labourers alongside livestock, as in contemporary proto-cuneiform texts (Desset 2016).</p>
+    <p style="margin:.3rem 0"><strong style="color:var(--ink)">Finding it on CDLI:</strong> Search <a href="https://cdli.earth/search?q=MDP+17" target="_blank" rel="noopener" style="color:var(--lapis)">cdli.earth/search?q=MDP+17</a> and filter for Proto-Elamite to browse the Mémoires de la Délégation en Perse volume 17 tablets.</p>
+  </div>
+
+  <!-- Composite signs note -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.8rem 0 .6rem;color:var(--ink)">Composite Signs in Transcriptions</h3>
+  <p style="font-size:.88rem;color:var(--muted);max-width:82ch;line-height:1.68;margin:0 0 .7rem">PE scribes frequently combined two or more signs to create composite signs — written with the <code style="font-family:Courier New,monospace;font-size:.8rem;color:var(--lapis)">&nbsp;|…|&nbsp;</code> notation in ATF. These composites expand the sign vocabulary by qualifying a container sign (M36) with a numerical quantity or a quality marker:</p>
+<pre class="pe-atf"><span class="atf-annot">Container + quantity (M36 = container; N14 specifies a standard quantity inside it)</span>
+<span class="atf-sign">|M36+N14|</span>      <span class="atf-annot">— container sign M36 including N14</span>
+<span class="atf-sign">|M36+N30b+M343h|</span>  <span class="atf-annot">— M36 with two internal qualifiers</span>
+
+<span class="atf-annot">Non-container composites (host + qualifier, flanking notation)</span>
+<span class="atf-sign">|M54+M393f+M54|</span>  <span class="atf-annot">— M54 flanking M393f on both sides (see Desset 2016 Fig. 5)</span>
+<span class="atf-sign">|M362+M59|</span>       <span class="atf-annot">— nanny goat sign qualified by M59</span>
+<span class="atf-sign">|M362+M24c|</span>      <span class="atf-annot">— nanny goat sign with M24c infix</span></pre>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §8 Anthroponomical Sequences ══════════════════════ -->
+<section class="pe-section" id="anthroponyms">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Anthroponomical Sequences — Personal Names &amp; Titles?</h2>
+    <p>A distinctive feature of PE tablets is the appearance of short sequences of 2–5 non-numerical signs that <em>do not</em> follow the standard [ideogram + numeral] pattern. These sequences, identified by their structural position in the tablet heading, are called <strong>anthroponomical sequences</strong> — they are believed to represent personal names, titles, or institutional designators. François Desset analysed 515 complete examples for his 2012 dissertation.</p>
+  </div>
+
+  <!-- Statistics -->
+  <div class="pe-anth-stats">
+    <div class="pe-anth-stat"><b>515</b><span>complete sequences identified (Desset 2012)</span></div>
+    <div class="pe-anth-stat"><b>48.5%</b><span>are exactly 3 signs long</span></div>
+    <div class="pe-anth-stat"><b>&gt; 90%</b><span>are 2–4 signs long</span></div>
+    <div class="pe-anth-stat"><b>25</b><span>repeated ("doubled") signs identified structurally</span></div>
+    <div class="pe-anth-stat"><b>23</b><span>sequences from Tepe Yahya: 74% only 2 signs</span></div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1rem 0 .6rem;color:var(--ink)">Structural patterns</h3>
+  <p style="font-size:.9rem;line-height:1.75;max-width:82ch;color:var(--muted);margin:.3rem 0 1rem">Anthroponomical sequences appear in the <strong style="color:var(--ink)">heading zone</strong> of tablets, before any commodity entries. They never contain numerical signs. Their position and internal patterning suggest they identify the <em>authority</em> or <em>responsible party</em> for the account — analogous to a personal name or a title in a modern document header.</p>
+
+  <!-- Example sequences -->
+  <p style="font-size:.87rem;color:var(--muted);margin:.2rem 0 .6rem">Illustrative sign combinations found in heading positions (structural representation — phonetic values unknown):</p>
+  <div style="margin:.5rem 0 1.2rem;line-height:2.2">
+    <span class="pe-seq-example"><span class="seq-sign">M36</span><span class="seq-sep">·</span><span class="seq-sign">M66</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M36</span><span class="seq-sep">·</span><span class="seq-sign">M157</span><span class="seq-sep">·</span><span class="seq-sign">M9</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M54</span><span class="seq-sep">·</span><span class="seq-sign">M288</span><span class="seq-sep">·</span><span class="seq-sign">M1</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M36</span><span class="seq-sep">·</span><span class="seq-sign">M36</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M218</span><span class="seq-sep">·</span><span class="seq-sign">M32</span><span class="seq-sep">·</span><span class="seq-sign">M66</span><span class="seq-sep">·</span><span class="seq-sign">M9</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M388</span><span class="seq-sep">·</span><span class="seq-sign">M157</span></span>
+    <span class="pe-seq-example"><span class="seq-sign">M297</span><span class="seq-sep">·</span><span class="seq-sign">M54</span><span class="seq-sep">·</span><span class="seq-sign">M36</span></span>
+  </div>
+
+  <div class="pe-callout warn">
+    <div class="callout-sign"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><polygon points="24,6 44,40 4,40"/><line x1="24" y1="20" x2="24" y2="30"/><circle cx="24" cy="35" r="1.5" fill="currentColor"/></svg></div>
+    <div>
+      <h4>Phonetic values: a partial breakthrough</h4>
+      <p>Desset 2012 proposed that certain <strong>doubled signs</strong> — sequences where the same sign appears twice — correspond to names with reduplicated syllables in the underlying language. By comparing these with known Elamite onomastics and the partially deciphered Linear Elamite syllabary, he tentatively identified the phonetic values of <strong>25 signs</strong>. Following the 2022 decipherment of Linear Elamite, Desset has been applying those phonetic values back to PE — but the results remain tentative and are not yet accepted by the full scholarly community.</p>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.4rem 0 .6rem;color:var(--ink)">Why this matters for decipherment</h3>
+  <p style="font-size:.9rem;line-height:1.75;max-width:82ch;color:var(--muted)">If the 25 tentative phonetic values can be confirmed and extended, anthroponomical sequences become the Rosetta Stone for Proto-Elamite. Known Elamite names (attested in later cuneiform texts) could potentially be matched to PE sign clusters of the right structure, yielding a bilingual bridge. This is the most promising current avenue for partial decipherment.</p>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §8 Sites & Chronology ══════════════════════ -->
+<section class="pe-section" id="sites-chronology">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Sites &amp; Chronological Phases</h2>
+    <p>Proto-Elamite tablets have been found at over a dozen sites across the Iranian Plateau — from Susa in Khuzestan to Tepe Yahya in Kerman, some 900 km apart. This geographic spread, unprecedented for a 5,000-year-old script, implies a coordinated administrative system operating across a vast territory. Yet Susa overwhelmingly dominates the corpus.</p>
+  </div>
+
+  <table class="pe-sites-table">
+    <thead>
+      <tr>
+        <th>Site</th><th>Region</th><th>Tablets (approx.)</th><th>% corpus</th><th>Key publications</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="site-name">Susa (Shush)</td>
+        <td>Khuzestan</td>
+        <td>&gt; 5,000</td>
+        <td><span class="pct-bar" style="width:88px"></span>88%</td>
+        <td>MDP 2, 6, 17, 26; TCL 32 (2019)</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tepe Sofalin</td>
+        <td>Qazvin Plain</td>
+        <td>~137</td>
+        <td><span class="pct-bar" style="width:8px"></span>&lt;2%</td>
+        <td>Dahl, Hesari &amp; Yousefi Zoshk 2012</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tal-i Malyan (Anshan)</td>
+        <td>Fars</td>
+        <td>~100</td>
+        <td><span class="pct-bar" style="width:7px"></span>&lt;2%</td>
+        <td>Stolper 1985; Nicholas 1990</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tepe Sialk</td>
+        <td>Isfahan (Kashan)</td>
+        <td>~50</td>
+        <td><span class="pct-bar" style="width:4px"></span>&lt;1%</td>
+        <td>Ghirshman 1938–39</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tepe Yahya</td>
+        <td>Kerman</td>
+        <td>26–27</td>
+        <td><span class="pct-bar" style="width:2px"></span>&lt;1%</td>
+        <td>Damerow &amp; Englund 1989; Potts 2001</td>
+      </tr>
+      <tr>
+        <td class="site-name">Shahr-i Sokhta</td>
+        <td>Sistan</td>
+        <td>~10</td>
+        <td>trace</td>
+        <td>Amiet &amp; Tosi 1978</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tepe Ozbaki</td>
+        <td>Karaj (Alborz)</td>
+        <td>1 fragment</td>
+        <td>trace</td>
+        <td>Vallat 2003</td>
+      </tr>
+      <tr>
+        <td class="site-name">Tal-i Ghazir</td>
+        <td>Khuzestan</td>
+        <td>~5</td>
+        <td>trace</td>
+        <td>Whitcomb 1971</td>
+      </tr>
+      <tr>
+        <td class="site-name">Mahtoutabad</td>
+        <td>Kerman</td>
+        <td>a few</td>
+        <td>trace</td>
+        <td>Desset, Vidale &amp; Alidadi Soleimani 2013</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="font-size:.82rem;color:var(--muted);margin:.3rem 0 1.6rem">Unprovenanced tablets in museum collections (Louvre, British Museum, Penn, Tehran) add several hundred more, most assigned to Susa on stylistic grounds.</p>
+
+  <!-- Four phases -->
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:0 0 .8rem;color:var(--ink)">Four Phases of Proto-Elamite Writing (after Dahl, Petrie &amp; Potts 2013)</h3>
+  <div class="pe-phases">
+    <div class="pe-phase">
+      <span class="phase-date">Phase I<br>c. 3200–3100 BCE</span>
+      <div>
+        <strong>Archaic / Formative.</strong> Earliest attested tablets from Susa Acropole I level 17AX, and Tepe Sialk IV.1. Sign forms are irregular, less standardised. Tablet shapes vary more than in later phases. The numerical systems are already present in nascent form. Parallels the Uruk IVa–IVb period in Mesopotamia.
+      </div>
+    </div>
+    <div class="pe-phase">
+      <span class="phase-date">Phase II<br>c. 3100–3000 BCE</span>
+      <div>
+        <strong>Classic / Expansion.</strong> The main body of the corpus. Sign forms standardise; the four counting systems are fully established. PE spreads across the Iranian Plateau — tablets appear at Tepe Yahya, Tal-i Malyan, and Sofalin. The script is at its maximum geographic extent. Most of the ~1,760 known tablets belong to this phase.
+      </div>
+    </div>
+    <div class="pe-phase">
+      <span class="phase-date">Phase III<br>c. 3000–2900 BCE</span>
+      <div>
+        <strong>Late / Regression.</strong> Sign forms begin to simplify or degenerate. The network of PE-using sites contracts. Some peripheral sites cease production. Susa remains the dominant centre. The system begins to lose coherence; some scribal conventions vary between tablets.
+      </div>
+    </div>
+    <div class="pe-phase">
+      <span class="phase-date">Phase IV<br>c. 2900–2800 BCE</span>
+      <div>
+        <strong>Terminal.</strong> The last PE tablets. Signs are highly simplified; the system appears to collapse rather than evolve. Proto-Elamite is not replaced by a successor script at the same sites — after a gap, Elamite cuneiform (an adaptation of Sumerian cuneiform) appears at Susa. The relationship between PE and later Linear Elamite (c. 2300–1880 BCE) remains debated.
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §9 Decipherment Status ══════════════════════ -->
+<section class="pe-section" id="decipherment">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>State of Decipherment</h2>
+    <p>Proto-Elamite is the <strong>largest undeciphered ancient script</strong> in terms of surviving texts. Despite over a century of study — and a major collaborative effort in 2011 by CDLI involving 3D scanning of over 1,000 tablets — most of the writing remains opaque. The table below is an honest accounting of what scholars know and do not know.</p>
+  </div>
+
+  <div class="pe-status-grid">
+    <div class="pe-status-box known">
+      <h4>✓ What IS understood</h4>
+      <ul>
+        <li>All four numerical counting systems (Decimal, Bisexagesimal, Sexagesimal, Capacity)</li>
+        <li>The arithmetic is internally consistent — totals match entries</li>
+        <li>Tablet three-part structure: heading → entries → reverse total</li>
+        <li>The N57 dead / absent marker</li>
+        <li>Broad semantic category of ~50 signs: grain, animals, vessels, humans</li>
+        <li>The caprinae sign sequence (sheep/goat age and sex categories)</li>
+        <li>The human sign hierarchy (M317 = high status; M388/M72 ≈ low-status workers)</li>
+        <li>The administrative function (bookkeeping, not narrative)</li>
+        <li>Cylinder seal as post-entry authorisation</li>
+        <li>Geographic and chronological distribution (four phases)</li>
+        <li>~25 tentative phonetic values from anthroponomical doubled signs (Desset 2012, provisional)</li>
+      </ul>
+    </div>
+    <div class="pe-status-box unknown">
+      <h4>✗ What is NOT known</h4>
+      <ul>
+        <li>The phonetic values of the ~1,850 non-numerical signs</li>
+        <li>The language behind the script (almost certainly a form of Elamite, but unproven)</li>
+        <li>Personal names in the anthroponomical sequences cannot be read aloud</li>
+        <li>The meaning of most composite signs</li>
+        <li>Whether the script is purely logographic or has phonetic components</li>
+        <li>Institutional names (temple? palace? private?) — headings are structurally identified but not read</li>
+        <li>Precise relationship between PE and later Linear Elamite</li>
+        <li>Whether sign frequency gaps reflect dialectal variation or scribal schools</li>
+        <li>The identity of the people who created the system</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.6rem 0 .6rem;color:var(--ink)">Why it is so hard to decipher</h3>
+  <div class="pe-2col" style="color:var(--muted)">
+    <p><strong style="color:var(--ink)">No bilingual text.</strong> Every decipherment of an unknown script has depended on a bilingual key — Linear B was cracked by matching names to known Greek; Egyptian hieroglyphs had the Rosetta Stone; Linear Elamite was solved (2022) partly using bilingual royal inscriptions. Proto-Elamite has no known bilingual text.</p>
+    <p><strong style="color:var(--ink)">No successor language link.</strong> Even if PE represents early Elamite, the gap between PE (c. 3200–2800 BCE) and the earliest clearly readable Elamite cuneiform (~2500 BCE) is several centuries. The language may have changed substantially.</p>
+    <p><strong style="color:var(--ink)">Purely administrative.</strong> The tablet corpus is entirely bookkeeping. There are no narrative texts, no royal inscriptions, no religious hymns — the kinds of repetitive literary formulas that help pattern-match sign values.</p>
+    <p><strong style="color:var(--ink)">High sign entropy.</strong> Of ~1,900 catalogued signs, many appear only once or twice in the entire corpus. Without repeated context, their meaning is unconstrained. The top 15 signs account for ~60% of all occurrences — but those signs' phonetic values are precisely the ones hardest to isolate.</p>
+    <p><strong style="color:var(--ink)">Failed 2011 collaborative attempt.</strong> Oxford and CDLI organised a crowdsourced decipherment project (2011), scanning 1,200 tablets in 3D and inviting global expert input. The project improved the corpus's digital accessibility enormously but produced no phonetic breakthrough — a sobering illustration of the problem's depth.</p>
+    <p><strong style="color:var(--ink)">Hope from Linear Elamite.</strong> The 2022 decipherment of Linear Elamite (Desset et al., <em>Zeitschrift für Assyriologie</em> 112) revealed that LE is phonetic (syllabic) and encodes early Elamite. If LE signs ultimately derive from PE signs — which Desset has argued — then the LE syllabary may supply phonetic values that can be mapped back onto PE ideograms. This is the most promising avenue currently under investigation.</p>
+  </div>
+
+  <div class="pe-callout" style="margin-top:1.4rem">
+    <div class="callout-sign"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 40 Q24 8 40 40"/><circle cx="24" cy="36" r="3" fill="currentColor"/></svg></div>
+    <div>
+      <h4>Computational approaches (2019–2025)</h4>
+      <p>Machine-learning sign clustering (Srivastava et al., ACL 2019; ArXiv 2502.00090, 2025) has been applied to the CDLI PE corpus to identify co-occurrence patterns and topical clusters. These methods successfully reproduce the known semantic categories (animals, grain, humans) and have identified a handful of previously unrecognised sign groupings — but have not yet produced phonetic readings. The 2025 ArXiv paper "Disambiguating Numeral Sequences to Decipher Ancient Accounting Corpora" uses Bayesian methods to resolve ambiguous numeral system assignments across 1,467 Susa tablets, improving transliteration reliability for future analysis.</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ References ══════════════════════ -->
+<section class="pe-section" id="references">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Integrated Bibliography</h2>
+    <p>Comprehensive reference list for Proto-Elamite writing, compiled from the Desset 2016 bibliography and supplemented with pre- and post-publication scholarship through 2026. Organised thematically; open each category to expand. Works marked <span class="ref-tag oa">OA</span> are freely available online.</p>
+  </div>
+
+  <!-- Key readings box -->
+  <div class="ref-keybox">
+    <h3 class="ref-keybox-title">Five Essential Works</h3>
+    <ol class="ref-keylist">
+      <li><span class="ref-auth">Meriggi, P.</span> (1971–1974). <em>La scrittura proto-elamica</em>, 2 vols. Rome. — The foundational sign catalogue; every sign on this page is keyed to his M-numbers.</li>
+      <li><span class="ref-auth">Friberg, J.</span> (1978–1979). <em>The Third Millennium Roots of Babylonian Mathematics I–II</em>. Göteborg. — First systematic decipherment of the PE numerical systems.</li>
+      <li><span class="ref-auth">Damerow, P. &amp; Englund, R.K.</span> (1989). <em>The Proto-Elamite Texts from Tepe Yahya</em>. American School of Prehistoric Research 39. Harvard. — Landmark edition establishing the sign and numeral conventions still in use.</li>
+      <li><span class="ref-auth">Englund, R.K.</span> (2004). "The State of Decipherment of Proto-Elamite." In Houston, S. (ed.), <em>The First Writing: Script Invention as History and Process</em>. Cambridge: 100–149. — Best single-chapter overview of the field; includes photographs and diagrams.</li>
+      <li><span class="ref-auth">Desset, F.</span> (2016). "Proto-Elamite Writing in Iran." <em>Archéo-Nil</em> 26: 67–104. — The primary source for this page; comprehensive state-of-the-art survey.</li>
+    </ol>
+  </div>
+
+  <!-- ── Category 1: Primary Text Corpora ── -->
+  <details class="ref-group" open>
+    <summary class="ref-group-title">Primary Text Corpora &amp; Excavation Publications</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Scheil, V.</span> (1900). <em>Textes élamites-sémitiques (première série).</em> Mémoires de la Délégation en Perse 2. Paris.
+        <span class="ref-note">First publication of PE tablets from Susa; initiated the field.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Scheil, V.</span> (1905). "Documents archaïques en écriture proto-élamite." <em>MDP</em> 6: 57–128.
+        <span class="ref-note">Coined the term 'proto-élamite'; 1,557 Susa texts.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Scheil, V.</span> (1923). <em>Textes de comptabilité proto-élamites, avec liste de signes proto-élamites.</em> Mémoires de la Mission Archéologique de Perse 17. Paris.
+        <span class="ref-note">Includes an early sign list; long a primary reference corpus (MDP 17).</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Scheil, V.</span> (1935). <em>Textes de comptabilité proto-élamites.</em> Mémoires de la Mission Archéologique de Perse 26. Paris.
+        <span class="ref-note">Continuation of the MDP series (MDP 26).</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Legrain, L.</span> (1913). "Tablettes de comptabilité… de l'époque de la dynastie d'Agadé." <em>Mémoires de la Mission Archéologique de Susiane 14.</em> Paris: 62–131.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Mecquenem, R. de</span> (1949). <em>Épigraphie proto-élamite, contribution à l'étude des textes proto-élamites.</em> Mémoires de la Mission Archéologique en Iran 31. Paris.
+        <span class="ref-note">Major epigraphy study from the French mission at Susa.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Mecquenem, R. de</span> (1956). "Notes proélamites." <em>Revue d'assyriologie et d'archéologie orientale</em> 50: 200–204.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Damerow, P. &amp; Englund, R.K.</span> (1989). <em>The Proto-Elamite Texts from Tepe Yahya.</em> American School of Prehistoric Research Bulletin 39. Harvard University.
+        <span class="ref-note">Definitive edition of the 26 Tepe Yahya tablets; established modern sign and numeral conventions.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Lamberg-Karlovsky, C.C.</span> (1989). "Introduction." In <em>The Proto-Elamite Texts from Tepe Yahya</em>. Harvard: V–XIII.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Nicholas, I.M.</span> (1990). <em>The Proto-Elamite Settlement at TUV.</em> Malyan Excavation Report; Sumner, W.M. (series ed.). University Museum Monograph 69. Philadelphia.
+        <span class="ref-note">Publication of PE tablets from Tal-i Malyan TUV area.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Vallat, F.</span> (1971). "Les documents épigraphiques de l'Acropole (1969–1971)." <em>Cahiers de la D.A.F.I.</em> 1: 235–245.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Vallat, F.</span> (1973). "Les tablettes proto-élamites de l'Acropole (campagne 1972)." <em>Cahiers de la D.A.F.I.</em> 3: 93–103.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stolper, M.W.</span> (1985). "Proto-elamite texts from Tall-i Malyan." <em>Kadmos</em> 24: 1–12.
+        <span class="ref-note">Publication of PE material from Tal-i Malyan (Anshan).</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.; Hesari, M. &amp; Yousefi Zoshk, R.</span> (2012). "The proto-Elamite tablets from Tape Sofalin." <em>Iranian Journal of Archaeological Studies</em> 2/1: 57–73.
+        <span class="ref-note">Publication of a key new site (Tepe Sofalin) with ~137 PE tablets.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2019). <em>Tablettes et fragments proto-élamites / Proto-Elamite Tablets and Fragments.</em> Textes Cunéiformes du Louvre XXXII. Paris: Khéops / Louvre éditions.
+        <span class="ref-note">Re-edition of ~1,000 Louvre PE texts; the most recent major corpus publication.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 2: Sign Catalogues ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Sign Catalogues, Lists &amp; Frequency Studies</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Meriggi, P.</span> (1971). <em>La scrittura proto-elamica, parte 1: La scrittura e il contenuto dei testi.</em> Rome.
+        <span class="ref-note">Vol. 1: grammar and content analysis.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Meriggi, P.</span> (1974). <em>La scrittura proto-elamica, parte 2: Catalogo dei segni.</em> Rome.
+        <span class="ref-note">Vol. 2: the definitive sign catalogue; source of all M-numbers used on this page. Still the standard reference despite its age.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Damerow, P. &amp; Englund, R.K.</span> (1987). "Die Zahlzeichensysteme der Archaischen Texte aus Uruk." In Green, M.W. &amp; Nissen, H.J. (eds.), <em>Zeichenliste der Archaischen Texte aus Uruk (ATU 2).</em> Berlin: 117–166.
+        <span class="ref-note">Source of all N-numbers (numerical sign designations); defines the PE counting systems.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2002). "Proto-elamite sign frequencies." <em>Cuneiform Digital Library Bulletin</em> 2002/1: 1–3.
+        <span class="ref-note">Statistical analysis of 1,900 signs; source of the frequency data in Desset 2016 Fig. 3 and on this page. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2005a). "Complex graphemes in Proto-elamite." <em>Cuneiform Digital Library Journal</em> 2005/3: 1–15.
+        <span class="ref-note">Analysis of composite and compound signs. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Hawkins, L.F.</span> (2015). "A new edition of the proto-elamite text MDP 17,112." <em>Cuneiform Digital Library Journal</em> 2015/1: 1–10.
+        <span class="ref-note">Detailed re-edition of a key Susa tablet covering the human signs sequence. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">CDLI — Cuneiform Digital Library Initiative</span>. Working sign list (Dahl, ongoing). Online at cdli.mpiwg-berlin.mpg.de.
+        <span class="ref-note">Digital corpus of all known PE texts; working sign list and transliterations; the primary online research tool. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 3: Numerical Systems ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Numerical Systems &amp; Administrative Analysis</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Friberg, J.</span> (1978–1979). <em>The Third Millennium Roots of Babylonian Mathematics I–II.</em> Göteborg: Chalmers University of Technology.
+        <span class="ref-note">First rigorous decipherment of the PE capacity and discrete-object numerical systems; the intellectual breakthrough of the field.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Damerow, P. &amp; Englund, R.K.</span> (1987). "Die Zahlzeichensysteme der Archaischen Texte aus Uruk." <em>ATU 2.</em> Berlin: 117–166.
+        <span class="ref-note">Systematic comparative analysis of PE and proto-cuneiform numerical systems; defined the N-sign catalogue.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (2001). "Grain accounting practices in archaic Mesopotamia." In Hoyrup, J. &amp; Damerow, P. (eds.), <em>Changing Views on Ancient Near Eastern Mathematics</em> (BBVO 19). Berlin: 1–35.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2005b). "Animal husbandry in Susa during the proto-Elamite period." <em>Studi Micenei ed Egeo-Anatolici</em> 47: 81–134.
+        <span class="ref-note">Reconstruction of the caprinae sign sequence; analysis of livestock accounting practices.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Nissen, H.J.; Damerow, P. &amp; Englund, R.K.</span> (1993). <em>Archaic Bookkeeping: Writing and Techniques of Economic Administration in the Ancient Near East.</em> Chicago: University of Chicago Press.
+        <span class="ref-note">Accessible synthesis of proto-cuneiform and PE administrative systems; essential reading.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (2004b). "Proto-cuneiform account-books and journals." In Hudson, M. &amp; Wunsch, C. (eds.), <em>Creating Economic Order.</em> International Scholars Conference 4: 23–46.
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 4: Writing System Studies ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Writing System Studies &amp; Overviews</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Gelb, I.J.</span> (1963). <em>A Study of Writing (revised edition).</em> Chicago: University of Chicago Press.
+        <span class="ref-note">Classic framework for studying ancient writing systems; introduced the concept of the 'associative logogram' applied to PE signs.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (1996). "The Proto-Elamite script." In Daniels, P. &amp; Bright, W. (eds.), <em>The World's Writing Systems.</em> New York / Oxford: 160–164.
+        <span class="ref-note">Concise encyclopaedic overview; still widely cited.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (1998). "Elam, iii) Proto-elamite." <em>Encyclopaedia Iranica</em> vol. 8: 325–330.
+        <span class="ref-note">Authoritative encyclopaedia entry. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Glassner, J.-J.</span> (2000). <em>Écrire à Sumer, l'invention du cunéiforme.</em> Paris: Seuil. [Eng. trans.: <em>The Invention of Cuneiform: Writing in Sumer</em>, Baltimore, 2003.]
+        <span class="ref-note">Influential discussion of the parallel invention of proto-cuneiform and PE; argues for common scribal heritage.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (2004a). "The state of decipherment of proto-elamite." In Houston, S. (ed.), <em>The First Writing: Script Invention as History and Process.</em> Cambridge: 100–149.
+        <span class="ref-note">The single best survey of what is and is not understood; covers numerical systems, sign analysis, and limits of decipherment.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Glassner, J.-J.</span> (2009). "Essai pour une définition des écritures." <em>L'homme</em> 192: 7–22.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2009). "Early writing in Iran, a reappraisal." <em>Iran</em> 47: 23–31.
+        <span class="ref-note">Re-examines the relationship between PE writing and other early Iranian scripts.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2012). "The marks of early writing." <em>Iran</em> 50: 1–11.
+        <span class="ref-note">Examines precursors to PE writing and accounting tokens.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.</span> (2012). <em>Premières écritures iraniennes: les systèmes proto-élamite et élamite linéaire.</em> Series Minor 76. Naples: Università degli Studi di Napoli "L'Orientale".
+        <span class="ref-note">Desset's thesis; comprehensive overview of PE and its relationship to Linear Elamite; 515 analysed anthroponomical sequences.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2013). "Early writing in Iran." In Potts, D.T. (ed.), <em>The Oxford Handbook of Ancient Iran.</em> Oxford: 233–262.
+        <span class="ref-note">Accessible and up-to-date chapter for a general scholarly audience.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.</span> (2016). "Proto-Elamite Writing in Iran." <em>Archéo-Nil</em> 26: 67–104.
+        <span class="ref-note">Primary source for this reference page. Full survey of signs, numerical systems, tablet structure, anthroponomical sequences, and relationship to the state. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Lawler, A.</span> (2001). "Writing gets a rewrite." <em>Science</em> 292: 2418–2420.
+        <span class="ref-note">Journalistic account of the failed collaborative decipherment project; useful for understanding the difficulty of PE.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 5: Site Studies ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Site-Specific Archaeological Studies</summary>
+    <div class="ref-entries">
+
+      <p class="ref-site-label">Susa (Susiana)</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stève, M.-J. &amp; Gasche, H.</span> (1971). <em>L'Acropole de Suse.</em> Mémoires DAFI 46. Paris.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Vallat, F.</span> (1980). <em>Suse et l'Elam.</em> Mémoire n°1, Études élamites. Paris.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Stève, M.-J., Vallat, F. &amp; Gasche, H.</span> (2002). "Suse." <em>Supplément au dictionnaire de la Bible</em> 73: col. 359–512.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Pittman, H.</span> (1997). "The administrative function of glyptic art in Proto-Elamite Iran." In Gyselen, R. (ed.), <em>Sceaux d'Orient et leur emploi.</em> Bures-sur-Yvette: 133–161.
+        <span class="ref-note">Cylinder seals and their relationship to PE administration.</span>
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Pittman, H.</span> (2013). "Imagery in administrative context: Susiana and the West." In Petrie, C. (ed.), <em>Ancient Iran and Its Neighbours.</em> Oxford: 293–336.
+      </div>
+
+      <p class="ref-site-label">Tepe Sialk (Kashan)</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Ghirshman, R.</span> (1938/1939). <em>Fouilles de Sialk, près de Kashan, 1933, 1934, 1937.</em> 2 vols. Musée du Louvre, Série archéologique IV. Paris.
+        <span class="ref-note">Primary excavation publication; PE tablets found in Sialk IV.</span>
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Glassner, J.-J.</span> (1998). "Les tablettes dites 'urukéennes' de Sialk IV1." <em>N.A.B.U.</em> 113: 102–104.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Amiet, P.</span> (1985). "La période 4 de Tépé Sialk reconsidérée." In Huot, J.-L.; Yon, M. &amp; Calvet, Y. (eds.), <em>De l'Indus aux Balkans.</em> Paris: 293–312.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Helwing, B.</span> (2004). "Tracking the Proto-Elamite on the Central Iranian Plateau." In Shahmirzadi, S.M. (ed.), <em>The Potters of Sialk.</em> Sialk Reconsideration Project, Report 3. Tehran: 45–58.
+      </div>
+
+      <p class="ref-site-label">Tepe Yahya (Kerman)</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Lamberg-Karlovsky, C.C. &amp; Tosi, M.</span> (1989). "The Proto-Elamite community at Tepe Yahya: Tools of Administration and Social Order." <em>South Asian Archaeology (1985)</em>: 104–113.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Potts, D.T.</span> (2001). <em>Excavations at Tepe Yahya, Iran 1967–1975, The Third Millennium.</em> Cambridge, MA: Peabody Museum.
+        <span class="ref-note">Full publication of the 26/27 PE tablets from Building IVC2.</span>
+      </div>
+
+      <p class="ref-site-label">Tal-i Malyan (Anshan / Fars)</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stolper, M.W.</span> (1976). "Preliminary report on texts from Tal-e Malyan 1971–1974." In <em>Proceedings of the 4th Annual Symposion on Archaeological Research in Iran.</em> Tehran: 89–100.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Stolper, M.W.</span> (1985). "Proto-elamite texts from Tall-i Malyan." <em>Kadmos</em> 24: 1–12.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Nicholas, I.M.</span> (1990). <em>The Proto-Elamite Settlement at TUV.</em> University Museum Monograph 69. Philadelphia.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Sumner, W.M.</span> (2003). <em>Early Urban Life in the Land of Anshan: Excavations at Tal-e Malyan in the Highlands of Iran.</em> University Museum Monograph 117. Philadelphia.
+      </div>
+
+      <p class="ref-site-label">Tepe Sofalin (Qazvin Plain)</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Hesari, M.</span> (2011). "New evidence of the emergence of complex societies discovered on the Central Iranian Plateau." <em>Iranian Journal of Archaeological Studies</em> 1/2: 35–48.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.; Hesari, M. &amp; Yousefi Zoshk, R.</span> (2012). "The proto-Elamite tablets from Tape Sofalin." <em>Iranian Journal of Archaeological Studies</em> 2/1: 57–73.
+      </div>
+
+      <p class="ref-site-label">Shahr-i Sokhta (Sistan), Tal-i Ghazir, Tepe Ozbaki</p>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Amiet, P. &amp; Tosi, M.</span> (1978). "Phase 10 at Shahr-i Sokhta: Excavations in Square XDV and the Late 4th Millennium BC Assemblage of Sistan." <em>East and West</em> 28: 9–31.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Whitcomb, D.S.</span> (1971). <em>The Proto-Elamite Period at Tall-i Ghazir, Iran.</em> Athens, Georgia.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Madjidzadeh, Y.</span> (2001). "Les fouilles d'Ozbaki (Iran). Campagnes 1998–2000." <em>Paléorient</em> 27/1: 141–145.
+      </div>
+      <div class="ref-entry">
+        <span class="ref-auth">Vallat, F.</span> (2003a). "Un fragment de tablette proto-élamite découvert à Ozbaki, au nord-ouest de Téhéran." <em>Akkadica</em> 124: 229–231.
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 6: Archaeological & Historical Context ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Archaeological &amp; Historical Context · Uruk Period · State Formation</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Algaze, G.</span> (2005a). <em>The Uruk World System: The Dynamics of Expansion of Early Mesopotamian Civilization (2nd ed.).</em> Chicago.
+        <span class="ref-note">Foundational Uruk expansion hypothesis; context for the contemporaneous emergence of PE.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Algaze, G.</span> (2005b). "The Sumerian takeoff." <em>Structure and Dynamics</em> 1/1: 1–41.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Alden, J.R.</span> (1982). "Trade and Politics in Proto-Elamite Iran." <em>Current Anthropology</em> 23/6: 613–640.
+        <span class="ref-note">Influential model of PE as a 'polity' extending from Susa.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Amiet, P.</span> (1986). <em>L'âge des échanges inter-iraniens, 3500–1700 avant J.-C.</em> Notes et documents des Musées de France 11. Paris.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Potts, D.T.</span> (1999). <em>The Archaeology of Elam: Formation and Transformation of an Ancient Iranian State.</em> Cambridge University Press.
+        <span class="ref-note">Standard reference on Elamite archaeology; covers the PE period comprehensively.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Carter, E. &amp; Stolper, M.W.</span> (1984). <em>Elam: Surveys of Political History and Archaeology.</em> Near Eastern Studies 25. Los Angeles.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.; Petrie, C.A. &amp; Potts, D.T.</span> (2013). "Chronological parameters of the earliest writing system in Iran." In Petrie, C. (ed.), <em>Ancient Iran and Its Neighbours: Local Developments and Long-Range Interactions in the 4th Millennium BC.</em> Oxford: 353–378.
+        <span class="ref-note">Rigorous chronological framework for PE; identifies four phases of the script's development.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Nissen, H.J.; Damerow, P. &amp; Englund, R.K.</span> (1993). <em>Archaic Bookkeeping: Writing and Techniques of Economic Administration in the Ancient Near East.</em> Chicago.
+        <span class="ref-note">Accessible synthesis for non-specialists; essential reading on early accounting systems.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Alizadeh, A.</span> (2014). <em>Ancient Settlement Systems and Cultures in the Ram Hormuz Plain, Southwestern Iran.</em> Oriental Institute Publications 140. Chicago.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Abdi, K.</span> (2003). "From écriture to civilization: Changing Paradigms of Proto-Elamite Archaeology." In Miller, N.E. &amp; Abdi, K. (eds.), <em>Yeki Bud, Yeki Nabud.</em> Los Angeles: 140–151.
+        <span class="ref-note">Historiographical critique of the 'PE polity' model.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Pittman, H.</span> (2006). "Proto-Elamite art." <em>Reallexikon der Assyriologie und Vorderasiatischen Archäologie</em> 11-1/2: 26–4.
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.; Vidale, M. &amp; Alidadi Soleimani, N.</span> (2013). "Mahtoutabad III (province of Kerman, Iran), a 'Uruk-related' material assemblage in Eastern Iran." <em>Iran</em> 51: 17–55.
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 7: Related Scripts ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Related Writing Systems · Proto-Cuneiform · Linear Elamite · Geometric</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Nissen, H.J.</span> (1986a). "The archaic texts from Uruk." <em>World Archaeology</em> 17/3: 317–334.
+        <span class="ref-note">Overview of proto-cuneiform — the contemporaneous Mesopotamian 'sister' script.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stève, M.-J.</span> (1992). <em>Syllabaire élamite, histoire et paléographie.</em> Civilisations du Proche-Orient, série II, philologie vol. 1. Neuchâtel/Paris.
+        <span class="ref-note">Study of the Elamite syllabary; relevant to understanding the later Linear Elamite script.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.</span> (2014a). "A new writing system discovered in 3rd millennium BCE Iran: the 'Geometric' tablets." <em>Iranica Antiqua</em> 49: 83–109.
+        <span class="ref-note">Identifies the Geometric Elamite script as a separate writing system contemporary with Akkadian-period Elam.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.; Tabibzadeh, K.; Kervran, M.; Basello, G.P. &amp; Marchesi, G.</span> (2022). "The Decipherment of Linear Elamite Writing." <em>Zeitschrift für Assyriologie und Vorderasiatische Archäologie</em> 112/1: 11–60. DOI: 10.1515/za-2022-0003.
+        <span class="ref-note">Announced decipherment of Linear Elamite (used c. 2300–1880 BCE). Opens a possible future route to PE; widely reported but debated. <span class="ref-tag new">2022</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Englund, R.K.</span> (2006). "An examination of the 'textual' witnesses to late Uruk world systems." In Gong Y. &amp; Chen Y. (eds.), <em>A Collection of Papers on Ancient Civilizations of Western Asia, Asia Minor and North Africa.</em> Beijing: 1–38.
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 8: Recent Scholarship ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Recent Scholarship · 2016–2026</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F.; Tabibzadeh, K.; Kervran, M.; Basello, G.P. &amp; Marchesi, G.</span> (2022). "The Decipherment of Linear Elamite Writing." <em>Zeitschrift für Assyriologie</em> 112/1: 11–60.
+        <span class="ref-note">The announced decipherment of Linear Elamite (distinct from but related to PE); potentially the most significant recent development for the field. <span class="ref-tag new">2022</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2019). <em>Tablettes et fragments proto-élamites.</em> TCL 32. Paris: Louvre / Khéops.
+        <span class="ref-note">Re-edition of ~1,000 Louvre PE texts; the largest single-volume corpus since Scheil. <span class="ref-tag new">2019</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L.</span> (2025). "Recent progress in deciphering Proto-Elamite." <em>Near Eastern Archaeology</em>.
+        <span class="ref-note">Survey of computational and traditional approaches to PE decipherment as of 2025. <span class="ref-tag new">2025</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Kelley, K.</span> (2026). <em>Proto-Elamite: Writing and Society in Early Iran.</em> Cambridge: Cambridge University Press.
+        <span class="ref-note">Forthcoming comprehensive study of PE tablets as social documents; the most recent book-length treatment. <span class="ref-tag new">2026</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Dahl, J.L. et al.</span> (2025). "Complexity of proto-elamite administration system: Insights from compositional data from sealings and tablets." <em>Journal of Archaeological Science: Reports.</em>
+        <span class="ref-note">Compositional analysis linking sealings to tablet production and administrative hierarchies. <span class="ref-tag new">2025</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Abdi, K. et al.</span> (2023). "A 'new' proto-elamite tablet with an unattested numerical system from Tappeh Sofalin." <em>Iranian Journal of Archaeological Studies.</em>
+        <span class="ref-note">New PE tablet with a previously unknown counting system; expands the known numerical repertoire. <span class="ref-tag new">2023</span></span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- ── Category 9: Online Resources ── -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Online Resources &amp; Databases <span class="ref-tag oa">OA</span></summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <strong>CDLI — Cuneiform Digital Library Initiative</strong><br>
+        <a href="https://cdli.mpiwg-berlin.mpg.de" target="_blank" rel="noopener">cdli.mpiwg-berlin.mpg.de</a> · <a href="https://cdli.earth" target="_blank" rel="noopener">cdli.earth</a><br>
+        <span class="ref-note">Primary online corpus of all known PE texts (~1,760 tablets); working sign list; transliterations; downloadable data. The definitive digital research tool for the field.</span>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Englund, R.K.</strong> (2004). "The State of Decipherment of Proto-Elamite." Full text:<br>
+        <a href="https://cdli.earth/files-up/publications/englund2004c.pdf" target="_blank" rel="noopener">cdli.earth/files-up/publications/englund2004c.pdf</a>
+        <span class="ref-note">Free PDF of the key chapter; highly recommended as a starting point.</span>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Dahl, J.L.</strong> (2002). "Proto-elamite sign frequencies." <em>CDLB</em> 2002/1.<br>
+        <a href="https://cdli.earth/articles/cdlb/2002-1" target="_blank" rel="noopener">cdli.earth/articles/cdlb/2002-1</a>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Encyclopaedia Iranica</strong> — "Elam iii. Proto-Elamite" (R.K. Englund).<br>
+        <a href="https://www.iranicaonline.org/articles/elam-iii/" target="_blank" rel="noopener">iranicaonline.org/articles/elam-iii/</a>
+        <span class="ref-note">Authoritative encyclopaedia entry; freely accessible.</span>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Desset, F.</strong> (2016). "Proto-Elamite Writing in Iran." Full text via ResearchGate:<br>
+        <a href="https://www.researchgate.net/publication/316475114_Proto-Elamite_Writing_in_Iran" target="_blank" rel="noopener">researchgate.net/publication/316475114</a>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Hawkins, L.F.</strong> (2015). "A new edition of the PE text MDP 17,112." <em>CDLJ</em> 2015/1.<br>
+        <a href="https://cdli.earth/articles/cdlj/2015-1.pdf" target="_blank" rel="noopener">cdli.earth/articles/cdlj/2015-1.pdf</a>
+      </div>
+
+      <div class="ref-entry">
+        <strong>ANE Today</strong> — Desset, F. "Breaking the Code: Ancient Iran's Linear Elamite Script Deciphered."<br>
+        <a href="https://anetoday.org/desset-irans-linear-elamite-deciphered/" target="_blank" rel="noopener">anetoday.org/desset-irans-linear-elamite-deciphered/</a>
+        <span class="ref-note">Accessible public-audience summary of the 2022 Linear Elamite decipherment and its implications for PE.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- Citation note -->
+  <p class="pe-source" style="margin-top:2rem">
+    <strong>Sign drawings</strong> on this page are scholarly reconstructions based on published line drawings — not photographs of tablets. Primary visual source: Desset 2016, Figs. 2–10 &amp; 14. All M-numbers follow Meriggi 1974; N-numbers follow Damerow &amp; Englund 1987.
+  </p>
+
+</div>
+</section>
+
+</main>
+</body>
+</html>

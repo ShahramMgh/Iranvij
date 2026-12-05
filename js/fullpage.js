@@ -8,7 +8,7 @@ const HV=window.HV; if(!HV)return;
 const root=document.getElementById("fullpage"); if(!root)return;
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-let curId=null, curDyn=null, editing=false, wGallery=[], wRefs=[];
+let curId=null, curDyn=null, curPeople=null, editing=false, wGallery=[], wRefs=[];
 
 function imgSrc(im,w){return im.src||HV.commonsImg(im.file,w||1600);}
 function heroOf(v){return (v.gallery&&v.gallery[0])||(v.img&&v.img[0])||null;}
@@ -20,24 +20,142 @@ function articleHTML(v){
 
 function open(id){
   const v=HV.eventById(id); if(!v)return;
-  curId=id; curDyn=null; editing=false;
+  curId=id; curDyn=null; curPeople=null; editing=false;
   render(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
   try{history.replaceState(null,"","#full="+id);}catch(e){}
 }
 function close(){
-  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; editing=false;
-  if(/full=|kingdom=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
+  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; curPeople=null; editing=false;
+  if(/full=|kingdom=|people=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
 }
 HV.openFull=open;
 
 /* ===== Kingdom (dynasty) pages ===== */
 function openKingdom(dynId){
   const dyn=HV.dynastyById&&HV.dynastyById(dynId); if(!dyn)return;
-  curId=null; curDyn=dyn; editing=false;
+  curId=null; curDyn=dyn; curPeople=null; editing=false;
   renderKingdom(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
   try{history.replaceState(null,"","#kingdom="+dynId);}catch(e){}
 }
 HV.openKingdom=openKingdom;
+
+/* ===== Peoples & languages pages ===== */
+function openPeople(id){
+  if(id==="intro"){
+    curId=null; curDyn=null; curPeople="intro"; editing=false;
+    renderPeopleIntro(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
+    try{history.replaceState(null,"","#people=intro");}catch(e){}
+    return;
+  }
+  const p=HV.peopleById&&HV.peopleById(id); if(!p)return;
+  curId=null; curDyn=null; curPeople=p; editing=false;
+  renderPeople(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
+  try{history.replaceState(null,"","#people="+id);}catch(e){}
+}
+HV.openPeople=openPeople;
+
+function pplStatusLabel(p){return ({living:"Living language",endangered:"Endangered language","extinct-language":"Extinct language",historical:"Historical people"})[p.status]||p.status||"";}
+function pplBadgeClass(p){return (p.status==="endangered")?"st-endang":(p.status==="extinct-language")?"st-extinct":(p.status==="historical")?"st-anc":"st-living";}
+function relatedLinks(list){
+  if(!list||!list.length)return "";
+  const chips=list.map(r=>{
+    const m=/^(ev|dyn|ppl):(.+)$/.exec(r); if(!m)return "";
+    const k=m[1], id=m[2];
+    if(k==="ev"){const v=HV.eventById(id); if(!v)return ""; return '<button class="rel-chip" data-rel-ev="'+esc(id)+'"><span class="rel-k">Event</span>'+esc(v.t)+'</button>';}
+    if(k==="dyn"){const d=HV.dynastyById&&HV.dynastyById(id); if(!d)return ""; return '<button class="rel-chip" data-rel-dyn="'+esc(id)+'"><span class="rel-k">Dynasty</span>'+esc(d.name)+'</button>';}
+    if(k==="ppl"){const pp=HV.peopleById&&HV.peopleById(id); if(!pp)return ""; return '<button class="rel-chip" data-rel-ppl="'+esc(id)+'"><span class="rel-k">People</span>'+esc(pp.name)+'</button>';}
+    return "";
+  }).filter(Boolean).join("");
+  return chips?('<h3 class="fp-h">Connected in this atlas</h3><div class="rel-chips">'+chips+'</div>'):"";
+}
+function wireRelated(){
+  root.querySelectorAll("[data-rel-ev]").forEach(b=>b.onclick=()=>open(b.dataset.relEv));
+  root.querySelectorAll("[data-rel-dyn]").forEach(b=>b.onclick=()=>openKingdom(b.dataset.relDyn));
+  root.querySelectorAll("[data-rel-ppl]").forEach(b=>b.onclick=()=>openPeople(b.dataset.relPpl));
+}
+
+function renderPeople(){
+  const p=curPeople; if(!p||p==="intro"){close();return;}
+  const c=p.color||"#555";
+  let h='';
+  h+='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button>'+
+     '<span class="fp-crumb">Peoples &amp; languages of Iran</span><div class="fp-actions">'+
+     '<button class="fp-x" id="fpClose" aria-label="Close">×</button></div></div>';
+  h+='<div class="fp-scroll"><article class="fp-doc fp-people">';
+  h+='<header class="fp-hero fp-phero nohero"><div class="fp-hero-in">'+
+     '<span class="panel-era" style="background:'+c+'">'+esc(p.branch||p.family||"People")+'</span>'+
+     '<div class="fp-date">'+esc(p.span||"")+'</div><h1>'+esc(p.name)+'</h1>'+
+     (p.nameFa?'<div class="fp-place fp-fa" dir="rtl" lang="fa">'+esc(p.nameFa)+'</div>':'')+
+     '<div class="tags"><span class="tag ppl-badge '+pplBadgeClass(p)+'">'+esc(pplStatusLabel(p))+'</span></div>'+
+     '</div></header>';
+  h+='<div class="king-facts ppl-facts">'+
+     '<div><span>Language family</span><b>'+esc(p.family||"—")+'</b></div>'+
+     '<div><span>Language</span><b>'+esc(p.lang||"—")+'</b></div>'+
+     '<div><span>Status</span><b>'+esc(p.langStatus||pplStatusLabel(p))+'</b></div>'+
+     '<div><span>Span</span><b>'+esc(p.span||"—")+'</b></div></div>';
+  if(p.lead)h+='<p class="fp-lead">'+esc(p.lead)+'</p>';
+  if(p.img){
+    const src=HV.commonsImg(p.img.file,1200), full=HV.commonsImg(p.img.file,2000);
+    h+='<figure class="ppl-hero-fig"><img loading="lazy" src="'+esc(src)+'" data-full="'+esc(full)+'" alt="'+esc(p.img.alt||p.name)+'">'+
+       (p.img.credit?'<figcaption>'+esc(p.img.credit)+'</figcaption>':'')+'</figure>';
+  }
+  const places=(HV.PEOPLE_PLACES&&HV.PEOPLE_PLACES[p.id])||[];
+  if(places.length)h+='<div class="ppl-places"><h3 class="fp-h">Main centres</h3><div class="ppl-place-chips">'+
+     places.map(c=>'<span class="ppl-place">'+esc(c)+'</span>').join("")+'</div></div>';
+  (p.episodes||[]).forEach((ep,i)=>{
+    h+='<section class="ppl-ep"><h3 class="fp-h ppl-eph"><span class="ep-n">'+(i+1)+'</span>'+esc(ep.t)+'</h3>'+
+       [].concat(ep.b||[]).map(x=>'<p>'+esc(x)+'</p>').join("")+'</section>';
+  });
+  if(p.refs&&p.refs.length){
+    h+='<h3 class="fp-h">References</h3><ul class="refs">'+p.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
+  }
+  h+=relatedLinks(p.related);
+  h+='</article></div>';
+  root.innerHTML=h;
+  const heroEl=root.querySelector(".fp-hero");
+  if(heroEl)heroEl.style.backgroundImage="linear-gradient(140deg,"+c+",color-mix(in srgb,"+c+" 42%,#000))";
+  root.querySelector("#fpBack").onclick=close;
+  root.querySelector("#fpClose").onclick=close;
+  root.querySelectorAll(".ppl-hero-fig img").forEach(img=>img.addEventListener("click",()=>{
+    const fig=img.closest("figure"),cap=fig&&fig.querySelector("figcaption");
+    openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.textContent:"");}));
+  wireRelated();
+}
+
+function renderPeopleIntro(){
+  const I=HV.PEOPLES_INTRO||{}, groups=HV.PEOPLE_GROUPS||[];
+  let h='';
+  h+='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button>'+
+     '<span class="fp-crumb">Peoples &amp; languages of Iran</span><div class="fp-actions">'+
+     '<button class="fp-x" id="fpClose" aria-label="Close">×</button></div></div>';
+  h+='<div class="fp-scroll"><article class="fp-doc fp-people fp-people-intro">';
+  h+='<header class="fp-hero fp-phero nohero"><div class="fp-hero-in">'+
+     '<span class="panel-era" style="background:#3B5A86">Overview</span>'+
+     '<h1>'+esc(I.title||"The peoples of Iran")+'</h1></div></header>';
+  if(I.lead)h+='<p class="fp-lead">'+esc(I.lead)+'</p>';
+  (I.body||[]).forEach(x=>h+='<p class="fp-intro-p">'+esc(x)+'</p>');
+  h+='<h3 class="fp-h">How to read the atlas</h3><div class="ppl-legend">'+
+     '<span class="ppl-badge st-living">Living language</span>'+
+     '<span class="ppl-badge st-endang">Endangered</span>'+
+     '<span class="ppl-badge st-extinct">Extinct language</span>'+
+     '<span class="ppl-badge st-anc">Historical people</span></div>'+
+     '<p class="fp-muted">Open any people to read its story, its language status, and the main cities and districts where it is found.</p>';
+  groups.forEach(g=>{
+    const ppls=(g.ids||[]).map(id=>HV.peopleById(id)).filter(Boolean); if(!ppls.length)return;
+    h+='<h3 class="fp-h">'+esc(g.label)+' <span class="fp-hcount">'+ppls.length+'</span></h3>'+
+       '<div class="ppl-cards">'+ppls.map(p=>'<button class="ppl-card" data-rel-ppl="'+esc(p.id)+'" style="--dc:'+(p.color||"#888")+'">'+
+         '<span class="ppl-card-name">'+esc(p.name)+'</span><span class="ppl-card-meta">'+esc(p.lang||"")+'</span>'+
+         '<span class="ppl-badge '+pplBadgeClass(p)+'">'+esc(pplStatusLabel(p))+'</span></button>').join("")+'</div>';
+  });
+  if(I.refs&&I.refs.length){
+    h+='<h3 class="fp-h">References</h3><ul class="refs">'+I.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
+  }
+  h+='</article></div>';
+  root.innerHTML=h;
+  root.querySelector("#fpBack").onclick=close;
+  root.querySelector("#fpClose").onclick=close;
+  wireRelated();
+}
 
 function dynCoins(dyn){
   const seen=new Set(), out=[];
@@ -249,10 +367,12 @@ document.addEventListener("keydown",e=>{
   if(!root.hidden&&e.key==="Escape"&&!editing)close();
 });
 window.addEventListener("hashchange",()=>{
+  const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){openPeople(pp[1]);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){openKingdom(k[1]);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))open(m[1]);
 });
 (function(){
+  const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){setTimeout(()=>openPeople(pp[1]),400);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){setTimeout(()=>openKingdom(k[1]),400);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))setTimeout(()=>open(m[1]),400);
 })();

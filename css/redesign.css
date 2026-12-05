@@ -307,32 +307,109 @@ footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding:2rem 1.25rem 3
 
 /* ---- masthead profile button ---- */
 #btnProfile{font-family:var(--display)}
+/* userchip collapses to bare avatar when signed in */
+.userchip:has(.user-avatar){padding:.15rem;border-color:transparent;background:transparent}
 
-/* ============================ Profile overlay ============================ */
+/* ============================ Profile overlay (full-screen) ============================ */
 .profile{position:fixed;inset:0;z-index:940;background:var(--bg);display:flex;flex-direction:column;
   overflow:hidden;opacity:0;transition:opacity .2s ease}
 .profile.show{opacity:1}
 .profile-bar{display:flex;align-items:center;gap:1rem;padding:.85rem 1.2rem;border-bottom:1px solid var(--rule);
   background:color-mix(in srgb, var(--surface) 92%, transparent);
-  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px)}
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.profile-bar-left{display:flex;align-items:center;gap:.65rem;flex:1 1 auto;min-width:0}
 .profile-title{font-family:var(--display);font-size:1.35rem}
-.profile-bar .fp-x{margin-left:auto}
+.profile-bar .fp-x{margin-left:auto;flex-shrink:0}
+
+/* user identity row inside an account card */
+.profile-identity{display:flex;align-items:center;gap:.9rem;margin-bottom:.9rem}
+.profile-identity-info{flex:1 1 auto;min-width:0}
+.profile-identity-name{font-family:var(--display);font-size:1.12rem;color:var(--ink)}
+.profile-identity-role{font-size:.82rem;color:var(--muted);margin-top:.1rem}
+
+/* change password collapsible */
+.pw-change{border-top:1px solid var(--rule);margin-top:.85rem;padding-top:.85rem}
+.pw-change summary{cursor:pointer;font-size:.9rem;color:var(--lapis);font-family:var(--display);
+  user-select:none;list-style:none;display:flex;align-items:center;gap:.4rem}
+.pw-change summary::-webkit-details-marker{display:none}
+.pw-change summary::before{content:"▶";font-size:.65rem;transition:transform .15s ease;display:inline-block}
+.pw-change[open] summary::before{transform:rotate(90deg)}
+.pw-change-form{display:flex;flex-direction:column;gap:.65rem;margin-top:.85rem}
+
+/* user avatar (initials circle) */
+.user-avatar{display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:50%;
+  background:var(--gold);color:#fff;font-size:.85rem;font-weight:700;
+  letter-spacing:.01em;flex-shrink:0;user-select:none;
+  border:2px solid color-mix(in srgb,var(--gold) 50%,#fff)}
+.user-avatar.lg{width:52px;height:52px;font-size:1.15rem}
+.userchip .user-avatar{width:28px;height:28px;font-size:.72rem;border-width:1.5px}
+.userchip:has(.user-avatar){padding:.15rem;border-color:transparent;background:transparent}
+
+/* role badges */
+.role-badge{display:inline-block;font-size:.72rem;font-weight:700;
+  padding:.14rem .5rem;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.role-badge.admin{background:color-mix(in srgb,var(--gold) 16%,transparent);
+  color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 60%,transparent)}
+.role-badge.user{background:var(--surface2);color:var(--muted);border:1px solid var(--rule)}
+
 .profile-scroll{overflow:auto;flex:1 1 auto;padding:2rem 1.25rem 4rem}
 .profile-doc{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:1.1rem}
 .profile-card{background:var(--surface2);border:1px solid var(--rule);border-top:3px solid var(--gold);
   border-radius:var(--r-md);padding:1.15rem 1.3rem;box-shadow:var(--shadow-1)}
-.profile-card h3{font-family:var(--display);font-weight:400;font-size:1.22rem;margin:0 0 .35rem;color:var(--ink)}
+.profile-card h3{font-family:var(--display);font-weight:400;font-size:1.22rem;margin:0 0 .35rem;color:var(--ink);
+  display:flex;align-items:center;gap:.55rem}
 .profile-sub{margin:0 0 1rem;color:var(--muted);font-size:.94rem;line-height:1.5}
 .profile-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .profile .themeseg{display:inline-flex}
 .profile .themeseg button{font-size:.92rem;padding:.5rem 1.05rem}
 .profile-content{margin-top:1rem;display:flex;flex-direction:column;gap:.5rem}
+.profile-count{font-size:.78rem;color:var(--muted);background:var(--surface);
+  border:1px solid var(--rule);border-radius:999px;padding:.12rem .5rem;font-family:var(--display)}
 .profile-row{display:flex;align-items:center;gap:.8rem;padding:.55rem .7rem;border:1px solid var(--rule);
   border-radius:var(--r-sm);background:var(--surface)}
 .pr-date{font-family:var(--display);color:var(--muted);font-size:.85rem;min-width:7.5rem}
 .pr-title{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pr-edit{margin-left:auto}
+.pr-edit{flex-shrink:0}
+.pr-del{flex-shrink:0;margin-left:.25rem;font:inherit;font-size:.8rem;
+  border:1px solid transparent;background:none;border-radius:6px;
+  color:var(--muted);cursor:pointer;padding:.2rem .5rem;line-height:1}
+.pr-del:hover{border-color:#c0392b;color:#c0392b;background:rgba(192,57,43,.07)}
 .profile-empty{color:var(--muted);font-style:italic;margin:0}
+
+/* password reveal toggle */
+.pw-wrap{position:relative}
+.pw-wrap input{padding-right:2.7rem!important}
+.pw-reveal{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);
+  background:none;border:none;cursor:pointer;color:var(--muted);padding:.3rem;
+  line-height:1;border-radius:4px;font-size:.95rem}
+.pw-reveal:hover{color:var(--ink);background:var(--rule)}
+
+/* users management list */
+.users-list-header{font-size:.82rem;color:var(--muted);margin:.9rem 0 .4rem;
+  font-family:var(--display);text-transform:uppercase;letter-spacing:.06em}
+.users-table{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.75rem}
+.users-row{display:flex;align-items:center;gap:.6rem;padding:.5rem .7rem;
+  background:var(--surface);border:1px solid var(--rule);border-radius:8px}
+.users-row .user-avatar{width:30px;height:30px;font-size:.72rem;border-width:1.5px}
+.users-row-name{flex:1 1 auto;font-size:.92rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.users-row-you{font-size:.76rem;color:var(--turq);font-style:normal;margin-left:.2rem}
+.users-row select{font:inherit;font-size:.82rem;padding:.18rem .38rem;
+  border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink)}
+.users-del{font:inherit;font-size:.78rem;padding:.18rem .52rem;
+  border:1px solid var(--rule);background:none;border-radius:6px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.users-del:hover{border-color:#c0392b;color:#c0392b;background:rgba(192,57,43,.07)}
+.users-del.confirm-pending{background:rgba(192,57,43,.12);border-color:#c0392b;color:#c0392b}
+/* reset-password field inline in users list */
+.users-row-pw{display:flex;gap:.4rem;margin-top:.4rem;flex-wrap:wrap}
+.users-row-pw input{font:inherit;font-size:.82rem;padding:.22rem .5rem;
+  border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);flex:1 1 8rem;min-width:0}
+.users-row-pw button{font:inherit;font-size:.78rem;padding:.22rem .6rem;
+  border:1px solid var(--lapis);border-radius:6px;background:var(--lapis);color:#fff;cursor:pointer;white-space:nowrap}
+.users-row-wrap{display:flex;flex-direction:column;gap:.25rem;flex:1 1 auto;min-width:0}
+
+/* sign-in modal icon */
+.auth-icon{text-align:center;padding:.5rem 0 .2rem;font-size:1.6rem;color:var(--muted)}
 
 /* ============================================================
    Pass 4 — one unified map control panel (basemap · zoom · routes)
@@ -443,7 +520,7 @@ body.dash{margin:0;height:100vh;overflow:hidden}
 
 /* center column: map fills, political-map slider docked below */
 .dash-center{grid-area:center;min-height:0;display:flex;flex-direction:column;background:var(--bg)}
-.dash-center .mapwrap{flex:1 1 auto;min-height:0;height:auto;border:0;border-radius:0;box-shadow:none}
+.dash-center .mapwrap{flex:1 1 auto;min-height:0;height:auto;border:0;border-radius:0;box-shadow:none;overflow:visible;z-index:5}
 .dash-center .timebar{margin:0;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;background:var(--surface)}
 .dash-viewswitch{position:absolute;left:10px;top:10px;z-index:500}
 .dash-viewswitch .viewseg{box-shadow:var(--shadow-1);background:var(--surface2)}
@@ -615,8 +692,11 @@ body.dash{margin:0;height:100vh;overflow:hidden}
 .dyn-item:hover .dyn-go{opacity:1;transform:translateX(0)}
 
 /* scrollable filter panel */
-.filter-panel{max-height:min(72vh,580px);overflow:auto;overscroll-behavior:contain}
+.filter-panel{max-height:calc(100vh - 170px);overflow:auto;overscroll-behavior:contain}
 .filter-panel .fp-group{scroll-margin-top:8px}
+/* lift the map column (and its overflowing filter panel) above the timeline so
+   the panel can extend over it and its bottom controls stay reachable */
+body.dash .dash-center{position:relative;z-index:30}
 
 /* ---- Kingdom (dynasty) full pages ---- */
 .fp-khero .fp-date{opacity:.95}
@@ -757,7 +837,7 @@ body.dash .dash-grid.left-off{grid-template-columns:0 minmax(0,1fr)}
 /* ============================================================
    Pass 13 — draggable section sizes (timeline height + panel width)
    ============================================================ */
-body.dash{--tl-h:348px; --left-w:298px}
+body.dash{--tl-h:418px; --left-w:298px}
 body.dash .dash-grid{
   grid-template-columns:var(--left-w) minmax(0,1fr);
   grid-template-rows:auto minmax(0,1fr) var(--tl-h)}
@@ -782,6 +862,53 @@ body.dash .dash-grid.left-off .left-resizer{display:none}
 .tl-resizer:hover::after,body.resizing-row .tl-resizer::after{opacity:1;background:var(--gold)}
 body.dash .dash-grid.tl-off .tl-resizer{display:none}
 
+/* ============================================================
+   Dynasty & era BANDS drawn into the existing timeline (#tlTrack),
+   a header that scrolls with the cards. Each era group gets its
+   dynasties as time-mapped bars above the event dots (the kings).
+   ============================================================ */
+.tl-bandlane{position:absolute;top:0;left:0;z-index:6;pointer-events:none;overflow:hidden;
+  background:var(--surface);border-bottom:1px solid var(--rule)}
+.tl-eraband{position:absolute;display:flex;align-items:center;padding:0 9px;border-radius:3px 3px 0 0;
+  font-family:var(--display);font-size:.78rem;letter-spacing:.01em;overflow:hidden;
+  pointer-events:auto;cursor:default}
+.tl-eraband span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;will-change:transform}
+.tl-band{position:absolute;display:flex;align-items:center;padding:0 7px;border-radius:4px;
+  font-size:.74rem;line-height:1;overflow:hidden;white-space:nowrap;pointer-events:auto;cursor:pointer;
+  color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 14%,var(--rule));
+  border-left-width:4px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.tl-band span{overflow:hidden;text-overflow:ellipsis;font-family:var(--body);font-weight:600;
+  will-change:transform;background:color-mix(in srgb,var(--surface2) 62%,transparent);
+  padding:1px 4px;border-radius:3px}
+.tl-band:hover{z-index:10;border-color:var(--gold);box-shadow:0 2px 9px rgba(0,0,0,.16)}
+.tl-eraband:hover{filter:brightness(1.05);z-index:9}
+/* reserve room so the up-side cards never collide with (or slip behind) the band header */
+.dash .tl-item[data-side="up"] .tl-card{max-height:calc(50% - var(--bandH,64px) - 40px)}
+
+/* small local popover anchored at the click (no backdrop) */
+.trb-pop{position:fixed;z-index:3001;width:min(330px,calc(100vw - 16px));max-height:min(62vh,440px);overflow:auto;
+  background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:10px;
+  box-shadow:var(--shadow-2);padding:.8rem .95rem .9rem}
+.trb-pop[hidden]{display:none}
+.trb-pop-x{position:absolute;top:.35rem;right:.45rem;border:0;background:none;color:var(--muted);
+  font-size:1.35rem;line-height:1;cursor:pointer;padding:.05rem .35rem;border-radius:6px}
+.trb-pop-x:hover{background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink)}
+.trb-pop-tag{height:4px;width:42px;border-radius:3px;margin-bottom:.55rem}
+.trb-pop-kicker{font-family:var(--display);font-size:.76rem;color:var(--muted);letter-spacing:.02em}
+.trb-pop-title{font-family:var(--display);font-weight:400;font-size:1.22rem;margin:.1rem 1.6rem .5rem 0;
+  color:var(--ink);line-height:1.15}
+.trb-pop-king{font-size:.86rem;color:var(--ink);margin:0 0 .75rem;display:flex;gap:.5rem;align-items:baseline;
+  background:color-mix(in srgb,var(--gold) 14%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--gold) 38%,var(--rule));border-radius:8px;padding:.4rem .6rem}
+.trb-pop-king span{font-family:var(--display);color:var(--muted);font-size:.72rem;white-space:nowrap}
+.trb-pop-body p{margin:0 0 .6rem;font-size:.93rem;line-height:1.52;color:var(--ink)}
+.trb-pop-body p:last-child{margin-bottom:0}
+.trb-pop-actions{margin-top:.95rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.trb-pop-count{font-size:.76rem;color:var(--muted)}
+.trb-pop-more{font-family:var(--body);font-size:.9rem;font-weight:600;padding:.48rem .95rem;border-radius:8px;
+  cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--bg);white-space:nowrap}
+.trb-pop-more:hover{filter:brightness(1.12)}
+
 /* while dragging: lock the cursor and prevent text selection / iframe capture */
 body.resizing-col,body.resizing-col *{cursor:col-resize!important;user-select:none}
 body.resizing-row,body.resizing-row *{cursor:row-resize!important;user-select:none}
@@ -798,3 +925,174 @@ body.resizing-col .leaflet-container,body.resizing-row .leaflet-container{pointe
 .sec-node.active>.sec-row .tname{color:var(--gold)}
 .sec-node>.tchildren{margin-left:.4rem;padding-left:.5rem;border-left:1px dashed var(--rule)}
 .sec-row .tcaret{color:var(--ink)}
+
+/* ============================================================
+   Peoples & languages — navigator section, map regions, pages
+   ============================================================ */
+/* --- navigator --- */
+.peoples-sec>.sec-row .tname::before{content:"◍ ";color:var(--turq);font-weight:400}
+.grp-node>.grp-row{padding:.1rem 0}
+.grp-row .tbar{flex:0 0 auto;width:3px;align-self:stretch;min-height:1.1rem;border-radius:2px;background:var(--rule);margin:.05rem .15rem}
+.grp-row .tlabel .tname{font-size:.8rem;font-weight:700}
+.grp-node>.tchildren{margin-left:.45rem;padding-left:.5rem;border-left:1px dashed var(--rule)}
+.ppl-leaf .tname{font-weight:600}
+.ppl-about .tname{font-style:italic;color:var(--muted)}
+.ppl-st{margin-left:auto;font-size:.58rem!important;text-transform:uppercase;letter-spacing:.06em;font-weight:700;
+  padding:.03rem .34rem;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+
+/* --- status colour system (shared by nav badges, page badges, cards) --- */
+.st-living {color:#2f7d4f;background:rgba(63,143,90,.12);border-color:rgba(63,143,90,.42)}
+.st-endang{color:#b0691c;background:rgba(194,122,46,.14);border-color:rgba(194,122,46,.46)}
+.st-extinct{color:#9a4133;background:rgba(154,74,60,.14);border-color:rgba(154,74,60,.46)}
+.st-anc  {color:#55559a;background:rgba(90,90,150,.14);border-color:rgba(90,90,150,.44)}
+:root[data-theme="dark"] .st-living {color:#84d4a0}
+:root[data-theme="dark"] .st-endang{color:#e3a763}
+:root[data-theme="dark"] .st-extinct{color:#e08a7c}
+:root[data-theme="dark"] .st-anc  {color:#a9a9e6}
+.ppl-badge{display:inline-flex;align-items:center;gap:.3rem;font-size:.64rem;text-transform:uppercase;letter-spacing:.08em;
+  font-weight:700;padding:.14rem .55rem;border-radius:999px;border:1px solid transparent;font-family:var(--body)}
+
+/* --- map region homelands --- */
+.ppl-region{transition:fill-opacity .15s}
+.ppl-label{background:none;border:0;width:0!important;height:0!important;overflow:visible}
+.ppl-label span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-family:var(--display);
+  font-size:.74rem;font-weight:600;color:#2a2622;text-shadow:0 0 3px #fff,0 0 5px #fff,0 0 6px #fff;letter-spacing:.02em;pointer-events:none}
+:root[data-theme="dark"] .ppl-label span{color:#f4efe4;text-shadow:0 0 3px #000,0 0 5px #000,0 0 7px #000}
+.ppl-label.hot span{font-size:.84rem;text-decoration:underline;text-underline-offset:3px}
+
+/* --- people detail page --- */
+.fp-people .fp-fa{font-family:var(--display);font-size:1.05rem;opacity:.85;margin-top:.2rem}
+.fp-people .king-facts.ppl-facts{margin:.1rem 0 1.3rem}
+.ppl-hero-fig{margin:.5rem 0 1.5rem;border-radius:14px;overflow:hidden;border:1px solid var(--rule);
+  background:var(--surface2);box-shadow:var(--shadow-1)}
+.ppl-hero-fig img{width:100%;display:block;cursor:zoom-in;max-height:440px;object-fit:cover;transition:filter .2s}
+.ppl-hero-fig:hover img{filter:brightness(1.03)}
+.ppl-hero-fig figcaption{font-size:.78rem;color:var(--muted);padding:.55rem .8rem}
+.fp-people .ppl-ep{margin:0 0 1.15rem}
+.fp-people .ppl-ep p{line-height:1.75}
+.ppl-eph{display:flex;align-items:center;gap:.55rem}
+.ppl-eph .ep-n{flex:0 0 auto;width:1.55rem;height:1.55rem;border-radius:50%;background:var(--ink);color:var(--bg);
+  font-family:var(--display);font-size:.84rem;display:inline-flex;align-items:center;justify-content:center}
+.fp-people-intro .fp-intro-p{line-height:1.8}
+
+/* related + intro cards */
+.rel-chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:.3rem 0 1.5rem}
+.rel-chip{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.08rem;padding:.42rem .72rem;border-radius:11px;
+  border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer;text-align:left;font-size:.86rem;
+  font-family:var(--body);transition:transform .12s,border-color .15s,box-shadow .15s}
+.rel-chip:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:var(--shadow-2)}
+.rel-k{font-size:.56rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.ppl-legend{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 1.1rem}
+.ppl-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:.6rem;margin:.3rem 0 1.5rem}
+.ppl-card{display:flex;flex-direction:column;gap:.3rem;align-items:flex-start;padding:.65rem .78rem;border-radius:12px;
+  border:1px solid var(--rule);border-left:4px solid var(--dc);background:var(--surface);cursor:pointer;text-align:left;color:var(--ink);
+  transition:transform .12s,box-shadow .15s,border-color .15s}
+.ppl-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-2);border-color:var(--gold)}
+.ppl-card-name{font-family:var(--display);font-size:1rem;line-height:1.15}
+.ppl-card-meta{font-size:.72rem;color:var(--muted)}
+
+/* --- region blending: overlapping homelands read as mixed population --- */
+.leaflet-overlay-pane .ppl-region{mix-blend-mode:multiply}
+:root[data-theme="dark"] .leaflet-overlay-pane .ppl-region{mix-blend-mode:screen}
+.leaflet-overlay-pane .ppl-region.hist{mix-blend-mode:normal}
+.ppl-label.hist span{font-style:italic;opacity:.82}
+
+/* --- city composition donuts (sized by population, sliced by ethnolinguistic mix) --- */
+.ethno-city{background:none;border:0}
+.ethno-pie{display:block;border-radius:50%;box-shadow:0 0 0 1.5px #fff,0 1px 4px rgba(0,0,0,.45);cursor:pointer;transition:transform .12s}
+.ethno-pie:hover{transform:scale(1.14)}
+:root[data-theme="dark"] .ethno-pie{box-shadow:0 0 0 1.5px rgba(255,255,255,.72),0 1px 5px rgba(0,0,0,.6)}
+
+/* --- city composition popup --- */
+.ethno-popup .leaflet-popup-content{margin:.7rem .85rem;width:auto!important}
+.ethno-pop-h{font-family:var(--display);font-size:1.08rem;display:flex;align-items:baseline;gap:.4rem;line-height:1.1}
+.ethno-pop-h .epf{font-size:.85rem;color:var(--muted);font-family:var(--body)}
+.ethno-pop-sub{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin:.15rem 0 .45rem}
+.ethno-pop-note{font-size:.84rem;line-height:1.5;margin:0 0 .55rem}
+.ethno-bars{list-style:none;margin:0 0 .5rem;padding:0;display:flex;flex-direction:column;gap:.28rem}
+.ethno-bars li{display:grid;grid-template-columns:5.6rem 1fr 2.2rem;align-items:center;gap:.4rem;font-size:.78rem}
+.eb-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.eb-name a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.eb-name a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+.eb-bar{height:9px;border-radius:5px;background:var(--surface2);overflow:hidden}
+.eb-bar i{display:block;height:100%;border-radius:5px;min-width:2px}
+.eb-pct{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.ethno-pop-foot{font-size:.67rem;color:var(--muted);line-height:1.45;border-top:1px solid var(--hairline);padding-top:.42rem}
+.ethno-pop-foot a{color:var(--turq)}
+
+/* --- people page: main centres (cities shown as text, not on the map) --- */
+.ppl-places{margin:.2rem 0 1.4rem}
+.ppl-place-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.1rem}
+.ppl-place{display:inline-block;padding:.22rem .6rem;border-radius:999px;border:1px solid var(--rule);
+  background:var(--surface2);color:var(--ink);font-size:.82rem;line-height:1.3}
+
+/* ============================================================
+   Pass 15 — Visual polish: header accent · profile hero ·
+   navigator warmth · component depth
+   ============================================================ */
+
+/* ---- Dashboard top bar: gold accent strip ---- */
+.dash-top{
+  background:var(--surface);
+  border-bottom:2px solid var(--gold);
+  box-shadow:0 2px 10px rgba(20,28,48,.06);
+}
+.dash-title{color:color-mix(in srgb,var(--ink) 55%,transparent);font-size:1rem}
+
+/* ---- Profile overlay bar: clean solid header ---- */
+.profile-bar{
+  min-height:60px;
+  padding:1rem 1.5rem;
+  background:var(--surface2);
+  border-bottom:2px solid var(--rule);
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.profile-title{font-size:1.28rem;letter-spacing:.01em}
+
+/* ---- User identity: warm hero within the account card ---- */
+.profile-identity{
+  background:linear-gradient(135deg,
+    color-mix(in srgb,var(--gold) 9%,var(--surface)) 0%,
+    var(--surface) 100%);
+  border:1px solid color-mix(in srgb,var(--gold) 30%,var(--rule));
+  border-radius:var(--r-md);
+  padding:1.1rem 1.25rem;
+  margin-bottom:1.1rem;
+  box-shadow:0 1px 8px rgba(20,28,48,.05);
+}
+.user-avatar.lg{
+  width:60px;height:60px;font-size:1.28rem;
+  box-shadow:0 4px 14px rgba(20,28,48,.18);
+}
+.profile-identity-name{font-size:1.22rem}
+.profile-identity-role{margin-top:.28rem}
+
+/* ---- Profile cards: thicker accent, richer shadow ---- */
+.profile-card{
+  border-top-width:4px;
+  box-shadow:0 2px 18px rgba(20,28,48,.07),0 1px 3px rgba(20,28,48,.04);
+}
+.profile-card h3{font-size:1.15rem;margin-bottom:.5rem}
+.profile-scroll{padding:1.8rem 1.5rem 4rem}
+
+/* ---- Theme picker: expands to fill the card ---- */
+.profile .themeseg{width:100%;display:flex}
+.profile .themeseg button{flex:1 1 auto;font-size:.94rem;padding:.58rem .7rem}
+
+/* ---- Content rows: subtle hover feedback ---- */
+.profile-row{transition:background .12s}
+.profile-row:hover{background:var(--surface2)}
+
+/* ---- Change-password trigger: slightly larger ---- */
+.pw-change summary{padding:.4rem 0;font-size:.93rem}
+
+/* ---- Navigator section headers: faint lapis tint ---- */
+.lnav-head{
+  background:color-mix(in srgb,var(--lapis) 6%,var(--surface));
+}
+.lnav-title{font-size:1rem}
+
+/* ---- Active tree rows: left accent bar ---- */
+.era-node.active>.era-row{border-left:3px solid var(--ec);padding-left:.2rem}
+.dyn-node.active>.dyn-row{border-left:3px solid var(--dc);padding-left:.2rem}

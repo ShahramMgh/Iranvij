@@ -7,13 +7,14 @@
 <meta name="description" content="Interactive dashboard: timeline, map and the region's kingdoms across 100,000 years of the Iranian plateau.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
 <link rel="stylesheet" href="css/style.css?v=6">
-<link rel="stylesheet" href="css/redesign.css?v=24">
+<link rel="stylesheet" href="css/redesign.css?v=41">
+<link rel="stylesheet" href="css/tile.css?v=12">
 </head>
 <body class="dash">
 <span id="top"></span>
@@ -29,7 +30,7 @@
           <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
           <circle cx="16" cy="16" r="3.4"/></g></svg>
       </span>
-      <span class="brand-text"><b>The Iranian Heritage</b><em>Interactive atlas</em></span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Interactive atlas</em></span><span class="brand-fa" lang="fa" aria-hidden="true">میراث ایران</span>
     </a>
     <div class="dash-title">Timeline &amp; map of the Iranian plateau</div>
     <div class="masthead-tools">
@@ -160,14 +161,64 @@
   <div class="panel-body" id="panelBody"></div>
 </aside>
 
-<!-- Profile: themes, account & your content -->
+<!-- Profile: full-screen settings & account page -->
 <div class="profile" id="profile" hidden role="dialog" aria-modal="true" aria-label="Profile and settings">
   <div class="profile-bar">
-    <div class="profile-title">Profile &amp; settings</div>
+    <div class="profile-bar-left">
+      <span class="user-avatar" id="profileBarAv" hidden></span>
+      <span class="profile-title" id="profileBarTitle">Profile &amp; settings</span>
+    </div>
     <button type="button" class="fp-x" id="profileClose" aria-label="Close">×</button>
   </div>
   <div class="profile-scroll">
     <div class="profile-doc">
+
+      <!-- Account: shown when signed in -->
+      <section class="profile-card" id="profileCardUser" hidden>
+        <h3>Account</h3>
+        <div class="profile-identity">
+          <div class="user-avatar lg" id="profileAvatar">??</div>
+          <div class="profile-identity-info">
+            <div class="profile-identity-name" id="profileUserName">—</div>
+            <div class="profile-identity-role" id="profileUserRole">—</div>
+          </div>
+          <div class="profile-actions">
+            <button type="button" class="iconbtn ghost2" id="btnSignOut" hidden title="Sign out">Sign out</button>
+          </div>
+        </div>
+        <details class="pw-change" id="pwChangeDetails">
+          <summary>Change password</summary>
+          <form id="chpwForm" class="pw-change-form">
+            <label>Current password
+              <div class="pw-wrap"><input id="cpCurrent" type="password" autocomplete="current-password">
+              <button type="button" class="pw-reveal" data-for="cpCurrent" title="Show / hide">&#128065;</button></div>
+            </label>
+            <label>New password
+              <div class="pw-wrap"><input id="cpNew" type="password" autocomplete="new-password">
+              <button type="button" class="pw-reveal" data-for="cpNew" title="Show / hide">&#128065;</button></div>
+            </label>
+            <label>Confirm new
+              <div class="pw-wrap"><input id="cpConfirm" type="password" autocomplete="new-password">
+              <button type="button" class="pw-reveal" data-for="cpConfirm" title="Show / hide">&#128065;</button></div>
+            </label>
+            <div class="profile-actions">
+              <button type="submit" class="btn primary">Update password</button>
+              <button type="reset" class="btn ghost">Cancel</button>
+            </div>
+          </form>
+        </details>
+      </section>
+
+      <!-- Account: shown when guest -->
+      <section class="profile-card" id="profileCardGuest">
+        <h3>Account</h3>
+        <p class="profile-sub">Sign in to add events, write articles and manage your content. Accounts are stored in this browser only.</p>
+        <div class="profile-actions">
+          <button type="button" class="iconbtn" id="btnSignIn" title="Sign in">Sign in</button>
+        </div>
+      </section>
+
+      <!-- Appearance -->
       <section class="profile-card">
         <h3>Appearance</h3>
         <p class="profile-sub">Choose how the atlas looks. Your choice is saved in this browser.</p>
@@ -178,23 +229,26 @@
           <button type="button" data-theme="auto" aria-pressed="false" title="Match system">Auto</button>
         </div>
       </section>
+
+      <!-- Your content -->
       <section class="profile-card">
-        <h3>Account</h3>
-        <p class="profile-sub" id="profileAccount">You are browsing as a guest.</p>
+        <h3>Your content <span class="profile-count" id="profileEventCount" hidden></span></h3>
+        <p class="profile-sub">Events you add are stored in this browser. Edit or delete them here, or open one to add a full article, photos and sources.</p>
         <div class="profile-actions">
-          <button type="button" class="iconbtn ghost2" id="btnSignIn" title="Sign in">Sign in</button>
-          <button type="button" class="iconbtn ghost2" id="btnSignOut" hidden title="Sign out">Sign out</button>
-          <button type="button" class="iconbtn ghost2" id="btnUsers" hidden title="Manage users">Manage users</button>
-        </div>
-      </section>
-      <section class="profile-card">
-        <h3>Your content</h3>
-        <p class="profile-sub">Events you add are stored in this browser. Edit them here, or open one to add a full article, photos and sources.</p>
-        <div class="profile-actions">
-          <button type="button" class="iconbtn" id="btnAdd" hidden title="Add a new event">＋ Add event</button>
+          <button type="button" class="iconbtn" id="btnAdd" hidden title="Add a new event">&#65291; Add event</button>
         </div>
         <div class="profile-content" id="profileContent"></div>
       </section>
+
+      <!-- Admin -->
+      <section class="profile-card" id="profileCardAdmin" hidden>
+        <h3>Team &amp; access</h3>
+        <p class="profile-sub">Manage who can add and edit content in this atlas. Admins can add new users and change roles.</p>
+        <div class="profile-actions">
+          <button type="button" class="iconbtn ghost2" id="btnUsers" hidden title="Manage users">Manage users</button>
+        </div>
+      </section>
+
     </div>
   </div>
 </div>
@@ -249,11 +303,19 @@
     <button type="button" id="authClose" aria-label="Close">×</button>
   </div>
   <form id="authForm" class="modal-body">
+    <div class="auth-icon" aria-hidden="true">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+    </div>
     <p class="adm-hint" id="authHint">Sign in to add or edit events.</p>
     <label>Username <input id="auUser" autocomplete="username" autocapitalize="off"></label>
-    <label>Password <input id="auPass" type="password" autocomplete="current-password"></label>
+    <label>Password
+      <div class="pw-wrap">
+        <input id="auPass" type="password" autocomplete="current-password">
+        <button type="button" class="pw-reveal" id="auReveal" title="Show / hide password" aria-label="Toggle password visibility">👁</button>
+      </div>
+    </label>
     <div class="modal-actions"><button class="btn primary" id="authSubmit" type="submit">Sign in</button></div>
-    <p class="auth-note">🔒 Accounts are stored only in this browser (hashed). This is a convenience layer, not real security — anyone with access to this browser or the code can bypass it. Use a backend for genuine access control.</p>
+    <p class="auth-note">Accounts are stored only in this browser (hashed). This is a convenience layer for content authorship, not a security boundary.</p>
   </form>
 </div>
 
@@ -267,14 +329,19 @@
   <div class="modal-body">
     <form id="userAddForm">
       <div class="grid2">
-        <label>Username <input id="nuUser" autocapitalize="off"></label>
-        <label>Role <select id="nuRole"><option value="user">User (edit content)</option><option value="admin">Admin (edit + manage users)</option></select></label>
+        <label>Username <input id="nuUser" autocapitalize="off" autocomplete="off"></label>
+        <label>Role <select id="nuRole"><option value="user">User — edit content</option><option value="admin">Admin — edit + manage users</option></select></label>
       </div>
-      <label>Password <input id="nuPass" type="password" autocomplete="new-password"></label>
+      <label>Password
+        <div class="pw-wrap">
+          <input id="nuPass" type="password" autocomplete="new-password">
+          <button type="button" class="pw-reveal" id="nuReveal" title="Show / hide password" aria-label="Toggle password visibility">👁</button>
+        </div>
+      </label>
       <div class="modal-actions"><button class="btn primary" type="submit">Add user</button></div>
     </form>
     <div class="modal-list" id="usersList"></div>
-    <p class="auth-note">Roles: <b>Admin</b> can edit events and manage users. <b>User</b> can edit events only. Everyone else has view-only access.</p>
+    <p class="auth-note">Roles: <b>Admin</b> — edit events and manage users. <b>User</b> — edit events only. Guests have view-only access.</p>
   </div>
 </div>
 
@@ -286,12 +353,14 @@
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/theme.js?v=1"></script>
-<script src="js/data.js?v=10"></script>
-<script src="js/enrich.js?v=21"></script>
-<script src="js/dynasties.js?v=2"></script>
-<script src="js/app.js?v=28"></script>
-<script src="js/fullpage.js?v=4"></script>
+<script src="js/data.js?v=15"></script>
+<script src="js/enrich.js?v=26"></script>
+<script src="js/dynasties.js?v=5"></script>
+<script src="js/peoples.js?v=5"></script>
+<script src="js/app.js?v=36"></script>
+<script src="js/fullpage.js?v=6"></script>
 <script src="js/mapoftime.js?v=2"></script>
+<script src="js/timebands.js?v=9"></script>
 <script>
 /* view switch + filter accordion + profile overlay */
 (function(){
@@ -314,34 +383,44 @@
   }
 })();
 
-/* profile overlay: appearance (themes), account and your own added events */
+/* profile overlay: account, content and settings */
 (function(){
   var p=document.getElementById("profile"); if(!p)return;
   function esc(s){return (s||"").replace(/[&<>"]/g,function(c){return({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];});}
   function renderContent(){
     var el=document.getElementById("profileContent"); if(!el)return;
     var list=[]; try{list=JSON.parse(localStorage.getItem("hv-user-events")||"[]")||[];}catch(e){}
-    if(!list.length){el.innerHTML='<p class="profile-empty">No events added yet. Sign in, then use “Add event”.</p>';return;}
+    var cnt=document.getElementById("profileEventCount");
+    if(cnt){cnt.hidden=!list.length;if(list.length)cnt.textContent=list.length;}
+    if(!list.length){el.innerHTML='<p class="profile-empty">No events added yet. Sign in, then use "Add event".</p>';return;}
     list.sort(function(a,b){return a.y-b.y;});
     el.innerHTML=list.map(function(v){
       return '<div class="profile-row"><span class="pr-date">'+esc(v.d||"")+'</span>'+
              '<span class="pr-title">'+esc(v.t||"")+'</span>'+
-             '<button type="button" class="iconbtn ghost2 pr-edit" data-id="'+esc(v.id)+'">Edit</button></div>';
+             '<button type="button" class="iconbtn ghost2 pr-edit" data-id="'+esc(v.id)+'">Edit</button>'+
+             '<button type="button" class="pr-del" data-del="'+esc(v.id)+'" title="Delete">&#10005;</button></div>';
     }).join("");
     el.querySelectorAll(".pr-edit").forEach(function(b){b.onclick=function(){
       close(); if(window.HV&&HV.editEvent)HV.editEvent(b.dataset.id);
     };});
+    el.querySelectorAll(".pr-del").forEach(function(b){
+      var confirmed=false;
+      b.onclick=function(){
+        if(!confirmed){confirmed=true;b.textContent="Sure?";b.style.color="#c0392b";
+          setTimeout(function(){confirmed=false;b.textContent="✕";b.style.color="";},2500);return;}
+        if(window.HV&&HV.deleteEvent)HV.deleteEvent(b.dataset.del);
+        renderContent();
+      };
+    });
   }
   function open(){
-    var u=(window.HV&&HV.currentUser)?HV.currentUser():null;
-    var acc=document.getElementById("profileAccount");
-    if(acc)acc.textContent=u?("Signed in as "+u.username+" · "+(u.role==="admin"?"Admin":"User"))
-                            :"You are browsing as a guest. Sign in to add and edit events.";
     renderContent();
     p.hidden=false; document.body.style.overflow="hidden";
     requestAnimationFrame(function(){p.classList.add("show");});
   }
   function close(){p.classList.remove("show");document.body.style.overflow="";setTimeout(function(){p.hidden=true;},220);}
+  window._hvCloseProfile=close;
+  window._hvRenderProfileContent=renderContent;
   var btn=document.getElementById("btnProfile"); if(btn)btn.addEventListener("click",open);
   var x=document.getElementById("profileClose"); if(x)x.addEventListener("click",close);
   document.addEventListener("keydown",function(e){if(!p.hidden&&e.key==="Escape")close();});

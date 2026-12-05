@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proto-Elamite Tablet Corpus — RTI Images &amp; CDLI · The Iranian Heritage</title>
+<meta name="description" content="Gateway to the Proto-Elamite tablet corpus: 1,755 tablets on CDLI, 3D/RTI images, key published tablets with P-numbers, and collection access guides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/redesign.css?v=19">
+<style>
+/* ── Hero ────────────────────────────────────────────────── */
+.tc-hero{
+  background:var(--surface);border-bottom:1px solid var(--rule);
+  padding:clamp(2.5rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.5rem);
+}
+.tc-title{
+  font-family:var(--display);font-size:clamp(1.6rem,3.5vw,2.4rem);
+  font-weight:400;line-height:1.2;margin:0 0 .7rem;color:var(--ink);
+}
+.tc-title span{display:block;font-size:.5em;color:var(--muted);margin-top:.3rem;letter-spacing:.02em}
+.tc-lead{font-size:.93rem;line-height:1.72;color:var(--muted);max-width:76ch;margin:.5rem 0 1.2rem}
+.tc-stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.tc-stat{
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 18%,var(--rule));
+  border-radius:var(--r-sm);padding:.45rem .85rem;
+}
+.tc-stat b{font-family:var(--display);font-size:1.1rem;font-weight:400;color:var(--ink)}
+.tc-stat span{font-size:.72rem;color:var(--muted);display:block;letter-spacing:.02em}
+
+/* ── Sections ───────────────────────────────────────────── */
+.tc-section{padding:clamp(1.5rem,3vw,2.5rem) 0;border-bottom:1px solid var(--rule)}
+.tc-section:last-of-type{border-bottom:none}
+.tc-section-head{margin-bottom:1rem}
+.tc-section-head h2{
+  font-family:var(--display);font-size:1.25rem;font-weight:400;
+  color:var(--ink);margin:0 0 .4rem;
+}
+.tc-section-head p{font-size:.9rem;color:var(--muted);line-height:1.68;max-width:76ch;margin:0}
+
+/* ── Collection cards ───────────────────────────────────── */
+.tc-collection-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1rem}
+.tc-collection{
+  border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.tc-collection-head{
+  background:linear-gradient(145deg,#d8c48c 0%,#c1a560 100%);
+  padding:.55rem .9rem;font-family:var(--display);font-size:.88rem;
+  color:#5a3a0a;border-bottom:1px solid #b09050;
+  display:flex;justify-content:space-between;align-items:baseline;
+}
+:root[data-theme="dark"] .tc-collection-head{
+  background:linear-gradient(145deg,#6a5028 0%,#56401a 100%);
+  color:#e0c07a;border-bottom-color:#7a6030;
+}
+.tc-collection-count{font-size:.75rem;opacity:.8}
+.tc-collection-body{padding:.65rem .9rem;font-size:.85rem;line-height:1.65;flex:1}
+.tc-collection-body p{margin:0 0 .4rem;color:var(--muted)}
+.tc-collection-body strong{color:var(--ink)}
+.tc-collection-links{padding:.5rem .9rem;border-top:1px solid var(--rule);display:flex;gap:.5rem;flex-wrap:wrap}
+.tc-collection-links a{font-size:.78rem;color:var(--lapis)}
+
+/* ── Featured tablets table ─────────────────────────────── */
+.tc-tablet-table{width:100%;border-collapse:collapse;font-size:.855rem;margin-top:.8rem}
+.tc-tablet-table thead th{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+  font-family:var(--display);font-weight:400;font-size:.78rem;letter-spacing:.03em;
+  padding:.48rem .7rem;text-align:left;border-bottom:2px solid var(--rule);
+}
+.tc-tablet-table tbody tr{border-bottom:1px solid var(--rule)}
+.tc-tablet-table tbody tr:hover{background:color-mix(in srgb,var(--lapis) 5%,transparent)}
+.tc-tablet-table td{padding:.42rem .7rem;vertical-align:top}
+.tc-tablet-table .pnum{font-family:var(--display);color:var(--lapis);white-space:nowrap}
+.tc-tablet-table .museum{font-size:.78rem;color:var(--muted)}
+.tc-tablet-table .cdli-btn{
+  display:inline-block;font-size:.72rem;padding:.15em .55em;
+  background:color-mix(in srgb,var(--lapis) 12%,transparent);
+  color:var(--lapis);border-radius:3px;text-decoration:none;white-space:nowrap;
+}
+.tc-tablet-table .cdli-btn:hover{background:var(--lapis);color:#fff}
+.tc-tablet-table .rti-badge{
+  display:inline-block;font-size:.7rem;padding:.1em .4em;
+  background:color-mix(in srgb,#2a7a2a 14%,transparent);
+  color:#2a7a2a;border-radius:3px;margin-left:.3rem;font-family:var(--display);
+}
+:root[data-theme="dark"] .rti-badge{background:color-mix(in srgb,#5dc85d 16%,transparent);color:#5dc85d}
+
+/* ── RTI explainer ──────────────────────────────────────── */
+.tc-rti-box{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  background:color-mix(in srgb,#2a7a2a 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,#2a7a2a 20%,var(--rule));
+  border-left:4px solid #2a7a2a;
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:.9rem 1.1rem;margin:1rem 0;font-size:.88rem;line-height:1.68;
+}
+.tc-rti-box h4{margin:0 0 .35rem;font-family:var(--display);font-size:.95rem;font-weight:400;color:#2a7a2a}
+:root[data-theme="dark"] .tc-rti-box h4{color:#5dc85d}
+.tc-rti-box p{margin:0;color:var(--muted)}
+.tc-rti-icon svg{width:52px;height:52px;color:#2a7a2a;flex-shrink:0}
+:root[data-theme="dark"] .tc-rti-icon svg{color:#5dc85d}
+
+/* ── CDLI search embed ──────────────────────────────────── */
+.tc-embed-frame{
+  width:100%;height:600px;border:1px solid var(--rule);border-radius:var(--r-sm);
+  margin-top:.8rem;background:var(--surface2);
+}
+.tc-embed-note{font-size:.78rem;color:var(--muted);margin-top:.4rem}
+.tc-embed-fallback{
+  width:100%;height:600px;border:1px solid var(--rule);border-radius:var(--r-sm);
+  margin-top:.8rem;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.8rem;background:var(--surface2);color:var(--muted);font-size:.9rem;text-align:center;
+  padding:2rem;
+}
+.tc-embed-fallback a{
+  display:inline-block;padding:.55rem 1.3rem;
+  background:var(--lapis);color:#fff;border-radius:var(--r-sm);
+  text-decoration:none;font-family:var(--display);font-size:.92rem;
+}
+
+/* ── How-to steps ───────────────────────────────────────── */
+.tc-steps{display:flex;flex-direction:column;gap:.55rem;margin:1rem 0}
+.tc-step{
+  display:grid;grid-template-columns:2rem 1fr;gap:.7rem;align-items:start;
+  font-size:.875rem;line-height:1.65;
+}
+.tc-step-num{
+  font-family:var(--display);font-size:1rem;font-weight:400;
+  color:#fff;background:var(--lapis);width:1.8rem;height:1.8rem;
+  display:flex;align-items:center;justify-content:center;border-radius:50%;flex-shrink:0;
+}
+.tc-step p{margin:0;color:var(--muted)}
+.tc-step strong{color:var(--ink)}
+
+/* ── Project timeline ───────────────────────────────────── */
+.tc-timeline{display:flex;flex-direction:column;gap:.6rem;margin:1rem 0}
+.tc-tl-item{
+  display:grid;grid-template-columns:4.5rem 1fr;gap:.7rem;align-items:start;
+  border-left:2px solid var(--rule);padding:.5rem .8rem;
+  border-radius:0 var(--r-sm) var(--r-sm) 0;font-size:.875rem;line-height:1.65;
+  background:color-mix(in srgb,var(--surface2) 55%,transparent);
+}
+.tc-tl-item .year{font-family:var(--display);color:var(--lapis);font-size:.9rem}
+.tc-tl-item p{margin:0;color:var(--muted)}
+</style>
+<link rel="stylesheet" href="css/tile.css?v=12">
+</head>
+<body>
+<span id="top"></span>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">میراث ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="proto-elamite.html">← PE Overview</a>
+      <a href="proto-elamite-signlist.html">Sign List</a>
+      <a href="#collections">Collections</a>
+      <a href="#featured">Key Tablets</a>
+      <a href="#rti">RTI Images</a>
+      <a href="#search">Live Search</a>
+      <a href="#digitization">Digitization</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="tc-hero">
+  <div class="wrap">
+    <p class="eyebrow">Writing Systems · CDLI Corpus · RTI Imaging</p>
+    <h1 class="tc-title">Proto-Elamite Tablet Corpus
+      <span>1,755 tablets · 3D/RTI images · CDLI access gateway</span>
+    </h1>
+    <p class="tc-lead">All known Proto-Elamite tablets are catalogued by the Cuneiform Digital Library Initiative (CDLI). This page is a structured gateway to that corpus: the major collections, key published tablets with their P-numbers and direct CDLI links, Reflectance Transformation Imaging (RTI) images from the 2011 Oxford scanning project and subsequent digitization drives, and a guide to navigating the CDLI search interface.</p>
+    <div class="tc-stats">
+      <div class="tc-stat"><b>1,755</b><span>tablets in CDLI (2016 count)</span></div>
+      <div class="tc-stat"><b>88%</b><span>from Susa</span></div>
+      <div class="tc-stat"><b>~1,200</b><span>RTI-imaged in Oxford 2011 project</span></div>
+      <div class="tc-stat"><b>486</b><span>NMI tablets digitized 2018</span></div>
+      <div class="tc-stat"><b>8.57M</b><span>RTI image files (1,085 artifacts)</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" style="padding-top:0">
+
+<!-- ══════════════════════ Collections ══════════════════════ -->
+<section class="tc-section" id="collections">
+  <div class="tc-section-head">
+    <h2>Major Collections</h2>
+    <p>Proto-Elamite tablets are held in a small number of institutions. The Louvre and the National Museum of Iran together hold the overwhelming majority, all from Susa via the French archaeological mission (MDP series, 1900–1935).</p>
+  </div>
+
+  <div class="tc-collection-grid">
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        Musée du Louvre, Paris
+        <span class="tc-collection-count">~3,500 tablets</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>Principal holding.</strong> The bulk of tablets from the French Mission Archéologique en Perse at Susa (Scheil 1900–1935). Published in Mémoires de la Délégation en Perse (MDP) vols. 2, 6, 17, 26, and re-edited in TCL 32 (Dahl 2019). All Louvre PE tablets have been RTI-imaged and uploaded to CDLI.</p>
+        <p>Scheil 1905 first coined the term "proto-élamite" describing these tablets.</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite+louvre" target="_blank" rel="noopener">Search Louvre PE on CDLI</a>
+        <a href="https://collections.louvre.fr" target="_blank" rel="noopener">Louvre Collections</a>
+      </div>
+    </div>
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        National Museum of Iran, Tehran
+        <span class="tc-collection-count">~486 tablets</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>MDP 26 tablets.</strong> The 486 tablets published in Scheil 1935 (MDP 26) are held in Tehran. Digitized in January 2018 by Oxford staff in cooperation with the NMI tablet department (Simin Piran). Images uploaded to CDLI completing the published Susa corpus online.</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite+national+museum+iran" target="_blank" rel="noopener">Search NMI PE on CDLI</a>
+      </div>
+    </div>
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        Penn Museum, Philadelphia
+        <span class="tc-collection-count">~50 tablets</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>Malyan (Anshan) tablets.</strong> Tablets from Tal-i Malyan excavated by the University of Pennsylvania. Published by Stolper 1985 and Nicholas 1990. Represent the administrative system of Anshan (later Achaemenid capital Persepolis region).</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite+malyan" target="_blank" rel="noopener">Search Malyan PE on CDLI</a>
+      </div>
+    </div>
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        Harvard Semitic Museum
+        <span class="tc-collection-count">26–27 tablets</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>Tepe Yahya tablets.</strong> The 26 (or 27, depending on counting joined fragments) tablets from Building IVC2 at Tepe Yahya, excavated by Lamberg-Karlovsky. Published definitively by Damerow &amp; Englund 1989. Seminal for establishing the numerical systems.</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite+tepe+yahya" target="_blank" rel="noopener">Search Yahya PE on CDLI</a>
+      </div>
+    </div>
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        Iranian Cultural Heritage Org. / NMI
+        <span class="tc-collection-count">~137 tablets</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>Tepe Sofalin tablets.</strong> Published by Dahl, Hesari &amp; Yousefi Zoshk 2012. From the Qazvin Plain, showing PE use far north of the Zagros corridor. One tablet contains a previously unattested numerical system (Abdi et al. 2023).</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite+sofalin" target="_blank" rel="noopener">Search Sofalin PE on CDLI</a>
+      </div>
+    </div>
+
+    <div class="tc-collection">
+      <div class="tc-collection-head">
+        Various / Unprovenanced
+        <span class="tc-collection-count">several hundred</span>
+      </div>
+      <div class="tc-collection-body">
+        <p><strong>Museum-held without excavation context.</strong> Tablets in the British Museum, Oriental Institute Chicago, Yale, and private collections. Most are attributed to Susa on stylistic grounds. Unprovenanced tablets carry reduced research value but are included in the CDLI corpus.</p>
+      </div>
+      <div class="tc-collection-links">
+        <a href="https://cdli.earth/search?q=proto-elamite" target="_blank" rel="noopener">All PE on CDLI</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════ Key Tablets ══════════════════════ -->
+<section class="tc-section" id="featured">
+  <div class="tc-section-head">
+    <h2>Key Published Tablets</h2>
+    <p>A selection of tablets that have been central to the study of Proto-Elamite — because of their importance to numerical decipherment, their unusual content, or their quality of preservation. CDLI P-numbers link directly to the record page with images, transliteration, and bibliography.</p>
+  </div>
+
+  <table class="tc-tablet-table">
+    <thead>
+      <tr>
+        <th>CDLI P-number</th>
+        <th>Publication reference</th>
+        <th>Site</th>
+        <th>Museum / holding</th>
+        <th>Why it matters</th>
+        <th>Images</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/artifacts/8532" target="_blank" rel="noopener" class="cdli-btn">P008532</a></td>
+        <td>MDP 17, 112</td>
+        <td>Susa</td>
+        <td class="museum">Louvre, Paris</td>
+        <td>Re-edited by Hawkins (CDLJ 2015/1). Model for understanding the human-sign sequence; shows distribution of workers. Most-studied PE tablet.</td>
+        <td><span class="rti-badge">RTI</span></td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/artifacts/8547" target="_blank" rel="noopener" class="cdli-btn">P008547</a></td>
+        <td>MDP 17, 349</td>
+        <td>Susa</td>
+        <td class="museum">Louvre, Paris</td>
+        <td>Large cereal account. Clear example of the M288 (barley) + capacity system arithmetic. Total on reverse verified to match entry sum.</td>
+        <td><span class="rti-badge">RTI</span></td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/artifacts/769" target="_blank" rel="noopener" class="cdli-btn">P000769</a></td>
+        <td>MDP 6, 408</td>
+        <td>Susa</td>
+        <td class="museum">Louvre, Paris</td>
+        <td>Large livestock account with caprinae sequence (M362 → M367 → M346 → M417). Key for establishing the animal sign hierarchy.</td>
+        <td><span class="rti-badge">RTI</span></td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/search?q=tepe+yahya+proto-elamite" target="_blank" rel="noopener" class="cdli-btn">Yahya corpus</a></td>
+        <td>Damerow &amp; Englund 1989 (all 26)</td>
+        <td>Tepe Yahya</td>
+        <td class="museum">Harvard Semitic Museum</td>
+        <td>The 26 tablets from Building IVC2, 900 km from Susa. Published by Damerow &amp; Englund 1989. Established the N-number numerical sign system. Crucial for proving PE was a trans-regional administrative network.</td>
+        <td>Published line drawings</td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/search?q=proto-elamite+sofalin" target="_blank" rel="noopener" class="cdli-btn">Sofalin corpus</a></td>
+        <td>Dahl, Hesari &amp; Yousefi Zoshk 2012</td>
+        <td>Tepe Sofalin</td>
+        <td class="museum">ICHO / NMI, Tehran</td>
+        <td>137 tablets from Qazvin Plain (Alborz foothills). Shows PE administrative reach into north-central Iran. One tablet has an unattested numerical system (Abdi et al. 2023).</td>
+        <td>Published photographs</td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/search?q=proto-elamite+sialk" target="_blank" rel="noopener" class="cdli-btn">Sialk corpus</a></td>
+        <td>Ghirshman 1938–39</td>
+        <td>Tepe Sialk</td>
+        <td class="museum">Louvre / NMI</td>
+        <td>~50 tablets from Sialk IV.1 (Kashan, Isfahan province). Phase I tablets — among the earliest PE writing. Sign forms are archaic and help establish the script's development timeline.</td>
+        <td>Published photographs</td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/search?q=proto-elamite+malyan" target="_blank" rel="noopener" class="cdli-btn">Malyan corpus</a></td>
+        <td>Stolper 1985; Nicholas 1990</td>
+        <td>Tal-i Malyan</td>
+        <td class="museum">Penn Museum, Philadelphia</td>
+        <td>~100 tablets from Anshan (Tal-i Malyan, Fars). Show PE administrative system at the city later known as Anshan — future seat of the Achaemenid homeland. TUV area tablets (Nicholas 1990) are best-published.</td>
+        <td>Published line drawings</td>
+      </tr>
+      <tr>
+        <td class="pnum"><a href="https://cdli.earth/cdli-tablet/768" target="_blank" rel="noopener" class="cdli-btn">P000768</a></td>
+        <td>MDP 6, 407</td>
+        <td>Susa</td>
+        <td class="museum">Louvre, Paris</td>
+        <td>Classic example of a multi-commodity account with both livestock and cereal entries. Frequently cited in introductory accounts of PE administration.</td>
+        <td><span class="rti-badge">RTI</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="font-size:.8rem;color:var(--muted);margin-top:.5rem">P-numbers link to CDLI artifact records where available. CDLI records include photo archives, transliterations, bibliography, and provenance. Click any P-number to view the tablet directly.</p>
+</section>
+
+<!-- ══════════════════════ RTI Images ══════════════════════ -->
+<section class="tc-section" id="rti">
+  <div class="tc-section-head">
+    <h2>3D &amp; RTI Images</h2>
+    <p>Reflectance Transformation Imaging (RTI) is the primary imaging technology used for Proto-Elamite tablets. It is not a 3D point-cloud scan (like structured light or photogrammetry) but a computationally re-lit photographic technique that lets the viewer rotate the virtual light source to reveal incised and impressed features invisible under static illumination.</p>
+  </div>
+
+  <div class="tc-rti-box">
+    <div class="tc-rti-icon">
+      <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="26" cy="26" r="20"/>
+        <ellipse cx="26" cy="26" rx="20" ry="9"/>
+        <line x1="26" y1="6" x2="26" y2="46"/>
+        <circle cx="14" cy="16" r="3" fill="currentColor" opacity=".4"/>
+        <line x1="14" y1="13" x2="6" y2="8" stroke-width="1.2"/>
+      </svg>
+    </div>
+    <div>
+      <h4>What RTI reveals that photographs cannot</h4>
+      <p>A clay tablet with faint impressions photographed under a single fixed light often shows illegible surfaces. RTI images are captured using a dome of 64–100 LED lights fired sequentially; software merges them into an interactive file where the user can rotate the virtual light source in real time. Impressed numerical signs — shallow cone and circle depressions — become clearly visible even when worn. Incised signs with hairline strokes can be read with raking light angles impossible in a museum case.</p>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.4rem 0 .6rem;color:var(--ink)">The Oxford–CDLI RTI Projects</h3>
+
+  <div class="tc-timeline">
+    <div class="tc-tl-item">
+      <span class="year">2011</span>
+      <p><strong style="color:var(--ink)">Oxford / CDLI crowdsourced project.</strong> Jacob Dahl (Oxford) led a major digitization effort, capturing RTI images of ~1,200 Proto-Elamite tablets at the Louvre. The project used a purpose-built hemispherical LED dome. Images were uploaded to CDLI alongside structured crowdsourced transliteration. The project generated 8.57 million JPEG files for 1,085 individual artifacts. Although no phonetic breakthrough resulted, the digital corpus became the foundation for all subsequent computational analysis.</p>
+    </div>
+    <div class="tc-tl-item">
+      <span class="year">2016</span>
+      <p><strong style="color:var(--ink)">Tehran workshop &amp; NMI proposal.</strong> Dahl proposed digitization of the National Museum of Iran (NMI) tablets during a two-day workshop in Tehran. The NMI holds the ~486 MDP 26 tablets (Scheil 1935).</p>
+    </div>
+    <div class="tc-tl-item">
+      <span class="year">2018</span>
+      <p><strong style="color:var(--ink)">NMI digitization completed.</strong> Oxford staff member Parsa Daneshmand, cooperating with NMI tablet curator Simin Piran, scanned and digitized all 486 NMI PE tablets in January 2018. Images were processed and uploaded to CDLI, completing the online coverage of all published PE tablets from both the Louvre and NMI.</p>
+    </div>
+    <div class="tc-tl-item">
+      <span class="year">2019–</span>
+      <p><strong style="color:var(--ink)">Ongoing digitization.</strong> The CDLI continues to add new RTI images as unprovenanced museum holdings are processed. The GitHub repository <a href="https://github.com/MahmoodKhalil57/ProtoElamite" target="_blank" rel="noopener" style="color:var(--lapis)">MahmoodKhalil57/ProtoElamite</a> provides a computational analysis of 1,467 Susa tablets, demonstrating the reproducibility of CDLI data for machine-learning applications.</p>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-size:1rem;font-weight:400;margin:1.4rem 0 .6rem;color:var(--ink)">Viewing RTI images on CDLI</h3>
+  <div class="tc-steps">
+    <div class="tc-step">
+      <span class="tc-step-num">1</span>
+      <p>Go to <a href="https://cdli.earth" target="_blank" rel="noopener" style="color:var(--lapis)">cdli.earth</a> and search for a proto-Elamite tablet by P-number (e.g. <em>P008532</em>) or by period (<em>proto-elamite</em>).</p>
+    </div>
+    <div class="tc-step">
+      <span class="tc-step-num">2</span>
+      <p>On the artifact page, look for the <strong>Images</strong> tab. RTI-imaged tablets show a "RTI" badge. Click to open the interactive viewer developed by Gianpaolo Palma (CNR-ISTI).</p>
+    </div>
+    <div class="tc-step">
+      <span class="tc-step-num">3</span>
+      <p>In the RTI viewer, <strong>drag</strong> to rotate the virtual light source. Use the toolbar to switch between normal map, specular enhancement, and diffuse gain modes — each reveals different features of the clay surface.</p>
+    </div>
+    <div class="tc-step">
+      <span class="tc-step-num">4</span>
+      <p>The <strong>Transliteration</strong> tab shows the CDLI transliteration in M-number notation (e.g. <code>M288 N45 N14 N01</code>). Cross-reference with the <a href="proto-elamite-signlist.html" style="color:var(--lapis)">sign list</a> on this site.</p>
+    </div>
+    <div class="tc-step">
+      <span class="tc-step-num">5</span>
+      <p>The <strong>Bibliography</strong> tab lists all published editions and studies of that specific tablet — invaluable for research.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ Live Search ══════════════════════ -->
+<section class="tc-section" id="search">
+  <div class="tc-section-head">
+    <h2>Live CDLI Search — Proto-Elamite Corpus</h2>
+    <p>The CDLI search interface is embedded below, pre-filtered for Proto-Elamite tablets. If the frame does not load (CDLI blocks iframes on some browsers), use the direct link below.</p>
+  </div>
+
+  <p style="margin:.5rem 0 .8rem">
+    <a href="https://cdli.earth/search?q=proto-elamite&period=proto-elamite" target="_blank" rel="noopener"
+       style="display:inline-block;padding:.5rem 1.2rem;background:var(--lapis);color:#fff;border-radius:var(--r-sm);text-decoration:none;font-family:var(--display);font-size:.9rem">
+      Open CDLI Proto-Elamite search in new tab →
+    </a>
+  </p>
+
+  <iframe
+    src="https://cdli.earth/search?q=proto-elamite"
+    class="tc-embed-frame"
+    title="CDLI Proto-Elamite Corpus Search"
+    loading="lazy"
+    sandbox="allow-scripts allow-same-origin allow-forms allow-popups">
+  </iframe>
+  <p class="tc-embed-note">CDLI search — results update live. Narrow by site, date, or collection using the CDLI advanced search filters. Each result links to the full artifact record with images and transliteration.</p>
+</section>
+
+<!-- ══════════════════════ How to Read a Transliteration ══════════════════════ -->
+<section class="tc-section" id="transliteration">
+  <div class="tc-section-head">
+    <h2>How to Read a CDLI Transliteration</h2>
+    <p>CDLI transliterations of Proto-Elamite follow a standardised notation. Here is how to interpret what you see on a tablet record page.</p>
+  </div>
+
+  <div style="background:color-mix(in srgb,var(--surface2) 70%,transparent);border:1px solid var(--rule);border-radius:var(--r-sm);padding:1rem 1.2rem;margin:.8rem 0;font-family:monospace;font-size:.88rem;line-height:1.9;overflow-x:auto">
+    <div style="color:var(--muted);font-size:.75rem;font-family:var(--body);margin-bottom:.4rem">[Example transliteration — Susa tablet, livestock account]</div>
+    <div><span style="color:var(--lapis)">@tablet</span></div>
+    <div><span style="color:var(--lapis)">@obverse</span></div>
+    <div><span style="color:var(--gold)">@column 1</span></div>
+    <div>1. <span style="color:var(--ink)">M362</span> <span style="color:#2a7a2a">N45 N14 N14</span>          <span style="color:var(--muted);font-size:.78rem">← sheep · 120 animals</span></div>
+    <div>2. <span style="color:var(--ink)">M367</span> <span style="color:#2a7a2a">N14 N14 N01 N01 N01</span>  <span style="color:var(--muted);font-size:.78rem">← goats · 23 animals</span></div>
+    <div>3. <span style="color:var(--ink)">M346</span> <span style="color:#2a7a2a">N14 N01</span>              <span style="color:var(--muted);font-size:.78rem">← young caprinae · 11</span></div>
+    <div>4. <span style="color:var(--ink)">M362 M362~b</span> <span style="color:#2a7a2a">N57</span> <span style="color:#2a7a2a">N01 N01</span>  <span style="color:var(--muted);font-size:.78rem">← dead sheep · 2</span></div>
+    <div><span style="color:var(--lapis)">@reverse</span></div>
+    <div>1. <span style="color:var(--ink)">M362</span> <span style="color:#2a7a2a">N45 N14 N14 N01 N01 N01</span>  <span style="color:var(--muted);font-size:.78rem">← total sheep · 153 (live 153 = 120+23+11-1)</span></div>
+    <div><span style="color:var(--lapis)">@seal 1</span></div>
+    <div>1. <span style="color:var(--muted)">seal impression (cylinder)</span></div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.7rem;margin-top:1rem;font-size:.845rem">
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis)">M362, M367…</strong><br>
+      <span style="color:var(--muted)">Meriggi sign numbers — the ideograms (commodity/human/animal signs). Look these up in the <a href="proto-elamite-signlist.html" style="color:var(--lapis)">sign list</a>.</span>
+    </div>
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:#2a7a2a">N45, N14, N01…</strong><br>
+      <span style="color:var(--muted)">Damerow-Englund numerical signs. Values depend on context: N14 = 10 in discrete counting, = 2 in capacity system.</span>
+    </div>
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis)">M362~b</strong><br>
+      <span style="color:var(--muted)">Tilde + letter = sign variant. M362~b is variant b of M362. Variants are listed in the sign catalogue.</span>
+    </div>
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis)">N57</strong><br>
+      <span style="color:var(--muted)">The dead/absent marker. When N57 follows an ideogram it qualifies that entry as "dead, culled, or removed."</span>
+    </div>
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis)">@obverse / @reverse</strong><br>
+      <span style="color:var(--muted)">Face of the tablet. Entries on obverse; total always on reverse. Tablet rotated 180° between faces.</span>
+    </div>
+    <div style="padding:.65rem .85rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis)">@seal 1</strong><br>
+      <span style="color:var(--muted)">Seal impression on the reverse, applied after writing. Identifies the authorizing institution or individual.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ Digitization projects ══════════════════════ -->
+<section class="tc-section" id="digitization">
+  <div class="tc-section-head">
+    <h2>Digitization History &amp; Data Access</h2>
+    <p>The CDLI corpus is open-access and machine-readable. All transliterations, metadata, and (where rights permit) images are downloadable.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.85rem;margin:.8rem 0">
+    <a href="https://cdli.earth/search?q=proto-elamite" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">CDLI Search</strong>
+      <span style="font-size:.8rem;color:var(--muted)">cdli.earth — search all 1,755 PE tablets by period, site, museum, P-number, or transliteration sign</span>
+    </a>
+    <a href="https://cdli.mpiwg-berlin.mpg.de" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">CDLI @ MPIWG Berlin</strong>
+      <span style="font-size:.8rem;color:var(--muted)">cdli.mpiwg-berlin.mpg.de — mirror and data download; JSON/CSV exports of the full corpus</span>
+    </a>
+    <a href="https://github.com/MahmoodKhalil57/ProtoElamite" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">GitHub: ProtoElamite</strong>
+      <span style="font-size:.8rem;color:var(--muted)">Computational analysis of 1,467 Susa tablets — reproducible Python notebooks, frequency tables, numerical system assignments</span>
+    </a>
+    <a href="https://www.unicode.org/L2/L2023/23196-proto-elamite.pdf" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">Unicode Proposal 2023</strong>
+      <span style="font-size:.8rem;color:var(--muted)">L2/23-196 — complete sign repertoire with glyph images, proposed codepoints, and sign classification</span>
+    </a>
+    <a href="https://cdli.earth/postings/161" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">CDLI RTI Image Guide</strong>
+      <span style="font-size:.8rem;color:var(--muted)">cdli.earth/postings/161 — how to access and use RTI images; viewer instructions; coverage statistics</span>
+    </a>
+    <a href="https://arxiv.org/pdf/2502.00090" target="_blank" rel="noopener"
+       style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
+      <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">ArXiv 2025 — Numeral Disambiguation</strong>
+      <span style="font-size:.8rem;color:var(--muted)">Bayesian methods for disambiguating PE numeral system assignments across 1,467 Susa tablets (2025)</span>
+    </a>
+  </div>
+</section>
+
+</div><!-- /wrap -->
+
+<footer class="wrap" style="border-top:1px solid var(--rule);padding:1.2rem 0;font-size:.8rem;color:var(--muted)">
+  Corpus data: CDLI (cdli.earth / cdli.mpiwg-berlin.mpg.de). RTI imaging: Oxford University / CDLI 2011–2018. P-number records are CDLI-assigned identifiers. Links open the live CDLI database and may change as records are updated.
+  <a href="proto-elamite.html" style="color:var(--lapis);margin-left:.75rem">← PE Overview</a>
+  <a href="proto-elamite-signlist.html" style="color:var(--lapis);margin-left:.75rem">Sign List →</a>
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>

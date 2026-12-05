@@ -45,15 +45,43 @@ async function hashPass(pw,salt){
   return {salt,hash:hex};
 }
 async function verifyPass(user,pw){const r=await hashPass(pw,user.salt);return r.hash===user.hash;}
+function initials(un){return (un||"").trim().slice(0,2).toUpperCase();}
 function refreshAuth(){
   const u=currentUser();
   const set=(id,hide)=>{const el=$(id);if(el)el.hidden=hide;};
+  // buttons visibility
   set("#btnAdd",!isEditor());
   set("#btnUsers",!isAdmin());
   set("#btnSignIn",!!u);
   set("#btnSignOut",!u);
+  // header user chip — shows initials avatar when signed in
   const chip=$("#userChip");
-  if(chip){chip.hidden=!u;if(u)$("#userLabel").textContent="👤 "+u.username+" · "+(u.role==="admin"?"Admin":"User");}
+  if(chip){
+    chip.hidden=!u;
+    if(u){
+      const av=chip.querySelector(".user-avatar");
+      if(av){av.textContent=initials(u.username);}
+      else{chip.innerHTML='<span class="user-avatar">'+esc(initials(u.username))+'</span>';}
+      chip.title=u.username+" · "+(u.role==="admin"?"Admin":"User");
+    }
+  }
+  // profile page: account sections, identity, admin section
+  const cardUser=$("#profileCardUser"), cardGuest=$("#profileCardGuest"), cardAdmin=$("#profileCardAdmin");
+  if(cardUser) cardUser.hidden=!u;
+  if(cardGuest) cardGuest.hidden=!!u;
+  if(cardAdmin) cardAdmin.hidden=!isAdmin();
+  if(u){
+    const av=$("#profileAvatar"), nm=$("#profileUserName"), rl=$("#profileUserRole");
+    const bav=$("#profileBarAv");
+    if(av) av.textContent=initials(u.username);
+    if(bav){bav.hidden=false;bav.textContent=initials(u.username);}
+    if(nm) nm.textContent=u.username;
+    if(rl){rl.innerHTML=u.role==="admin"
+      ?'<span class="role-badge admin">Admin</span>'
+      :'<span class="role-badge user">Editor</span>';}
+  } else {
+    const bav=$("#profileBarAv"); if(bav) bav.hidden=true;
+  }
 }
 
 /* ---------- Admin: user-added events (saved in localStorage) ---------- */
@@ -146,6 +174,9 @@ $("#btnEven").onclick=()=>setScale(false);
 /* ---------- Dynasties navigator (left panel) ---------- */
 const DYN=window.DYNASTIES||[];
 const dynById=id=>DYN.find(d=>d.id===id);
+const PEOPLES=window.PEOPLES||[], PEOPLE_GROUPS=window.PEOPLE_GROUPS||[];
+const peopleById=id=>PEOPLES.find(p=>p.id===id);
+const PPL_STATUS={living:"living",endangered:"endangered","extinct-language":"extinct lang.",historical:"ancient"};
 const PRE_IRON=["pal","epi","neo","chal","bronze"];   // grouped into one "Pre-Iron Age" section
 const PERIOD_ERAS=["iron","ach","hel","par","sas"];    // shown as individual periods (with a dynasty)
 const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
@@ -193,11 +224,15 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
       +'<span class="tcount">'+cnt+'</span></div><div class="tchildren" role="group">'+childrenHTML+'</div></div>';
 
   let html="";
-  // 1) Pre-Iron Age section (deep-time periods, no dynasties)
-  const preEras=PRE_IRON.map(erById).filter(Boolean);
-  html+=sectionNode("sec:preiron","Pre-Iron Age","deep time · to 1000 BCE",
-        count(v=>PRE_IRON.indexOf(v.e)>=0),'data-sec-eras="'+PRE_IRON.join(",")+'"',preEras.map(eraLeaf).join(""));
-  // 2) ancient periods, each carrying its dynasty
+  // 1) Pre-Elam — deep prehistory before Elam (Palaeolithic → Chalcolithic)
+  const PRE_ELAM=["pal","epi","neo","chal"];
+  const preEras=PRE_ELAM.map(erById).filter(Boolean);
+  html+=sectionNode("sec:preelam","Pre-Elam","deep prehistory · to 3200 BCE",
+        count(v=>PRE_ELAM.indexOf(v.e)>=0),'data-sec-eras="'+PRE_ELAM.join(",")+'"',
+        preEras.map(eraLeaf).join(""));
+  // 2) Bronze Age & Elam — its own top-level category, carrying the Elamite dynasty and kings
+  {const bz=erById("bronze"); if(bz)html+=periodNode(bz);}
+  // 3) ancient periods, each carrying its dynasty
   PERIOD_ERAS.forEach(id=>{const er=erById(id); if(er)html+=periodNode(er);});
   // 2b) Resistance to the Caliphate — the 8th–9th-century uprisings (a thread)
   const resEvents=EV.filter(v=>v.c==="resistance").sort((a,b)=>a.y-b.y);
@@ -215,6 +250,30 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
           count(v=>v.c!=="museum"&&v.y>=start&&v.y<=end),
           'data-sec-range="'+start+","+end+'" data-sec-year="'+mid+'"',ds.map(dynNode).join(""));
   });
+  // Peoples & languages — a cross-cutting ethnolinguistic lens, pinned to the top of the navigator
+  if(PEOPLES.length){
+    const pstat=p=>{const s=PPL_STATUS[p.status]||p.status||"";
+      const cls=(p.status==="endangered")?"st-endang":(p.status==="extinct-language")?"st-extinct":(p.status==="historical")?"st-anc":"st-living";
+      return '<span class="tmeta ppl-st '+cls+'">'+esc(s)+'</span>';};
+    const leaf=p=>'<button type="button" class="tleaf ppl-leaf" role="treeitem" data-people="'+esc(p.id)+'" style="--dc:'+(p.color||"#888")+'">'
+      +'<span class="tleaf-dot"></span><span class="tname">'+esc(p.name)+'</span>'+pstat(p)+'</button>';
+    let grpsHTML='<button type="button" class="tleaf ppl-about" role="treeitem" data-people="intro">'
+      +'<span class="tleaf-dot"></span><span class="tname">About — one heritage, many branches</span></button>';
+    PEOPLE_GROUPS.forEach(g=>{
+      const ppls=(g.ids||[]).map(peopleById).filter(Boolean); if(!ppls.length)return;
+      grpsHTML+='<div class="tnode grp-node" data-key="pplgrp:'+esc(g.key)+'" role="treeitem">'
+        +'<div class="trow grp-row"><button type="button" class="tcaret" aria-label="Expand">▸</button>'
+        +'<span class="tbar"></span>'
+        +'<button type="button" class="tlabel" data-ppl-grp="1"><span class="tname">'+esc(g.label)+'</span><span class="tmeta">'+esc(g.sub||"")+'</span></button>'
+        +'</div><div class="tchildren" role="group">'+ppls.map(leaf).join("")+'</div></div>';
+    });
+    const pplSection='<div class="tnode sec-node peoples-sec" data-key="sec:peoples" role="treeitem">'
+      +'<div class="trow sec-row"><button type="button" class="tcaret" aria-label="Expand">▸</button>'
+      +'<button type="button" class="tlabel" data-ppl-sec="1"><span class="tname">Peoples &amp; languages</span><span class="tmeta">ethnolinguistic groups · all Iranian</span></button>'
+      +'<span class="tcount">'+PEOPLES.length+'</span></div>'
+      +'<div class="tchildren" role="group">'+grpsHTML+'</div></div>';
+    html = pplSection + html;
+  }
   host.innerHTML=html;
 
   host.querySelectorAll(".tcaret").forEach(c=>{ if(c.classList.contains("empty"))return;
@@ -232,6 +291,10 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
   host.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",e=>{
     e.stopPropagation(); if(HV.openKingdom)HV.openKingdom(b.dataset.page);}));
   host.querySelectorAll("[data-ev]").forEach(b=>b.addEventListener("click",()=>selectEvent(b.dataset.ev)));
+  host.querySelectorAll("[data-ppl-sec],[data-ppl-grp]").forEach(b=>b.addEventListener("click",e=>{
+    e.stopPropagation(); const n=b.closest(".tnode"); if(n)n.classList.toggle("open");}));
+  host.querySelectorAll("[data-people]").forEach(b=>b.addEventListener("click",e=>{
+    e.stopPropagation(); if(HV.openPeople)HV.openPeople(b.dataset.people);}));
 })();
 
 function highlightTree(){
@@ -290,6 +353,14 @@ function filterRange(key,label,start,end,year){
   if(!grid||!t)return;
   t.addEventListener("click",()=>{const off=!grid.classList.contains("tl-off");grid.classList.toggle("tl-off",off);
     t.textContent=off?"▴":"▾"; t.title=off?"Expand timeline":"Collapse timeline"; try{map&&map.invalidateSize();}catch(e){}});
+})();
+/* panels glide (CSS grid transition): keep the map filling its cell while they move, and once settled */
+(function(){const grid=document.querySelector(".dash-grid"); if(!grid)return;
+  let raf=0, moving=false;
+  const tick=()=>{try{map&&map.invalidateSize({pan:false,animate:false});}catch(e){} if(moving)raf=requestAnimationFrame(tick);};
+  grid.addEventListener("transitionstart",e=>{ if(e.target===grid&&/grid-template/.test(e.propertyName)&&!moving){moving=true;raf=requestAnimationFrame(tick);} });
+  const end=e=>{ if(e.target===grid&&/grid-template/.test(e.propertyName)){moving=false;cancelAnimationFrame(raf);try{map&&map.invalidateSize({pan:false});}catch(_){}} };
+  grid.addEventListener("transitionend",end); grid.addEventListener("transitioncancel",end);
 })();
 
 /* draggable section sizes — timeline height & left-panel width, persisted */
@@ -495,14 +566,14 @@ const POLITY_INFO=[
  {kw:["elam"],name:"Elam",url:"https://en.wikipedia.org/wiki/Elam",body:["One of the oldest civilisations of the Near East (c. 3200–540 BCE), joining lowland Susa to highland Anshan in Fars, and for millennia the great eastern rival of Mesopotamia."]},
  {kw:["parthia"],name:"Parthian Empire",url:"https://en.wikipedia.org/wiki/Parthian_Empire",body:["The Parthian (Arsacid) Empire (c. 247 BCE–224 CE), an Iranian dynasty from the north-east that mastered mounted archery, controlled the Silk Road, and held Rome at bay for centuries."]},
  {kw:["sasan"],name:"Sasanian Empire",url:"https://en.wikipedia.org/wiki/Sasanian_Empire",body:["The last pre-Islamic Persian empire (224–651 CE), a superpower rivalling Rome and Byzantium that gave Zoroastrianism an official, codified form before the Arab conquest."]},
- {kw:["seleucid"],name:"Seleucid Empire",url:"https://en.wikipedia.org/wiki/Seleucid_Empire",body:["The Hellenistic empire (312–63 BCE) of Alexander’s general Seleucus, which planted Greek cities, coinage and art across Iran and Mesopotamia."]},
+ {kw:["seleucid"],name:"Seleucid Empire",url:"https://en.wikipedia.org/wiki/Seleucid_Empire",body:["The Hellenistic empire (312–63 BCE) of Alexander's general Seleucus, which planted Greek cities, coinage and art across Iran and Mesopotamia."]},
  {kw:["neo-assyria","assyria"],name:"Assyrian Empire",url:"https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",body:["The Neo-Assyrian Empire (c. 911–609 BCE), the dominant military power of the Near East, which repeatedly campaigned into the Zagros before falling to the Medes and Babylonians."]},
  {kw:["babylon"],name:"Babylonia",url:"https://en.wikipedia.org/wiki/Babylonia",body:["Babylonia of the lower Euphrates; its Neo-Babylonian empire (626–539 BCE) briefly ruled the Near East before Cyrus the Great took the city in 539 BCE."]},
- {kw:["safavid"],name:"Safavid Empire",url:"https://en.wikipedia.org/wiki/Safavid_Iran",body:["The Safavid Empire (1501–1736) that reunified Iran, made Twelver Shi’ism the state religion, and raised the incomparable capital of Isfahan."]},
+ {kw:["safavid"],name:"Safavid Empire",url:"https://en.wikipedia.org/wiki/Safavid_Iran",body:["The Safavid Empire (1501–1736) that reunified Iran, made Twelver Shi'ism the state religion, and raised the incomparable capital of Isfahan."]},
  {kw:["qajar"],name:"Qajar Iran",url:"https://en.wikipedia.org/wiki/Qajar_dynasty",body:["The Qajar dynasty (1789–1925), which made Tehran the capital and ruled Iran through an age of European pressure, lost territory, and the 1906 Constitutional Revolution."]},
  {kw:["afsharid","afshar"],name:"Afsharid Empire",url:"https://en.wikipedia.org/wiki/Afsharid_dynasty",body:["The empire of Nader Shah (1736–1796), the military genius who expelled invaders, seized the throne, and sacked Delhi in 1739."]},
- {kw:["zand"],name:"Zand Dynasty",url:"https://en.wikipedia.org/wiki/Zand_dynasty",body:["The Zand dynasty (1751–1794) of Karim Khan, who styled himself only ‘regent’ and gave Iran a rare interval of peace from Shiraz."]},
- {kw:["rashidun"],name:"Rashidun Caliphate",url:"https://en.wikipedia.org/wiki/Rashidun_Caliphate",body:["The first (‘Rightly-Guided’) caliphate (632–661 CE), under which Arab-Muslim armies conquered the Sasanian Empire."]},
+ {kw:["zand"],name:"Zand Dynasty",url:"https://en.wikipedia.org/wiki/Zand_dynasty",body:["The Zand dynasty (1751–1794) of Karim Khan, who styled himself only 'regent' and gave Iran a rare interval of peace from Shiraz."]},
+ {kw:["rashidun"],name:"Rashidun Caliphate",url:"https://en.wikipedia.org/wiki/Rashidun_Caliphate",body:["The first ('Rightly-Guided') caliphate (632–661 CE), under which Arab-Muslim armies conquered the Sasanian Empire."]},
  {kw:["umayyad"],name:"Umayyad Caliphate",url:"https://en.wikipedia.org/wiki/Umayyad_Caliphate",body:["The first great Islamic caliphate (661–750 CE), which absorbed the former Sasanian lands into a vast empire stretching from Spain to Central Asia."]},
  {kw:["abbasid"],name:"Abbasid Caliphate",url:"https://en.wikipedia.org/wiki/Abbasid_Caliphate",body:["The caliphate (750–1258 CE) whose Baghdad court — deeply shaped by Persian administration and scholars — presided over the Islamic Golden Age."]},
  {kw:["samanid"],name:"Samanid Empire",url:"https://en.wikipedia.org/wiki/Samanid_Empire",body:["A Persian dynasty (819–999) centred on Bukhara that led the renaissance of the New Persian language, nurturing Rudaki, Ferdowsi and Avicenna."]},
@@ -515,12 +586,12 @@ const POLITY_INFO=[
  {kw:["ottoman"],name:"Ottoman Empire",url:"https://en.wikipedia.org/wiki/Ottoman_Empire",body:["The great Turkish empire of Anatolia and the Near East, for centuries the western rival of Safavid and Qajar Iran."]},
  {kw:["byzantine","eastern roman"],name:"Byzantine Empire",url:"https://en.wikipedia.org/wiki/Byzantine_Empire",body:["The Christian Eastern Roman Empire of Constantinople, locked in centuries of frontier war with Sasanian Iran."]},
  {kw:["roman"],name:"Roman Empire",url:"https://en.wikipedia.org/wiki/Roman_Empire",body:["Rome, the Mediterranean superpower whose eastern frontier met the Parthian and then Sasanian empires of Iran."]},
- {kw:["urartu","van"],name:"Urartu",url:"https://en.wikipedia.org/wiki/Urartu",body:["The Iron Age kingdom (9th–6th c. BCE) centred on Lake Van, which built fortresses across today’s north-western Iran."]},
+ {kw:["urartu","van"],name:"Urartu",url:"https://en.wikipedia.org/wiki/Urartu",body:["The Iron Age kingdom (9th–6th c. BCE) centred on Lake Van, which built fortresses across today's north-western Iran."]},
  {kw:["mannae","mannaea"],name:"Mannaea",url:"https://en.wikipedia.org/wiki/Mannaeans",body:["An Iron Age kingdom south of Lake Urmia, caught between Assyria, Urartu and the rising Medes."]},
  {kw:["scythia","saka","sacae"],name:"Scythians (Saka)",url:"https://en.wikipedia.org/wiki/Scythians",body:["Iranian-speaking horse nomads of the steppe whose confederations raided and traded with the settled empires of Iran."]},
  {kw:["bactria"],name:"Bactria",url:"https://en.wikipedia.org/wiki/Bactria",body:["The rich land of the middle Oxus — an Achaemenid satrapy and later a Greek kingdom, a crossroads between Iran, India and the steppe."]},
  {kw:["kushan"],name:"Kushan Empire",url:"https://en.wikipedia.org/wiki/Kushan_Empire",body:["A Central Asian empire (c. 30–375 CE) astride the routes between Iran, India and China, and a great patron of Buddhism."]},
- {kw:["hephthalite","white hun"],name:"Hephthalites",url:"https://en.wikipedia.org/wiki/Hephthalites",body:["The ‘White Huns’, steppe conquerors who humbled the Sasanians in the 5th century and dominated the north-east."]},
+ {kw:["hephthalite","white hun"],name:"Hephthalites",url:"https://en.wikipedia.org/wiki/Hephthalites",body:["The 'White Huns', steppe conquerors who humbled the Sasanians in the 5th century and dominated the north-east."]},
  {kw:["gandhara","gandhāra"],name:"Gandhāra",url:"https://en.wikipedia.org/wiki/Gandhara",body:["The region of the north-west Indian subcontinent, long tied to Iran — an Achaemenid satrapy and a famed crossroads of Greek, Indian and Iranian art."]},
  {kw:["persia","iran"],name:"Persia (Iran)",url:"https://en.wikipedia.org/wiki/History_of_Iran",body:["Persia — the heartland of the Iranian plateau, home across the ages to Elam, the Medes and Persians, and the long succession of empires that followed."]}
 ];
@@ -535,7 +606,7 @@ function showPolity(props){
   if(sub.length)html+='<div class="place">'+esc(sub.join(" · "))+'</div>';
   html+='<div class="tags"><span class="tag">'+esc(yl)+'</span>'+(info?'':'<span class="tag debated">brief entry</span>')+'</div>';
   if(info){ html+='<p class="summary">'+esc(info.body[0])+'</p>'; if(info.body[1])html+='<div class="body"><p>'+esc(info.body[1])+'</p></div>'; }
-  else { html+='<p class="summary">A polity shown on the historical map of the region around '+esc(yl)+'. The atlas doesn’t carry a written entry for this one yet — follow the link for more.</p>'; }
+  else { html+='<p class="summary">A polity shown on the historical map of the region around '+esc(yl)+'. The atlas doesn\'t carry a written entry for this one yet — follow the link for more.</p>'; }
   const url=info?info.url:("https://en.wikipedia.org/w/index.php?search="+encodeURIComponent(name));
   html+='<div class="panel-actions"><a class="btn primary" href="'+esc(url)+'" target="_blank" rel="noopener">Read more ↗</a></div>';
   const pb=$("#panelBody"); pb.innerHTML=html; pb.scrollTop=0;
@@ -589,6 +660,9 @@ const routeLayers={};
 Object.entries(ROUTES).forEach(([k,r])=>{
   routeLayers[k]=L.polyline(r.pts,{color:r.color,weight:3,opacity:.85,dashArray:"1 8",lineCap:"round"});
 });
+
+/* Peoples & languages: ethnic geography is intentionally NOT drawn on the map.
+   Each people's presence is shown as a city list on its page (window.PEOPLE_PLACES). */
 
 /* diaspora "trails": thin lines linking each find abroad back to its Iranian origin */
 const findTrails=L.layerGroup();
@@ -823,7 +897,7 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     const mine=userEvents.filter(canEdit);
     if(!mine.length){el.innerHTML='<p class="adm-hint">'+(userEvents.length
       ?'You can only edit events you added — you have none yet.'
-      :'No events added yet. Anything you add is saved in this browser; use “Export added” to save it permanently.')+'</p>';return;}
+      :'No events added yet. Anything you add is saved in this browser; use "Export added" to save it permanently.')+'</p>';return;}
     el.innerHTML='<p class="adm-hint">'+mine.length+' event(s) you can edit'+(isAdmin()?' (admin: all events)':'')+':</p>'+
       mine.slice().sort((a,b)=>a.y-b.y).map(v=>'<div class="adm-row"><span class="yr">'+esc(v.d)+'</span><span class="ti">'+esc(v.t)+
       (isAdmin()&&v.owner&&v.owner!==session?' <em>· by '+esc(v.owner)+'</em>':'')+
@@ -862,7 +936,7 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     e.preventDefault();
     if(!F.title.value.trim()){toast("Please enter a title.");return;}
     if(!isFinite(parseFloat(F.lat.value))||!isFinite(parseFloat(F.lng.value))){
-      toast("Please set a location — type coordinates or use “Pick location on the map”.");return;}
+      toast('Please set a location — type coordinates or use "Pick location on the map".');return;}
     const ev=build();
     const editingId=F.id.value;
     if(editingId&&userIds.has(editingId)){          // editing a user-added event
@@ -887,10 +961,13 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     if(!canEdit(rec)){toast("You can only delete events you added.");return false;}
     userEvents=userEvents.filter(u=>u.id!==id);persistUser();applyUserEvents();render();list();
     if(activeId===id)closePanel();
-    toast('Deleted “'+rec.t+'”. Re-add it to undo.');return true;
+    toast('Deleted "'+rec.t+'". Re-add it to undo.');return true;
   }
   if(btnAdd)btnAdd.onclick=()=>openForm(null);
-  HV.editEvent=(id)=>{const ev=byId[id];if(ev)openForm(ev);};   // used by panel/full-page Edit buttons
+  HV.editEvent=(id)=>{const ev=byId[id];if(ev)openForm(ev);};
+  HV.deleteEvent=(id)=>{
+    if(del(id)&&window._hvRenderProfileContent)window._hvRenderProfileContent();
+  };   // used by panel/full-page Edit buttons
   $("#admClose").onclick=hide; scrimA.onclick=hide;
   $("#admForm").onsubmit=save;
   $("#admDelete").onclick=()=>{if(F.id.value&&del(F.id.value))hide();};
@@ -906,6 +983,30 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     try{const b=new Blob([json],{type:"application/json"});const a=document.createElement("a");
       a.href=URL.createObjectURL(b);a.download="iranian-heritage-events.json";a.click();}catch(e){}
     toast("Copied to clipboard & downloaded "+mine.length+" event(s).");
+  };
+})();
+
+/* ---------- Change password (for signed-in user) ---------- */
+(function initChangePw(){
+  const form=$("#chpwForm"); if(!form)return;
+  // wire reveal buttons inside the change-password form
+  document.querySelectorAll(".pw-change .pw-reveal").forEach(btn=>{
+    btn.onclick=()=>{const f=document.getElementById(btn.dataset.for);if(f)f.type=f.type==="password"?"text":"password";};
+  });
+  // close the details on reset
+  form.addEventListener("reset",()=>{const d=$("#pwChangeDetails");if(d)d.removeAttribute("open");});
+  form.onsubmit=async(e)=>{
+    e.preventDefault();
+    const u=currentUser(); if(!u){toast("Not signed in.");return;}
+    const cur=$("#cpCurrent").value, nw=$("#cpNew").value, cf=$("#cpConfirm").value;
+    if(!cur||!nw||!cf){toast("Fill in all three fields.");return;}
+    if(nw.length<6){toast("New password must be at least 6 characters.");return;}
+    if(nw!==cf){toast("New passwords do not match.");return;}
+    if(!(await verifyPass(u,cur))){toast("Current password is incorrect.");return;}
+    const {salt,hash}=await hashPass(nw);
+    u.salt=salt;u.hash=hash;saveUsers();
+    form.reset();
+    toast("Password updated ✓");
   };
 })();
 
@@ -932,16 +1033,19 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     if(users.length===0){
       const {salt,hash}=await hashPass(pw);
       users.push({username:un,role:"admin",salt,hash});saveUsers();setSession(un);
-      refreshAuth();close();toast("Administrator “"+un+"” created — you’re signed in ✓");return;
+      refreshAuth();close();toast("Administrator \""+un+"\" created — you're signed in ✓");return;
     }
     const u=users.find(x=>x.username.toLowerCase()===un.toLowerCase());
     if(!u||!(await verifyPass(u,pw))){toast("Incorrect username or password.");return;}
     setSession(u.username);refreshAuth();close();toast("Signed in as "+u.username+" ✓");
   }
+  // password reveal toggle
+  const auReveal=$("#auReveal");
+  if(auReveal)auReveal.onclick=()=>{const f=$("#auPass");if(!f)return;f.type=f.type==="password"?"text":"password";};
   $("#btnSignIn").onclick=open;
   $("#authClose").onclick=close; scrim.onclick=close;
   $("#authForm").onsubmit=submit;
-  $("#btnSignOut").onclick=()=>{setSession(null);refreshAuth();toast("Signed out");};
+  $("#btnSignOut").onclick=()=>{setSession(null);refreshAuth();toast("Signed out");if(window._hvCloseProfile)window._hvCloseProfile();};
 })();
 
 /* ---------- Users controller (admin only) ---------- */
@@ -952,21 +1056,59 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
   function close(){modal.classList.remove("show");scrim.classList.remove("show");setTimeout(()=>{modal.hidden=true;scrim.hidden=true;},220);}
   function listUsers(){
     const el=$("#usersList");
-    el.innerHTML='<p class="adm-hint">'+users.length+' account(s):</p>'+users.map(u=>
-      '<div class="adm-row"><span class="ti">'+esc(u.username)+(u.username===session?' <em>(you)</em>':'')+'</span>'+
-      '<select data-role="'+esc(u.username)+'"><option value="user"'+(u.role==="user"?" selected":"")+'>User</option>'+
-      '<option value="admin"'+(u.role==="admin"?" selected":"")+'>Admin</option></select>'+
-      '<button data-deluser="'+esc(u.username)+'">Delete</button></div>').join("");
+    if(!users.length){el.innerHTML='<p class="adm-hint">No accounts yet.</p>';return;}
+    el.innerHTML='<p class="users-list-header">'+users.length+' account'+(users.length!==1?"s":"")+'</p>'+
+      '<div class="users-table">'+users.map(u=>
+        '<div class="users-row">'+
+          '<span class="user-avatar" style="background:'+(u.role==="admin"?"var(--gold)":"var(--lapis)")+'">'+esc(initials(u.username))+'</span>'+
+          '<div class="users-row-wrap">'+
+            '<div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap">'+
+              '<span class="users-row-name">'+esc(u.username)+(u.username===session?'<em class="users-row-you">(you)</em>':'')+'</span>'+
+              '<span class="role-badge '+esc(u.role)+'">'+esc(u.role)+'</span>'+
+              '<select data-role="'+esc(u.username)+'">'+
+                '<option value="user"'+(u.role==="user"?" selected":"")+'>User</option>'+
+                '<option value="admin"'+(u.role==="admin"?" selected":"")+'>Admin</option>'+
+              '</select>'+
+              '<button class="users-del" data-deluser="'+esc(u.username)+'">Delete</button>'+
+            '</div>'+
+            '<div class="users-row-pw">'+
+              '<input type="password" placeholder="Reset password..." data-resetpw="'+esc(u.username)+'" autocomplete="off">'+
+              '<button type="button" data-dopw="'+esc(u.username)+'">Set password</button>'+
+            '</div>'+
+          '</div>'+
+        '</div>').join("")+
+      '</div>';
     el.querySelectorAll("[data-role]").forEach(s=>s.onchange=()=>{
       const u=users.find(x=>x.username===s.dataset.role);
-      if(u.role==="admin"&&s.value!=="admin"&&adminCount()<=1){toast("You can’t remove the last admin.");s.value="admin";return;}
-      u.role=s.value;saveUsers();refreshAuth();listUsers();toast("Role updated for “"+u.username+"”");
+      if(u.role==="admin"&&s.value!=="admin"&&adminCount()<=1){toast("Can't remove the last admin.");s.value="admin";return;}
+      u.role=s.value;saveUsers();refreshAuth();listUsers();toast("Role updated for \""+u.username+"\"");
     });
-    el.querySelectorAll("[data-deluser]").forEach(b=>b.onclick=()=>{
-      const un=b.dataset.deluser, u=users.find(x=>x.username===un);
-      if(u.role==="admin"&&adminCount()<=1){toast("You can’t delete the last admin.");return;}
-      users=users.filter(x=>x.username!==un); if(session===un)setSession(null);
-      saveUsers();refreshAuth();listUsers();toast("Deleted account “"+un+"”");
+    el.querySelectorAll("[data-deluser]").forEach(b=>{
+      b.onclick=()=>{
+        if(!b.classList.contains("confirm-pending")){
+          b.classList.add("confirm-pending");b.textContent="Confirm?";
+          setTimeout(()=>{if(b.classList.contains("confirm-pending")){b.classList.remove("confirm-pending");b.textContent="Delete";}},3000);
+          return;
+        }
+        const un=b.dataset.deluser, u=users.find(x=>x.username===un);
+        if(u.role==="admin"&&adminCount()<=1){toast("Can't delete the last admin.");return;}
+        users=users.filter(x=>x.username!==un); if(session===un)setSession(null);
+        saveUsers();refreshAuth();listUsers();toast("Deleted \""+un+"\"");
+      };
+    });
+    el.querySelectorAll("[data-dopw]").forEach(async btn=>{
+      btn.onclick=async()=>{
+        const un=btn.dataset.dopw;
+        const inp=el.querySelector('[data-resetpw="'+un+'"]');
+        const pw=inp?inp.value.trim():"";
+        if(!pw){toast("Enter a new password for "+un+".");return;}
+        if(pw.length<6){toast("Password must be at least 6 characters.");return;}
+        const u=users.find(x=>x.username===un); if(!u)return;
+        const {salt,hash}=await hashPass(pw);
+        u.salt=salt;u.hash=hash;saveUsers();
+        if(inp)inp.value="";
+        toast("Password reset for \""+un+"\" ✓");
+      };
     });
   }
   async function addUser(e){
@@ -976,8 +1118,11 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
     if(users.some(x=>x.username.toLowerCase()===un.toLowerCase())){toast("That username already exists.");return;}
     const {salt,hash}=await hashPass(pw);
     users.push({username:un,role,salt,hash});saveUsers();$("#userAddForm").reset();listUsers();refreshAuth();
-    toast("Added "+(role==="admin"?"admin":"user")+" “"+un+"” ✓");
+    toast("Added "+(role==="admin"?"admin":"user")+" \""+un+"\" ✓");
   }
+  // password reveal for add-user form
+  const nuReveal=$("#nuReveal");
+  if(nuReveal)nuReveal.onclick=()=>{const f=$("#nuPass");if(!f)return;f.type=f.type==="password"?"text":"password";};
   $("#btnUsers").onclick=open; $("#usersClose").onclick=close; scrim.onclick=close;
   $("#userAddForm").onsubmit=addUser;
 })();
@@ -992,7 +1137,8 @@ Object.assign(HV,{
   selectEvent,render,toast,
   isAdmin,canEdit,currentUser,
   saveEventContent,eraForYear,commonsImg,commonsPage,
-  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty
+  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty,
+  PEOPLES, PEOPLE_GROUPS, PEOPLES_INTRO:window.PEOPLES_INTRO, PEOPLE_PLACES:window.PEOPLE_PLACES, peopleById
 });
 
 /* ---------- Init ---------- */

@@ -70,3 +70,43 @@ Each event in `js/data.js` may carry:
 - [ ] i18n framework + language switcher
 - [ ] **EN / FR / FA / AR**, with full **RTL** support for Persian & Arabic
 - [ ] Translate UI chrome, then era/category names, then event content
+
+---
+
+## December 2026 plan — "complete, better, nicer"
+Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Phases run in order, one at a time.
+
+### Phase A — Fix & secure what exists
+- [ ] Commit the redesign + import on a branch (not `main`)
+- [ ] Ignore `*.bak*` scratch files
+- [ ] Batch-audit every Commons image (`enrich.js`, `peoples.js`, `dynasties.js`) and fix or drop broken ones (e.g. Darius I)
+- [ ] Fix clipped up-side timeline cards
+- [ ] Phone-width pass (header, drawer, timeline, reader)
+
+### Phase B — Content completeness
+- [ ] Seleucid kings (one event per king, AntikForever method)
+- [ ] Persis (Frataraka) and Characene kings
+- [ ] City pages: Susa, Persepolis, Pasargadae, Ecbatana, Ctesiphon, Istakhr, Nishapur, Rey, Isfahan, Tabriz, Herat, Merv, Samarkand, Bukhara
+- [ ] Theme pages: Zoroastrianism, Manichaeism, Silk Road, qanat, coinage, gardens, Shahnameh, Persian language
+- [ ] Inscriptions corpus: Bisotun, Naqsh-e Rostam, Ka'ba-ye Zartosht (ŠKZ), Paikuli
+- [ ] Women of Iranian history
+
+### Phase C — Encyclopedia features
+- [ ] Search tolerant of spelling variants (Xerxes/Khshayarsha, Ardashir/Artaxerxes…)
+- [ ] Filters and period kept in the page address (shareable views)
+- [ ] Inline citations in article bodies
+- [ ] Family trees for the main dynasties
+- [ ] "Year snapshot": what the world looked like in a chosen year
+- [ ] Comparison strip: Rome / China / India alongside the timeline
+- [ ] Persian-language version (RTL)
+
+### Phase D — Polish
+- [ ] Per-era frieze colours
+- [ ] Coin walls on dynasty pages
+- [ ] Guided tours
+- [ ] Print / PDF export of articles
+
+### Phase E — Under the hood
+- [ ] Lazy-load `enrich.js`
+- [ ] Merge `style.css` + `redesign.css` + `tile.css` into one stylesheet
+- [ ] Automatic data-integrity checks (ids, related links, reigns, coordinates, images)
