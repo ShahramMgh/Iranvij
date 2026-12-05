@@ -579,3 +579,14 @@ body:not(.dash) > header.hero.wrap{padding-left:1.25rem;padding-right:1.25rem}
 .dash .map-overlay{flex-direction:row;flex-wrap:wrap;align-items:flex-start}
 .dash .map-overlay>.search,.dash .map-overlay>.search-pages{flex:1 1 100%}
 .dash .map-overlay .share-btn{align-self:stretch}
+
+/* inline citations */
+sup.cite{font-size:.68em;line-height:0;margin-left:1px}
+sup.cite a{font-family:var(--ui);font-weight:600;color:var(--glaze-2,#1E4FA0);text-decoration:none;padding:0 .12em;border-radius:3px}
+sup.cite a:hover{background:color-mix(in srgb,var(--glaze-turq) 20%,transparent)}
+sup.cite+sup.cite::before{content:",";color:var(--muted)}
+.refs-num{padding-left:1.6rem}
+.refs-num li{list-style:decimal;padding:.15rem .35rem;border-radius:6px;transition:background .6s var(--ease)}
+.refs-num li::marker{font-family:var(--ui);font-size:.8em;color:var(--muted)}
+.refs-num li.flash{background:color-mix(in srgb,var(--ochre) 30%,transparent)}
+.fp-savebar{display:flex;gap:.6rem;flex-wrap:wrap}

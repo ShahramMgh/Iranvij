@@ -12,9 +12,33 @@ let curId=null, curDyn=null, curPeople=null, curTopic=null, editing=false, wGall
 
 function imgSrc(im,w){return im.src||HV.commonsImg(im.file,w||1600);}
 function heroOf(v){return (v.gallery&&v.gallery[0])||(v.img&&v.img[0])||null;}
+/* Inline citations: "[2]" in a paragraph links to the 2nd reference of the page. */
+function cited(text,refs){
+  const t=esc(text); if(!refs||!refs.length)return t.replace(/\s*\[\d+(?:,\s*\d+)*\]/g,"");
+  return t.replace(/\[(\d+(?:,\s*\d+)*)\]/g,(m,list)=>list.split(/,\s*/).map(n=>{
+    const r=refs[+n-1]; return r?'<sup class="cite"><a href="#" data-cite="'+n+'" title="'+esc(r.label)+'">'+n+'</a></sup>':"";}).join(""));
+}
+function paras(body,refs){ return [].concat(body||[]).map(p=>"<p>"+cited(p,refs)+"</p>").join(""); }
+function refList(refs){
+  return '<h3 class="fp-h">References</h3><ol class="refs refs-num">'+refs.map((r,i)=>
+    '<li id="fpref-'+(i+1)+'"><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ol>';
+}
+function citeBar(title){ return '<button class="btn" id="fpCite" data-title="'+esc(title)+'">Cite this page</button>'; }
+function wireCites(){
+  root.querySelectorAll("[data-cite]").forEach(a=>a.addEventListener("click",e=>{
+    e.preventDefault(); const li=root.querySelector("#fpref-"+a.dataset.cite); if(!li)return;
+    li.scrollIntoView({behavior:"smooth",block:"center"}); li.classList.remove("flash"); void li.offsetWidth; li.classList.add("flash");}));
+  const c=root.querySelector("#fpCite"); if(c)c.onclick=()=>{
+    const d=new Date(), when=d.getDate()+" "+d.toLocaleString("en-GB",{month:"long"})+" "+d.getFullYear();
+    const url=location.href.replace(/([?&])r=[^&#]*&?/,"$1").replace(/[?&](?=#|$)/,"");
+    const txt='“'+c.dataset.title+'.” The Iranian Heritage — interactive atlas. Accessed '+when+'. '+url;
+    const ok=()=>HV.toast&&HV.toast("Citation copied");
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,()=>HV.toast&&HV.toast(txt)); else HV.toast&&HV.toast(txt);
+  };
+}
 function articleHTML(v){
   if(v.article)return v.article;
-  if(v.body)return [].concat(v.body).map(p=>"<p>"+esc(p)+"</p>").join("");
+  if(v.body)return paras(v.body,v.refs);
   return HV.canEdit(v)?'<p class="fp-muted"><em>No detailed article yet. Use “Edit article” to write one.</em></p>':'';
 }
 
@@ -194,7 +218,7 @@ function renderTopic(){
      '<h1>'+esc(t.name)+'</h1>'+(t.sub?'<div class="fp-place">'+esc(t.sub)+'</div>':'')+'</div></header>';
   if(t.img&&t.img.credit)h+='<p class="fp-credit">'+esc(t.img.credit)+' · Wikimedia Commons</p>';
   if(t.facts&&t.facts.length)h+='<div class="king-facts">'+t.facts.map(f=>'<div><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div>';
-  h+='<div class="fp-article">'+[].concat(t.body||[]).map(p=>"<p>"+esc(p)+"</p>").join("")+'</div>';
+  h+='<div class="fp-article">'+paras(t.body,t.refs)+'</div>';
   if(t.coinWall){
     const wall=evs.map(v=>({v,im:coinOf(t,v)})).filter(x=>x.im);
     if(wall.length)h+='<h3 class="fp-h">Coin wall <span class="fp-hcount">'+wall.length+'</span></h3><div class="coin-wall">'+wall.map(x=>
@@ -208,13 +232,13 @@ function renderTopic(){
         '<i style="background:'+((er&&er.color)||"#888")+'"></i><span class="te-d">'+esc(v.d)+'</span><span class="te-t">'+esc(v.t)+'</span></button></li>';
     }).join("")+'</ol>'+(evs.length>SHOW?'<button class="btn topic-more" id="tpMore">Show all '+evs.length+'</button>':'');
   }
-  if(t.refs&&t.refs.length)h+='<h3 class="fp-h">References</h3><ul class="refs">'+t.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
-  if(isFinite(t.lat))h+='<div class="fp-savebar"><button class="btn primary" id="tpMap">Show on the map ↗</button></div>';
+  if(t.refs&&t.refs.length)h+=refList(t.refs);
+  h+='<div class="fp-savebar">'+(isFinite(t.lat)?'<button class="btn primary" id="tpMap">Show on the map ↗</button>':'')+citeBar(t.name)+'</div>';
   h+='</article></div>';
   root.innerHTML=h;
   const heroEl=root.querySelector(".fp-hero"), c=t.color||"#142B63";
   if(heroEl)heroEl.style.backgroundImage=t.img?"linear-gradient(to top,rgba(8,16,40,.82),rgba(8,16,40,.12)),url('"+imgSrc(t.img,1800).replace(/'/g,"%27")+"')":"linear-gradient(140deg,"+c+",color-mix(in srgb,"+c+" 42%,#000))";
-  root.querySelector("#fpBack").onclick=close; root.querySelector("#fpClose").onclick=close;
+  root.querySelector("#fpBack").onclick=close; root.querySelector("#fpClose").onclick=close; wireCites();
   root.querySelectorAll("[data-tev]").forEach(b=>b.onclick=()=>open(b.dataset.tev));
   const more=root.querySelector("#tpMore"); if(more)more.onclick=()=>{root.querySelectorAll(".topic-evs li.more").forEach(li=>li.hidden=false);more.remove();};
   const mp=root.querySelector("#tpMap"); if(mp)mp.onclick=()=>{const x=curTopic;close();HV.focusPlace&&HV.focusPlace(x.lat,x.lng,x.kind==="city"?9:6,x.name);};
@@ -333,15 +357,14 @@ function render(){
     const gal=(v.gallery||[]).filter(g=>g!==hero);
     if(gal.length){h+='<h3 class="fp-h">Photo archive</h3><div class="fp-gallery">'+gal.map(g=>
       '<figure><img loading="lazy" src="'+esc(imgSrc(g,600))+'" data-full="'+esc(imgSrc(g,1600))+'" alt="'+esc(g.alt||v.t)+'">'+(g.credit?'<figcaption>'+esc(g.credit)+'</figcaption>':'')+'</figure>').join("")+'</div>';}
-    if(v.refs&&v.refs.length){h+='<h3 class="fp-h">References</h3><ul class="refs">'+v.refs.map(r=>
-      '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';}
+    if(v.refs&&v.refs.length)h+=refList(v.refs);
     const tps=HV.topicsFor?HV.topicsFor(v):[];
     if(tps.length){h+='<h3 class="fp-h">Places &amp; themes</h3><div class="related">'+tps.map(t=>
       '<button class="rel-chip topic-chip" data-topic="'+esc(t.id)+'"><i style="background:'+(t.color||"#142B63")+'"></i><span>'+esc(t.name)+'</span></button>').join("")+'</div>';}
     const rel=(v.related||[]).map(id=>HV.eventById(id)).filter(Boolean);
     if(rel.length){h+='<h3 class="fp-h">Related</h3><div class="related">'+rel.map(r=>
       '<button class="rel-chip" data-rel="'+esc(r.id)+'"><i style="background:'+HV.CATS[r.c].color+'"></i><span>'+esc(r.t)+'</span></button>').join("")+'</div>';}
-    h+='<div class="fp-savebar"><button class="btn primary" id="fpMap">View on the map ↗</button></div>';
+    h+='<div class="fp-savebar"><button class="btn primary" id="fpMap">View on the map ↗</button>'+citeBar(v.t)+'</div>';
   }
   h+='</article></div>';
   root.innerHTML=h;
@@ -360,7 +383,7 @@ function render(){
   const editBtn=root.querySelector("#fpEdit");
   if(editBtn)editBtn.onclick=()=>{ if(editing){doSave();} else {editing=true;wGallery=((v.gallery&&v.gallery.slice())||(v.img&&v.img.slice())||[]);wRefs=(v.refs?v.refs.slice():[]);render();} };
 
-  if(editing) wireEditor(v); else wireReader();
+  if(editing) wireEditor(v); else {wireReader(); wireCites();}
 }
 
 function wireReader(){
