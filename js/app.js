@@ -250,6 +250,25 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
           count(v=>v.c!=="museum"&&v.y>=start&&v.y<=end),
           'data-sec-range="'+start+","+end+'" data-sec-year="'+mid+'"',ds.map(dynNode).join(""));
   });
+  // Cities, themes, inscriptions, people — topic pages (js/topics.js), pinned under Peoples & languages
+  {const TP=window.TOPICS||[], TK=window.TOPIC_KINDS||[];
+   if(TP.length){
+    let inner='';
+    TK.forEach(k=>{
+      const ts=TP.filter(t=>t.kind===k.key); if(!ts.length)return;
+      inner+='<div class="tnode grp-node" data-key="tpgrp:'+esc(k.key)+'" role="treeitem">'
+        +'<div class="trow grp-row"><button type="button" class="tcaret" aria-label="Expand">▸</button><span class="tbar"></span>'
+        +'<button type="button" class="tlabel" data-ppl-grp="1"><span class="tname">'+esc(k.label)+'</span><span class="tmeta">'+esc(k.sub||"")+'</span></button>'
+        +'<span class="tcount">'+ts.length+'</span></div><div class="tchildren" role="group">'
+        +ts.map(t=>'<button type="button" class="tleaf topic-leaf" role="treeitem" data-topic="'+esc(t.id)+'" style="--dc:'+(t.color||"#142B63")+'">'
+          +'<span class="tleaf-dot"></span><span class="tname">'+esc(t.name)+'</span>'+(t.fa?'<span class="tmeta topic-fa-s" lang="fa">'+esc(t.fa)+'</span>':'')+'</button>').join("")
+        +'</div></div>';
+    });
+    html='<div class="tnode sec-node topics-sec" data-key="sec:topics" role="treeitem">'
+      +'<div class="trow sec-row"><button type="button" class="tcaret" aria-label="Expand">▸</button>'
+      +'<button type="button" class="tlabel" data-ppl-sec="1"><span class="tname">Cities &amp; themes</span><span class="tmeta">places, ideas and inscriptions</span></button>'
+      +'<span class="tcount">'+TP.length+'</span></div><div class="tchildren" role="group">'+inner+'</div></div>'+html;
+   }}
   // Peoples & languages — a cross-cutting ethnolinguistic lens, pinned to the top of the navigator
   if(PEOPLES.length){
     const pstat=p=>{const s=PPL_STATUS[p.status]||p.status||"";
@@ -295,6 +314,8 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
     e.stopPropagation(); const n=b.closest(".tnode"); if(n)n.classList.toggle("open");}));
   host.querySelectorAll("[data-people]").forEach(b=>b.addEventListener("click",e=>{
     e.stopPropagation(); if(HV.openPeople)HV.openPeople(b.dataset.people);}));
+  host.querySelectorAll("[data-topic]").forEach(b=>b.addEventListener("click",e=>{
+    e.stopPropagation(); if(HV.openTopic)HV.openTopic(b.dataset.topic);}));
 })();
 
 function highlightTree(){
@@ -396,6 +417,10 @@ function filterRange(key,label,start,end,year){
 })();
 
 /* focus the map + political layer on a dynasty (kingdom page → "Show on the map") */
+function focusPlace(lat,lng,zoom,label){
+  try{map.flyTo([lat,lng],zoom||8,{duration:1.1});}catch(e){}
+  if(label)toast(label);
+}
 function focusDynasty(dyn){
   if(!dyn)return;
   const pts=(dyn.kingIds||[]).map(id=>byId[id]).filter(v=>v&&isFinite(v.lat)&&isFinite(v.lng)).map(v=>[v.lat,v.lng]);
@@ -1137,7 +1162,7 @@ Object.assign(HV,{
   selectEvent,render,toast,
   isAdmin,canEdit,currentUser,
   saveEventContent,eraForYear,commonsImg,commonsPage,
-  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty,
+  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty, focusPlace,
   PEOPLES, PEOPLE_GROUPS, PEOPLES_INTRO:window.PEOPLES_INTRO, PEOPLE_PLACES:window.PEOPLE_PLACES, peopleById
 });
 

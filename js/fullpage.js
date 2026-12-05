@@ -8,14 +8,14 @@ const HV=window.HV; if(!HV)return;
 const root=document.getElementById("fullpage"); if(!root)return;
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-let curId=null, curDyn=null, curPeople=null, editing=false, wGallery=[], wRefs=[];
+let curId=null, curDyn=null, curPeople=null, curTopic=null, editing=false, wGallery=[], wRefs=[];
 
 function imgSrc(im,w){return im.src||HV.commonsImg(im.file,w||1600);}
 function heroOf(v){return (v.gallery&&v.gallery[0])||(v.img&&v.img[0])||null;}
 function articleHTML(v){
   if(v.article)return v.article;
   if(v.body)return [].concat(v.body).map(p=>"<p>"+esc(p)+"</p>").join("");
-  return '<p class="fp-muted"><em>No detailed article yet.'+(HV.canEdit(v)?' Use “Edit article” to write one.':'')+'</em></p>';
+  return HV.canEdit(v)?'<p class="fp-muted"><em>No detailed article yet. Use “Edit article” to write one.</em></p>':'';
 }
 
 function open(id){
@@ -25,8 +25,8 @@ function open(id){
   try{history.replaceState(null,"","#full="+id);}catch(e){}
 }
 function close(){
-  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; curPeople=null; editing=false;
-  if(/full=|kingdom=|people=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
+  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; curPeople=null; curTopic=null; editing=false;
+  if(/full=|kingdom=|people=|topic=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
 }
 HV.openFull=open;
 
@@ -157,6 +157,61 @@ function renderPeopleIntro(){
   wireRelated();
 }
 
+/* ===== Topic pages: cities, themes, inscriptions, people ===== */
+const TOPICS=window.TOPICS||[], TKINDS=window.TOPIC_KINDS||[];
+const topicById=id=>TOPICS.find(t=>t.id===id);
+const kmBetween=(a,b,c,d)=>{const R=6371,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));};
+const kwRe=t=>t._re===undefined?(t._re=t.kw?new RegExp(t.kw,"i"):null):t._re;
+function topicMatches(t,v){
+  if(t.ev&&t.ev.indexOf(v.id)>=0)return true;
+  if(t.r&&isFinite(v.lat)&&isFinite(t.lat)&&kmBetween(t.lat,t.lng,v.lat,v.lng)<=t.r)return true;
+  const re=kwRe(t); return !!(re&&re.test((v.t||"")+" | "+(v.p||"")));
+}
+function topicEvents(t){ return HV.events().filter(v=>v.c!=="museum"&&topicMatches(t,v)).sort((a,b)=>a.y-b.y); }
+HV.TOPICS=TOPICS; HV.topicById=topicById; HV.topicsFor=v=>TOPICS.filter(t=>topicMatches(t,v));
+function openTopic(id){
+  const t=topicById(id); if(!t)return;
+  curId=null; curDyn=null; curPeople=null; curTopic=t; editing=false;
+  renderTopic(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
+  try{history.replaceState(null,"","#topic="+id);}catch(e){}
+}
+HV.openTopic=openTopic;
+function renderTopic(){
+  const t=curTopic; if(!t){close();return;}
+  const kind=TKINDS.find(k=>k.key===t.kind)||{label:"Topics"};
+  const evs=topicEvents(t), SHOW=14;
+  const fig=im=>'<figure><img loading="lazy" src="'+esc(imgSrc(im,640))+'" data-full="'+esc(imgSrc(im,1800))+'" alt="'+esc(im.alt||im.credit||t.name)+'">'+(im.credit?'<figcaption>'+esc(im.credit)+' · Wikimedia Commons</figcaption>':'')+'</figure>';
+  let h='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button><span class="fp-crumb">'+esc(kind.label)+'</span>'+
+        '<div class="fp-actions"><button class="fp-x" id="fpClose" aria-label="Close">×</button></div></div>';
+  h+='<div class="fp-scroll"><article class="fp-doc fp-topic">';
+  h+='<header class="fp-hero'+(t.img?'':' nohero')+'"><div class="fp-hero-in">'+
+     (t.fa?'<div class="topic-fa" lang="fa" dir="rtl">'+esc(t.fa)+'</div>':'')+
+     '<h1>'+esc(t.name)+'</h1>'+(t.sub?'<div class="fp-place">'+esc(t.sub)+'</div>':'')+'</div></header>';
+  if(t.img&&t.img.credit)h+='<p class="fp-credit">'+esc(t.img.credit)+' · Wikimedia Commons</p>';
+  if(t.facts&&t.facts.length)h+='<div class="king-facts">'+t.facts.map(f=>'<div><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div>';
+  h+='<div class="fp-article">'+[].concat(t.body||[]).map(p=>"<p>"+esc(p)+"</p>").join("")+'</div>';
+  if(t.gallery&&t.gallery.length)h+='<h3 class="fp-h">Photo archive</h3><div class="fp-gallery">'+t.gallery.map(fig).join("")+'</div>';
+  if(evs.length){
+    h+='<h3 class="fp-h">In the atlas <span class="fp-hcount">'+evs.length+'</span></h3><ol class="topic-evs">'+evs.map((v,i)=>{
+      const er=HV.eraById(v.e);
+      return '<li'+(i>=SHOW?' class="more" hidden':'')+'><button type="button" data-tev="'+esc(v.id)+'">'+
+        '<i style="background:'+((er&&er.color)||"#888")+'"></i><span class="te-d">'+esc(v.d)+'</span><span class="te-t">'+esc(v.t)+'</span></button></li>';
+    }).join("")+'</ol>'+(evs.length>SHOW?'<button class="btn topic-more" id="tpMore">Show all '+evs.length+'</button>':'');
+  }
+  if(t.refs&&t.refs.length)h+='<h3 class="fp-h">References</h3><ul class="refs">'+t.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
+  if(isFinite(t.lat))h+='<div class="fp-savebar"><button class="btn primary" id="tpMap">Show on the map ↗</button></div>';
+  h+='</article></div>';
+  root.innerHTML=h;
+  const heroEl=root.querySelector(".fp-hero"), c=t.color||"#142B63";
+  if(heroEl)heroEl.style.backgroundImage=t.img?"linear-gradient(to top,rgba(8,16,40,.82),rgba(8,16,40,.12)),url('"+imgSrc(t.img,1800).replace(/'/g,"%27")+"')":"linear-gradient(140deg,"+c+",color-mix(in srgb,"+c+" 42%,#000))";
+  root.querySelector("#fpBack").onclick=close; root.querySelector("#fpClose").onclick=close;
+  root.querySelectorAll("[data-tev]").forEach(b=>b.onclick=()=>open(b.dataset.tev));
+  const more=root.querySelector("#tpMore"); if(more)more.onclick=()=>{root.querySelectorAll(".topic-evs li.more").forEach(li=>li.hidden=false);more.remove();};
+  const mp=root.querySelector("#tpMap"); if(mp)mp.onclick=()=>{const x=curTopic;close();HV.focusPlace&&HV.focusPlace(x.lat,x.lng,x.kind==="city"?9:6,x.name);};
+  root.querySelectorAll(".fp-gallery img").forEach(img=>img.addEventListener("click",()=>{
+    const f=img.closest("figure"),cap=f&&f.querySelector("figcaption"); openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.textContent:"");}));
+}
+
 function dynCoins(dyn){
   const seen=new Set(), out=[];
   const isCoin=s=>/coin|dinar|drachm|daric|dirham|tetradrachm|stater|siglos|tanka|medallion/i.test(s||"");
@@ -270,6 +325,9 @@ function render(){
       '<figure><img loading="lazy" src="'+esc(imgSrc(g,600))+'" data-full="'+esc(imgSrc(g,1600))+'" alt="'+esc(g.alt||v.t)+'">'+(g.credit?'<figcaption>'+esc(g.credit)+'</figcaption>':'')+'</figure>').join("")+'</div>';}
     if(v.refs&&v.refs.length){h+='<h3 class="fp-h">References</h3><ul class="refs">'+v.refs.map(r=>
       '<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';}
+    const tps=HV.topicsFor?HV.topicsFor(v):[];
+    if(tps.length){h+='<h3 class="fp-h">Places &amp; themes</h3><div class="related">'+tps.map(t=>
+      '<button class="rel-chip topic-chip" data-topic="'+esc(t.id)+'"><i style="background:'+(t.color||"#142B63")+'"></i><span>'+esc(t.name)+'</span></button>').join("")+'</div>';}
     const rel=(v.related||[]).map(id=>HV.eventById(id)).filter(Boolean);
     if(rel.length){h+='<h3 class="fp-h">Related</h3><div class="related">'+rel.map(r=>
       '<button class="rel-chip" data-rel="'+esc(r.id)+'"><i style="background:'+HV.CATS[r.c].color+'"></i><span>'+esc(r.t)+'</span></button>').join("")+'</div>';}
@@ -296,7 +354,8 @@ function render(){
 }
 
 function wireReader(){
-  root.querySelectorAll(".rel-chip").forEach(c=>c.onclick=()=>{const id=c.dataset.rel;close();HV.selectEvent(id);});
+  root.querySelectorAll(".rel-chip[data-rel]").forEach(c=>c.onclick=()=>{const id=c.dataset.rel;close();HV.selectEvent(id);});
+  root.querySelectorAll(".topic-chip").forEach(c=>c.onclick=()=>openTopic(c.dataset.topic));
   const m=root.querySelector("#fpMap"); if(m)m.onclick=()=>{const id=curId;close();HV.selectEvent(id);};
   root.querySelectorAll(".fp-gallery img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"), cap=fig&&fig.querySelector("figcaption");
@@ -367,11 +426,13 @@ document.addEventListener("keydown",e=>{
   if(!root.hidden&&e.key==="Escape"&&!editing)close();
 });
 window.addEventListener("hashchange",()=>{
+  const tp=/(?:^|#)topic=([^&]+)/.exec(location.hash); if(tp&&topicById(tp[1])){openTopic(tp[1]);return;}
   const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){openPeople(pp[1]);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){openKingdom(k[1]);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))open(m[1]);
 });
 (function(){
+  const tp=/(?:^|#)topic=([^&]+)/.exec(location.hash); if(tp&&topicById(tp[1])){setTimeout(()=>openTopic(tp[1]),400);return;}
   const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){setTimeout(()=>openPeople(pp[1]),400);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){setTimeout(()=>openKingdom(k[1]),400);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))setTimeout(()=>open(m[1]),400);
