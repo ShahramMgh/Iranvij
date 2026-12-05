@@ -442,7 +442,36 @@ Object.entries(CATS).forEach(([k,v])=>{
 });
 $("#fUnesco").onclick=e=>{flags.unesco=!flags.unesco;e.currentTarget.setAttribute("aria-pressed",flags.unesco);render();};
 $("#fDebated").onclick=e=>{flags.debated=!flags.debated;e.currentTarget.setAttribute("aria-pressed",flags.debated);render();};
-$("#search").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render();});
+/* Search: forgiving of spelling variants and alternative names (js/search.js) */
+const HS=window.HVSearch;
+let qTerms=[];
+const hayCache=new WeakMap();
+function hayOf(v,er){
+  const key=(v.t||"")+"|"+(v.x||"").length; let c=hayCache.get(v);
+  if(!c||c.key!==key){c={key,h:HS?HS.hay([v.t,v.p,v.x,v.body&&[].concat(v.body).join(" "),v.d,CATS[v.c].name,er&&er.name].join(" ")):""}; hayCache.set(v,c);}
+  return c.h;
+}
+function setQuery(q){
+  query=(q||"").trim().toLowerCase(); qTerms=HS&&query?HS.prep(query):[];
+  renderSearchPages(); render();
+}
+/* pages whose name matches the query: cities, themes, kingdoms, peoples */
+function renderSearchPages(){
+  let box=$("#searchPages");
+  if(!box){const inp=$("#search"); if(!inp)return; box=document.createElement("div"); box.id="searchPages"; box.className="search-pages"; inp.insertAdjacentElement("afterend",box);}
+  if(!HS||query.length<2){box.hidden=true; box.innerHTML=""; return;}
+  const out=[];
+  const add=(kind,label,fa,go)=>{ if(out.length<6)out.push({kind,label,fa,go}); };
+  const hit=(...names)=>HS.test(HS.hay(names.filter(Boolean).join(" ")),qTerms);
+  (window.TOPICS||[]).forEach(t=>{ if(hit(t.name,t.fa,t.sub))add(({city:"City",theme:"Theme",inscription:"Inscription",people:"People"})[t.kind]||"Page",t.name,t.fa,()=>HV.openTopic&&HV.openTopic(t.id)); });
+  DYN.forEach(d=>{ if(hit(d.name))add("Kingdom",d.name,"",()=>HV.openKingdom&&HV.openKingdom(d.id)); });
+  PEOPLES.forEach(p=>{ if(hit(p.name,p.endonym,p.fa))add("People",p.name,"",()=>HV.openPeople&&HV.openPeople(p.id)); });
+  if(!out.length){box.hidden=true; box.innerHTML=""; return;}
+  box.innerHTML=out.map((o,i)=>'<button type="button" class="sp-item" data-i="'+i+'"><span class="sp-kind">'+esc(o.kind)+'</span><span class="sp-name">'+esc(o.label)+'</span>'+(o.fa?'<span class="sp-fa" lang="fa">'+esc(o.fa)+'</span>':'')+'</button>').join("");
+  box.hidden=false;
+  box.querySelectorAll(".sp-item").forEach(b=>b.onclick=()=>out[+b.dataset.i].go());
+}
+$("#search").addEventListener("input",e=>setQuery(e.target.value));
 
 function matches(v,er){
   if(activeFilter && !activeFilter.test(v))return false;   // navigator filter (period / dynasty / section)
@@ -452,8 +481,8 @@ function matches(v,er){
   if(flags.unesco&&!v.un)return false;
   if(flags.debated&&!v.db)return false;
   if(query){
-    const hay=[v.t,v.p,v.x,v.body&&[].concat(v.body).join(" "),v.d,CATS[v.c].name,er.name].join(" ").toLowerCase();
-    if(!hay.includes(query))return false;
+    if(HS){ if(!HS.test(hayOf(v,er),qTerms))return false; }
+    else{ const hay=[v.t,v.p,v.x,v.d].join(" ").toLowerCase(); if(!hay.includes(query))return false; }
   }
   return true;
 }
@@ -515,7 +544,7 @@ function resetAll(){
   const fu=$("#fUnesco"),fd=$("#fDebated");
   if(fu)fu.setAttribute("aria-pressed","false"); if(fd)fd.setAttribute("aria-pressed","false");
   // search
-  query=""; const se=$("#search"); if(se)se.value="";
+  query=""; qTerms=[]; const se=$("#search"); if(se)se.value=""; try{renderSearchPages();}catch(e){}
   // map overlays / toggles → off
   clusterOn=false; trailsOn=false;
   ["clusterOn","trailsOn","timeOn"].forEach(id=>{const el=$("#"+id); if(el)el.checked=false;});
@@ -805,6 +834,7 @@ function selectEvent(id){
 
 /* ---------- Render timeline + markers ---------- */
 function render(){
+  scheduleURL();
   const track=$("#tlTrack"); track.innerHTML="";
   cluster.clearLayers(); plainLayer.clearLayers(); markersByIdx={}; visibleOrder=[];
   if(clusterOn){ if(!map.hasLayer(cluster))cluster.addTo(map); if(map.hasLayer(plainLayer))map.removeLayer(plainLayer); }
@@ -1167,7 +1197,50 @@ Object.assign(HV,{
 });
 
 /* ---------- Init ---------- */
+/* ---------- Shareable views: search, filters and period live in the page address ---------- */
+let urlReady=false, urlT=null;
+function scheduleURL(){ if(!urlReady)return; clearTimeout(urlT); urlT=setTimeout(writeURL,250); }
+function writeURL(){
+  const p=new URLSearchParams();
+  if(query)p.set("q",$("#search")?$("#search").value.trim():query);
+  if(activeFilter)p.set("f",activeFilter.key);
+  if(yrFrom>-10000)p.set("from",yrFrom);
+  if(yrTo<2010)p.set("to",yrTo);
+  const all=Object.keys(CATS); if(active.size<all.length)p.set("cats",all.filter(k=>active.has(k)).join(","));
+  if(flags.unesco)p.set("unesco","1"); if(flags.debated)p.set("debated","1");
+  const qs=p.toString().replace(/%2C/g,",").replace(/%3A/g,":");
+  try{history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);}catch(e){}
+}
+function readURL(){
+  const p=new URLSearchParams(location.search);
+  if(p.has("cats")){const want=p.get("cats").split(",");active.clear();want.forEach(k=>{if(CATS[k])active.add(k);});
+    document.querySelectorAll("#chips .chip").forEach((b,i)=>b.setAttribute("aria-pressed",String(active.has(Object.keys(CATS)[i]))));}
+  if(p.get("unesco")==="1"){flags.unesco=true;const b=$("#fUnesco");if(b)b.setAttribute("aria-pressed","true");}
+  if(p.get("debated")==="1"){flags.debated=true;const b=$("#fDebated");if(b)b.setAttribute("aria-pressed","true");}
+  if(p.has("from")||p.has("to")){const a=$("#timeFrom"),b=$("#timeTo");
+    if(a&&b){if(p.has("from"))a.value=+p.get("from"); if(p.has("to"))b.value=+p.get("to"); a.dispatchEvent(new Event("change"));}}
+  if(p.has("q")){const se=$("#search"); if(se)se.value=p.get("q"); setQuery(p.get("q"));}
+  const f=p.get("f");
+  if(f){
+    if(f.indexOf("era:")===0)filterEra(f.slice(4));
+    else if(f.indexOf("dyn:")===0)filterDynasty(dynById(f.slice(4)));
+    else{const b=[...document.querySelectorAll("[data-filter-sec]")].find(x=>x.dataset.secKey===f); if(b)b.click();}
+  }
+}
+function shareView(){
+  writeURL(); const url=location.href.replace(/([?&])r=[^&#]*&?/,"$1").replace(/[?&]$/,"");
+  const done=()=>toast("Link to this view copied");
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,()=>toast(url));
+  else toast(url);
+}
+(function(){const fm=document.querySelector(".map-overlay .filter-menu"); if(!fm)return;
+  const b=document.createElement("button"); b.type="button"; b.className="share-btn"; b.id="shareView";
+  b.title="Copy a link to exactly this view"; b.textContent="Share view"; b.onclick=shareView;
+  fm.insertAdjacentElement("afterend",b);})();
+
 setScale(false);
+readURL();
+urlReady=true;
 render();
 refreshAuth();
 window.addEventListener("load",()=>map.invalidateSize());
