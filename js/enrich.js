@@ -7985,5 +7985,19 @@ window.ENRICH = {
  "e892": {"refs":[{"label":"Wikipedia — Abinergaios II of Characene","url":"https://en.wikipedia.org/wiki/Abinergaios_II_of_Characene"},{"label":"Wikipedia — Characene","url":"https://en.wikipedia.org/wiki/Characene"}],"related":["e891","e893"]},
  "e893": {"refs":[{"label":"Wikipedia — Maga of Characene","url":"https://en.wikipedia.org/wiki/Maga_of_Characene"},{"label":"Wikipedia — Characene","url":"https://en.wikipedia.org/wiki/Characene"}],"related":["e892","e894"]},
  "e894": {"refs":[{"label":"Wikipedia — Maga of Characene","url":"https://en.wikipedia.org/wiki/Maga_of_Characene"},{"label":"Wikipedia — Characene","url":"https://en.wikipedia.org/wiki/Characene"}],"related":["e893","e895"],"img":[{"file":"Magacha.jpg","alt":"Maga, King of Characene","credit":"Maga — portrait from his coinage · Wikimedia Commons"}]},
- "e895": {"refs":[{"label":"Wikipedia — Characene","url":"https://en.wikipedia.org/wiki/Characene"}],"related":["e894","e277"]}
+ "e895": {"refs":[{"label":"Wikipedia — Characene","url":"https://en.wikipedia.org/wiki/Characene"}],"related":["e894","e277"]},
+ "e896": {"refs":[{"label":"Wikipedia — Atossa","url":"https://en.wikipedia.org/wiki/Atossa"}],"related":["e266","e268","e269"]},
+ "e897": {"refs":[{"label":"Wikipedia — Irdabama","url":"https://en.wikipedia.org/wiki/Irdabama"}],"related":["e076"]},
+ "e898": {"refs":[{"label":"Wikipedia — Parysatis","url":"https://en.wikipedia.org/wiki/Parysatis"}],"related":["e271","e272"]},
+ "e899": {"refs":[{"label":"Wikipedia — Musa of Parthia","url":"https://en.wikipedia.org/wiki/Musa_of_Parthia"}],"related":["e323","e433","e341","e403"],"img":[{"file":"The_portrait_of_Musa_of_Parthia_on_the_reverse_of_a_drachm,_Ecbatana_mint.jpg","alt":"Musa, Queen of Parthia","credit":"Musa's portrait on a Parthian drachm, Ecbatana mint · Wikimedia Commons"}]},
+ "e900": {"refs":[{"label":"Wikipedia — Shirin","url":"https://en.wikipedia.org/wiki/Shirin"}],"related":["e282","e557","e341"],"img":[{"file":"Nizami_-_Khusraw_discovers_Shirin_bathing_in_a_pool.jpg","alt":"Shirin, Sasanian Queen","credit":"Khosrow discovers Shirin bathing — an illustration of Nizami's poem · Wikimedia Commons"}]},
+ "e901": {"refs":[{"label":"Wikipedia — Sayyida Shirin","url":"https://en.wikipedia.org/wiki/Sayyida_Shirin"}],"related":["e448"]},
+ "e902": {"refs":[{"label":"Wikipedia — Terken Khatun (wife of Ala al-Din Tekish)","url":"https://en.wikipedia.org/wiki/Terken_Khatun_(wife_of_Ala_al-Din_Tekish)"}]},
+ "e903": {"refs":[{"label":"Wikipedia — Gawhar Shad","url":"https://en.wikipedia.org/wiki/Gawhar_Shad"}],"related":["e380"],"img":[{"file":"Gawhar_Shad_Mosque,_Herat._The_Illustrated_London_News,_June_13,_1863.jpg","alt":"Gawhar Shad, Timurid Queen and Patron","credit":"Gawhar Shad's complex at Herat, engraving of 1863 · Wikimedia Commons"}]},
+ "e904": {"refs":[{"label":"Wikipedia — Pari Khan Khanum","url":"https://en.wikipedia.org/wiki/Pari_Khan_Khanum"}]},
+ "e905": {"refs":[{"label":"Wikipedia — Táhirih","url":"https://en.wikipedia.org/wiki/Táhirih"}],"related":["e906"]},
+ "e906": {"refs":[{"label":"Wikipedia — Bibi Khanoom Astarabadi","url":"https://en.wikipedia.org/wiki/Bibi_Khanoom_Astarabadi"}],"related":["e905","e907"],"img":[{"file":"BiBiXanum.jpg","alt":"Bibi Khanum Astarabadi, satirist and educator","credit":"Bibi Khanum Astarabadi · Wikimedia Commons"}]},
+ "e907": {"refs":[{"label":"Wikipedia — Tadj al-Saltaneh","url":"https://en.wikipedia.org/wiki/Tadj_al-Saltaneh"}],"related":["e906"],"img":[{"file":"Taj_al-Saltanah_by_Roussie-Khan_(cropped).png","alt":"Taj al-Saltaneh, princess and memoirist","credit":"Taj al-Saltaneh, photographed by Roussie Khan · Wikimedia Commons"}]},
+ "e908": {"refs":[{"label":"Wikipedia — Women's suffrage","url":"https://en.wikipedia.org/wiki/Women's_suffrage"}],"related":["e907","e909"]},
+ "e909": {"refs":[{"label":"Wikipedia — Simin Daneshvar","url":"https://en.wikipedia.org/wiki/Simin_Daneshvar"}],"related":["e159","e215"],"img":[{"file":"Simin_Daneshvar_Cc0be0e4.jpg","alt":"Simin Daneshvar, novelist","credit":"Simin Daneshvar · Wikimedia Commons"}]}
 };

@@ -555,3 +555,10 @@ body:not(.dash) > header.hero.wrap{padding-left:1.25rem;padding-right:1.25rem}
   .te-d{grid-column:2}.te-t{grid-column:2}
 }
 .fp-topic .king-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.6rem;margin:0 0 1.3rem}
+.coin-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:.55rem;margin:.3rem 0 1.2rem}
+.coin-cell{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.55rem .4rem .5rem;border-radius:14px;
+  border:1px solid color-mix(in srgb,var(--rule) 70%,transparent);background:var(--surface2);cursor:pointer;color:var(--ink);font:inherit;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.coin-cell:hover,.coin-cell:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.coin-cell img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:8px}
+.coin-cell span{font-family:var(--ui);font-size:.72rem;line-height:1.25;text-align:center;color:var(--muted)}

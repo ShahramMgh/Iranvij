@@ -165,7 +165,12 @@ const kwRe=t=>t._re===undefined?(t._re=t.kw?new RegExp(t.kw,"i"):null):t._re;
 function topicMatches(t,v){
   if(t.ev&&t.ev.indexOf(v.id)>=0)return true;
   if(t.r&&isFinite(v.lat)&&isFinite(t.lat)&&kmBetween(t.lat,t.lng,v.lat,v.lng)<=t.r)return true;
-  const re=kwRe(t); return !!(re&&re.test((v.t||"")+" | "+(v.p||"")));
+  const re=kwRe(t); if(re&&re.test((v.t||"")+" | "+(v.p||"")))return true;
+  return !!(t.imgkw&&coinOf(t,v));
+}
+function coinOf(t,v){
+  if(!t.imgkw)return null; const re=t._ire||(t._ire=new RegExp(t.imgkw,"i"));
+  return [].concat(v.img||[],v.gallery||[]).find(im=>im&&re.test((im.file||"")+" "+(im.alt||"")+" "+(im.credit||"")))||null;
 }
 function topicEvents(t){ return HV.events().filter(v=>v.c!=="museum"&&topicMatches(t,v)).sort((a,b)=>a.y-b.y); }
 HV.TOPICS=TOPICS; HV.topicById=topicById; HV.topicsFor=v=>TOPICS.filter(t=>topicMatches(t,v));
@@ -190,6 +195,11 @@ function renderTopic(){
   if(t.img&&t.img.credit)h+='<p class="fp-credit">'+esc(t.img.credit)+' · Wikimedia Commons</p>';
   if(t.facts&&t.facts.length)h+='<div class="king-facts">'+t.facts.map(f=>'<div><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div>';
   h+='<div class="fp-article">'+[].concat(t.body||[]).map(p=>"<p>"+esc(p)+"</p>").join("")+'</div>';
+  if(t.coinWall){
+    const wall=evs.map(v=>({v,im:coinOf(t,v)})).filter(x=>x.im);
+    if(wall.length)h+='<h3 class="fp-h">Coin wall <span class="fp-hcount">'+wall.length+'</span></h3><div class="coin-wall">'+wall.map(x=>
+      '<button type="button" class="coin-cell" data-tev="'+esc(x.v.id)+'" title="'+esc(x.v.t+' · '+x.v.d)+'"><img loading="lazy" src="'+esc(imgSrc(x.im,240))+'" alt="'+esc(x.v.t)+'"><span>'+esc(x.v.t.split(",")[0])+'</span></button>').join("")+'</div>';
+  }
   if(t.gallery&&t.gallery.length)h+='<h3 class="fp-h">Photo archive</h3><div class="fp-gallery">'+t.gallery.map(fig).join("")+'</div>';
   if(evs.length){
     h+='<h3 class="fp-h">In the atlas <span class="fp-hcount">'+evs.length+'</span></h3><ol class="topic-evs">'+evs.map((v,i)=>{

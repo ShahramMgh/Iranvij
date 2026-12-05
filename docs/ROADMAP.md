@@ -84,12 +84,12 @@ Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Ph
 - [x] Phone-width pass (header, drawer, timeline, reader)
 
 ### Phase B — Content completeness
-- [ ] Seleucid kings (one event per king, AntikForever method)
-- [ ] Persis (Frataraka) and Characene kings
-- [ ] City pages: Susa, Persepolis, Pasargadae, Ecbatana, Ctesiphon, Istakhr, Nishapur, Rey, Isfahan, Tabriz, Herat, Merv, Samarkand, Bukhara
-- [ ] Theme pages: Zoroastrianism, Manichaeism, Silk Road, qanat, coinage, gardens, Shahnameh, Persian language
-- [ ] Inscriptions corpus: Bisotun, Naqsh-e Rostam, Ka'ba-ye Zartosht (ŠKZ), Paikuli
-- [ ] Women of Iranian history
+- [x] Seleucid kings (one event per king, AntikForever method)
+- [x] Persis (Frataraka) and Characene kings
+- [x] City pages: Susa, Persepolis, Pasargadae, Ecbatana, Ctesiphon, Istakhr, Nishapur, Rey, Isfahan, Tabriz, Herat, Merv, Samarkand, Bukhara
+- [x] Theme pages: Zoroastrianism, Manichaeism, Silk Road, qanat, coinage, gardens, Shahnameh, Persian language
+- [x] Inscriptions corpus: Bisotun, Naqsh-e Rostam, Ka'ba-ye Zartosht (ŠKZ), Paikuli
+- [x] Women of Iranian history
 
 ### Phase C — Encyclopedia features
 - [ ] Search tolerant of spelling variants (Xerxes/Khshayarsha, Ardashir/Artaxerxes…)
