@@ -260,6 +260,15 @@ function dynCoins(dyn){
   return out;
 }
 
+function treeHTML(node){
+  const lbl=n=>n.id&&HV.eventById(n.id)?'<button type="button" class="ft-name" data-king="'+esc(n.id)+'">'+esc(n.n)+'</button>':'<span class="ft-name ft-plain">'+esc(n.n)+'</span>';
+  const li=n=>'<li class="'+(n.k?"ft-king":"")+(n.d?" ft-dashed":"")+'"><div class="ft-node">'+lbl(n)+
+    (n.r?'<span class="ft-r">'+esc(n.r)+'</span>':'')+
+    (n.m?'<span class="ft-m">m. '+(n.m.id&&HV.eventById(n.m.id)?'<button type="button" data-king="'+esc(n.m.id)+'">'+esc(n.m.n)+'</button>':esc(n.m.n))+'</span>':'')+
+    (n.note?'<span class="ft-note">'+esc(n.note)+'</span>':'')+'</div>'+
+    (n.c&&n.c.length?'<ul>'+n.c.map(li).join("")+'</ul>':'')+'</li>';
+  return '<ul class="ftree">'+li(node)+'</ul>';
+}
 function renderKingdom(){
   const dyn=curDyn; if(!dyn){close();return;}
   const kings=(dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(Boolean);
@@ -282,6 +291,11 @@ function renderKingdom(){
     h+='<h3 class="fp-h">Historical map</h3><figure class="king-map"><img loading="lazy" src="'+
        esc(HV.commonsImg(dyn.map,1400))+'" data-full="'+esc(HV.commonsImg(dyn.map,2000))+
        '" alt="Map of the '+esc(dyn.name)+'"><figcaption>The '+esc(dyn.name)+' and its reach · via Wikimedia Commons</figcaption></figure>';
+  }
+  const tree=(window.TREES||{})[dyn.id];
+  if(tree){
+    h+='<h3 class="fp-h">Family tree</h3><div class="ftree-wrap">'+treeHTML(tree.root)+'</div>'+
+       '<p class="ft-legend"><span class="ft-k">●</span> reigned · <span class="ft-dl">┄</span> link debated or indirect'+(tree.note?' · '+esc(tree.note):'')+'</p>';
   }
   if(kings.length){
     h+='<h3 class="fp-h">Rulers &amp; kings <span class="fp-hcount">'+kings.length+'</span></h3><div class="king-grid">'+kings.map(k=>{
@@ -308,7 +322,7 @@ function renderKingdom(){
   if(heroEl){const c=dyn.color;heroEl.style.backgroundImage="linear-gradient(140deg,"+c+",color-mix(in srgb,"+c+" 42%,#000))";}
   root.querySelector("#fpBack").onclick=close;
   root.querySelector("#fpClose").onclick=close;
-  root.querySelectorAll(".king-card").forEach(c=>c.onclick=()=>open(c.dataset.king));
+  root.querySelectorAll(".king-card,.ftree [data-king]").forEach(c=>c.onclick=()=>open(c.dataset.king));
   const km=root.querySelector("#fpKMap"); if(km)km.onclick=()=>{const d=curDyn;close();HV.focusDynasty&&HV.focusDynasty(d);};
   root.querySelectorAll(".king-map img, .coin-gallery img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"), cap=fig&&fig.querySelector("figcaption");
