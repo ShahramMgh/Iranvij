@@ -3379,7 +3379,7 @@ window.ENRICH = {
   "img": [ { "file": "Cyrus_Cylinder.jpg", "alt": "The Cyrus Cylinder", "credit": "The Cyrus Cylinder, 539 BCE, clay, discovered Babylon 1879 · British Museum / Wikimedia Commons" } ],
   "gallery": [
    { "file": "Cyrus_Cylinder.jpg", "alt": "The Cyrus Cylinder", "credit": "The Cyrus Cylinder, 539 BCE · British Museum / Wikimedia Commons" },
-   { "file": "Pasargadae,_Tomb_of_Cyrus_the_Great_(2).jpg", "alt": "Tomb of Cyrus the Great at Pasargadae", "credit": "Tomb of Cyrus the Great, Pasargadae · Wikimedia Commons" }
+   { "file": "Pasargad_Tomb_Cyrus3.jpg", "alt": "Tomb of Cyrus the Great at Pasargadae", "credit": "Tomb of Cyrus the Great, Pasargadae · Wikimedia Commons" }
   ],
   "body": [
    "Cyrus II, known to history as Cyrus the Great, was born around 600 BCE to Cambyses I, king of Anshan (a vassal of the Median Empire), and Mandane, daughter of the Median king Astyages. He grew up at the Median court, absorbing both Persian and Median traditions. When he became king of Anshan in 559 BCE, he was a relatively minor regional ruler in the shadow of the Median Empire — within a decade he had overturned the entire world order of the Near East.",
@@ -3407,9 +3407,8 @@ window.ENRICH = {
  },
 
  "e268": {
-  "img": [ { "file": "Behistun_Rock.jpg", "alt": "Bisotun inscription cliff", "credit": "The Bisotun inscription, Kermanshah, Iran · Wikimedia Commons" } ],
+  "img": [ { "file": "Bisotun_Iran_Relief_Achamenid_Period.JPG", "alt": "Darius I's relief at Bisotun", "credit": "The Bisotun relief and inscription of Darius I, Kermanshah, Iran · Wikimedia Commons" } ],
   "gallery": [
-   { "file": "Behistun_Rock.jpg", "alt": "Bisotun cliff face with inscription", "credit": "Bisotun, Kermanshah · Wikimedia Commons" },
    { "file": "Darius_I_the_Great's_inscription.jpg", "alt": "Darius inscription detail", "credit": "Detail of the Bisotun inscription of Darius I · Wikimedia Commons" }
   ],
   "body": [
@@ -3534,7 +3533,7 @@ window.ENRICH = {
  },
 
  "e278": {
-  "img": [ { "file": "Naqsh-i_Rajab_Shapur_I.jpg", "alt": "Rock relief of Shapur I at Naqsh-e Rajab", "credit": "Shapur I's investiture relief at Naqsh-e Rajab, Fars · Wikimedia Commons" } ],
+  "img": [ { "file": "Naqshe_Rajab_Darafsh_Ordibehesht_93_(1).jpg", "alt": "Sasanian rock reliefs at Naqsh-e Rajab", "credit": "Sasanian reliefs at Naqsh-e Rajab, Fars · Wikimedia Commons" } ],
   "body": [
    "Shapur I ('son of the king' in Middle Persian) was born around 215 CE, the eldest son of Ardashir I, and ruled jointly with his father before inheriting the empire alone around 241–242 CE. His reign defined the Sasanian Empire as Rome's great rival.",
    "He fought three wars against Rome. In the first (241–244 CE) he defeated the Emperor Gordian III at the Battle of Misiche (which he renamed Peroz-Shapur, 'Shapur's victory') and then concluded a treaty with Gordian's successor Philip the Arab. In the second (252–256 CE) he sacked Antioch, Dura-Europos and other great cities of Syria. In the third (260 CE) — the most extraordinary — he met the Emperor Valerian at the Battle of Edessa. Valerian was defeated and captured in person: the only time in Roman history that a sitting emperor was taken prisoner by a foreign enemy. Shapur's great rock reliefs at Naqsh-e Rajab and Naqsh-e Rostam show him on horseback, with Valerian kneeling before him and Philip the Arab prostrate beneath his horse's hoofs.",
@@ -3607,7 +3606,7 @@ window.ENRICH = {
  },
 
  "e284": {
-  "img": [ { "file": "Shah_Ismail_I_of_Iran_Safavid.jpg", "alt": "Portrait of Shah Ismail I", "credit": "Portrait of Shah Ismail I, Safavid dynasty · Wikimedia Commons" } ],
+  "img": [ { "file": "Shah_Ismail_I_Safavid,_Behzad.jpg", "alt": "Portrait of Shah Ismail I", "credit": "Portrait of Shah Ismail I, Safavid dynasty · Wikimedia Commons" } ],
   "body": [
    "Shah Ismail I was born on 17 July 1487 in Ardabil, to Sheikh Haydar (leader of the Safaviyya Sufi order) and Halima Begum (a daughter of the Aq Qoyunlu ruler Uzun Hasan). When his father was killed in battle in 1488, the infant Ismail was hidden with his brothers — first in the Safavid stronghold of Gilan, then in the mountain castle of Lahijan — under the protection of Karkiya Mohammad, who schooled him in religion, poetry and politics for more than a decade.",
    "He emerged from hiding in 1500, aged 12, at the head of a small force of Qizilbash ('Red Hat') Turkmen warriors who were fanatically devoted to the Safavid sheikhs as quasi-divine figures. His first battle was at Sharur (1501) where he defeated the Aq Qoyunlu; he entered Tabriz at 14 and proclaimed himself Shah. His two founding acts were inseparable: he united Iran under one crown and made Twelver Shi'ism the compulsory state religion — a decision that defined Iranian religious identity to this day and created an enduring frontier with the Sunni Ottoman world.",
@@ -3632,10 +3631,10 @@ window.ENRICH = {
  },
 
  "e286": {
-  "img": [ { "file": "Abbas_the_Great_(Shah_of_Persia).jpg", "alt": "Portrait of Shah Abbas I", "credit": "Shah Abbas I, attributed to Bishn Das, c. 1620 · Wikimedia Commons" } ],
+  "img": [ { "file": "A_Safavid_portrait_of_Shah_Abbas_(1571-1629)_as_a_young_man_(detail),_Iran,_c._1590,_with_a_scene_from_Layla_and_Majnun_above.jpg", "alt": "Portrait of Shah Abbas I as a young man", "credit": "Shah Abbas I as a young man, Safavid Iran, c. 1590 · Wikimedia Commons" } ],
   "gallery": [
-   { "file": "Abbas_the_Great_(Shah_of_Persia).jpg", "alt": "Portrait of Shah Abbas I", "credit": "Shah Abbas I, c. 1620 · Wikimedia Commons" },
-   { "file": "Naghshe_Jahan_Square.jpg", "alt": "Naqsh-e Jahan square, Isfahan", "credit": "Naqsh-e Jahan square, Abbas's Isfahan · Wikimedia Commons" }
+   { "file": "12_Abu'l_Hasan_Jahangir_Welcoming_Shah_'Abbas,_ca._1618,_Freer_Gallery_of_Art,_Washington_DC_(portrait).jpg", "alt": "Shah Abbas I in a Mughal painting", "credit": "Shah Abbas I, detail of a Mughal painting by Abu'l Hasan, c. 1618, Freer Gallery of Art · Wikimedia Commons" },
+   { "file": "Naghshe_Jahan_Square_Isfahan_modified.jpg", "alt": "Naqsh-e Jahan square, Isfahan", "credit": "Naqsh-e Jahan square, Abbas's Isfahan · Wikimedia Commons" }
   ],
   "body": [
    "Shah Abbas I was born on 27 January 1571 in Herat, where his father Mohammad Khodabanda was governor of Khorasan. He came of age amid factional violence — his mother and eldest brother were murdered by rival Qizilbash chiefs — and was brought to the throne at 16 in 1587 by the Ustajlu tribe, who expected to use him as a puppet. He spent his first years making strategic concessions: yielding territories to the Uzbeks in the east and the Ottomans in the west to buy time.",
@@ -3759,7 +3758,7 @@ window.ENRICH = {
  },
 
  "e296": {
-  "img": [ { "file": "Naser_al-Din_Shah_Qajar.jpg", "alt": "Naser al-Din Shah Qajar", "credit": "Photograph of Naser al-Din Shah Qajar · Wikimedia Commons" } ],
+  "img": [ { "file": "Photo_portrait_of_Naser-al_Din_Shah_Qajar_in_1873.jpg", "alt": "Naser al-Din Shah Qajar", "credit": "Photograph of Naser al-Din Shah Qajar · Wikimedia Commons" } ],
   "body": [
    "Naser al-Din Shah was born on 16 July 1831 in Tabriz, where his father Mohammad Shah was serving as governor as crown prince. He came to the throne at 17 in September 1848, at the very moment that the Babi revolt was convulsing several cities. The crisis was managed by his formidable chief minister Mirza Taqi Khan Amir Kabir, who crushed the uprising, reformed the administration, founded Iran's first modern university (Dar al-Funun), and generally shaped the young Shah's government — until Naser al-Din, influenced by court enemies and his own mother, had Amir Kabir dismissed and then murdered in 1852.",
    "His reign of 48 years was the longest of any Qajar and one of the most vividly documented in Iranian history. He made three celebrated tours of Europe (1873, 1878, 1889) and kept extensive diaries, later published. He introduced photography to Iran and took many photographs himself; he brought the telegraph, the first Iranian newspaper (Ruznama-ye Vaqayi'-e Ettefaqiyeh), and the railway. He granted the disastrous Reuter Concession (1872) — giving a British company virtual control of Iran's economic infrastructure — then cancelled it under Russian pressure. He granted and was forced to cancel the Tobacco Regie concession (1890–91) after a nationwide boycott organized by senior Shi'a clerics, one of the first successful mass political movements in modern Iranian history.",
@@ -3821,7 +3820,7 @@ window.ENRICH = {
  },
 
  "e301": {
-  "img": [ { "file": "Mohammad_Reza_Pahlavi_1973.jpg", "alt": "Mohammad Reza Shah Pahlavi", "credit": "Mohammad Reza Shah Pahlavi, 1973 · Wikimedia Commons" } ],
+  "img": [ { "file": "Mohammad_Reza_Pahlavi_1973_portrait_(4x5_cropped).jpg", "alt": "Mohammad Reza Shah Pahlavi", "credit": "Mohammad Reza Shah Pahlavi, 1973 · Wikimedia Commons" } ],
   "body": [
    "Mohammad Reza Shah Pahlavi was born on 26 October 1919 in Tehran, the eldest son of Reza Khan (not yet Shah). He was educated in Iran and then at the Institut Le Rosey in Switzerland (1931–1936), returning to enter the Iranian military academy. When his father was forced to abdicate by the Allied occupation in September 1941, the 21-year-old Mohammad Reza was confirmed as Shah with both British and Soviet approval — they expected a more pliable figure than his father.",
    "His early reign was turbulent. The Soviet-backed Azerbaijan People's Government (1945–46) seceded in the north and was only suppressed when the Soviets withdrew under American pressure. The nationalization of the Anglo-Iranian Oil Company under Prime Minister Mohammad Mossadegh (1951–53) brought a constitutional crisis: the Shah fled to Rome, but a CIA-MI6 organized coup ('Operation Ajax', August 1953) overthrew Mossadegh and restored royal power — an event that poisoned Iranian-American relations for decades. The 'White Revolution' (January Referendum, 1963), a land reform and modernization programme, provoked violent opposition from Ayatollah Khomeini, who was exiled.",

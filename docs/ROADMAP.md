@@ -77,11 +77,11 @@ Each event in `js/data.js` may carry:
 Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Phases run in order, one at a time.
 
 ### Phase A — Fix & secure what exists
-- [ ] Commit the redesign + import on a branch (not `main`)
-- [ ] Ignore `*.bak*` scratch files
-- [ ] Batch-audit every Commons image (`enrich.js`, `peoples.js`, `dynasties.js`) and fix or drop broken ones (e.g. Darius I)
-- [ ] Fix clipped up-side timeline cards
-- [ ] Phone-width pass (header, drawer, timeline, reader)
+- [x] Commit the redesign + import on a branch (not `main`)
+- [x] Ignore `*.bak*` scratch files
+- [x] Batch-audit every Commons image (`enrich.js`, `peoples.js`, `dynasties.js`) and fix or drop broken ones (e.g. Darius I)
+- [x] Fix clipped up-side timeline cards
+- [x] Phone-width pass (header, drawer, timeline, reader)
 
 ### Phase B — Content completeness
 - [ ] Seleucid kings (one event per king, AntikForever method)

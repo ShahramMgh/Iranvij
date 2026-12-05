@@ -513,3 +513,23 @@ html{scroll-behavior:smooth}
   .tl-card{opacity:1;transform:none}
 }
 .leftnav-reopen{z-index:900;width:28px;height:52px;font-size:1rem;color:var(--turq)}
+
+/* timeline cards: never cut a line in half. When a card has less room than its content
+   (short timeline), lines that don't fit wrap into a hidden second column instead of being sliced. */
+.dash .tl-scroll{container-type:size;container-name:tl}
+.dash .tl-card{display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;column-gap:200px}
+.dash .tl-card>*{width:100%;flex:none}
+@container tl (max-height: 460px){ .dash .tl-item[data-side="up"] .tl-card h3{-webkit-line-clamp:1} }
+
+/* phone: search + filters take the full top of the map; the map tools move to the free bottom-left corner */
+@media (max-width:640px){
+  .dash .map-overlay{left:10px;right:10px;top:10px;width:auto}
+  .dash .map-panel{top:auto;right:auto;bottom:10px;left:10px}
+}
+/* stacked layout: the timeline needs an explicit height (size containment above gives it none of its own) */
+@media (max-width:900px){
+  .dash .dash-bottom .tl-scroll{flex:none;height:clamp(360px,60vh,560px)}
+  .dash .dash-grid.tl-off .dash-bottom .tl-scroll{display:none}
+}
+/* plateau page hero keeps the page gutter */
+body:not(.dash) > header.hero.wrap{padding-left:1.25rem;padding-right:1.25rem}
