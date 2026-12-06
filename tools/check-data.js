@@ -14,7 +14,7 @@
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
-const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "topics.js", "trees.js", "world.js", "tours.js", "i18n.js"];
+const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "topics.js", "trees.js", "world.js", "tours.js", "coins.js", "i18n.js"];
 
 /* ---------- load ---------- */
 const store = {};
@@ -114,6 +114,19 @@ DYN.forEach(d => {
   if (d.url && !/^https?:\/\//.test(d.url)) err("dynasties", d.id + " has a bad url");
   if (d.map) noteImg({ file: d.map }, "dynasty " + d.id + " map");
   (d.coins || []).forEach(c => noteImg({ file: c }, "dynasty " + d.id + " coins"));
+});
+
+/* ---------- extra coins ---------- */
+Object.entries(W.COIN_WALL || {}).forEach(([id, list]) => {
+  if (!dynIds.has(id)) err("coins", "unknown dynasty " + id);
+  const seenC = new Set(((DYN.find(d => d.id === id) || {}).coins || []).map(f => f.replace(/_/g, " ")));
+  (list || []).forEach((c, i) => {
+    if (!Array.isArray(c) || typeof c[0] !== "string" || !c[0]) { err("coins", id + " coin " + (i + 1) + " is not [file, label]"); return; }
+    const k = c[0].replace(/_/g, " ");
+    if (seenC.has(k)) warn("coins", id + " repeats " + c[0]); seenC.add(k);
+    if (!c[1]) warn("coins", id + " coin " + c[0] + " has no label");
+    noteImg({ file: c[0] }, "coin wall " + id);
+  });
 });
 
 /* ---------- topics ---------- */

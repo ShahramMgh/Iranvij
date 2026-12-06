@@ -343,7 +343,12 @@ function dynCoins(dyn){
       if(isCoin(txt)&&!foreign.test(txt)){seen.add(key); out.push({im:im,v:k});}
     });
   });
-  (dyn.coins||[]).forEach(f=>{ if(f&&!seen.has(f)){seen.add(f); out.push({im:{file:f,credit:"Coinage of the "+dyn.name+" · via Wikimedia Commons"},v:null});} });
+  const norm=f=>String(f).replace(/_/g," ");   // Commons treats _ and space alike
+  const have=new Set([...seen].map(norm));
+  const add=(f,n)=>{ if(!f||have.has(norm(f)))return; have.add(norm(f));
+    out.push({im:{file:f,alt:(n?n+" — ":"")+dyn.name+" coin",credit:(n?n+" · ":"")+"Coinage of the "+dyn.name+" · via Wikimedia Commons"},v:null,n:n||""}); };
+  (dyn.coins||[]).forEach(f=>add(f,""));
+  ((window.COIN_WALL||{})[dyn.id]||[]).forEach(c=>add(c[0],c[1]));
   return out;
 }
 
@@ -398,7 +403,7 @@ function renderKingdom(){
   if(coins.length){
     h+='<h3 class="fp-h">Coin wall <span class="fp-hcount">'+coins.length+'</span></h3><div class="coin-wall">'+coins.map((x,i)=>
       '<button type="button" class="coin-cell" data-ci="'+i+'" title="'+esc(x.v?x.v.t+' · '+x.v.d:(x.im.credit||dyn.name))+'"><img loading="lazy" src="'+
-      esc(imgSrc(x.im,240))+'" alt="'+esc(x.im.alt||(x.v?x.v.t:dyn.name)+" coin")+'"><span>'+esc(x.v?x.v.t.split(/[,—(]/)[0].trim():"Coinage")+'</span></button>').join("")+'</div>';
+      esc(imgSrc(x.im,240))+'" alt="'+esc(x.im.alt||(x.v?x.v.t:dyn.name)+" coin")+'"><span>'+esc(x.v?x.v.t.split(/[,—(]/)[0].trim():(x.n||"Coinage"))+'</span></button>').join("")+'</div>';
   }
   h+='<h3 class="fp-h">References</h3><ul class="refs"><li><a href="'+esc(dyn.url)+'" target="_blank" rel="noopener">Wikipedia — '+esc(dyn.name)+'</a></li></ul>';
   h+='<div class="fp-savebar"><button class="btn primary" id="fpKMap">Show on the map ↗</button></div>';
