@@ -59,6 +59,40 @@ var D = {
  "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"باز کردن صفحه",
  "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن مدخل","‹ Previous":"قبلی ›","Next ›":"بعدی ‹","Finish":"پایان",
  "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"جزئیات ‹","details":"جزئیات","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
+ /* home and Elamite reference pages */
+ "Atlas":"اطلس","About":"درباره","Reference":"مرجع","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
+ "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"ورود به اطلس ←",
+ "One interactive atlas of the Iranian plateau":"یک اطلس تعاملی از فلات ایران","Reading the archive":"خواندن بایگانی",
+ "100,000 years of human evidence — from Neanderthal caves in the Zagros to the fall of the Sasanians, and on to 1979":"صد هزار سال گواه انسانی: از غارهای نئاندرتال در زاگرس تا فروپاشی ساسانیان، و از آن پس تا ۱۹۷۹",
+ "Writing":"خط","Periods":"دوره‌ها","Grammar":"دستور زبان","Vocabulary":"واژگان","Persepolis":"تخت جمشید","Linear Elamite":"ایلامی خطی",
+ "← Proto-Elamite":"→ آغازایلامی","← Atlas":"→ اطلس","The Elamite Language":"زبان ایلامی",
+ "Iran's oldest attested tongue — a language isolate with no known relatives":"کهن‌ترین زبان گواهی‌شده در ایران؛ زبانی منفرد بی خویشاوند شناخته‌شده",
+ "Three Writing Systems":"سه نظام نوشتاری","Language Periods":"دوره‌های زبان","Cuneiform Sign System":"نظام نشانه‌های میخی",
+ "Key Vocabulary":"واژگان کلیدی","Major Inscriptions":"سنگ‌نبشته‌های مهم","Persepolis Fortification Archive":"بایگانی باروی تخت جمشید",
+ "Linear Elamite and the 2022 Decipherment":"ایلامی خطی و رمزگشایی ۲۰۲۲","Language Relationships":"خویشاوندی‌های زبانی","Bibliography":"کتاب‌شناسی",
+ "Tablet":"لوح","Numbers":"اعداد","Content":"محتوا","Transcriptions":"آوانویسی‌ها","Decipherment":"رمزگشایی",
+ "Sign List →":"فهرست نشانه‌ها ←","Corpus →":"پیکره ←","Elamite →":"ایلامی ←","Proto-Elamite Script":"خط آغازایلامی",
+ "The world's oldest large-scale undeciphered writing system":"کهن‌ترین نظام نوشتاری گسترده و رمزگشایی‌نشدهٔ جهان",
+ "Most Frequent Non-Numerical Signs":"پربسامدترین نشانه‌های غیرعددی","Numerical Value Signs":"نشانه‌های ارزش عددی",
+ "Signs by Semantic Category":"نشانه‌ها بر پایهٔ ردهٔ معنایی","How a Tablet Works":"لوح چگونه کار می‌کند","The Four Counting Systems":"چهار نظام شمارش",
+ "What the Tablets Record":"لوح‌ها چه چیزی را ثبت می‌کنند","Reading Tablet Transcriptions":"خواندن آوانویسی لوح‌ها",
+ "Anthroponomical Sequences — Personal Names & Titles?":"توالی‌های نام‌شناختی: نام‌ها و عنوان‌های اشخاص؟",
+ "Sites & Chronological Phases":"محوطه‌ها و مرحله‌های زمانی","State of Decipherment":"وضعیت رمزگشایی","Integrated Bibliography":"کتاب‌شناسی یکپارچه",
+ "← PE Overview":"→ نمای کلی آغازایلامی","Sign List":"فهرست نشانه‌ها","Collections":"مجموعه‌ها","Key Tablets":"لوح‌های کلیدی",
+ "RTI Images":"تصویرهای RTI","Live Search":"جست‌وجوی زنده","Digitization":"دیجیتال‌سازی","Proto-Elamite Tablet Corpus":"پیکرهٔ لوح‌های آغازایلامی",
+ "1,755 tablets · 3D/RTI images · CDLI access gateway":"۱٬۷۵۵ لوح · تصویرهای سه‌بعدی و RTI · درگاه دسترسی به CDLI",
+ "Major Collections":"مجموعه‌های مهم","Key Published Tablets":"لوح‌های کلیدی منتشرشده","3D & RTI Images":"تصویرهای سه‌بعدی و RTI",
+ "Live CDLI Search — Proto-Elamite Corpus":"جست‌وجوی زنده در CDLI: پیکرهٔ آغازایلامی","How to Read a CDLI Transliteration":"چگونه حرف‌نویسی CDLI را بخوانیم",
+ "Digitization History & Data Access":"تاریخچهٔ دیجیتال‌سازی و دسترسی به داده‌ها",
+ "Numerical (N)":"عددی (N)","Frequent":"پربسامد","Documented":"مستند","Hapaxes":"تک‌کاربردها","Tablet Corpus →":"پیکرهٔ لوح‌ها ←",
+ "Proto-Elamite Sign Catalogue":"فهرست نشانه‌های آغازایلامی",
+ "Complete reference · Meriggi M-numbers & Damerow-Englund N-numbers":"مرجع کامل · شماره‌های M مریجی و شماره‌های N دامرو و انگلوند",
+ "Corpus Frequency Distribution":"توزیع بسامد در پیکره","Sign Reference Table":"جدول مرجع نشانه‌ها","Hapax Signs (~1,050)":"نشانه‌های تک‌کاربرد (حدود ۱٬۰۵۰)",
+ "M-number Register — M001 to M396":"فهرست شماره‌های M: از M001 تا M396","Complete Digital Sign List — CDLI":"فهرست دیجیتال کامل نشانه‌ها: CDLI",
+ "All":"همه","Cereals":"غلات","Animals":"جانوران","Humans":"انسان‌ها","Vessels":"ظرف‌ها","Administrative":"اداری","Tier A (100+)":"ردهٔ A (۱۰۰+)",
+ "What’s inside":"در این اطلس","What's inside":"در این اطلس","Open the atlas →":"باز کردن اطلس ←","How to read the dates":"راهنمای خواندن تاریخ‌ها",
+ "Interactive timeline & map · Zagros to the Sasanians":"گاه‌شمار و نقشهٔ تعاملی · از زاگرس تا ساسانیان",
+ "Page texts are in English for now.":"متن این صفحه فعلاً به انگلیسی است.",
  "Entry texts are in English for now.":"متن مدخل‌ها فعلاً به انگلیسی است."
 };
 
@@ -122,6 +156,7 @@ var PATTERNS = [
   [/^(early |late |mid-|mid )?(\d+)(st|nd|rd|th)(?:[–-](\d+)(?:st|nd|rd|th))? centur(y|ies) (BCE|CE)$/, function (m) {
     var pre = {"early ":"اوایل ","late ":"اواخر ","mid-":"میانهٔ ","mid ":"میانهٔ "}[m[1] || ""] || "";
     return pre + (m[5] === "ies" ? "سده‌های " : "سدهٔ ") + digits(m[2]) + (m[4] ? "\u200F – \u200F" + digits(m[4]) : "") + " " + (m[6] === "BCE" ? "پ.م." : "م."); }],
+  [/^§(\d+) — (.+)$/, function (m) { var r = tr(m[2]); return r == null ? null : "§" + digits(m[1]) + " — " + r; }],
   [/^(\d+) stops$/, function (m) { return digits(m[1]) + " ایستگاه"; }],
   [/^(\d+) \/ (\d+)$/, function (m) { return digits(m[1]) + " از " + digits(m[2]); }],
   [/^Show all (\d+)$/, function (m) { return "نمایش همهٔ " + digits(m[1]); }]
@@ -139,7 +174,7 @@ if (L !== "fa") { addToggle(); return; }
 /* ---------- apply to the page (and to everything drawn later) ---------- */
 var SKIP = "script,style,textarea,[contenteditable],.fp-article,.summary,.leaflet-control-attribution,.no-i18n";
 function doText(n) {
-  var raw = n.nodeValue; if (!raw || raw.length > 90) return;
+  var raw = n.nodeValue; if (!raw || raw.length > 240) return;   // long prose is never in the dictionary
   var t = raw.trim(); if (!t || /[؀-ۿ]/.test(t) && !/\d/.test(t)) return;
   var p = n.parentElement; if (!p || p.closest(SKIP)) return;
   var r = tr(t); if (r == null || r === t) return;
@@ -175,13 +210,21 @@ function start() {
 }
 function addNote() {
   // a one-line note at the top of every full page: entry texts are still English
-  new MutationObserver(function () {
+  var run = function () {
     document.querySelectorAll(".fp-hero:not([data-fa-note])").forEach(function (h) {
       h.setAttribute("data-fa-note", "1");
       var n = document.createElement("p"); n.className = "fa-note"; n.textContent = D["Entry texts are in English for now."];
       h.insertAdjacentElement("afterend", n);
     });
-  }).observe(document.body, { childList: true, subtree: true });
+    document.querySelectorAll(".el-hero:not([data-fa-note]),.pe-hero:not([data-fa-note]),.tc-hero:not([data-fa-note]),.sl-hero:not([data-fa-note]),.hero-landing:not([data-fa-note])").forEach(function (h) {
+      h.setAttribute("data-fa-note", "1");
+      var host = h.querySelector(".wrap,.hero-in,.el-hero-in,.pe-hero-in,.tc-hero-in,.sl-hero-in") || h;
+      var n = document.createElement("p"); n.className = "fa-note fa-note-hero"; n.textContent = D["Page texts are in English for now."];
+      host.appendChild(n);
+    });
+  };
+  run();
+  new MutationObserver(run).observe(document.body, { childList: true, subtree: true });
 }
 function addToggle() {
   var go = function () {

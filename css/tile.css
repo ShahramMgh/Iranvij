@@ -759,3 +759,14 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
   html:has(#fullpage:not([hidden])) .fp-printfoot{display:block;margin-top:1.4rem;padding-top:.5rem;border-top:1px solid #bbb;font-family:var(--ui);font-size:8pt;color:#555}
 }
 .refs-num li::before{display:none}
+/* Persian interface on the home and reference pages: English body text keeps its own direction */
+.lang-fa main :is(p,li,td,th,figcaption,dd,dt,blockquote,h3,h4,pre,code),.lang-fa .hero :is(p,li){unicode-bidi:plaintext;text-align:start}
+.lang-fa pre,.lang-fa code,.lang-fa .translit,.lang-fa .mono{direction:ltr}
+.fa-note-hero{display:inline-block;margin-top:1rem;background:rgba(255,255,255,.1);color:inherit;border-color:rgba(255,255,255,.3)}
+.lang-fa :is(p,li,td,th,figcaption,dd,dt,blockquote,h3,h4){unicode-bidi:plaintext;text-align:start}
+.lang-fa :is(.el-hero,.pe-hero,.tc-hero,.sl-hero,.hero-landing) :is(div,span,a,b,strong){unicode-bidi:plaintext}
+/* reference pages: the body stays English, so it keeps its left-to-right layout; Persian headings sit right */
+.lang-fa body:not(.dash) > :not(.masthead):not([class*="hero"]):not(.profile):not(script){direction:ltr}
+.lang-fa body:not(.dash) > :not(.masthead):not([class*="hero"]):not(.profile) :is(h2,.section-title){direction:rtl;text-align:right}
+.lang-fa .hero-fa{display:none}
+.fa-note-hero{width:fit-content}
