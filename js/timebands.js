@@ -75,7 +75,7 @@
     var idx = evById();
     var out = (dyn.kingIds || []).map(function (id) { return idx[id]; })
       .filter(function (e) { return e && isRuler(e); })
-      .map(function (e) { return { start: reignStart(e), name: shortName(e.t) }; });
+      .map(function (e) { var R = window.REIGNS && window.REIGNS[e.id]; return { start: reignStart(e), end: R ? R[1] : null, name: shortName(e.t), id: e.id }; });
     out.sort(function (a, b) { return a.start - b.start; });
     return (rulersCache[dynId] = out);
   }
@@ -128,11 +128,14 @@
       '<div class="trb-pop-body">' + body + '</div>' +
       '<div class="trb-pop-actions">' +
         '<span class="trb-pop-count">' + nk + ' rulers &amp; events</span>' +
+        (year != null ? '<button class="trb-pop-year" type="button">Snapshot of ' + esc(yr(Math.round(year))) + '</button>' : '') +
         '<button class="trb-pop-more" type="button">More info →</button>' +
       '</div>', px, py
     );
     var more = popEl.querySelector(".trb-pop-more");
     if (more) more.onclick = function () { closePop(); if (window.HV && window.HV.openKingdom) window.HV.openKingdom(dyn.id); };
+    var ys = popEl.querySelector(".trb-pop-year");
+    if (ys) ys.onclick = function () { closePop(); if (window.HV && window.HV.openYear) window.HV.openYear(Math.round(year)); };
   }
   function showEra(er, px, py) {
     openPop(
@@ -164,6 +167,7 @@
     if (!track) return;
     building = true;
     var old = track.querySelector(".tl-bandlane"); if (old) old.parentNode.removeChild(old);
+    var oldW = track.querySelector(".tl-worldlane"); if (oldW) oldW.parentNode.removeChild(oldW);
 
     var groups = [].slice.call(track.querySelectorAll(".tl-era"));
     if (!groups.length) { track.style.removeProperty("--bandH"); building = false; return; }
@@ -253,12 +257,50 @@
     });
     track.appendChild(lane);
     track.style.setProperty("--bandH", H + "px");
+    buildWorld(gm);
     building = false;
     requestAnimationFrame(function () {
       for (var i = 0; i < labelBands.length; i++) labelBands[i].lw = labelBands[i].span.offsetWidth;
       positionLabels();
     });
   }
+
+  /* ---- the wider world: three thin rows along the bottom of the timeline ---- */
+  function worldOn() { try { return localStorage.getItem("hv-world") === "1"; } catch (e) { return false; } }
+  function buildWorld(gm) {
+    var W = window.WORLD || [];
+    if (!worldOn() || !W.length) { track.style.removeProperty("--worldH"); return; }
+    var rowH = 15, H = W.length * rowH + 6, top = track.clientHeight - H, html = "";
+    W.forEach(function (row, ri) {
+      row.periods.forEach(function (p) {
+        gm.forEach(function (m) {
+          var s = Math.max(p[1], m.eStart), e = Math.min(p[2], m.eEnd); if (e <= s) return;
+          var L = m.x0 + (s - m.eStart) / (m.eEnd - m.eStart) * m.span, R = m.x0 + (e - m.eStart) / (m.eEnd - m.eStart) * m.span;
+          var w = Math.max(R - L, 3);
+          html += '<div class="tl-world" data-y="' + Math.round((s + e) / 2) + '" title="' + esc(row.label + ": " + p[0] + " · " + yr(p[1]) + " – " + yr(p[2])) +
+            '" style="left:' + L + 'px;top:' + (3 + ri * rowH) + 'px;width:' + w + 'px;height:' + (rowH - 3) + 'px;--wc:' + row.color + '">' +
+            (w > 34 ? '<span>' + esc(p[0]) + '</span>' : '') + '</div>';
+        });
+      });
+    });
+    var lane = document.createElement("div");
+    lane.className = "tl-worldlane"; lane.style.top = top + "px"; lane.style.height = H + "px"; lane.style.width = track.scrollWidth + "px";
+    lane.innerHTML = html;
+    lane.addEventListener("click", function (e) {
+      var b = e.target.closest(".tl-world"); if (!b) return; e.stopPropagation();
+      var tr = track.getBoundingClientRect(), y = yearAtPx(e.clientX - tr.left);
+      if (window.HV && window.HV.openYear) window.HV.openYear(Math.round(y != null ? y : +b.getAttribute("data-y")));
+    });
+    track.appendChild(lane);
+    track.style.setProperty("--worldH", H + "px");
+  }
+  /* ruler of a dynasty in a given year: the last accession before it, unless a known reign has already ended */
+  function rulerIn(dynId, year) {
+    var r = rulerAt(dynId, year); if (!r) return null;
+    if (r.end != null && year > r.end + 1) return null;
+    return r;
+  }
+  window.HVBands = { rebuild: function () { schedule(); }, rulerIn: rulerIn };
 
   function schedule() { cancelAnimationFrame(raf); raf = requestAnimationFrame(build); }
 
@@ -274,7 +316,7 @@
       if (building) return;
       var relevant = false;
       muts.forEach(function (m) {
-        var chk = function (n) { if (n.nodeType === 1 && !(n.classList && n.classList.contains("tl-bandlane"))) relevant = true; };
+        var chk = function (n) { if (n.nodeType === 1 && !(n.classList && (n.classList.contains("tl-bandlane") || n.classList.contains("tl-worldlane")))) relevant = true; };
         [].forEach.call(m.addedNodes, chk); [].forEach.call(m.removedNodes, chk);
       });
       if (relevant) schedule();

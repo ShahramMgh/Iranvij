@@ -8,7 +8,7 @@ const HV=window.HV; if(!HV)return;
 const root=document.getElementById("fullpage"); if(!root)return;
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-let curId=null, curDyn=null, curPeople=null, curTopic=null, editing=false, wGallery=[], wRefs=[];
+let curId=null, curDyn=null, curPeople=null, curTopic=null, curYear=null, editing=false, wGallery=[], wRefs=[];
 
 function imgSrc(im,w){return im.src||HV.commonsImg(im.file,w||1600);}
 function heroOf(v){return (v.gallery&&v.gallery[0])||(v.img&&v.img[0])||null;}
@@ -49,8 +49,8 @@ function open(id){
   try{history.replaceState(null,"","#full="+id);}catch(e){}
 }
 function close(){
-  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; curPeople=null; curTopic=null; editing=false;
-  if(/full=|kingdom=|people=|topic=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
+  root.hidden=true; document.body.style.overflow=""; const id=curId; curId=null; curDyn=null; curPeople=null; curTopic=null; curYear=null; editing=false;
+  if(/full=|kingdom=|people=|topic=|year=/.test(location.hash||"")){try{history.replaceState(null,"","#"+(id||""));}catch(e){}}
 }
 HV.openFull=open;
 
@@ -244,6 +244,63 @@ function renderTopic(){
   const mp=root.querySelector("#tpMap"); if(mp)mp.onclick=()=>{const x=curTopic;close();HV.focusPlace&&HV.focusPlace(x.lat,x.lng,x.kind==="city"?9:6,x.name);};
   root.querySelectorAll(".fp-gallery img").forEach(img=>img.addEventListener("click",()=>{
     const f=img.closest("figure"),cap=f&&f.querySelector("figcaption"); openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.textContent:"");}));
+}
+
+/* ===== Year snapshot: Iran and the world in a chosen year (#year=<y>) ===== */
+const yLabel=y=>y<0?(Math.abs(y).toLocaleString("en-US")+" BCE"):(y+" CE");
+const yWin=y=>y<-5000?1000:y<-1000?100:y<500?40:20;
+function openYear(y){
+  y=Math.max(-10000,Math.min(2010,Math.round(+y||0))); if(y===0)y=1;
+  curId=null; curDyn=null; curPeople=null; curTopic=null; curYear=y; editing=false;
+  renderYear(); root.hidden=false; document.body.style.overflow="hidden";
+  try{history.replaceState(null,"","#year="+y);}catch(e){}
+}
+HV.openYear=openYear;
+function renderYear(){
+  const y=curYear, w=yWin(y);
+  const era=(HV.ERAS||[]).find(e=>y>=e.start&&y<e.end)||(y>=2010?(HV.ERAS||[]).slice(-1)[0]:null);
+  const dyns=(HV.DYNASTIES||[]).filter(d=>d.start!=null&&y>=d.start&&y<=d.end).sort((a,b)=>(a.group===b.group?0:a.group<b.group?-1:1)||a.start-b.start);
+  const near=HV.events().filter(v=>v.c!=="museum"&&Math.abs(v.y-y)<=w).sort((a,b)=>Math.abs(a.y-y)-Math.abs(b.y-y)).slice(0,16).sort((a,b)=>a.y-b.y);
+  const world=(window.WORLD||[]).map(r=>({r,p:r.periods.find(p=>y>=p[1]&&y<p[2])}));
+  const step=(d,l)=>'<button type="button" class="btn yr-step" data-step="'+d+'">'+l+'</button>';
+  let h='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button><span class="fp-crumb">Year snapshot</span>'+
+        '<div class="fp-actions"><button class="fp-x" id="fpClose" aria-label="Close">×</button></div></div>';
+  h+='<div class="fp-scroll"><article class="fp-doc fp-year">';
+  h+='<header class="fp-hero nohero yr-hero"><div class="fp-hero-in"><div class="fp-date">Iran and the world in</div><h1>'+esc(yLabel(y))+'</h1>'+
+     (era?'<div class="fp-place">'+esc(era.name)+'</div>':'')+'</div></header>';
+  h+='<div class="yr-ctl">'+step(-100,"−100")+step(-10,"−10")+
+     '<input type="range" id="yrRange" min="-3000" max="2010" step="1" value="'+Math.max(-3000,y)+'" aria-label="Choose a year">'+
+     step(10,"+10")+step(100,"+100")+
+     '<label class="yr-num"><input type="number" id="yrNum" value="'+Math.abs(y)+'" min="1" max="10000"><select id="yrEra"><option value="-1"'+(y<0?" selected":"")+'>BCE</option><option value="1"'+(y>0?" selected":"")+'>CE</option></select></label></div>';
+  h+='<h3 class="fp-h">Who ruled in Iran</h3>';
+  if(dyns.length){
+    h+='<div class="yr-dyns">'+dyns.map(d=>{
+      const r=window.HVBands&&window.HVBands.rulerIn?window.HVBands.rulerIn(d.id,y):null;
+      return '<div class="yr-dyn" style="--dc:'+(d.color||"#142B63")+'"><button type="button" class="yr-dname" data-kd="'+esc(d.id)+'">'+esc(d.name)+'</button>'+
+        '<span class="yr-dyears">'+esc(d.years||"")+'</span>'+
+        (r?'<button type="button" class="yr-ruler" data-tev="'+esc(r.id)+'">'+esc(r.name)+'</button>':'')+'</div>';
+    }).join("")+'</div>';
+  }else h+='<p class="fp-muted">No kingdom yet: '+esc(era?era.name:"prehistory")+'. The atlas follows the people of the plateau through their sites and finds.</p>';
+  h+='<h3 class="fp-h">Elsewhere in the world</h3><div class="yr-world">'+world.map(x=>
+    '<div class="yr-w" style="--wc:'+x.r.color+'"><span class="yr-wl">'+esc(x.r.label)+'</span><b>'+(x.p?esc(x.p[0]):"—")+'</b>'+
+    (x.p?'<span class="yr-dyears">'+esc(yLabel(x.p[1])+" – "+yLabel(x.p[2]))+'</span>':'')+'</div>').join("")+'</div>';
+  h+='<h3 class="fp-h">In the atlas, within '+w+' years <span class="fp-hcount">'+near.length+'</span></h3>';
+  h+=near.length?'<ol class="topic-evs">'+near.map(v=>{const er=HV.eraById(v.e);
+      return '<li><button type="button" data-tev="'+esc(v.id)+'"><i style="background:'+((er&&er.color)||"#888")+'"></i><span class="te-d">'+esc(v.d)+'</span><span class="te-t">'+esc(v.t)+'</span></button></li>';}).join("")+'</ol>'
+    :'<p class="fp-muted">Nothing recorded this close to '+esc(yLabel(y))+'.</p>';
+  h+='<div class="fp-savebar"><button class="btn primary" id="yrMap">Show '+esc(yLabel(y-w))+' – '+esc(yLabel(y+w))+' on the map ↗</button>'+citeBar("Iran and the world in "+yLabel(y))+'</div>';
+  h+='</article></div>';
+  root.innerHTML=h;
+  root.querySelector("#fpBack").onclick=close; root.querySelector("#fpClose").onclick=close; wireCites();
+  root.querySelectorAll("[data-tev]").forEach(b=>b.onclick=()=>open(b.dataset.tev));
+  root.querySelectorAll("[data-kd]").forEach(b=>b.onclick=()=>openKingdom(b.dataset.kd));
+  root.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>{let n=curYear+(+b.dataset.step); if(curYear<0&&n>=0)n+=1; if(curYear>0&&n<=0)n-=1; openYear(n);});
+  const rg=root.querySelector("#yrRange"), h1=root.querySelector(".yr-hero h1");
+  rg.oninput=()=>{ let v=+rg.value; if(v===0)v=1; h1.textContent=yLabel(v); };
+  rg.onchange=()=>{ const sc=root.querySelector(".fp-scroll").scrollTop; openYear(+rg.value); const s2=root.querySelector(".fp-scroll"); if(s2)s2.scrollTop=sc; };
+  const num=root.querySelector("#yrNum"), ers=root.querySelector("#yrEra");
+  const go=()=>openYear((+num.value||1)*(+ers.value)); num.onchange=go; ers.onchange=go;
+  root.querySelector("#yrMap").onclick=()=>{const yy=curYear; close(); HV.showPeriod&&HV.showPeriod(yy-w,yy+w,yy);};
 }
 
 function dynCoins(dyn){
@@ -473,12 +530,14 @@ document.addEventListener("keydown",e=>{
   if(!root.hidden&&e.key==="Escape"&&!editing)close();
 });
 window.addEventListener("hashchange",()=>{
+  const yy=/(?:^|#)year=(-?\d+)/.exec(location.hash); if(yy){openYear(+yy[1]);return;}
   const tp=/(?:^|#)topic=([^&]+)/.exec(location.hash); if(tp&&topicById(tp[1])){openTopic(tp[1]);return;}
   const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){openPeople(pp[1]);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){openKingdom(k[1]);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))open(m[1]);
 });
 (function(){
+  const yy=/(?:^|#)year=(-?\d+)/.exec(location.hash); if(yy){setTimeout(()=>openYear(+yy[1]),400);return;}
   const tp=/(?:^|#)topic=([^&]+)/.exec(location.hash); if(tp&&topicById(tp[1])){setTimeout(()=>openTopic(tp[1]),400);return;}
   const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){setTimeout(()=>openPeople(pp[1]),400);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){setTimeout(()=>openKingdom(k[1]),400);return;}

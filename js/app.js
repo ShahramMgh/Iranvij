@@ -417,6 +417,27 @@ function filterRange(key,label,start,end,year){
 })();
 
 /* focus the map + political layer on a dynasty (kingdom page → "Show on the map") */
+/* narrow the period rail to [from,to] (and draw the political map for `year` if that layer is on) */
+function showPeriod(from,to,year){
+  const a=$("#timeFrom"),b=$("#timeTo"); if(!a||!b)return;
+  a.value=Math.max(+a.min,from); b.value=Math.min(+b.max,to); a.dispatchEvent(new Event("change"));
+  map.setView(HOME_CENTER,HOME_ZOOM);
+  toast((from<0?Math.abs(from)+" BCE":from+" CE")+" – "+(to<0?Math.abs(to)+" BCE":to+" CE"));
+}
+/* world comparison strip on the timeline (js/world.js, drawn by js/timebands.js) */
+(function(){
+  const cb=$("#worldOn"); if(!cb)return;
+  try{cb.checked=localStorage.getItem("hv-world")==="1";}catch(e){}
+  cb.addEventListener("change",()=>{try{localStorage.setItem("hv-world",cb.checked?"1":"0");}catch(e){} window.HVBands&&window.HVBands.rebuild();});
+})();
+/* year snapshot button in the timeline header */
+(function(){
+  const head=document.querySelector(".tl-head"), tog=$("#tlToggle"); if(!head||!tog)return;
+  const b=document.createElement("button"); b.type="button"; b.className="tl-yearbtn"; b.textContent="Year snapshot";
+  b.title="Who ruled Iran — and what was happening elsewhere — in a chosen year";
+  b.onclick=()=>{ const mid=(yrFrom>-10000||yrTo<2010)?Math.round((yrFrom+yrTo)/2):-500; HV.openYear&&HV.openYear(mid); };
+  head.insertBefore(b,tog);
+})();
 function focusPlace(lat,lng,zoom,label){
   try{map.flyTo([lat,lng],zoom||8,{duration:1.1});}catch(e){}
   if(label)toast(label);
@@ -547,7 +568,8 @@ function resetAll(){
   query=""; qTerms=[]; const se=$("#search"); if(se)se.value=""; try{renderSearchPages();}catch(e){}
   // map overlays / toggles → off
   clusterOn=false; trailsOn=false;
-  ["clusterOn","trailsOn","timeOn"].forEach(id=>{const el=$("#"+id); if(el)el.checked=false;});
+  ["clusterOn","trailsOn","timeOn","worldOn"].forEach(id=>{const el=$("#"+id); if(el)el.checked=false;});
+  try{localStorage.setItem("hv-world","0"); window.HVBands&&window.HVBands.rebuild();}catch(e){}
   document.querySelectorAll(".route-toggle").forEach(cb=>{cb.checked=false;
     const l=routeLayers[cb.dataset.route]; if(l&&map.hasLayer(l))map.removeLayer(l);});
   try{drawTrails([]);}catch(e){} clearPolit();
@@ -1192,7 +1214,7 @@ Object.assign(HV,{
   selectEvent,render,toast,
   isAdmin,canEdit,currentUser,
   saveEventContent,eraForYear,commonsImg,commonsPage,
-  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty, focusPlace,
+  DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty, focusPlace, showPeriod,
   PEOPLES, PEOPLE_GROUPS, PEOPLES_INTRO:window.PEOPLES_INTRO, PEOPLE_PLACES:window.PEOPLE_PLACES, peopleById
 });
 
