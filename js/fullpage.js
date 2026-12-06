@@ -60,6 +60,24 @@ function close(){
 }
 HV.openFull=open;
 
+/* ===== Print / PDF: a button on every full page, a print layout in css/tile.css ===== */
+function addPrintButton(){
+  const bar=root.querySelector(".fp-bar"); if(!bar||bar.querySelector(".fp-print"))return;
+  const b=document.createElement("button"); b.type="button"; b.className="btn fp-print"; b.textContent="Print / PDF";
+  b.title="Print this page or save it as a PDF";
+  b.onclick=()=>window.print();
+  const x=bar.querySelector(".fp-x");
+  if(x)x.parentNode.insertBefore(b,x); else bar.appendChild(b);
+}
+function printFoot(){
+  let f=root.querySelector(".fp-printfoot"); const doc=root.querySelector(".fp-doc"); if(!doc)return;
+  if(!f){f=document.createElement("p"); f.className="fp-printfoot"; doc.appendChild(f);}
+  const d=new Date(), url=location.href.replace(/([?&])r=[^&#]*&?/,"$1").replace(/[?&](?=#|$)/,"");
+  f.textContent="The Iranian Heritage — interactive atlas · "+url+" · printed "+d.getDate()+" "+d.toLocaleString("en-GB",{month:"long"})+" "+d.getFullYear();
+}
+new MutationObserver(()=>{addPrintButton();printFoot();}).observe(root,{childList:true});
+window.addEventListener("beforeprint",printFoot);
+
 /* ===== Kingdom (dynasty) pages ===== */
 function openKingdom(dynId){
   const dyn=HV.dynastyById&&HV.dynastyById(dynId); if(!dyn)return;

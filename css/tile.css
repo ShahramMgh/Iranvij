@@ -723,3 +723,38 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .tc-nav .tc-next{margin-inline-start:auto}
 .tc-nav .btn[disabled]{opacity:.4;cursor:default}
 @media (max-width:640px){.tour-card{left:8px;right:8px;width:auto;bottom:8px}.tc-p{font-size:.86rem}}
+
+/* ---------- print / PDF of a full page (html:has(#fullpage:not([hidden])), set on beforeprint) ---------- */
+.fp-print{margin-inline-end:.4rem;padding:.3rem .7rem;font-size:.8rem}
+.fp-printfoot{display:none}
+@media print{
+  @page{margin:16mm 15mm}
+  html:has(#fullpage:not([hidden])) body > *:not(#fullpage){display:none!important}
+  html:has(#fullpage:not([hidden])),html:has(#fullpage:not([hidden])) body{background:#fff!important;overflow:visible!important;height:auto!important}
+  html:has(#fullpage:not([hidden])) #fullpage{position:static!important;inset:auto;display:block!important;overflow:visible!important;background:#fff!important;z-index:auto}
+  html:has(#fullpage:not([hidden])) .fp-scroll{overflow:visible!important;height:auto!important}
+  html:has(#fullpage:not([hidden])) .fp-doc{max-width:none!important;margin:0!important;padding:0!important;animation:none!important;box-shadow:none!important}
+  html:has(#fullpage:not([hidden])) :is(.fp-bar,.fp-savebar,.fa-note,.btn,.fp-x,.topic-more,.fp-lightbox,.yr-ctl,.coin-wall button span:empty){display:none!important}
+  html:has(#fullpage:not([hidden])) .fp-hero{min-height:0!important;border-radius:10px;-webkit-print-color-adjust:exact;print-color-adjust:exact;break-inside:avoid}
+  html:has(#fullpage:not([hidden])) .fp-hero-in{padding:1.2rem 1.2rem!important}
+  html:has(#fullpage:not([hidden])) .fp-doc{font-size:10.5pt;color:#111}
+  html:has(#fullpage:not([hidden])) .fp-article p,html:has(#fullpage:not([hidden])) .fp-doc p{line-height:1.5;orphans:3;widows:3}
+  html:has(#fullpage:not([hidden])) .fp-h{break-after:avoid;margin-top:1.1rem}
+  html:has(#fullpage:not([hidden])) :is(figure,.king-card,.coin-cell,.yr-dyn,.yr-w,.ft-node,.topic-evs li){break-inside:avoid}
+  html:has(#fullpage:not([hidden])) .king-map img{max-height:88mm;width:100%;object-fit:contain}
+  html:has(#fullpage:not([hidden])) .king-grid{grid-template-columns:repeat(4,1fr)!important}
+  html:has(#fullpage:not([hidden])) .king-card{padding:.3rem!important;gap:.4rem}
+  html:has(#fullpage:not([hidden])) .king-name{font-size:9.5pt!important;line-height:1.2}
+  html:has(#fullpage:not([hidden])) .king-thumb{width:34px!important;height:34px!important}
+  html:has(#fullpage:not([hidden])) .king-go{display:none}
+  html:has(#fullpage:not([hidden])) .fp-gallery,html:has(#fullpage:not([hidden])) .king-grid{gap:6px}
+  html:has(#fullpage:not([hidden])) .fp-gallery img{max-height:150px;object-fit:cover}
+  html:has(#fullpage:not([hidden])) .coin-wall{grid-template-columns:repeat(6,1fr)}
+  html:has(#fullpage:not([hidden])) .king-card,html:has(#fullpage:not([hidden])) .coin-cell,html:has(#fullpage:not([hidden])) .yr-dyn,html:has(#fullpage:not([hidden])) .yr-w{box-shadow:none!important;border:1px solid #ccc!important;transform:none!important}
+  html:has(#fullpage:not([hidden])) .refs a{color:#111;text-decoration:none}
+  html:has(#fullpage:not([hidden])) .refs a::after{content:" — " attr(href);font-size:8pt;color:#555;word-break:break-all}
+  html:has(#fullpage:not([hidden])) sup.cite a{color:#111;text-decoration:none}
+  html:has(#fullpage:not([hidden])) .refs-num li::before{display:none!important}
+  html:has(#fullpage:not([hidden])) .topic-evs li,html:has(#fullpage:not([hidden])) .topic-evs button{padding-top:2px!important;padding-bottom:2px!important;min-height:0!important}
+  html:has(#fullpage:not([hidden])) .fp-printfoot{display:block;margin-top:1.4rem;padding-top:.5rem;border-top:1px solid #bbb;font-family:var(--ui);font-size:8pt;color:#555}
+}
