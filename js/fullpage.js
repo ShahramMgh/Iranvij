@@ -42,6 +42,12 @@ function articleHTML(v){
   return HV.canEdit(v)?'<p class="fp-muted"><em>No detailed article yet. Use “Edit article” to write one.</em></p>':'';
 }
 
+/* era frieze: each era has its own ornament band (css/tile.css, html[data-frieze]) */
+const FRIEZE={pal:"pre",epi:"pre",neo:"pre",chal:"pre",bronze:"elam",iron:"ach",ach:"ach",hel:"cls",par:"cls",sas:"sas"};
+HV.friezeFor=eraId=>FRIEZE[eraId]||"";
+function setFrieze(eraId){ const f=FRIEZE[eraId]; if(f)root.dataset.frieze=f; else delete root.dataset.frieze; }
+function eraOfYear(y){ const e=(HV.ERAS||[]).find(e=>y>=e.start&&y<e.end); return e?e.id:"later"; }
+
 function open(id){
   const v=HV.eventById(id); if(!v)return;
   curId=id; curDyn=null; curPeople=null; editing=false;
@@ -99,6 +105,7 @@ function wireRelated(){
 }
 
 function renderPeople(){
+  setFrieze(null);
   const p=curPeople; if(!p||p==="intro"){close();return;}
   const c=p.color||"#555";
   let h='';
@@ -147,6 +154,7 @@ function renderPeople(){
 }
 
 function renderPeopleIntro(){
+  setFrieze(null);
   const I=HV.PEOPLES_INTRO||{}, groups=HV.PEOPLE_GROUPS||[];
   let h='';
   h+='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button>'+
@@ -206,6 +214,7 @@ function openTopic(id){
 }
 HV.openTopic=openTopic;
 function renderTopic(){
+  setFrieze(null);
   const t=curTopic; if(!t){close();return;}
   const kind=TKINDS.find(k=>k.key===t.kind)||{label:"Topics"};
   const evs=topicEvents(t), SHOW=14;
@@ -257,6 +266,7 @@ function openYear(y){
 }
 HV.openYear=openYear;
 function renderYear(){
+  setFrieze(eraOfYear(curYear));
   const y=curYear, w=yWin(y);
   const era=(HV.ERAS||[]).find(e=>y>=e.start&&y<e.end)||(y>=2010?(HV.ERAS||[]).slice(-1)[0]:null);
   const dyns=(HV.DYNASTIES||[]).filter(d=>d.start!=null&&y>=d.start&&y<=d.end).sort((a,b)=>(a.group===b.group?0:a.group<b.group?-1:1)||a.start-b.start);
@@ -304,16 +314,18 @@ function renderYear(){
 }
 
 function dynCoins(dyn){
+  // coins of a dynasty, in reign order: each carries its king (v) when it comes from a king's entry
   const seen=new Set(), out=[];
   const isCoin=s=>/coin|dinar|drachm|daric|dirham|tetradrachm|stater|siglos|tanka|medallion/i.test(s||"");
-  (dyn.coins||[]).forEach(f=>{ if(f&&!seen.has(f)){seen.add(f); out.push({file:f,credit:"Coinage of the "+dyn.name+" · via Wikimedia Commons"});} });
-  (dyn.kingIds||[]).forEach(id=>{
-    const k=HV.eventById(id); if(!k)return;
+  const foreign=/byzant|heraclius|roman|solidus|denarius|aureus/i;   // rivals' coins shown on a shared event
+  (dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(Boolean).sort((a,b)=>a.y-b.y).forEach(k=>{
     [].concat(k.img||[], k.gallery||[]).forEach(im=>{
       const key=im.file||im.src; if(!key||seen.has(key))return;
-      if(isCoin(im.file)||isCoin(im.alt)||isCoin(im.credit)){seen.add(key); out.push(im);}
+      const txt=(im.file||"")+" "+(im.alt||"")+" "+(im.credit||"");
+      if(isCoin(txt)&&!foreign.test(txt)){seen.add(key); out.push({im:im,v:k});}
     });
   });
+  (dyn.coins||[]).forEach(f=>{ if(f&&!seen.has(f)){seen.add(f); out.push({im:{file:f,credit:"Coinage of the "+dyn.name+" · via Wikimedia Commons"},v:null});} });
   return out;
 }
 
@@ -328,6 +340,7 @@ function treeHTML(node){
 }
 function renderKingdom(){
   const dyn=curDyn; if(!dyn){close();return;}
+  setFrieze(dyn.era);
   const kings=(dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(Boolean);
   const coins=dynCoins(dyn);
   let h='';
@@ -365,11 +378,9 @@ function renderKingdom(){
     }).join("")+'</div>';
   }
   if(coins.length){
-    h+='<h3 class="fp-h">Coins</h3><div class="fp-gallery coin-gallery">'+coins.map(c=>{
-      const src=c.src||HV.commonsImg(c.file,520), full=c.src||HV.commonsImg(c.file,1400);
-      return '<figure><img loading="lazy" src="'+esc(src)+'" data-full="'+esc(full)+'" alt="'+esc(c.alt||"coin")+'">'+
-        (c.credit?'<figcaption>'+esc(c.credit)+'</figcaption>':'')+'</figure>';
-    }).join("")+'</div>';
+    h+='<h3 class="fp-h">Coin wall <span class="fp-hcount">'+coins.length+'</span></h3><div class="coin-wall">'+coins.map((x,i)=>
+      '<button type="button" class="coin-cell" data-ci="'+i+'" title="'+esc(x.v?x.v.t+' · '+x.v.d:(x.im.credit||dyn.name))+'"><img loading="lazy" src="'+
+      esc(imgSrc(x.im,240))+'" alt="'+esc(x.im.alt||(x.v?x.v.t:dyn.name)+" coin")+'"><span>'+esc(x.v?x.v.t.split(/[,—(]/)[0].trim():"Coinage")+'</span></button>').join("")+'</div>';
   }
   h+='<h3 class="fp-h">References</h3><ul class="refs"><li><a href="'+esc(dyn.url)+'" target="_blank" rel="noopener">Wikipedia — '+esc(dyn.name)+'</a></li></ul>';
   h+='<div class="fp-savebar"><button class="btn primary" id="fpKMap">Show on the map ↗</button></div>';
@@ -381,7 +392,11 @@ function renderKingdom(){
   root.querySelector("#fpClose").onclick=close;
   root.querySelectorAll(".king-card,.ftree [data-king]").forEach(c=>c.onclick=()=>open(c.dataset.king));
   const km=root.querySelector("#fpKMap"); if(km)km.onclick=()=>{const d=curDyn;close();HV.focusDynasty&&HV.focusDynasty(d);};
-  root.querySelectorAll(".king-map img, .coin-gallery img").forEach(img=>img.addEventListener("click",()=>{
+  root.querySelectorAll(".coin-wall [data-ci]").forEach(c=>c.onclick=()=>{
+    const x=coins[+c.dataset.ci]; if(x.v)open(x.v.id);
+    else openLightbox(imgSrc(x.im,1400),x.im.alt||dyn.name,x.im.credit||"");
+  });
+  root.querySelectorAll(".king-map img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"), cap=fig&&fig.querySelector("figcaption");
     openLightbox(img.getAttribute("data-full")||img.src, img.alt, cap?cap.textContent:"");
   }));
@@ -389,6 +404,7 @@ function renderKingdom(){
 
 function render(){
   const v=HV.eventById(curId); if(!v){close();return;}
+  setFrieze(v.e);
   const er=HV.eraById(v.e), hero=heroOf(v), can=HV.canEdit(v);
   const tags='<span class="tag">'+esc(HV.CATS[v.c].name)+'</span>'+
     (v.un?'<span class="tag unesco">'+esc(v.un)+'</span>':'')+

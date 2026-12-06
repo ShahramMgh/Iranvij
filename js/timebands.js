@@ -24,10 +24,21 @@
   /* keep each bar's label at the left edge of the viewport while any part of
      the bar is on screen; for a dynasty, append the ruler reigning at that
      moment ("Samanid Empire · Nuh II ibn Mansur"), updated as you scroll */
+  /* the header frieze takes the ornament of the era at the centre of the timeline */
+  var lastFrieze = null;
+  function eraFrieze(px) {
+    if (!window.HV || !HV.friezeFor || !gmGlobal.length) return;
+    var id = "later";
+    for (var i = 0; i < gmGlobal.length; i++) { var m = gmGlobal[i]; if (px >= m.x0 - 40 && px <= m.x0 + m.span) { id = m.id; break; } }
+    var f = HV.friezeFor(id);
+    if (f === lastFrieze) return; lastFrieze = f;
+    if (f) document.documentElement.setAttribute("data-frieze", f); else document.documentElement.removeAttribute("data-frieze");
+  }
   function positionLabels() {
     if (!scrollEl) return;
     var sl = scrollEl.scrollLeft, pad = 7;
     var vy = yearAtPx(sl + pad);
+    eraFrieze(sl + scrollEl.clientWidth / 2);
     for (var i = 0; i < labelBands.length; i++) {
       var b = labelBands[i];
       if (b.rulers && b.rulers.length && vy != null) {
