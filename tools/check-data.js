@@ -1,0 +1,239 @@
+#!/usr/bin/env node
+/* ============================================================
+   histoviz — data-integrity checks.
+   Loads the data files the way the browser does and checks that they agree
+   with each other: ids, links, dates, references, trees, tours, the world
+   strip and the Persian names.
+
+     node tools/check-data.js            offline checks
+     node tools/check-data.js --images   also asks Wikimedia Commons that
+                                         every image file exists (network)
+
+   Exit code 1 if any error is found; warnings do not fail the run.
+   ============================================================ */
+"use strict";
+const fs = require("fs"), path = require("path"), vm = require("vm");
+const ROOT = path.join(__dirname, "..");
+const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "topics.js", "trees.js", "world.js", "tours.js", "i18n.js"];
+
+/* ---------- load ---------- */
+const store = {};
+const win = { HV: {}, HV_LANG: "en" };
+const ctx = vm.createContext({
+  window: win, console,
+  document: { documentElement: { classList: { add() {} }, setAttribute() {} }, readyState: "complete",
+    addEventListener() {}, querySelector() { return null; }, getElementById() { return null; } },
+  location: { search: "", hash: "", href: "", pathname: "/" },
+  localStorage: { getItem: k => store[k] || null, setItem: (k, v) => { store[k] = String(v); } },
+  URLSearchParams, requestAnimationFrame() {}, MutationObserver: function () { this.observe = () => {}; }
+});
+for (const f of FILES) {
+  const src = fs.readFileSync(path.join(ROOT, "js", f), "utf8");
+  try { vm.runInContext(src, ctx, { filename: f }); }
+  catch (e) { console.error("✗ cannot load js/" + f + ": " + e.message); process.exit(1); }
+}
+const W = win;
+const EV = W.EV, ERAS = W.ERAS, CATS = W.CATS, REIGNS = W.REIGNS || {}, ENRICH = W.ENRICH || {};
+const DYN = W.DYNASTIES || [], TOPICS = W.TOPICS || [], KINDS = W.TOPIC_KINDS || [], TREES = W.TREES || {};
+const TOURS = W.TOURS || [], WORLD = W.WORLD || [], PEOPLES = W.PEOPLES || [], PGROUPS = W.PEOPLE_GROUPS || [];
+
+/* ---------- report ---------- */
+const errors = [], warns = [];
+const err = (area, msg) => errors.push("[" + area + "] " + msg);
+const warn = (area, msg) => warns.push("[" + area + "] " + msg);
+
+const byId = new Map(), eraById = new Map(ERAS.map(e => [e.id, e]));
+const isNum = n => typeof n === "number" && isFinite(n);
+
+/* ---------- events ---------- */
+EV.forEach((v, i) => {
+  const at = v.id || ("#" + i);
+  if (!v.id) err("events", "entry " + i + " has no id");
+  else if (byId.has(v.id)) err("events", "duplicate id " + v.id + " (" + byId.get(v.id).t + " / " + v.t + ")");
+  else byId.set(v.id, v);
+  if (!v.t || !String(v.t).trim()) err("events", at + " has no title");
+  if (!eraById.has(v.e)) err("events", at + " has unknown era '" + v.e + "'");
+  if (!CATS[v.c]) err("events", at + " has unknown category '" + v.c + "'");
+  if (!isNum(v.y)) err("events", at + " has no numeric year");
+  if (!isNum(v.lat) || !isNum(v.lng)) err("events", at + " has no coordinates");
+  else if (Math.abs(v.lat) > 90 || Math.abs(v.lng) > 180) err("events", at + " has impossible coordinates " + v.lat + "," + v.lng);
+  if (!v.d) warn("events", at + " (" + v.t + ") has no display date");
+  const er = eraById.get(v.e);
+  if (er && isNum(v.y) && v.c !== "museum" && v.c !== "diaspora" && ((v.y < er.start - 300 && er !== ERAS[0]) || v.y > er.end + 300))
+    warn("events", at + " (" + v.t + ", " + v.y + ") lies well outside its era " + er.id + " (" + er.start + "…" + er.end + ")");
+});
+
+/* ---------- reigns ---------- */
+Object.keys(REIGNS).forEach(id => {
+  const r = REIGNS[id];
+  if (!byId.has(id)) err("reigns", "reign for unknown entry " + id);
+  if (!Array.isArray(r) || r.length !== 2 || !isNum(r[0]) || !isNum(r[1])) err("reigns", id + " is not [start, end]");
+  else if (r[0] > r[1]) err("reigns", id + " ends before it starts: " + r.join(" → "));
+});
+
+/* links: web addresses, or pages of this site (the file must exist, and its #anchor too) */
+const pageIds = {};
+function checkUrl(url, where, area) {
+  if (/^https?:\/\//.test(url)) return;
+  const m = /^([\w.-]+\.html)(?:#([\w-]+))?$/.exec(url);
+  if (!m) { err(area, where + " has a bad url: " + url); return; }
+  const file = path.join(ROOT, m[1]);
+  if (!fs.existsSync(file)) { err(area, where + " links to a missing page: " + m[1]); return; }
+  if (m[2]) {
+    if (!pageIds[m[1]]) pageIds[m[1]] = new Set((fs.readFileSync(file, "utf8").match(/\bid="([^"]+)"/g) || []).map(x => x.slice(4, -1)));
+    if (!pageIds[m[1]].has(m[2])) err(area, where + " links to #" + m[2] + ", which " + m[1] + " does not have");
+  }
+}
+
+/* ---------- enrichment ---------- */
+const images = new Map();   // file -> where it is used
+const noteImg = (im, where) => {
+  if (!im || typeof im !== "object") { err("images", where + ": empty image entry"); return; }
+  if (!im.file && !im.src) err("images", where + ": image without file or src");
+  if (im.file) { if (!images.has(im.file)) images.set(im.file, where); }
+};
+Object.keys(ENRICH).forEach(id => {
+  const x = ENRICH[id];
+  if (!byId.has(id)) err("enrich", "enrichment for unknown entry " + id);
+  (x.related || []).forEach(r => { if (!byId.has(r)) err("enrich", id + " links to unknown entry " + r); if (r === id) warn("enrich", id + " is related to itself"); });
+  (x.refs || []).forEach((r, i) => {
+    if (!r || !r.url || !r.label) err("enrich", id + " reference " + (i + 1) + " lacks url or label");
+    else checkUrl(r.url, id + " reference " + (i + 1), "enrich");
+  });
+  [].concat(x.img || [], x.gallery || []).forEach(im => noteImg(im, id));
+});
+
+/* ---------- dynasties ---------- */
+const dynIds = new Set();
+DYN.forEach(d => {
+  if (dynIds.has(d.id)) err("dynasties", "duplicate dynasty " + d.id); dynIds.add(d.id);
+  if (!eraById.has(d.era)) err("dynasties", d.id + " has unknown era '" + d.era + "'");
+  if (!isNum(d.start) || !isNum(d.end) || d.start > d.end) err("dynasties", d.id + " has bad years " + d.start + " → " + d.end);
+  (d.kingIds || []).forEach(k => { if (!byId.has(k)) err("dynasties", d.id + " lists unknown entry " + k); });
+  if (!(d.kingIds || []).length) warn("dynasties", d.id + " has no rulers matched");
+  if (d.url && !/^https?:\/\//.test(d.url)) err("dynasties", d.id + " has a bad url");
+  if (d.map) noteImg({ file: d.map }, "dynasty " + d.id + " map");
+  (d.coins || []).forEach(c => noteImg({ file: c }, "dynasty " + d.id + " coins"));
+});
+
+/* ---------- topics ---------- */
+const kindKeys = new Set(KINDS.map(k => k.key)), topicIds = new Set();
+TOPICS.forEach(t => {
+  if (topicIds.has(t.id)) err("topics", "duplicate topic " + t.id); topicIds.add(t.id);
+  if (!kindKeys.has(t.kind)) err("topics", t.id + " has unknown kind '" + t.kind + "'");
+  (t.ev || []).forEach(e => { if (!byId.has(e)) err("topics", t.id + " lists unknown entry " + e); });
+  if (t.kw) { try { new RegExp(t.kw, "i"); } catch (e) { err("topics", t.id + " keyword pattern does not compile: " + e.message); } }
+  if (t.lat != null && (!isNum(t.lat) || !isNum(t.lng))) err("topics", t.id + " has bad coordinates");
+  const nRefs = (t.refs || []).length;
+  (t.refs || []).forEach((r, i) => { if (!r || !r.url || !/^https?:\/\//.test(r.url) || !r.label) err("topics", t.id + " reference " + (i + 1) + " is incomplete"); });
+  [].concat(t.body || []).forEach((p, i) => {
+    (String(p).match(/\[(\d+(?:,\s*\d+)*)\]/g) || []).forEach(m => m.replace(/[\[\]]/g, "").split(/,\s*/).forEach(n => {
+      if (+n < 1 || +n > nRefs) err("topics", t.id + " paragraph " + (i + 1) + " cites [" + n + "] but has " + nRefs + " references");
+    }));
+  });
+  if (t.img) noteImg(typeof t.img === "string" ? { file: t.img } : t.img, "topic " + t.id);
+  (t.gallery || []).forEach(im => noteImg(im, "topic " + t.id));
+});
+
+/* ---------- family trees ---------- */
+Object.keys(TREES).forEach(k => {
+  if (!dynIds.has(k)) err("trees", "tree '" + k + "' matches no dynasty");
+  const seen = new Set();
+  (function walk(n, depth) {
+    if (!n || !n.n) { err("trees", k + ": node without a name"); return; }
+    if (n.id && !byId.has(n.id)) err("trees", k + ": " + n.n + " links to unknown entry " + n.id);
+    if (n.m && n.m.id && !byId.has(n.m.id)) err("trees", k + ": spouse of " + n.n + " links to unknown entry " + n.m.id);
+    if (n.id && n.k) { if (seen.has(n.id)) warn("trees", k + ": " + n.n + " (" + n.id + ") appears twice as a ruler"); seen.add(n.id); }
+    if (depth > 60) { err("trees", k + ": tree deeper than 60 levels, a loop?"); return; }
+    (n.c || []).forEach(c => walk(c, depth + 1));
+  })(TREES[k].root, 0);
+});
+
+/* ---------- tours ---------- */
+const tourIds = new Set();
+TOURS.forEach(t => {
+  if (tourIds.has(t.id)) err("tours", "duplicate tour " + t.id); tourIds.add(t.id);
+  if (!/^[a-z]+$/.test(t.id)) err("tours", t.id + ": tour ids must be lower-case letters (used in #tour=)");
+  (t.steps || []).forEach((s, i) => {
+    if (!byId.has(s.ev)) err("tours", t.id + " stop " + (i + 1) + " points to unknown entry " + s.ev);
+    if (!s.text || s.text.length < 20) warn("tours", t.id + " stop " + (i + 1) + " has little or no narration");
+  });
+  if ((t.steps || []).length < 3) warn("tours", t.id + " has fewer than 3 stops");
+});
+
+/* ---------- world strip ---------- */
+WORLD.forEach(row => {
+  let prev = null;
+  row.periods.forEach(p => {
+    const [n, s, e] = p;
+    if (!isNum(s) || !isNum(e) || s >= e) err("world", row.key + ": " + n + " has bad years " + s + " → " + e);
+    if (prev && s < prev[2]) err("world", row.key + ": " + n + " overlaps " + prev[0]);
+    if (prev && s > prev[2] + 2) warn("world", row.key + ": gap of " + (s - prev[2]) + " years between " + prev[0] + " and " + n);
+    prev = p;
+  });
+});
+
+/* ---------- peoples ---------- */
+const peopleIds = new Set(PEOPLES.map(p => p.id));
+PGROUPS.forEach(g => (g.ids || []).forEach(id => { if (!peopleIds.has(id)) err("peoples", "group '" + g.key + "' lists unknown people " + id); }));
+PEOPLES.forEach(p => {
+  (p.related || []).forEach(r => {
+    const m = /^(dyn|ppl|ev|topic):(.+)$/.exec(r), kind = m ? m[1] : "", id = m ? m[2] : r;
+    const ok = kind === "dyn" ? dynIds.has(id) : kind === "ppl" ? peopleIds.has(id) : kind === "ev" ? byId.has(id) : kind === "topic" ? topicIds.has(id) : (peopleIds.has(id) || byId.has(id));
+    if (!ok) err("peoples", p.id + " is related to unknown " + (kind || "id") + " " + id);
+  });
+  (p.refs || []).forEach((r, i) => { if (!r || !r.url || !r.label) err("peoples", p.id + " reference " + (i + 1) + " is incomplete"); else checkUrl(r.url, p.id + " reference " + (i + 1), "peoples"); });
+  [].concat(p.img || []).forEach(im => noteImg(typeof im === "string" ? { file: im } : im, "people " + p.id));
+});
+
+/* ---------- Persian interface ---------- */
+if (W.HVi18n) {
+  ctx.window.HV_LANG = "fa";
+  const src = fs.readFileSync(path.join(ROOT, "js", "i18n.js"), "utf8");
+  const fa = s => { const m = new RegExp('(?:^|[,{\\s])' + s + ':"([^"]+)"').exec(src); return m && m[1]; };
+  ERAS.forEach(e => { if (!fa(e.id)) warn("persian", "era " + e.id + " has no Persian name"); });
+  DYN.forEach(d => { if (!fa(d.id)) warn("persian", "dynasty " + d.id + " (" + d.name + ") has no Persian name"); });
+  Object.keys(CATS).forEach(c => { if (!fa(c)) warn("persian", "category " + c + " has no Persian name"); });
+  WORLD.forEach(r => r.periods.forEach(p => { if (src.indexOf('"' + p[0] + '":') < 0) warn("persian", "world period '" + p[0] + "' has no Persian name"); }));
+  TOURS.forEach(t => { if (!t.fa) warn("persian", "tour " + t.id + " has no Persian title"); });
+}
+
+/* ---------- images on Commons (optional, network) ---------- */
+async function checkImages() {
+  const files = [...images.keys()];
+  let missing = 0;
+  for (let i = 0; i < files.length; i += 50) {
+    const batch = files.slice(i, i + 50);
+    const url = "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&titles=" +
+      encodeURIComponent(batch.map(f => "File:" + f).join("|"));
+    let data = null;
+    for (let tries = 0; tries < 6 && !data; tries++) {
+      try {
+        const r = await fetch(url, { headers: { "User-Agent": "histoviz-data-check/1.0" } });
+        if (r.ok) data = await r.json();
+      } catch (e) { /* network hiccup: retry */ }
+      if (!data) await new Promise(res => setTimeout(res, 4000 * (tries + 1)));   // rate limit: back off
+    }
+    if (!data) { err("images", "Commons did not answer for files " + (i + 1) + "–" + (i + batch.length)); continue; }
+    const norm = {}; (data.query.normalized || []).forEach(n => norm[n.to] = n.from);
+    (data.query.pages || []).forEach(p => {
+      if (p.missing) { missing++; const f = (norm[p.title] || p.title).replace(/^File:/, ""); err("images", "missing on Commons: " + f + " (used by " + (images.get(f) || "?") + ")"); }
+    });
+    process.stdout.write("\r  images checked: " + Math.min(i + 50, files.length) + " / " + files.length);
+    await new Promise(res => setTimeout(res, 1000));
+  }
+  process.stdout.write("\n");
+  return missing;
+}
+
+(async () => {
+  console.log("histoviz data check — " + EV.length + " entries, " + Object.keys(ENRICH).length + " enriched, " +
+    DYN.length + " dynasties, " + TOPICS.length + " topic pages, " + Object.keys(TREES).length + " trees, " +
+    TOURS.length + " tours, " + images.size + " image files");
+  if (process.argv.includes("--images")) await checkImages();
+  const show = (list, mark, limit) => { list.slice(0, limit).forEach(l => console.log("  " + mark + " " + l)); if (list.length > limit) console.log("  … and " + (list.length - limit) + " more"); };
+  if (warns.length) { console.log("\nWarnings (" + warns.length + "):"); show(warns, "!", process.argv.includes("--all") ? 1e9 : 40); }
+  if (errors.length) { console.log("\nErrors (" + errors.length + "):"); show(errors, "✗", 1e9); }
+  console.log("\n" + (errors.length ? "✗ " + errors.length + " error(s)" : "✓ no errors") + ", " + warns.length + " warning(s)");
+  process.exit(errors.length ? 1 : 0);
+})();

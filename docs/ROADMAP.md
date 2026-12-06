@@ -107,6 +107,6 @@ Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Ph
 - [x] Print / PDF export of articles
 
 ### Phase E — Under the hood
-- [ ] Lazy-load `enrich.js`
-- [ ] Merge `style.css` + `redesign.css` + `tile.css` into one stylesheet
-- [ ] Automatic data-integrity checks (ids, related links, reigns, coordinates, images)
+- [x] Lazy-load `enrich.js` (loads after the first render)
+- [x] Merge stylesheets: `style.css` + `redesign.css` → `base.css`; `tile.css` kept separate because the plateau timeline page loads it alone and the Elamite pages need it after their own styles
+- [x] Automatic data-integrity checks: `node tools/check-data.js` (add `--images` to verify every file on Wikimedia Commons)

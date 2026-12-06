@@ -81,6 +81,7 @@ var CAT = {site:"جاها و بقایای انسانی",state:"پادشاهی‌
  museum:"موزه‌های هنر ایرانی",resistance:"ایستادگی و شورش‌ها"};
 var WORLD = {"Mesopotamia, Greece & Rome":"میان‌رودان، یونان و روم","India":"هند","China":"چین",
  "Ubaid culture":"فرهنگ عبید","Uruk period":"دورهٔ اوروک","Sumerian city-states":"دولت‌شهرهای سومری","Akkadian empire":"شاهنشاهی اکد",
+ "Gutian period":"دورهٔ گوتی","Isin–Larsa period":"دورهٔ ایسین و لارسا","Warring States, last years":"واپسین سال‌های دولت‌های متخاصم",
  "Ur III":"دودمان سوم اور","Old Babylonian period":"بابل کهن","Kassite Babylonia":"بابل کاسی","Middle Assyria":"آشور میانه",
  "Neo-Assyrian empire":"شاهنشاهی آشور نو","Neo-Babylonian empire":"شاهنشاهی بابل نو","Persian Babylonia · Archaic Greece":"بابل در دست پارس · یونان کهن",
  "Classical Greece":"یونان کلاسیک","Hellenistic world · Roman Republic":"جهان هلنی · جمهوری روم","Roman empire":"امپراتوری روم",
