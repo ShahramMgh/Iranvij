@@ -101,10 +101,10 @@ Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Ph
 - [x] Persian-language version (RTL): interface, period/dynasty/theme names and Persian-numeral dates on the atlas page; entry texts still English
 
 ### Phase D — Polish
-- [ ] Per-era frieze colours
-- [ ] Coin walls on dynasty pages
-- [ ] Guided tours
-- [ ] Print / PDF export of articles
+- [x] Per-era frieze colours (an ornament per era, following the timeline)
+- [x] Coin walls on dynasty pages
+- [x] Guided tours (four tours, 31 stops)
+- [x] Print / PDF export of articles
 
 ### Phase E — Under the hood
 - [ ] Lazy-load `enrich.js`
