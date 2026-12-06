@@ -1,0 +1,14 @@
+#!/bin/sh
+# histoviz pre-commit: run the data-integrity checks when a commit touches the data.
+# Install: cp tools/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+# Skip once (not recommended): git commit --no-verify
+DATA='^js/(data|enrich|dynasties|peoples|topics|trees|world|tours|i18n)\.js$'
+if git diff --cached --name-only --diff-filter=ACM | grep -Eq "$DATA"; then
+  if ! command -v node >/dev/null 2>&1; then echo "pre-commit: node not found, data check skipped"; exit 0; fi
+  # check the staged versions, not whatever is in the working tree
+  tmp=$(mktemp -d) || exit 1
+  trap 'rm -rf "$tmp"' EXIT
+  git checkout-index --prefix="$tmp/" -a || exit 1
+  node "$tmp/tools/check-data.js" || { echo; echo "pre-commit: data check failed; commit stopped."; exit 1; }
+fi
+exit 0
