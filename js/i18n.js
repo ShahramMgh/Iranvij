@@ -57,7 +57,8 @@ var D = {
  "Who ruled in Iran":"فرمانروایان ایران","Elsewhere in the world":"جاهای دیگر جهان","Iran and the world in":"ایران و جهان در سال",
  "Year snapshot":"نمای یک سال","Reigned":"فرمانروایی کرد","debated or indirect link":"پیوند نامطمئن یا غیرمستقیم","reigned":"به فرمانروایی رسید",
  "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"باز کردن صفحه",
- "details ›":"جزئیات ‹","details":"جزئیات","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
+ "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن مدخل","‹ Previous":"قبلی ›","Next ›":"بعدی ‹","Finish":"پایان",
+ "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"جزئیات ‹","details":"جزئیات","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
  "Entry texts are in English for now.":"متن مدخل‌ها فعلاً به انگلیسی است."
 };
 
@@ -120,6 +121,8 @@ var PATTERNS = [
   [/^(early |late |mid-|mid )?(\d+)(st|nd|rd|th)(?:[–-](\d+)(?:st|nd|rd|th))? centur(y|ies) (BCE|CE)$/, function (m) {
     var pre = {"early ":"اوایل ","late ":"اواخر ","mid-":"میانهٔ ","mid ":"میانهٔ "}[m[1] || ""] || "";
     return pre + (m[5] === "ies" ? "سده‌های " : "سدهٔ ") + digits(m[2]) + (m[4] ? "\u200F – \u200F" + digits(m[4]) : "") + " " + (m[6] === "BCE" ? "پ.م." : "م."); }],
+  [/^(\d+) stops$/, function (m) { return digits(m[1]) + " ایستگاه"; }],
+  [/^(\d+) \/ (\d+)$/, function (m) { return digits(m[1]) + " از " + digits(m[2]); }],
   [/^Show all (\d+)$/, function (m) { return "نمایش همهٔ " + digits(m[1]); }]
 ];
 function tr(s) {

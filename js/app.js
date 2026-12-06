@@ -418,9 +418,10 @@ function filterRange(key,label,start,end,year){
 
 /* focus the map + political layer on a dynasty (kingdom page → "Show on the map") */
 /* narrow the period rail to [from,to] (and draw the political map for `year` if that layer is on) */
-function showPeriod(from,to,year){
+function showPeriod(from,to,year,opt){
   const a=$("#timeFrom"),b=$("#timeTo"); if(!a||!b)return;
   a.value=Math.max(+a.min,from); b.value=Math.min(+b.max,to); a.dispatchEvent(new Event("change"));
+  if(opt&&opt.quiet)return;
   map.setView(HOME_CENTER,HOME_ZOOM);
   toast((from<0?Math.abs(from)+" BCE":from+" CE")+" – "+(to<0?Math.abs(to)+" BCE":to+" CE"));
 }
@@ -835,7 +836,17 @@ function focusMap(v){
   map.flyTo([v.lat,v.lng],Math.max(map.getZoom(),7),{duration:.6});
   if(mk)cluster.zoomToShowLayer(mk,()=>{mk.openPopup();});
 }
-function selectEvent(id){
+/* lighter than resetAll: clears what could hide an entry (navigator filter, themes, flags, search) */
+function clearFilters(){
+  activeFilter=null; try{highlightTree();}catch(e){}
+  active.clear(); Object.keys(CATS).forEach(k=>active.add(k));
+  document.querySelectorAll("#chips .chip").forEach(b=>b.setAttribute("aria-pressed","true"));
+  flags.unesco=false; flags.debated=false;
+  const fu=$("#fUnesco"),fd=$("#fDebated");
+  if(fu)fu.setAttribute("aria-pressed","false"); if(fd)fd.setAttribute("aria-pressed","false");
+  query=""; qTerms=[]; const se=$("#search"); if(se)se.value=""; try{renderSearchPages();}catch(e){}
+}
+function selectEvent(id,opt){
   const v=byId[id]; if(!v)return;
   if(activeId&&markersByIdx[activeId]){const pm=markersByIdx[activeId];pm.setStyle(baseStyle(byId[activeId].c));pm.setRadius(6);}
   const pc=document.querySelector('.tl-item.active'); if(pc)pc.classList.remove("active");
@@ -850,6 +861,7 @@ function selectEvent(id){
     map.flyTo([v.lat,v.lng],Math.max(map.getZoom(),6),{duration:.6});  // gentle; no forced un-clustering
     setTimeout(()=>{try{if(map.hasLayer(mk))mk.openPopup();}catch(e){}},650);
   }
+  if(opt&&opt.noPanel)return;
   fillPanel(v); openPanel();
   history.replaceState(null,"","#"+id);
 }
@@ -1211,7 +1223,7 @@ Object.assign(HV,{
   eventById:id=>byId[id],
   eraById:id=>ERAS.find(e=>e.id===id),
   eraShort,ERA_ICON,
-  selectEvent,render,toast,
+  selectEvent,render,toast,clearFilters,
   isAdmin,canEdit,currentUser,
   saveEventContent,eraForYear,commonsImg,commonsPage,
   DYNASTIES:DYN, dynastyById:id=>DYN.find(d=>d.id===id), focusDynasty, focusPlace, showPeriod,
