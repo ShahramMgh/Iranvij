@@ -570,11 +570,17 @@ window.addEventListener("hashchange",()=>{
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){openKingdom(k[1]);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))open(m[1]);
 });
-(function(){
+/* when the enrichment arrives, redraw the open page so it gains its photos, text and references */
+document.addEventListener("hv:enriched",()=>{
+  if(root.hidden||editing)return;
+  if(curId)render(); else if(curDyn)renderKingdom(); else if(curTopic)renderTopic(); else if(curYear!=null)renderYear();
+});
+/* a page linked directly (#full=, #kingdom=, …) opens once the enrichment is in */
+(HV.enrichReady||Promise.resolve()).then(()=>{
   const yy=/(?:^|#)year=(-?\d+)/.exec(location.hash); if(yy){setTimeout(()=>openYear(+yy[1]),400);return;}
   const tp=/(?:^|#)topic=([^&]+)/.exec(location.hash); if(tp&&topicById(tp[1])){setTimeout(()=>openTopic(tp[1]),400);return;}
   const pp=/(?:^|#)people=([^&]+)/.exec(location.hash); if(pp){setTimeout(()=>openPeople(pp[1]),400);return;}
   const k=/(?:^|#)kingdom=([^&]+)/.exec(location.hash); if(k&&HV.dynastyById&&HV.dynastyById(k[1])){setTimeout(()=>openKingdom(k[1]),400);return;}
   const m=/(?:^|#)full=([^&]+)/.exec(location.hash); if(m&&HV.eventById(m[1]))setTimeout(()=>open(m[1]),400);
-})();
+});
 })();

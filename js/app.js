@@ -6,9 +6,11 @@
 "use strict";
 const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
-// Merge additive enrichment (photos, body, refs, related) from js/enrich.js, keyed by id.
-const ENRICH=window.ENRICH||{};
-Object.keys(ENRICH).forEach(id=>{if(byId[id])Object.assign(byId[id],ENRICH[id]);});
+/* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
+   first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
+const ENRICH_SRC="js/enrich.js?v=28";
+function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
+const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
 
 const active=new Set(Object.keys(CATS));
@@ -469,7 +471,7 @@ const HS=window.HVSearch;
 let qTerms=[];
 const hayCache=new WeakMap();
 function hayOf(v,er){
-  const key=(v.t||"")+"|"+(v.x||"").length; let c=hayCache.get(v);
+  const key=(v.t||"")+"|"+(v.x||"").length+"|"+(v.body?[].concat(v.body).join("").length:0); let c=hayCache.get(v);
   if(!c||c.key!==key){c={key,h:HS?HS.hay([v.t,v.p,v.x,v.body&&[].concat(v.body).join(" "),v.d,CATS[v.c].name,er&&er.name].join(" ")):""}; hayCache.set(v,c);}
   return c.h;
 }
@@ -1277,6 +1279,17 @@ readURL();
 urlReady=true;
 render();
 refreshAuth();
+HV.enrichReady=enrichPreloaded?Promise.resolve(true):new Promise(res=>{
+  const s=document.createElement("script"); s.src=ENRICH_SRC; s.async=true;
+  s.onload=()=>{
+    mergeEnrich(); applyOverrides();          // the reader's own edits win over the shipped enrichment
+    render();                                 // "read more" marks and full-text search now see the articles
+    if(activeId&&byId[activeId]&&panel.classList.contains("show")&&!panel.classList.contains("polity-mode"))fillPanel(byId[activeId]);
+    document.dispatchEvent(new Event("hv:enriched")); res(true);
+  };
+  s.onerror=()=>res(false);
+  document.head.appendChild(s);
+});
 window.addEventListener("load",()=>map.invalidateSize());
 window.addEventListener("resize",()=>map.invalidateSize());
 window.addEventListener("hashchange",()=>{const id=location.hash.replace("#","");if(byId[id])selectEvent(id);});
