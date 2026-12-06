@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proto-Elamite Sign List — Complete Catalogue · The Iranian Heritage</title>
+<meta name="description" content="Complete reference catalogue of all documented Proto-Elamite signs: M-numbers, numerical N-signs, frequency tiers, semantic categories, and CDLI links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<style>
+/* ── Hero ────────────────────────────────────────────────── */
+.sl-hero{
+  background:var(--surface);border-bottom:1px solid var(--rule);
+  padding:clamp(2.5rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.5rem);
+}
+.sl-title{
+  font-family:var(--display);font-size:clamp(1.6rem,3.5vw,2.4rem);
+  font-weight:400;line-height:1.2;margin:0 0 .7rem;color:var(--ink);
+}
+.sl-title span{display:block;font-size:.5em;color:var(--muted);margin-top:.3rem;letter-spacing:.02em}
+.sl-lead{font-size:.93rem;line-height:1.72;color:var(--muted);max-width:76ch;margin:.5rem 0 1.2rem}
+.sl-stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.sl-stat{
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 18%,var(--rule));
+  border-radius:var(--r-sm);padding:.45rem .85rem;
+}
+.sl-stat b{font-family:var(--display);font-size:1.1rem;font-weight:400;color:var(--ink)}
+.sl-stat span{font-size:.72rem;color:var(--muted);display:block;letter-spacing:.02em}
+
+/* ── Controls bar ───────────────────────────────────────── */
+.sl-controls{
+  position:sticky;top:0;z-index:40;
+  background:color-mix(in srgb,var(--surface) 96%,transparent);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--rule);
+  padding:.6rem 0;
+}
+.sl-controls-in{
+  max-width:var(--wrap,1200px);margin:0 auto;padding:0 clamp(.75rem,3vw,2rem);
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+}
+.sl-search{
+  flex:1;min-width:160px;max-width:280px;
+  padding:.42rem .75rem;border:1px solid var(--rule);border-radius:var(--r-sm);
+  background:var(--surface2);color:var(--ink);font-size:.875rem;font-family:inherit;
+}
+.sl-search:focus{outline:2px solid var(--lapis);outline-offset:1px}
+.sl-filters{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.sl-filter-btn{
+  padding:.3rem .75rem;border:1px solid var(--rule);border-radius:20px;
+  background:var(--surface2);color:var(--muted);font-size:.78rem;cursor:pointer;
+  font-family:var(--display);letter-spacing:.02em;transition:all .15s;white-space:nowrap;
+}
+.sl-filter-btn:hover{border-color:var(--lapis);color:var(--lapis)}
+.sl-filter-btn.active{
+  background:var(--lapis);color:#fff;border-color:var(--lapis);
+}
+.sl-count{
+  margin-left:auto;font-size:.78rem;color:var(--muted);white-space:nowrap;
+  font-family:var(--display);
+}
+
+/* ── Sign table ─────────────────────────────────────────── */
+.sl-wrap{max-width:var(--wrap,1200px);margin:0 auto;padding:1.2rem clamp(.75rem,3vw,2rem) 3rem}
+.sl-table-wrap{overflow-x:auto;margin-top:.6rem}
+.sl-table{width:100%;border-collapse:collapse;font-size:.875rem}
+.sl-table thead th{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+  font-family:var(--display);font-weight:400;font-size:.8rem;letter-spacing:.03em;
+  padding:.5rem .7rem;text-align:left;border-bottom:2px solid var(--rule);
+  white-space:nowrap;cursor:pointer;user-select:none;
+}
+.sl-table thead th:hover{color:var(--lapis)}
+.sl-table thead th.sorted-asc::after{content:" ↑"}
+.sl-table thead th.sorted-desc::after{content:" ↓"}
+.sl-table tbody tr{border-bottom:1px solid var(--rule);transition:background .1s}
+.sl-table tbody tr:hover{background:color-mix(in srgb,var(--lapis) 5%,transparent)}
+.sl-table tbody tr.hidden{display:none}
+.sl-table td{padding:.42rem .7rem;vertical-align:middle}
+.sl-table td.sign-id-col{
+  font-family:var(--display);font-weight:400;font-size:.92rem;
+  color:var(--lapis);min-width:4.5rem;white-space:nowrap;
+}
+.sl-table td.sign-svg-col{width:56px;text-align:center}
+.sl-table td.sign-svg-col svg{width:38px;height:38px;display:inline-block;vertical-align:middle}
+.sl-table td.sign-svg-col .no-svg{
+  width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px dashed var(--rule);border-radius:4px;font-size:.65rem;color:var(--muted);
+}
+.tier-a{color:#2a7a2a;font-weight:700}
+.tier-b{color:var(--lapis)}
+.tier-c{color:var(--muted)}
+.tier-d{color:color-mix(in srgb,var(--muted) 60%,transparent);font-style:italic}
+.sl-table .variants{font-size:.75rem;color:var(--muted)}
+.sl-table .cat-tag{
+  display:inline-block;font-size:.7rem;padding:.08em .4em;border-radius:3px;
+  font-family:var(--display);letter-spacing:.02em;
+  background:color-mix(in srgb,var(--lapis) 10%,transparent);
+  color:var(--lapis);
+}
+.sl-table .cdli-link{font-size:.75rem;color:var(--lapis)}
+.sl-table .cdli-link:hover{text-decoration:underline}
+.sl-table .sign-notes{font-size:.8rem;color:var(--muted)}
+/* Category colours */
+.cat-cereals{background:color-mix(in srgb,var(--gold) 12%,transparent);color:var(--gold) !important}
+.cat-animal{background:color-mix(in srgb,#6a3e1a 12%,transparent);color:#6a3e1a !important}
+:root[data-theme="dark"] .cat-animal{color:#c0883a !important}
+.cat-human{background:color-mix(in srgb,#2a6a4a 12%,transparent);color:#2a6a4a !important}
+:root[data-theme="dark"] .cat-human{color:#5dc8a0 !important}
+.cat-vessel{background:color-mix(in srgb,var(--lapis) 12%,transparent);color:var(--lapis) !important}
+.cat-numeric{background:color-mix(in srgb,#7a2a6a 12%,transparent);color:#7a2a6a !important}
+:root[data-theme="dark"] .cat-numeric{color:#e07ad0 !important}
+.cat-admin{background:color-mix(in srgb,#3a3a6a 12%,transparent);color:#3a3a6a !important}
+:root[data-theme="dark"] .cat-admin{color:#9090e0 !important}
+.cat-hapax{background:color-mix(in srgb,var(--muted) 10%,transparent);color:var(--muted) !important}
+
+/* ── Sections ───────────────────────────────────────────── */
+.sl-section{padding:1.6rem 0 0}
+.sl-section-head{margin-bottom:.8rem}
+.sl-section-head h2{
+  font-family:var(--display);font-size:1.15rem;font-weight:400;
+  color:var(--ink);border-bottom:2px solid var(--lapis);padding-bottom:.3rem;
+  display:inline-block;
+}
+.sl-section-head p{font-size:.87rem;color:var(--muted);line-height:1.65;max-width:76ch;margin:.4rem 0 0}
+
+/* ── Hapax section ──────────────────────────────────────── */
+.sl-hapax-box{
+  background:color-mix(in srgb,var(--surface2) 70%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-sm);
+  padding:1rem 1.2rem;margin-top:.8rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  font-size:.875rem;line-height:1.68;
+}
+.sl-hapax-box .hapax-num{
+  font-family:var(--display);font-size:2.4rem;font-weight:400;
+  color:var(--muted);line-height:1;text-align:center;
+}
+.sl-hapax-box h4{font-family:var(--display);font-size:.95rem;font-weight:400;margin:0 0 .3rem;color:var(--ink)}
+.sl-hapax-box p{margin:0;color:var(--muted)}
+
+/* ── Freq distribution bar ──────────────────────────────── */
+.sl-dist{display:flex;height:28px;border-radius:4px;overflow:hidden;margin:1rem 0 .5rem}
+.sl-dist div{display:flex;align-items:center;justify-content:center;font-size:.65rem;color:#fff;font-family:var(--display)}
+.sl-dist-legend{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.75rem;margin-bottom:1.2rem}
+.sl-dist-legend span{display:flex;align-items:center;gap:.3rem;color:var(--muted)}
+.sl-dist-legend span::before{content:'';display:inline-block;width:10px;height:10px;border-radius:2px}
+
+/* ── M-number register ──────────────────────────────────── */
+.reg-legend{display:flex;flex-wrap:wrap;gap:.7rem;margin:.7rem 0 1rem;font-size:.78rem}
+.reg-legend span{display:flex;align-items:center;gap:.35rem;color:var(--muted)}
+.reg-legend span::before{content:'';width:22px;height:18px;border-radius:3px;display:inline-block}
+.reg-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(56px,1fr));
+  gap:3px;margin:.4rem 0 1.6rem;
+}
+.reg-cell{
+  font-family:var(--display);font-size:.7rem;text-align:center;
+  padding:.32rem .2rem;border-radius:3px;text-decoration:none;
+  cursor:pointer;transition:opacity .12s;line-height:1.2;
+}
+.reg-cell:hover{opacity:.7;text-decoration:none}
+/* green — SVG drawn on this page */
+.reg-cell.drawn{
+  background:color-mix(in srgb,#2a7a2a 15%,var(--surface2));
+  color:#2a7a2a;border:1px solid color-mix(in srgb,#2a7a2a 30%,var(--rule));
+}
+:root[data-theme="dark"] .reg-cell.drawn{
+  background:color-mix(in srgb,#5dc85d 14%,var(--surface2));color:#5dc85d;
+}
+/* blue — in SIGNS array, documented, no SVG yet */
+.reg-cell.known{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface2));
+  color:var(--lapis);border:1px solid color-mix(in srgb,var(--lapis) 22%,var(--rule));
+}
+/* grey — only in Meriggi catalogue; nothing on this page yet */
+.reg-cell.cdli{
+  background:var(--surface2);color:var(--muted);
+  border:1px solid var(--rule);
+}
+
+/* ── Clay-texture SVG backgrounds for numerical sign cells ─ */
+.num-cell{
+  background:linear-gradient(145deg,#d8c48c 0%,#c1a560 100%);
+  border-radius:4px;padding:2px;
+}
+:root[data-theme="dark"] .num-cell{background:linear-gradient(145deg,#6a5028 0%,#56401a 100%)}
+.num-cell svg{color:#2e1e08}
+:root[data-theme="dark"] .num-cell svg{color:#f2dea8}
+</style>
+<link rel="stylesheet" href="css/tile.css?v=47">
+<script src="js/i18n.js?v=14"></script>
+</head>
+<body>
+<span id="top"></span>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="proto-elamite.html">← PE Overview</a>
+      <a href="#numerical">Numerical (N)</a>
+      <a href="#tier-a">Frequent</a>
+      <a href="#tier-bc">Documented</a>
+      <a href="#hapax">Hapaxes</a>
+      <a href="proto-elamite-tablets.html">Tablet Corpus →</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="sl-hero">
+  <div class="wrap">
+    <p class="eyebrow">Writing Systems · Iranian Plateau · c. 3200–2900 BCE</p>
+    <h1 class="sl-title">Proto-Elamite Sign Catalogue
+      <span>Complete reference · Meriggi M-numbers &amp; Damerow-Englund N-numbers</span>
+    </h1>
+    <p class="sl-lead">All documented Proto-Elamite signs drawn from Meriggi's 1974 catalogue (M-numbers), Damerow &amp; Englund's 1987 numerical catalogue (N-numbers), and Dahl's CDLI working sign list. Of ~1,900 distinct signs, only ~200 are used more than 10 times. Phonetic values are unknown for all but ~25 tentative identifications. Use the filters to navigate by frequency, category, or search by designation.</p>
+    <div class="sl-stats">
+      <div class="sl-stat"><b>~1,900</b><span>total distinct signs</span></div>
+      <div class="sl-stat"><b>~500</b><span>nuclear (base) forms</span></div>
+      <div class="sl-stat"><b>~200</b><span>used 10+ times</span></div>
+      <div class="sl-stat"><b>1,050</b><span>hapaxes (used once)</span></div>
+      <div class="sl-stat"><b>~25</b><span>tentative phonetic values</span></div>
+      <div class="sl-stat"><b>N57</b><span>only fully decoded function sign</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Controls ══════════════════════ -->
+<div class="sl-controls" id="controls">
+  <div class="sl-controls-in">
+    <input type="search" class="sl-search" id="signSearch" placeholder="Search M288, cereals, vessel…" aria-label="Search signs">
+    <div class="sl-filters" role="group" aria-label="Filter by category">
+      <button class="sl-filter-btn active" data-filter="all">All</button>
+      <button class="sl-filter-btn" data-filter="numeric">Numerical (N)</button>
+      <button class="sl-filter-btn" data-filter="cereals">Cereals</button>
+      <button class="sl-filter-btn" data-filter="animal">Animals</button>
+      <button class="sl-filter-btn" data-filter="human">Humans</button>
+      <button class="sl-filter-btn" data-filter="vessel">Vessels</button>
+      <button class="sl-filter-btn" data-filter="admin">Administrative</button>
+      <button class="sl-filter-btn" data-filter="tier-a">Tier A (100+)</button>
+    </div>
+    <span class="sl-count" id="signCount"></span>
+  </div>
+</div>
+
+<!-- ══════════════════════ Main content ══════════════════════ -->
+<div class="sl-wrap">
+
+  <!-- Frequency distribution -->
+  <div class="sl-section">
+    <div class="sl-section-head">
+      <h2>Corpus Frequency Distribution</h2>
+      <p>The PE sign corpus is extremely unequal. The top 16 signs account for roughly 60% of all occurrences across 1,760 tablets. The bottom half of the sign inventory is used once each.</p>
+    </div>
+    <div class="sl-dist">
+      <div style="width:5%;background:#3C5A9A" title="Top 16 signs ~60%">A</div>
+      <div style="width:10%;background:#5a7ab8" title="Signs 17–200">B</div>
+      <div style="width:30%;background:#8aa8d0" title="Signs used 2–9×">C</div>
+      <div style="width:55%;background:#c0c0c8" title="Hapaxes ~55%"></div>
+    </div>
+    <div class="sl-dist-legend">
+      <span style="--c:#3C5A9A"><span style="background:#3C5A9A;width:10px;height:10px;border-radius:2px;display:inline-block"></span>Tier A — used 100+ times (~16 signs, ~60% of occurrences)</span>
+      <span><span style="background:#5a7ab8;width:10px;height:10px;border-radius:2px;display:inline-block"></span>Tier B — used 10–99 times (~184 signs, ~25% of occurrences)</span>
+      <span><span style="background:#8aa8d0;width:10px;height:10px;border-radius:2px;display:inline-block"></span>Tier C — used 2–9 times (~350 signs)</span>
+      <span><span style="background:#c0c0c8;width:10px;height:10px;border-radius:2px;display:inline-block"></span>Tier D — hapaxes, used exactly once (~1,050 signs)</span>
+    </div>
+  </div>
+
+  <!-- Sign table -->
+  <div class="sl-section" id="sign-table-section">
+    <div class="sl-section-head">
+      <h2 id="numerical">Sign Reference Table</h2>
+      <p>Sortable and filterable. Click column headers to sort. SVG glyphs shown for documented signs; clay-coloured backgrounds indicate impressed numerical signs.</p>
+    </div>
+    <div class="sl-table-wrap">
+      <table class="sl-table" id="signTable">
+        <thead>
+          <tr>
+            <th data-col="id">Designation</th>
+            <th data-col="svg">Sign</th>
+            <th data-col="tier">Tier</th>
+            <th data-col="category">Category</th>
+            <th data-col="semantic">Semantic / Function</th>
+            <th data-col="variants">Variants</th>
+            <th data-col="notes">Notes</th>
+            <th data-col="cdli">CDLI</th>
+          </tr>
+        </thead>
+        <tbody id="signTableBody">
+          <!-- Rows injected by JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Hapax section -->
+  <div class="sl-section" id="hapax">
+    <div class="sl-section-head">
+      <h2>Hapax Signs (~1,050)</h2>
+      <p>More than half the sign inventory appears exactly once across all known tablets. These signs cannot be assigned a semantic value or category with any confidence. Their existence inflates the apparent sign count but contributes minimally to decipherment.</p>
+    </div>
+    <div class="sl-hapax-box">
+      <div class="hapax-num">1,050<br><span style="font-size:.9rem;font-family:var(--body)">hapaxes</span></div>
+      <div>
+        <h4>What hapaxes tell us</h4>
+        <p>A hapax (from Greek <em>hapax legomenon</em>, "said once") is a sign attested in exactly one tablet. In Proto-Elamite, ~55% of the sign inventory is hapax. This is far higher than in proto-cuneiform (~30%), suggesting either: (a) PE scribes used a larger personal sign vocabulary; (b) many signs represent single administrative contexts that don't recur in the surviving corpus; or (c) significant corpus loss has severed sign repetitions that existed in antiquity. Hapax signs are individually documented in the CDLI working sign list and assigned M-numbers, but no semantic analysis is possible. Access the full list at <a href="https://cdli.mpiwg-berlin.mpg.de" target="_blank" rel="noopener">cdli.mpiwg-berlin.mpg.de</a> under "Proto-Elamite sign list."</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── M-number Register ── -->
+  <div class="sl-section" id="register">
+    <div class="sl-section-head">
+      <h2>M-number Register — M001 to M396</h2>
+      <p>Every cell is a real sign in Meriggi's 1974 catalogue. Click any cell to search for that sign in the CDLI corpus and see its glyph image, variant forms, and all tablets where it appears. Colour shows what this page currently has for each sign.</p>
+    </div>
+    <div class="reg-legend">
+      <span style="--c:green"><span style="background:color-mix(in srgb,#2a7a2a 15%,#f5eedc);border:1px solid #2a7a2a;color:#2a7a2a;font-size:.68rem;font-family:var(--display);display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;border-radius:3px">M1</span> SVG drawn on this page</span>
+      <span><span style="background:color-mix(in srgb,#3C5A9A 10%,#f5eedc);border:1px solid #3C5A9A;color:#3C5A9A;font-size:.68rem;font-family:var(--display);display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;border-radius:3px">M</span> Documented with semantic notes; glyph on CDLI</span>
+      <span><span style="background:#f5eedc;border:1px solid #d6c7a6;color:#6e5f45;font-size:.68rem;font-family:var(--display);display:inline-flex;align-items:center;justify-content:center;width:22px;height:18px;border-radius:3px">M</span> In Meriggi catalogue; glyph only on CDLI — click to view</span>
+    </div>
+    <div class="reg-grid" id="mRegisterGrid">
+      <!-- populated by JS -->
+    </div>
+    <p style="font-size:.8rem;color:var(--muted);margin-top:.3rem">Not all integers 1–396 correspond to a sign — Meriggi's catalogue has some gaps. Cells that link to empty CDLI searches indicate numbers assigned but not yet confirmed in the surviving corpus. The <strong style="color:#2a7a2a">green cells</strong> have drawn glyphs on this page; all others have visual documentation only at CDLI (sign images in EPS format, downloadable at cdli.mpiwg-berlin.mpg.de).</p>
+  </div>
+
+  <!-- CDLI gateway -->
+  <div class="sl-section" id="cdli-gateway" style="padding-bottom:2rem">
+    <div class="sl-section-head">
+      <h2>Complete Digital Sign List — CDLI</h2>
+      <p>The authoritative and continuously updated sign list is maintained by Jacob Dahl at the Cuneiform Digital Library Initiative. It contains all ~1,900 signs with sign images, transliteration codes, variant listings, and frequency data drawn from the full corpus of ~1,760 tablets.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.85rem;margin-top:.8rem">
+      <a href="https://cdli.mpiwg-berlin.mpg.de" target="_blank" rel="noopener" style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface2)">
+        <strong style="font-family:var(--display);color:var(--lapis)">CDLI Main Portal</strong><br>
+        <span style="font-size:.8rem;color:var(--muted)">cdli.mpiwg-berlin.mpg.de — full corpus, sign list, transliterations</span>
+      </a>
+      <a href="https://cdli.earth/search?q=proto-elamite" target="_blank" rel="noopener" style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface2)">
+        <strong style="font-family:var(--display);color:var(--lapis)">Search PE Tablets</strong><br>
+        <span style="font-size:.8rem;color:var(--muted)">cdli.earth — search all 1,755 Proto-Elamite tablets by period</span>
+      </a>
+      <a href="https://cdli.earth/articles/cdlb/2002-1" target="_blank" rel="noopener" style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface2)">
+        <strong style="font-family:var(--display);color:var(--lapis)">Dahl 2002 — Sign Frequencies</strong><br>
+        <span style="font-size:.8rem;color:var(--muted)">CDLB 2002/1 — frequency analysis of all signs, open access</span>
+      </a>
+      <a href="https://www.unicode.org/L2/L2023/23196-proto-elamite.pdf" target="_blank" rel="noopener" style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface2)">
+        <strong style="font-family:var(--display);color:var(--lapis)">Unicode Proposal 2023</strong><br>
+        <span style="font-size:.8rem;color:var(--muted)">L2/23-196 — full sign repertoire with glyph images (PDF)</span>
+      </a>
+    </div>
+  </div>
+
+</div><!-- /sl-wrap -->
+
+<footer class="wrap" style="border-top:1px solid var(--rule);padding:1.2rem 0;font-size:.8rem;color:var(--muted)">
+  Sign designations follow Meriggi 1974 (M-numbers) and Damerow &amp; Englund 1987 (N-numbers). Frequency tiers from Dahl 2002. Semantic categories from Desset 2016 and Englund 2004. SVG reconstructions are scholarly approximations based on published line drawings.
+  <a href="proto-elamite.html" style="color:var(--lapis);margin-left:.75rem">← PE Overview</a>
+  <a href="proto-elamite-tablets.html" style="color:var(--lapis);margin-left:.75rem">Tablet Corpus →</a>
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+<script>
+/* ================================================================
+   SIGN DATA
+   tier: A=100+, B=10-99, C=2-9, D=hapax/1, N=numerical
+   category: numeric|cereals|animal|human|vessel|admin|unknown
+   svg: inline SVG string or null
+================================================================ */
+const SIGNS = [
+
+/* ── NUMERICAL SIGNS (N-series) ─────────────────────────── */
+/* Visual forms from Desset 2016 Fig. 10 & Fig. 16 */
+{id:"N01", tier:"N", cat:"numeric", semantic:"Counting unit · value 1 (all four systems)", variants:"N01a, N01b",
+ notes:"Small impressed circle (stylus-tip). Universal unit across all four counting systems. From Fig. 16: smallest element in each numerical series.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="5" fill="currentColor" opacity=".9"/></svg>`},
+{id:"N08a", tier:"N", cat:"numeric", semantic:"½ unit (sexagesimal)", variants:"N08b",
+ notes:"Thin hollow circle, smaller than N14. Half-unit in the sexagesimal system only.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`},
+{id:"N14", tier:"N", cat:"numeric", semantic:"10 (decimal) · 10 (bisex) · 10 (sex)", variants:"N14a",
+ notes:"Medium hollow circle. Ten in all three discrete counting systems. Context (commodity counted) determines which system applies.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>`},
+{id:"N24", tier:"N", cat:"numeric", semantic:"1/30 capacity unit · D-shape", variants:"N24a, N24b",
+ notes:"D-shape (half-circle with vertical flat side). Capacity system only. Value corresponds to roughly 1/30 of N1 in the capacity chain.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"><path d="M14 8 A12 11 0 0 1 14 30" fill="none"/><line x1="14" y1="8" x2="14" y2="30"/></svg>`},
+{id:"N30a", tier:"N", cat:"numeric", semantic:"Capacity sub-unit (variant a)", variants:"N30b, N30c, N30d",
+ notes:"D-shape series; four N30 variants represent successive doublings in the capacity chain.",
+ svg:null},
+{id:"N30e", tier:"N", cat:"numeric", semantic:"Seven-circle rosette · very high capacity", variants:null,
+ notes:"Seven impressed circles arranged in a flower rosette. Rare; one of the highest capacity unit signs.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="4.5" fill="currentColor" opacity=".85"/><circle cx="19" cy="10" r="3.5" fill="currentColor" opacity=".72"/><circle cx="19" cy="28" r="3.5" fill="currentColor" opacity=".72"/><circle cx="11" cy="14" r="3.5" fill="currentColor" opacity=".72"/><circle cx="27" cy="14" r="3.5" fill="currentColor" opacity=".72"/><circle cx="11" cy="24" r="3.5" fill="currentColor" opacity=".72"/><circle cx="27" cy="24" r="3.5" fill="currentColor" opacity=".72"/></svg>`},
+{id:"N34", tier:"N", cat:"numeric", semantic:"1,000 (decimal) · 60 (sex/bisex) · 60 (capacity)", variants:"N34a",
+ notes:"Medium filled circle. Value depends on system in use; context (commodity) determines which.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="11" fill="currentColor" opacity=".82"/></svg>`},
+{id:"N39a", tier:"N", cat:"numeric", semantic:"Capacity sub-unit (circle + vertical stroke)", variants:"N39b, N39c",
+ notes:"Circle with a vertical incised stroke through the centre. N39b and N39c are smaller variants. Capacity system only.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="9" fill="none" stroke="currentColor" stroke-width="2"/><line x1="19" y1="10" x2="19" y2="28" stroke="currentColor" stroke-width="1.5"/></svg>`},
+{id:"N45", tier:"N", cat:"numeric", semantic:"100 (decimal) · 3,600 (sexagesimal) · 20 (capacity)", variants:null,
+ notes:"Large hollow circle, noticeably bigger than N14. Value shifts by system. From Fig. 16: 3,600 N1 in sexagesimal.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="14" fill="none" stroke="currentColor" stroke-width="2.8"/></svg>`},
+{id:"N48", tier:"N", cat:"numeric", semantic:"10,000 (decimal) · 600 (sex/capacity)", variants:null,
+ notes:"Large filled circle, bigger than N34. Highest regular unit in decimal and sexagesimal systems.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="14" fill="currentColor" opacity=".78"/></svg>`},
+{id:"N51", tier:"N", cat:"numeric", semantic:"120 (bisexagesimal)", variants:null,
+ notes:"Large filled circle with lighter inner ring. Used only in bisexagesimal system for grain rations.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="14" fill="currentColor" opacity=".72"/><circle cx="19" cy="19" r="7" fill="rgba(255,255,255,.28)"/></svg>`},
+{id:"N57", tier:"N", cat:"numeric", semantic:"Dead / absent / removed — only fully decoded PE sign function", variants:"N57a",
+ notes:"Circle with X inside (⊗). Qualifies the preceding ideogram as dead, culled, or missing from inventory. The only PE sign with a clearly decoded grammatical function.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="9" fill="none" stroke="currentColor" stroke-width="2"/><line x1="12" y1="12" x2="26" y2="26" stroke="currentColor" stroke-width="2"/><line x1="26" y1="12" x2="12" y2="26" stroke="currentColor" stroke-width="2"/></svg>`},
+
+/* ── TIER A — used 100+ times ───────────────────────────── */
+/* Visual forms sourced from Desset 2016 Fig. 3, 5, 6, 7, 8 */
+{id:"M288", tier:"A", cat:"cereals", semantic:"Barley / cereals — most frequent PE sign (709 occurrences)", variants:"M288a, M288b, M288c",
+ notes:"Rectangle with an internal upper horizontal shelf (T-inside-box form). Appears on virtually every grain-account tablet. Capacity system. Scribes sometimes omitted writing M288 when the capacity system implied it. M288b likely denotes emmer wheat.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><rect x="5" y="9" width="28" height="20" rx="2.5" stroke-width="2.2"/><line x1="5" y1="16" x2="33" y2="16" stroke-width="1.8"/></svg>`},
+{id:"M36", tier:"A", cat:"admin", semantic:"Container / institutional sign (⊞) — 2nd most frequent", variants:"M36a, M36b, M36c, M36d",
+ notes:"Rectangle with cross inside (⊞). Visual form confirmed in Desset 2016 Fig. 3. Appears in composites (M36+N14, M36+M343h) likely specifying container types or institutional designators.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><rect x="6" y="9" width="26" height="20" rx="1.5" stroke-width="2.2"/><line x1="6" y1="19" x2="32" y2="19" stroke-width="1.8"/><line x1="19" y1="9" x2="19" y2="29" stroke-width="1.8"/></svg>`},
+{id:"M388", tier:"A", cat:"human", semantic:"Low-status male worker — 528 occurrences · cf. KUR", variants:"M388a, M388b",
+ notes:"Two joined rounded oval shapes. Visual form from Desset 2016 Fig. 3. Compared to proto-cuneiform KUR (male slave/worker). Counted with decimal system — same as animals — implying low social status. Constant ratio: 1 M388/M54 team receives 0.5 N1 M288 (cereal ration).",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><ellipse cx="14" cy="19" rx="7" ry="9" stroke-width="2.2"/><ellipse cx="26" cy="19" rx="5" ry="7" stroke-width="2.2"/></svg>`},
+{id:"M362", tier:"A", cat:"animal", semantic:"Nanny goat / adult female caprinae", variants:"M362a, M362b, M362c",
+ notes:"Circle with downward-pointing spike (lollipop / GPS-pin form). Visual form confirmed in Desset 2016 Figs. 5, 6, 7. Head sign of the caprinae accounting sequence. Counted with decimal system.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="19" cy="14" r="9" stroke-width="2.2"/><line x1="19" y1="23" x2="19" y2="33" stroke-width="2.5"/></svg>`},
+{id:"M387", tier:"A", cat:"admin", semantic:"Administrative sign (function uncertain) — 453 occurrences", variants:"M387a, M387b, M387c",
+ notes:"D-shaped rounded rectangle with horizontal internal bar. Visual form from Desset 2016 Fig. 2 (M387/N23). One of the top 3 most frequent signs. Also appears as numerical sign N23 in some contexts.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M10 10 L22 10 C30 10 30 28 22 28 L10 28 Z" stroke-width="2.2"/><line x1="10" y1="19" x2="27" y2="19" stroke-width="1.8"/></svg>`},
+{id:"M54", tier:"A", cat:"human", semantic:"Worker / person — double-wave form — decimal counting", variants:"M54a, M54b",
+ notes:"Two parallel wavy/serpentine lines (≋). Visual form confirmed in Desset 2016 Figs. 3, 9, 16. Generic human worker sign used with decimal system. Constant ratio with M288 (0.5 N1 cereal per worker).",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M4 14 C7 8 11 8 14 14 C17 20 21 20 24 14 C27 8 31 8 34 14" stroke-width="2" fill="none"/><path d="M4 24 C7 18 11 18 14 24 C17 30 21 30 24 24 C27 18 31 18 34 24" stroke-width="2" fill="none"/></svg>`},
+{id:"M1", tier:"A", cat:"admin", semantic:"Horizontal line — tally / entry marker", variants:"M1a, M1b, M1c, M1d",
+ notes:"Single horizontal incised line '—'. Visual form confirmed in Desset 2016 Fig. 3. Simplest PE sign; high frequency suggests use as administrative entry or count delimiter.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><line x1="6" y1="19" x2="32" y2="19" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>`},
+{id:"M9", tier:"A", cat:"admin", semantic:"Double line — administrative / heading marker", variants:"M9a",
+ notes:"Two parallel horizontal lines '='. Visual form confirmed in Desset 2016 Fig. 3. Appears in heading zones identifying administrative context or responsible party.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="6" y1="14" x2="32" y2="14" stroke-width="2.2"/><line x1="6" y1="24" x2="32" y2="24" stroke-width="2.2"/></svg>`},
+{id:"M297", tier:"A", cat:"cereals", semantic:"Cereal product / processed grain", variants:"M297a, M297b",
+ notes:"Rectangle divided by interior cross (grid form). Visual from Fig. 3. Associated with processed grain products (possibly malt or groats). Bisexagesimal counting.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><rect x="7" y="10" width="24" height="18" rx="2" stroke-width="2"/><line x1="7" y1="19" x2="31" y2="19" stroke-width="1.8"/><line x1="19" y1="10" x2="19" y2="28" stroke-width="1.8"/></svg>`},
+{id:"M66", tier:"A", cat:"admin", semantic:"Administrative sign — angular Z-shape", variants:"M66a",
+ notes:"Angular Z-shape (two horizontal bars connected diagonally). Visual form confirmed in Desset 2016 Fig. 3. Appears in composites with M36 forming compound administrative designators.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="10,11 28,11 10,27 28,27" stroke-width="2.5"/></svg>`},
+{id:"M346", tier:"A", cat:"animal", semantic:"Ewe / adult female sheep", variants:"M346a",
+ notes:"Cross with horizontal bar-ends on the vertical axis (☩-like form). Visual form from Desset 2016 Fig. 7. Third in the caprinae sequence. Compared to proto-cuneiform UDU (sheep). Decimal system.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="19" y1="7" x2="19" y2="31" stroke-width="2.2"/><line x1="7" y1="19" x2="31" y2="19" stroke-width="2.2"/><line x1="14" y1="7" x2="24" y2="7" stroke-width="2"/><line x1="14" y1="31" x2="24" y2="31" stroke-width="2"/></svg>`},
+{id:"M157", tier:"A", cat:"cereals", semantic:"Secondary cereal / grain product", variants:"M157a",
+ notes:"Rectangle with small protruding tab on the left side. Visual from Desset 2016 Fig. 3. Found alongside M288 in grain accounts; may indicate a secondary grain type or processed form.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><rect x="10" y="10" width="20" height="18" rx="1.5" stroke-width="2.2"/><line x1="4" y1="19" x2="10" y2="19" stroke-width="2.2"/></svg>`},
+{id:"M218", tier:"A", cat:"vessel", semantic:"Oil / liquid commodity? — diamond form — 453 occurrences", variants:"M218a",
+ notes:"Diamond / rhombus shape ◇. Visual form confirmed in Desset 2016 Fig. 3. One of top 3 most frequent signs. Possible oil or liquid commodity; exact meaning unconfirmed.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="19,7 31,19 19,31 7,19" stroke-width="2.2"/></svg>`},
+{id:"M305", tier:"A", cat:"vessel", semantic:"Storage jar / container — trapezoidal", variants:"M305a",
+ notes:"Trapezoid with interior horizontal line. Vessel/container sign from Desset Fig. 3. Appears in grain and liquid accounts.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M14 8 L10 28 L28 28 L24 8 Z" stroke-width="2"/><line x1="12" y1="16" x2="26" y2="16" stroke-width="1.8"/></svg>`},
+{id:"M32", tier:"A", cat:"admin", semantic:"Open bracket — administrative framing sign", variants:"M32a, M32b",
+ notes:"Open-sided rectangle: C-bracket or [ shape (open on right). Visual form confirmed in Desset 2016 Fig. 3. Appears in both heading and entry positions.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="28,9 9,9 9,29 28,29" stroke-width="2.5"/></svg>`},
+{id:"M371", tier:"A", cat:"human", semantic:"Paired human marker — two-circle form", variants:"M371a",
+ notes:"Two filled circles side by side (●●). Visual form confirmed in Desset 2016 Fig. 3. Part of the human administrative sequence; exact status uncertain.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="13" cy="19" r="7" fill="currentColor" opacity=".82"/><circle cx="25" cy="19" r="7" fill="currentColor" opacity=".82"/></svg>`},
+
+/* ── TIER B — used 10–99 times ──────────────────────────── */
+{id:"M6", tier:"B", cat:"animal", semantic:"Ram / male sheep — plus sign form", variants:"M6a",
+ notes:"Simple plus/cross sign (+). Visual form from Desset 2016 Fig. 7. Part of the caprinae sequence (position 4 or 5). Compared to proto-cuneiform MÁŠ (male goat) — though the correspondence is debated.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="19" y1="7" x2="19" y2="31" stroke-width="2.5"/><line x1="7" y1="19" x2="31" y2="19" stroke-width="2.5"/></svg>`},
+{id:"M46", tier:"B", cat:"human", semantic:"Human sub-category — asterisk / six-pointed star form", variants:null,
+ notes:"Six-armed asterisk or star (*). Visual form from Desset 2016 Fig. 9 (human sequence). Decimal counting suggests lower social status. Between M72 and M370 in the hypothetical human sequence.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="19" y1="7" x2="19" y2="31" stroke-width="2"/><line x1="7" y1="19" x2="31" y2="19" stroke-width="2"/><line x1="10" y1="10" x2="28" y2="28" stroke-width="2"/><line x1="28" y1="10" x2="10" y2="28" stroke-width="2"/></svg>`},
+{id:"M56", tier:"B", cat:"unknown", semantic:"Agricultural area / plough-land — sexagesimal counting", variants:"M56a",
+ notes:"Two converging diagonal lines meeting at apex, with horizontal base (plough shape). Counted with sexagesimal system. Constant ratio: 1 N1 M56 for 0.4 N1 M288 (sowing-rate relationship). Desset (2016): M56 probably denotes a specific agricultural area unit.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="19" y1="28" x2="19" y2="10" stroke-width="2.2"/><line x1="12" y1="16" x2="19" y2="10" stroke-width="2"/><line x1="26" y1="16" x2="19" y2="10" stroke-width="2"/><line x1="8" y1="28" x2="30" y2="28" stroke-width="2.2"/></svg>`},
+{id:"M57", tier:"B", cat:"human", semantic:"High-status human (possible)", variants:"M57a",
+ notes:"Proposed as a high-status human sign based on sexagesimal counting context.",
+ svg:null},
+{id:"M59", tier:"B", cat:"admin", semantic:"Qualifying insertion sign (infix)", variants:null,
+ notes:"Small sign used as an infix inside composite signs (e.g., M362+M59, M362+M59+M123b). Acts as adjectival qualifier modifying the semantic value of the host sign.",
+ svg:`<svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="19" r="3" fill="currentColor" opacity=".5"/></svg>`},
+{id:"M72", tier:"B", cat:"human", semantic:"Low-status female worker · cf. proto-cuneiform SAL", variants:"M72a",
+ notes:"Arrow or right-pointing chevron (>). Visual from Desset 2016 Fig. 9. Female counterpart to M388. Decimal counting alongside animals implies low social status. Compared to proto-cuneiform SAL (woman/female slave). M370b+M72 = girl low-status worker.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="9,9 28,19 9,29" stroke-width="2.5"/></svg>`},
+{id:"M124", tier:"B", cat:"human", semantic:"Work-team leader / supervisor?", variants:"M124a",
+ notes:"Parallel to M388 in accounting structure; Dahl (2005) suggests M124 may indicate a category of work-team leader or intermediary between M388 workers and higher-status humans.",
+ svg:null},
+{id:"M136", tier:"B", cat:"admin", semantic:"'Hairy triangle' — heading zone marker", variants:"M136a, M136g, M136q",
+ notes:"Right-pointing triangle with interior vertical strokes (striped arrow ▷). Visual form from Desset 2016 Fig. 14. Frequently present in the introduction (heading) zone of tablets. Found also on cylinder sealings — possibly the 'seal of the ruler of Susa' (Desset 2016). Ceramic sherds at Tepe Yahya and Tepe Sofalin bear this sign.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><polygon points="7,8 31,19 7,30" stroke-width="2.2"/><line x1="12" y1="12" x2="12" y2="26" stroke-width="1.4"/><line x1="17" y1="10" x2="17" y2="28" stroke-width="1.4"/><line x1="22" y1="11" x2="22" y2="27" stroke-width="1.4"/></svg>`},
+{id:"M149", tier:"B", cat:"human", semantic:"Human sign (status position unclear)", variants:null,
+ notes:"Listed among possible high-status human signs by Desset (2016).",
+ svg:null},
+{id:"M261", tier:"B", cat:"vessel", semantic:"Handled jar / container", variants:"M261a",
+ notes:"Oval vessel body with two lateral handles. Vessel sign in commodity accounts; possibly a handled storage jar distinct from M1.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M12 10 C9 14 9 22 12 28 L26 28 C29 22 29 14 26 10 Z" stroke-width="2"/><line x1="9" y1="18" x2="12" y2="18" stroke-width="2"/><line x1="26" y1="18" x2="29" y2="18" stroke-width="2"/></svg>`},
+{id:"M270", tier:"B", cat:"vessel", semantic:"Storage vessel (oval-bodied)", variants:"M270a",
+ notes:"Rounded oval body with rim/lip. Found in grain and liquid accounts alongside M1 and M305.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><ellipse cx="19" cy="22" rx="11" ry="8" stroke-width="2"/><path d="M13 14 C13 10 25 10 25 14" stroke-width="2" fill="none"/></svg>`},
+{id:"M291", tier:"B", cat:"human", semantic:"Possible high-status human", variants:null,
+ notes:"Appears in human sequence contexts. Tentative high-status identification based on counting system.",
+ svg:null},
+{id:"M317", tier:"B", cat:"human", semantic:"High-status adult human — sexagesimal counting", variants:"M317a",
+ notes:"Cup or goblet-shaped sign. The probable high-status human sign, counted with sexagesimal system (higher status than decimal-counted M388/M72). Leads the hypothetical human sequence: M317, M3b, M54, M373, M72, M46, M370 (Desset 2016, Fig. 9).",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="11,10 11,28 27,28 27,10" stroke-width="2.2"/><line x1="11" y1="10" x2="27" y2="10" stroke-width="2.2"/><line x1="8" y1="20" x2="11" y2="10" stroke-width="1.8"/><line x1="30" y1="20" x2="27" y2="10" stroke-width="1.8"/></svg>`},
+{id:"M320", tier:"B", cat:"human", semantic:"Human sequence sign (status unclear)", variants:null,
+ notes:"Part of human administrative sign group.",
+ svg:null},
+{id:"M343", tier:"B", cat:"unknown", semantic:"Undetermined", variants:"M343a–M343h",
+ notes:"Nuclear sign with at least 8 documented variants (a–h) — a highly productive sign family used as infix in many composite signs. Meaning unknown.",
+ svg:null},
+{id:"M367", tier:"B", cat:"animal", semantic:"Billy goat / adult male caprinae", variants:"M367a",
+ notes:"Circle with two upward-pointing horns at top. Visual from Desset 2016 Figs. 7, 8. Second in the caprinae sequence (after M362 nanny goat). Likely adult male goat by analogy with proto-cuneiform.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="19" cy="21" r="11" stroke-width="2.2"/><line x1="15" y1="10" x2="19" y2="16" stroke-width="2"/><line x1="23" y1="10" x2="19" y2="16" stroke-width="2"/></svg>`},
+{id:"M370b", tier:"B", cat:"human", semantic:"Child / juvenile — circle-with-legs form", variants:"M370a, M370c",
+ notes:"Circle with three downward prongs (spider / child-figure). Visual from Desset 2016 Figs. 5, 6. Compared to proto-cuneiform TUR/DUMU (child). Composites: M370b+M388 = boy worker; M370b+M72 = girl worker.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="19" cy="12" r="8" stroke-width="2"/><line x1="13" y1="19" x2="11" y2="31" stroke-width="2"/><line x1="19" y1="20" x2="19" y2="31" stroke-width="2"/><line x1="25" y1="19" x2="27" y2="31" stroke-width="2"/></svg>`},
+{id:"M376", tier:"B", cat:"human", semantic:"Human sign (high-status?)", variants:null,
+ notes:"Listed among possible high-status human signs.",
+ svg:null},
+{id:"M393", tier:"B", cat:"unknown", semantic:"Upward triangle with interior strokes — 'hairy triangle' variant", variants:"M393a–M393f",
+ notes:"Upward-pointing triangle (▲) with interior vertical strokes. Related to M136 (right-pointing version). May relate to wool or fleece given caprinae context. Variants a–f attested.",
+ svg:`<svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round"><polygon points="19,6 33,32 5,32" stroke-width="2.2"/><line x1="14" y1="22" x2="16" y2="28" stroke-width="1.5"/><line x1="17" y1="18" x2="19" y2="26" stroke-width="1.5"/><line x1="21" y1="18" x2="23" y2="26" stroke-width="1.5"/><line x1="24" y1="22" x2="26" y2="28" stroke-width="1.5"/></svg>`},
+{id:"M417", tier:"B", cat:"animal", semantic:"Young caprinae (weaned?)", variants:"M417a",
+ notes:"Fourth or fifth in the caprinae sequence. Likely a specific age/sex class of young sheep or goat.",
+ svg:null},
+
+];
+
+/* ── RENDER ─────────────────────────────────────────────── */
+const TIER_LABELS = {A:"A (100+)", B:"B (10–99)", C:"C (2–9)", D:"D (hapax)", N:"Numerical"};
+const TIER_CLASS  = {A:"tier-a",  B:"tier-b",  C:"tier-c",  D:"tier-d",  N:"tier-a"};
+const CAT_LABELS  = {numeric:"Numerical",cereals:"Cereals",animal:"Animals",human:"Humans",vessel:"Vessels",admin:"Administrative",unknown:"Undetermined"};
+const CAT_CLASS   = {numeric:"cat-numeric",cereals:"cat-cereals",animal:"cat-animal",human:"cat-human",vessel:"cat-vessel",admin:"cat-admin",unknown:"cat-hapax"};
+
+function buildRow(s) {
+  const isNum = s.tier === "N";
+  const svgCell = s.svg
+    ? `<td class="sign-svg-col"><div class="${isNum ? 'num-cell' : ''}">${s.svg}</div></td>`
+    : `<td class="sign-svg-col"><div class="no-svg">—</div></td>`;
+  const varStr = s.variants ? `<span class="variants">${s.variants}</span>` : '—';
+  const cdliQ = encodeURIComponent(s.id.replace(/\[.*\]/,"").trim());
+  const cdliLink = s.id.includes('[')
+    ? `<a class="cdli-link" href="https://cdli.earth/search" target="_blank" rel="noopener">cdli.earth</a>`
+    : `<a class="cdli-link" href="https://cdli.earth/search?q=${cdliQ}" target="_blank" rel="noopener">${s.id}</a>`;
+  return `<tr data-tier="${s.tier}" data-cat="${s.cat}" data-id="${s.id.toLowerCase()}">
+    <td class="sign-id-col">${s.id}</td>
+    ${svgCell}
+    <td class="${TIER_CLASS[s.tier]}">${TIER_LABELS[s.tier]}</td>
+    <td><span class="cat-tag ${CAT_CLASS[s.cat]}">${CAT_LABELS[s.cat]}</span></td>
+    <td class="sign-notes">${s.semantic}</td>
+    <td>${varStr}</td>
+    <td class="sign-notes">${s.notes}</td>
+    <td>${cdliLink}</td>
+  </tr>`;
+}
+
+const tbody = document.getElementById('signTableBody');
+// Deduplicate by id (safety guard for future data additions)
+const seenIds = new Set();
+const uniqueSigns = SIGNS.filter(s => {
+  if(seenIds.has(s.id)) return false;
+  seenIds.add(s.id); return true;
+});
+tbody.innerHTML = uniqueSigns.map(buildRow).join('');
+updateCount();
+
+/* ── Filter + Search ────────────────────────────────────── */
+let activeFilter = 'all';
+let searchTerm = '';
+
+document.querySelectorAll('.sl-filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.sl-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    applyFilters();
+  });
+});
+
+document.getElementById('signSearch').addEventListener('input', e => {
+  searchTerm = e.target.value.toLowerCase().trim();
+  applyFilters();
+});
+
+function applyFilters() {
+  const rows = tbody.querySelectorAll('tr');
+  rows.forEach(row => {
+    const tier = row.dataset.tier;
+    const cat  = row.dataset.cat;
+    const id   = row.dataset.id;
+    const text = row.textContent.toLowerCase();
+
+    let show = true;
+    if (activeFilter === 'numeric') show = tier === 'N';
+    else if (activeFilter === 'tier-a') show = tier === 'A';
+    else if (activeFilter !== 'all') show = cat === activeFilter;
+
+    if (searchTerm && !text.includes(searchTerm) && !id.includes(searchTerm)) show = false;
+
+    row.classList.toggle('hidden', !show);
+  });
+  updateCount();
+}
+
+function updateCount() {
+  const total = tbody.querySelectorAll('tr').length;
+  const visible = tbody.querySelectorAll('tr:not(.hidden)').length;
+  document.getElementById('signCount').textContent = `${visible} / ${total} signs`;
+}
+
+/* ── M-number Register ──────────────────────────────────── */
+// Signs that have SVG in SIGNS array
+const drawnSigns = new Set(uniqueSigns.filter(s=>s.svg).map(s=>s.id));
+const allMsigns = new Set(uniqueSigns.map(s=>s.id));
+
+function buildRegister(){
+  const grid = document.getElementById('mRegisterGrid');
+  if(!grid) return;
+  let html = '';
+  for(let n=1; n<=396; n++){
+    const id = 'M' + n;
+    const has = allMsigns.has(id);
+    const drawn = drawnSigns.has(id);
+    const cls = drawn ? 'reg-cell drawn' : has ? 'reg-cell known' : 'reg-cell cdli';
+    const title = drawn ? id + ' — glyph drawn on this page'
+                : has  ? id + ' — documented; glyph on CDLI'
+                :         id + ' — in Meriggi catalogue; view on CDLI';
+    const href = `https://cdli.earth/search?q=${id}`;
+    html += `<a href="${href}" target="_blank" rel="noopener" class="${cls}" title="${title}">${id}</a>`;
+  }
+  grid.innerHTML = html;
+}
+buildRegister();
+
+/* ── Sort ───────────────────────────────────────────────── */
+let sortCol = null, sortDir = 1;
+document.querySelectorAll('.sl-table thead th').forEach((th, i) => {
+  th.addEventListener('click', () => {
+    document.querySelectorAll('.sl-table thead th').forEach(t => t.classList.remove('sorted-asc','sorted-desc'));
+    if (sortCol === i) sortDir *= -1; else { sortCol = i; sortDir = 1; }
+    th.classList.add(sortDir === 1 ? 'sorted-asc' : 'sorted-desc');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    rows.sort((a,b) => {
+      const av = a.cells[i]?.textContent.trim() || '';
+      const bv = b.cells[i]?.textContent.trim() || '';
+      return av.localeCompare(bv, undefined, {numeric:true}) * sortDir;
+    });
+    rows.forEach(r => tbody.appendChild(r));
+  });
+});
+</script>
+</body>
+</html>

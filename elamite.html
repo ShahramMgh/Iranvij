@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Elamite Language — The Iranian Heritage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<style>
+/* ── Elamite page — new el-* classes only; all pe-* reused unchanged ─ */
+
+/* Hero: lapis accent (not gold) */
+.el-hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2rem,5vw,4rem) 1.25rem clamp(1.6rem,3.5vw,3rem);
+  border-bottom:1px solid var(--rule);
+  background:
+    radial-gradient(120% 85% at 90% -20%, color-mix(in srgb,var(--lapis) 12%,transparent), transparent 55%),
+    radial-gradient(120% 95% at -5% -10%, color-mix(in srgb,var(--lapis) 8%,transparent), transparent 55%),
+    linear-gradient(180deg, var(--surface2), var(--bg) 88%);
+}
+.el-hero-motif{
+  position:absolute;inset:0;background-image:var(--star);
+  background-size:66px 66px;opacity:.35;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.6),transparent 58%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.6),transparent 58%);
+}
+.el-hero .wrap{position:relative;z-index:1;max-width:840px}
+
+.el-title{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2rem,5vw,3.2rem);line-height:1.04;
+  margin:.3rem 0 0;letter-spacing:.01em;color:var(--ink);
+}
+.el-title span{
+  display:block;font-size:.36em;color:var(--muted);
+  margin-top:.65rem;letter-spacing:.025em;line-height:1.45;
+}
+.el-lead{
+  max-width:72ch;font-size:1.05rem;line-height:1.65;
+  color:var(--ink);margin:1.1rem 0 0;
+}
+
+/* Stats — lapis top-border instead of gold */
+.el-stats{display:flex;flex-wrap:wrap;gap:.65rem;margin:1.55rem 0 0}
+.el-stat{
+  background:color-mix(in srgb,var(--surface2) 88%,transparent);
+  border:1px solid var(--rule);border-top:2px solid var(--lapis);
+  border-radius:var(--r-md);padding:.5rem .9rem;min-width:108px;
+}
+.el-stat b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1;color:var(--ink)}
+.el-stat span{display:block;margin-top:.2rem;font-size:.74rem;color:var(--muted);letter-spacing:.02em}
+
+/* Writing timeline */
+.el-writing-timeline{
+  display:flex;flex-direction:column;gap:.7rem;margin:1.4rem 0 1.8rem;
+  position:relative;padding-left:2.2rem;
+}
+.el-writing-timeline::before{
+  content:'';position:absolute;left:.7rem;top:.4rem;bottom:.4rem;
+  width:2px;
+  background:linear-gradient(180deg,var(--lapis),color-mix(in srgb,var(--lapis) 50%,var(--gold)) 60%,var(--gold));
+  border-radius:2px;
+}
+.el-wt-item{
+  position:relative;padding:.65rem .9rem;
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-sm);
+  font-size:.875rem;line-height:1.65;
+}
+.el-wt-item::before{
+  content:'';position:absolute;left:-1.52rem;top:.9rem;
+  width:10px;height:10px;border-radius:50%;
+  background:var(--lapis);border:2px solid var(--bg);
+  box-shadow:0 0 0 1px var(--lapis);
+}
+.el-wt-item:nth-child(2)::before{background:color-mix(in srgb,var(--lapis) 55%,var(--gold))}
+.el-wt-item:nth-child(3)::before{background:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.el-wt-date{
+  font-family:var(--display);font-size:.92rem;color:var(--lapis);
+  display:block;margin-bottom:.2rem;
+}
+.el-wt-item:nth-child(3) .el-wt-date{color:var(--gold)}
+
+/* Grammar table */
+.el-grammar-table{width:100%;border-collapse:collapse;font-size:.875rem;margin:1rem 0}
+.el-grammar-table th{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+  font-family:var(--display);font-weight:400;font-size:.82rem;letter-spacing:.02em;
+  padding:.45rem .75rem;text-align:left;border-bottom:2px solid var(--rule);color:var(--ink);
+}
+.el-grammar-table td{padding:.42rem .75rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.el-grammar-table tr:last-child td{border-bottom:none}
+.el-grammar-table tr:nth-child(even) td{background:color-mix(in srgb,var(--surface2) 55%,transparent)}
+.el-grammar-table td em{color:var(--lapis);font-style:italic}
+.el-grammar-table td:first-child{font-weight:600;white-space:nowrap;color:var(--ink)}
+
+/* Suffix strip */
+.el-suffix-strip{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 1.5rem}
+.el-suffix-card{
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 20%,var(--rule));
+  border-radius:var(--r-sm);padding:.55rem .8rem;min-width:120px;
+  font-size:.82rem;line-height:1.55;
+}
+.el-suffix-card .suf-form{
+  font-family:var(--display);font-size:1.05rem;color:var(--lapis);
+  display:block;margin-bottom:.15rem;
+}
+.el-suffix-card .suf-meaning{font-weight:600;color:var(--ink);display:block}
+.el-suffix-card .suf-ex{color:var(--muted);font-style:italic;font-size:.78rem;display:block;margin-top:.1rem}
+
+/* Word grid */
+.el-word-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:.9rem;margin:1.2rem 0;
+}
+.el-word-card{
+  background:color-mix(in srgb,var(--surface2) 65%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-md);
+  padding:.7rem .9rem;font-size:.85rem;line-height:1.6;
+  transition:box-shadow .14s;
+}
+.el-word-card:hover{box-shadow:var(--shadow-1)}
+.el-word-rom{
+  font-family:var(--display);font-size:1.15rem;color:var(--lapis);
+  display:block;font-style:italic;margin-bottom:.1rem;
+}
+.el-word-sign{font-size:.75rem;color:var(--muted);display:block;margin-bottom:.2rem;letter-spacing:.03em}
+.el-word-mean{font-weight:600;color:var(--ink);display:block}
+.el-word-note{font-size:.77rem;color:var(--muted);display:block;margin-top:.2rem;font-style:italic;line-height:1.45}
+
+/* Inscription card */
+.el-inscription{
+  border:1px solid var(--rule);border-radius:var(--r-sm);
+  margin-bottom:1.6rem;overflow:hidden;
+}
+.el-inscription-head{
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface));
+  border-bottom:1px solid var(--rule);padding:.65rem 1.1rem;
+  display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;
+}
+.el-inscription-head h3{
+  font-family:var(--display);font-size:1.05rem;font-weight:400;
+  color:var(--ink);margin:0;
+}
+.el-ins-date{
+  font-size:.78rem;color:var(--lapis);letter-spacing:.03em;
+  background:color-mix(in srgb,var(--lapis) 10%,transparent);
+  padding:.12em .5em;border-radius:3px;white-space:nowrap;
+}
+.el-inscription-body{padding:.85rem 1.1rem;font-size:.89rem;line-height:1.7;color:var(--ink)}
+.el-inscription-body p{margin:.5rem 0}
+.el-inscription-body p:first-child{margin-top:0}
+
+/* Persepolis stats */
+.el-pft-stats{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:.75rem;margin:1.2rem 0 1.6rem;
+}
+.el-pft-stat{
+  background:color-mix(in srgb,var(--lapis) 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 18%,var(--rule));
+  border-radius:var(--r-sm);padding:.6rem .85rem;font-size:.85rem;line-height:1.55;
+}
+.el-pft-stat b{display:block;font-family:var(--display);font-size:1.2rem;color:var(--lapis);margin-bottom:.15rem}
+.el-pft-stat span{color:var(--muted);font-size:.78rem}
+
+/* Linear Elamite sign cards */
+.el-le-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.9rem;margin:1.2rem 0}
+.el-linear-sign{
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border:1px solid var(--rule);border-radius:var(--r-sm);
+  overflow:hidden;transition:box-shadow .14s;
+}
+.el-linear-sign:hover{box-shadow:var(--shadow-1)}
+.el-ls-face{
+  display:flex;align-items:center;justify-content:center;
+  aspect-ratio:1;padding:.9rem;
+  background:linear-gradient(145deg,#e8e0d0 0%,#d4c8a8 100%);
+  border-bottom:1px solid color-mix(in srgb,var(--rule) 80%,#a09070);
+}
+:root[data-theme="dark"] .el-ls-face{
+  background:linear-gradient(145deg,#3a3430 0%,#2a2420 100%);
+}
+.el-ls-face svg{width:60px;height:60px;color:var(--ink)}
+.el-ls-info{padding:.55rem .7rem .7rem}
+.el-ls-id{font-family:var(--display);font-size:.9rem;color:var(--lapis);display:block}
+.el-ls-read{font-size:.82rem;font-weight:600;color:var(--ink);display:block;margin-top:.1rem}
+.el-ls-note{font-size:.74rem;color:var(--muted);font-style:italic;display:block;margin-top:.15rem;line-height:1.4}
+
+/* Sister-page banner */
+.el-sister{
+  border:1px solid color-mix(in srgb,var(--gold) 30%,var(--rule));
+  border-left:4px solid var(--gold);
+  background:color-mix(in srgb,var(--gold) 7%,var(--surface2));
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:1rem 1.3rem;margin:2rem 0;
+  display:flex;align-items:flex-start;gap:1.2rem;flex-wrap:wrap;
+}
+.el-sister-label{
+  font-family:var(--display);font-size:.78rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:.2rem;display:block;
+}
+.el-sister p{margin:0;font-size:.88rem;line-height:1.6;color:var(--muted)}
+.el-sister a{color:var(--lapis)}
+
+/* ── Shared layout components (mirrors proto-elamite.html inline CSS) ─ */
+
+/* sections */
+.pe-section{padding:clamp(2rem,4vw,3.5rem) 0;border-bottom:1px solid var(--rule)}
+.pe-section:last-of-type{border-bottom:none}
+.pe-section-head{margin-bottom:1.7rem}
+.pe-section-head h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(1.4rem,3vw,1.85rem);margin:0 0 .4rem;
+  letter-spacing:.01em;color:var(--ink);
+}
+.pe-section-head p{max-width:82ch;color:var(--muted);font-size:.95rem;line-height:1.62;margin:0}
+.pe-section-head p cite{font-style:italic}
+
+/* sign grid */
+.sign-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
+@media(max-width:480px){.sign-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.7rem}}
+
+/* sign card */
+.sign-card{
+  background:color-mix(in srgb,var(--surface2) 55%,#cdb986 45%);
+  border:1px solid color-mix(in srgb,var(--rule) 60%,#b09450 40%);
+  border-radius:var(--r-md);overflow:hidden;
+  transition:box-shadow .14s;
+}
+.sign-card:hover{box-shadow:var(--shadow-1)}
+
+/* clay tile */
+.sign-tablet{
+  display:flex;align-items:center;justify-content:center;
+  aspect-ratio:1;padding:1rem;
+  background:linear-gradient(145deg,#d6c28c 0%,#c4a866 100%);
+  border-bottom:1px solid #b09050;
+  position:relative;
+}
+.sign-tablet::after{
+  content:'';position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.sign-tablet svg{width:72px;height:72px;color:#2e1e08;position:relative;z-index:1}
+.sign-tablet.impressed svg{filter:drop-shadow(0 2px 4px rgba(46,30,8,.45))}
+:root[data-theme="dark"] .sign-tablet{background:linear-gradient(145deg,#6a5028 0%,#58401a 100%);border-bottom-color:#3e2a08}
+:root[data-theme="dark"] .sign-tablet svg{color:#f2dea8}
+:root[data-theme="dark"] .sign-card{background:color-mix(in srgb,var(--surface2) 55%,#5a4018 45%);border-color:color-mix(in srgb,var(--rule) 60%,#6a4a20 40%)}
+
+/* sign meta */
+.sign-info{padding:.6rem .75rem .8rem}
+.sign-id{font-family:var(--display);font-size:1rem;color:var(--gold);letter-spacing:.04em;display:block}
+.sign-label{font-size:.88rem;font-weight:500;color:var(--ink);display:block;margin-top:.1rem;line-height:1.3}
+.sign-note{font-size:.76rem;color:var(--muted);display:block;margin-top:.25rem;line-height:1.42;font-style:italic}
+
+/* category divider */
+.sign-category{
+  grid-column:1/-1;font-family:var(--display);font-size:.76rem;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  padding:.55rem 0 .15rem;border-top:1px solid var(--rule);margin-top:.3rem;
+}
+.sign-category:first-child{border-top:none;margin-top:0;padding-top:0}
+
+/* info box */
+.pe-infobox{
+  background:color-mix(in srgb,var(--lapis) 9%,var(--surface2));
+  border-left:3px solid var(--lapis);border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:.85rem 1.15rem;margin:0 0 1.6rem;
+  font-size:.91rem;line-height:1.62;max-width:76ch;
+}
+.pe-infobox b{color:var(--lapis)}
+
+/* source */
+.pe-source{
+  font-size:.82rem;color:var(--muted);line-height:1.72;
+  border-top:1px solid var(--rule);padding-top:1.1rem;margin-top:.2rem;max-width:90ch;
+}
+.pe-source a{color:var(--lapis)}
+
+/* callout */
+.pe-callout{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:color-mix(in srgb,var(--lapis) 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--lapis) 18%,var(--rule));
+  border-radius:var(--r-sm);padding:.9rem 1.1rem;margin:.8rem 0 1.2rem;
+  font-size:.875rem;line-height:1.68;
+}
+.pe-callout .callout-sign svg{width:48px;height:48px;color:var(--lapis)}
+.pe-callout h4{margin:0 0 .3rem;font-family:var(--display);font-size:.95rem;font-weight:400;color:var(--lapis)}
+.pe-callout p{margin:0;color:var(--muted)}
+.pe-callout.warn{
+  background:color-mix(in srgb,var(--gold) 8%,var(--surface2));
+  border-color:color-mix(in srgb,var(--gold) 25%,var(--rule));
+}
+.pe-callout.warn h4{color:var(--gold)}
+.pe-callout.warn .callout-sign svg{color:var(--gold)}
+
+/* status boxes */
+.pe-status-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin:1.2rem 0}
+@media(max-width:560px){.pe-status-grid{grid-template-columns:1fr}}
+.pe-status-box{border-radius:var(--r-sm);padding:.85rem 1rem;font-size:.875rem;line-height:1.7}
+.pe-status-box.known{
+  background:color-mix(in srgb,#2a7a2a 9%,var(--surface2));
+  border:1px solid color-mix(in srgb,#2a7a2a 22%,var(--rule));
+}
+.pe-status-box.unknown{
+  background:color-mix(in srgb,#8a2020 7%,var(--surface2));
+  border:1px solid color-mix(in srgb,#8a2020 18%,var(--rule));
+}
+.pe-status-box h4{margin:0 0 .55rem;font-family:var(--display);font-weight:400;font-size:.93rem}
+.pe-status-box.known h4{color:#2a7a2a}
+.pe-status-box.unknown h4{color:#8a2020}
+:root[data-theme="dark"] .pe-status-box.known h4{color:#5dc85d}
+:root[data-theme="dark"] .pe-status-box.unknown h4{color:#e07070}
+.pe-status-box ul{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.28rem}
+.pe-status-box li{color:var(--muted)}
+
+/* phases / periods */
+.pe-phases{display:flex;flex-direction:column;gap:.6rem;margin:1.2rem 0}
+.pe-phase{
+  display:grid;grid-template-columns:8rem 1fr;gap:.8rem;align-items:start;
+  border-left:3px solid var(--rule);padding:.6rem .85rem;
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  background:color-mix(in srgb,var(--surface2) 55%,transparent);
+  font-size:.875rem;line-height:1.65;
+}
+.pe-phase .phase-date{font-family:var(--display);font-size:.92rem;color:var(--lapis);font-weight:400}
+.pe-phase:nth-child(1){border-left-color:var(--gold)}
+.pe-phase:nth-child(2){border-left-color:color-mix(in srgb,var(--lapis) 70%,var(--gold))}
+.pe-phase:nth-child(3){border-left-color:var(--lapis)}
+.pe-phase:nth-child(4){border-left-color:var(--muted)}
+
+/* 2-col prose */
+.pe-2col{columns:2;column-gap:2rem;font-size:.92rem;line-height:1.75}
+@media(max-width:640px){.pe-2col{columns:1}}
+
+/* bibliography */
+.ref-keybox{
+  background:color-mix(in srgb,var(--gold) 10%,var(--surface2));
+  border:1px solid color-mix(in srgb,var(--gold) 35%,var(--rule));
+  border-left:4px solid var(--gold);
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+  padding:1.1rem 1.3rem 1.2rem;
+  margin:0 0 2rem;
+}
+.ref-keybox-title{
+  font-family:var(--display);font-size:1rem;font-weight:400;
+  color:var(--gold);letter-spacing:.03em;margin:0 0 .75rem;
+}
+.ref-keylist{padding-left:1.25rem;margin:0;display:flex;flex-direction:column;gap:.55rem}
+.ref-keylist li{font-size:.89rem;line-height:1.62}
+.ref-group{
+  border:1px solid var(--rule);
+  border-radius:var(--r-sm);
+  margin-bottom:.85rem;
+  overflow:hidden;
+}
+.ref-group[open]>.ref-group-title{
+  background:color-mix(in srgb,var(--lapis) 7%,var(--surface));
+  border-bottom:1px solid var(--rule);
+}
+.ref-group-title{
+  list-style:none;
+  padding:.8rem 1.1rem;
+  font-family:var(--display);font-size:.97rem;font-weight:400;
+  cursor:pointer;
+  display:flex;align-items:center;gap:.5rem;
+  background:var(--surface);
+  color:var(--ink);
+  user-select:none;
+}
+.ref-group-title::-webkit-details-marker{display:none}
+.ref-group-title::before{
+  content:'▶';font-size:.65em;color:var(--muted);
+  transition:transform .18s ease;flex-shrink:0;
+}
+.ref-group[open]>.ref-group-title::before{transform:rotate(90deg)}
+.ref-entries{
+  padding:.75rem 1.1rem 1rem;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.ref-entry{
+  font-size:.875rem;line-height:1.68;
+  padding:.5rem .7rem;
+  border-left:2px solid var(--rule);
+  background:color-mix(in srgb,var(--surface2) 60%,transparent);
+  border-radius:0 var(--r-sm) var(--r-sm) 0;
+}
+.ref-auth{font-weight:600;color:var(--ink)}
+.ref-note{
+  display:block;margin-top:.25rem;
+  font-size:.82rem;color:var(--muted);font-style:italic;
+}
+.ref-tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;
+  padding:.1em .42em;border-radius:3px;vertical-align:.12em;
+  line-height:1.5;
+}
+.ref-tag.oa{background:color-mix(in srgb,#2a7a2a 15%,transparent);color:#2a7a2a}
+.ref-tag.new{background:color-mix(in srgb,var(--lapis) 14%,transparent);color:var(--lapis)}
+:root[data-theme="dark"] .ref-tag.oa{background:color-mix(in srgb,#5dc85d 18%,transparent);color:#5dc85d}
+:root[data-theme="dark"] .ref-tag.new{background:color-mix(in srgb,#8aabdc 18%,transparent);color:#8aabdc}
+:root[data-theme="dark"] .ref-keybox{
+  background:color-mix(in srgb,var(--gold) 8%,var(--surface2));
+  border-color:color-mix(in srgb,var(--gold) 25%,var(--rule));
+}
+:root[data-theme="dark"] .ref-group{border-color:var(--rule)}
+:root[data-theme="dark"] .ref-group[open]>.ref-group-title{
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface));
+}
+:root[data-theme="dark"] .ref-entry{
+  background:color-mix(in srgb,var(--surface2) 40%,transparent);
+}
+
+/* ATF inscription blocks */
+.pe-atf{
+  background:color-mix(in srgb,var(--ink) 3%,var(--surface2));
+  border:1px solid var(--rule);border-left:3px solid var(--lapis);
+  border-radius:var(--r-sm);padding:1rem 1.3rem;
+  font-family:'Courier New',Courier,monospace;font-size:.82rem;
+  line-height:1.75;color:var(--ink);overflow-x:auto;white-space:pre;
+  margin:.5rem 0 1rem;tab-size:2;
+}
+.atf-header{color:var(--lapis);font-weight:700}
+.atf-zone{color:color-mix(in srgb,var(--gold) 80%,var(--ink));font-weight:700}
+.atf-sign{color:var(--ink);font-weight:600}
+.atf-num{color:color-mix(in srgb,#6a2a6a 80%,var(--ink))}
+:root[data-theme="dark"] .atf-num{color:#d090d0}
+.atf-annot{color:var(--muted);font-style:italic}
+.atf-dead{color:#c44}
+.pe-atf-legend{
+  display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.78rem;
+  margin:.2rem 0 1.2rem;
+}
+.pe-atf-legend span{display:flex;align-items:center;gap:.3rem;color:var(--muted)}
+.pe-atf-legend b{font-size:.78rem;border-radius:2px;padding:.05em .35em}
+.pe-notation-table td code{
+  font-family:'Courier New',monospace;font-size:.8rem;
+  background:color-mix(in srgb,var(--lapis) 8%,var(--surface2));
+  color:var(--lapis);padding:.08em .35em;border-radius:3px;white-space:nowrap;
+}
+</style>
+<link rel="stylesheet" href="css/tile.css?v=47">
+<script src="js/i18n.js?v=14"></script>
+</head>
+<body>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#writing">Writing</a>
+      <a href="#periods">Periods</a>
+      <a href="#grammar">Grammar</a>
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#inscriptions">Inscriptions</a>
+      <a href="#persepolis">Persepolis</a>
+      <a href="#linear-elamite">Linear Elamite</a>
+      <a href="proto-elamite.html">← Proto-Elamite</a>
+      <a href="explore.html">← Atlas</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="el-hero">
+  <div class="el-hero-motif" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Language · Elam · c. 2400 – 330 BCE</p>
+    <h1 class="el-title">The Elamite Language
+      <span>Iran's oldest attested tongue — a language isolate with no known relatives</span>
+    </h1>
+    <p class="el-lead">Elamite is the oldest language with a continuous, attested written record from the Iranian world — spoken and written for over two thousand years across the kingdoms of Anshan and Susa, and ultimately pressed into service as one of three official administrative languages of the Achaemenid Persian Empire. It is a language isolate: despite extensive comparison with Dravidian, Sumerian, and other families, no proven genetic relative has been identified. Its cuneiform script, inherited from the Mesopotamian tradition, leaves a vast corpus — from the first treaty texts of the third millennium to the bookkeeping tablets of Persepolis. A separate script, Linear Elamite, remained undeciphered until 2022.</p>
+    <div class="el-stats">
+      <div class="el-stat"><b>~2400</b><span>BCE — earliest texts</span></div>
+      <div class="el-stat"><b>~330</b><span>BCE — last Achaemenid use</span></div>
+      <div class="el-stat"><b>3</b><span>writing systems</span></div>
+      <div class="el-stat"><b>isolate</b><span>no proven relatives</span></div>
+      <div class="el-stat"><b>~6,000</b><span>Persepolis tablets</span></div>
+      <div class="el-stat"><b>2022</b><span>Linear Elamite deciphered</span></div>
+    </div>
+    <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.1rem">
+      <a href="#persepolis" style="display:inline-flex;align-items:center;gap:.4rem;padding:.45rem 1rem;background:var(--lapis);color:#fff;border-radius:var(--r-sm);font-family:var(--display);font-size:.88rem;text-decoration:none">Persepolis Archive →</a>
+      <a href="proto-elamite.html" style="display:inline-flex;align-items:center;gap:.4rem;padding:.45rem 1rem;background:color-mix(in srgb,var(--lapis) 10%,var(--surface2));color:var(--lapis);border:1px solid color-mix(in srgb,var(--lapis) 25%,var(--rule));border-radius:var(--r-sm);font-family:var(--display);font-size:.88rem;text-decoration:none">← Proto-Elamite Script</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════════════ §1 Three Writing Systems ══════════════════════ -->
+<section class="pe-section" id="writing">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§1 — Three Writing Systems</h2>
+    <p>Elamite is unique among ancient languages in being associated with three distinct scripts across its documented history. Two of these — cuneiform Elamite and Linear Elamite — demonstrably record the Elamite language. A third, Proto-Elamite, pre-dates confirmed Elamite and is listed here for chronological context only.</p>
+  </div>
+
+  <div class="el-writing-timeline">
+
+    <div class="el-wt-item">
+      <span class="el-wt-date">c. 2500 BCE — Cuneiform Elamite begins</span>
+      Adapted from Akkadian-Sumerian cuneiform. Used for the entire attested history of Elamite — more than 2,000 years — across the Old, Middle, Neo-Elamite, and Achaemenid periods. The script is fully deciphered; the language is well understood in its Achaemenid phase and reasonably well understood in Middle Elamite. Employs Sumerograms, Akkadograms, and syllabograms for Elamite phonology.
+    </div>
+
+    <div class="el-wt-item">
+      <span class="el-wt-date">c. 2200–1850 BCE — Linear Elamite</span>
+      Approximately 43 known inscriptions on silver beakers, stone monuments, and bricks. A syllabic script of roughly 100 signs, written right-to-left. Appears to be an independent Elamite invention rather than a derivative of Mesopotamian cuneiform. Used briefly during the Awan/early Shimashki period and then abandoned. Deciphered by Desset, Tabibzadeh, Kervran, Basello, and Marchesi in 2022.
+    </div>
+
+    <div class="el-wt-item">
+      <span class="el-wt-date">c. 3200–2900 BCE — Proto-Elamite (listed for chronological context only)</span>
+      Approximately 1,760 tablets found across the Iranian plateau. The numerical system is fully understood; roughly 1,900 non-numerical signs remain undeciphered. Whether Proto-Elamite records an Elamite-family language remains unconfirmed. It pre-dates the first confirmed Elamite texts by at least 400 years.
+    </div>
+
+  </div><!-- /el-writing-timeline -->
+
+  <div class="pe-infobox">
+    <b>Note on Proto-Elamite:</b> Proto-Elamite is listed here only for timeline context. It pre-dates the confirmed Elamite language by at least 400 years, and the two scripts share no demonstrated signs. Most scholars treat Proto-Elamite as a separate administrative notation system — not an ancestor of the Elamite cuneiform tradition. The name "Proto-Elamite" is geographical, not linguistic.
+  </div>
+
+  <div class="pe-2col">
+    <p>Cuneiform Elamite draws its sign forms directly from the Sumero-Akkadian tradition. Elamite scribes borrowed the full sign repertoire but applied many signs with Elamite phonological values, producing a mixed writing system where Sumerian logograms (LUGAL = <em>sunki</em>, "king"), Akkadian loanwords, and Elamite syllabic spellings coexist in a single text. Determinatives — unpronounced classifiers inherited from the Mesopotamian scribal tradition — mark categories of nouns.</p>
+    <p>Linear Elamite is purely syllabic: no logograms, no determinatives. Scholars read it right-to-left. The sign inventory (~100 syllabograms) is smaller than cuneiform Elamite's, and the signs are geometrically distinct — strokes, angles, and curves incised into silver and stone, quite unlike wedge-impressed cuneiform. The 2022 decipherment confirmed that Linear Elamite records the same language as cuneiform Elamite, establishing a direct phonological bridge across both traditions.</p>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §2 Language Periods ══════════════════════ -->
+<section class="pe-section" id="periods">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§2 — Language Periods</h2>
+    <p>Elamite is conventionally divided into four main periods, each corresponding roughly to a political era. The language shows clear diachronic change — particularly in the verbal suffix system — while retaining its core agglutinative, SOV morphological structure throughout.</p>
+  </div>
+
+  <div class="pe-phases">
+
+    <div class="pe-phase">
+      <span class="phase-date">Old Elamite<br>c. 2400–1500 BCE</span>
+      <div>
+        <strong>Awan and Shimashki periods.</strong> Written in a mix of Sumerian-influenced cuneiform and Elamite syllabograms. The language preserves ergative-absolutive traces and an elaborate suffix morphology. Key texts: the <em>Treaty of Naram-Sin</em> (~2240 BCE) — the oldest confirmed Elamite text, in which Elamite morphology (suffixes, personal pronouns, the copula) is clearly visible — and the bilingual inscriptions of Puzur-Inshushinak (~2100 BCE), written in both cuneiform and Linear Elamite, which were instrumental in the 2022 decipherment.
+      </div>
+    </div>
+
+    <div class="pe-phase">
+      <span class="phase-date">Middle Elamite<br>c. 1500–1000 BCE</span>
+      <div>
+        <strong>Igehalkid and Shutrukid dynasties.</strong> Royal inscriptions reach their greatest elaboration. The suffix system becomes more regularised; the distinctive verbal chain (sequences of suffixed forms) is clearly attested. Key texts: Untash-Napirisha's Chogha Zanbil dedication (~1250 BCE) — stamped into every brick of the great ziggurat, producing thousands of copies — and the stele of Shutruk-Nahhunte (~1160 BCE), which records his campaigns and the removal of the Hammurabi stele to Susa.
+      </div>
+    </div>
+
+    <div class="pe-phase">
+      <span class="phase-date">Neo-Elamite<br>c. 1000–550 BCE</span>
+      <div>
+        <strong>Elamite survives Assyrian pressure; texts become rarer.</strong> The language shows measurable change from Middle Elamite — simplified forms, evidence of phonological shifts. Surviving material includes a handful of royal inscriptions from Susa and Assyrian records that mention Elamite forces. Sennacherib's account of the Battle of Halule (705–704 BCE) records Elamite forces as a major component of the Babylonian coalition against Assyria.
+      </div>
+    </div>
+
+    <div class="pe-phase">
+      <span class="phase-date">Achaemenid Elamite<br>c. 550–330 BCE</span>
+      <div>
+        <strong>Official administrative language of the Persian Empire.</strong> Alongside Old Persian and Babylonian, Elamite served as one of three chancery languages of the Achaemenid court. The Bisotun trilingual inscription of Darius I (521–520 BCE) contains 655 lines of Elamite. The Persepolis Fortification Tablets (~509–458 BCE) — approximately 6,000 clay tablets recording rations for workers, officials, and animals — form the largest single Elamite corpus. The suffix system is simplified compared to Middle Elamite, and Iranian loanwords (from Old Persian) become frequent.
+      </div>
+    </div>
+
+  </div><!-- /pe-phases -->
+
+</div>
+</section>
+
+<!-- ══════════════════════ §3 Cuneiform Sign System ══════════════════════ -->
+<section class="pe-section" id="cuneiform">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§3 — Cuneiform Sign System</h2>
+    <p>Elamite cuneiform employs three sign categories: <strong>logograms</strong> (Sumerian words standing for Elamite concepts, e.g. LUGAL = <em>sunki</em> "king"), <strong>Akkadograms</strong> (Akkadian words borrowed into the script), and <strong>syllabograms</strong> (phonetic spellings of Elamite sounds). Determinatives — unpronounced classifiers inherited from the Mesopotamian scribal tradition — precede nouns to indicate their semantic category.</p>
+  </div>
+
+  <div class="sign-grid">
+
+    <!-- AN / DINGIR -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="19" y1="6" x2="19" y2="32" stroke-width="2.2"/>
+          <line x1="6" y1="19" x2="32" y2="19" stroke-width="2.2"/>
+          <line x1="9" y1="9" x2="29" y2="29" stroke-width="2"/>
+          <line x1="29" y1="9" x2="9" y2="29" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">AN / DINGIR</span>
+        <span class="sign-label">nap — god</span>
+        <span class="sign-note">Divine determinative (unpronounced) preceding all divine names; also read as logogram <em>nap</em> = "god"</span>
+      </div>
+    </div>
+
+    <!-- LUGAL -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <rect x="4" y="6" width="30" height="26" rx="1.5" stroke-width="2"/>
+          <line x1="4" y1="19" x2="34" y2="19" stroke-width="1.8"/>
+          <line x1="19" y1="6" x2="19" y2="19" stroke-width="1.8"/>
+          <line x1="8" y1="26" x2="30" y2="26" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">LUGAL</span>
+        <span class="sign-label">sunki — king</span>
+        <span class="sign-note">Sumerian logogram read as Elamite <em>sunki</em>. Standard title in all periods. Plural: <em>šunkip</em> (Achaemenid)</span>
+      </div>
+    </div>
+
+    <!-- KUR -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="19,7 7,23 31,23" stroke-width="2.2"/>
+          <polyline points="13,17 5,31 33,31" stroke-width="1.8"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">KUR</span>
+        <span class="sign-label">kik — land, mountain</span>
+        <span class="sign-note">Also used as place determinative. In Elamite titulary: KUR An-za-an = "land of Anshan"</span>
+      </div>
+    </div>
+
+    <!-- LÚ -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M19 8l-10 18h20z" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="19" y1="26" x2="19" y2="33" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">LÚ</span>
+        <span class="sign-label">Person det.</span>
+        <span class="sign-note">Precedes names and professions of men. In PF tablets: LÚ.MEŠ = workers (plural)</span>
+      </div>
+    </div>
+
+    <!-- MUNUS -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M14 8l-8 18h16z" stroke-width="2" stroke-linejoin="round"/>
+          <line x1="14" y1="26" x2="14" y2="33" stroke-width="2"/>
+          <line x1="27" y1="7" x2="27" y2="33" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">MUNUS</span>
+        <span class="sign-label">iri — woman</span>
+        <span class="sign-note">Elamite <em>iri</em> = woman. MUNUS.MEŠ = female workers (frequent in PF ration tablets)</span>
+      </div>
+    </div>
+
+    <!-- ŠE -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="19" y1="32" x2="19" y2="8" stroke-width="2.2"/>
+          <line x1="13" y1="26" x2="19" y2="22" stroke-width="1.8"/>
+          <line x1="25" y1="26" x2="19" y2="22" stroke-width="1.8"/>
+          <line x1="13" y1="20" x2="19" y2="16" stroke-width="1.8"/>
+          <line x1="25" y1="20" x2="19" y2="16" stroke-width="1.8"/>
+          <line x1="15" y1="14" x2="19" y2="11" stroke-width="1.5"/>
+          <line x1="23" y1="14" x2="19" y2="11" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">ŠE</span>
+        <span class="sign-label">BAR — grain ration</span>
+        <span class="sign-note">ŠE = barley; ŠE.BAR (ZI) = flour/ration. Staple commodity in Persepolis Fortification records</span>
+      </div>
+    </div>
+
+    <!-- É -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="19,7 6,18 32,18" stroke-width="2.2"/>
+          <rect x="8" y="18" width="22" height="13" rx="1" stroke-width="2.2"/>
+          <line x1="16" y1="18" x2="16" y2="31" stroke-width="1.5"/>
+          <line x1="22" y1="18" x2="22" y2="31" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">É</span>
+        <span class="sign-label">hal — temple, house</span>
+        <span class="sign-note">É.GAL = palace (great house). É.ZU.AB = a specific Elamite temple type</span>
+      </div>
+    </div>
+
+    <!-- KI -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="5" y1="14" x2="33" y2="14" stroke-width="2.2"/>
+          <line x1="5" y1="21" x2="33" y2="21" stroke-width="2.2"/>
+          <line x1="9" y1="21" x2="7" y2="31" stroke-width="1.8"/>
+          <line x1="16" y1="21" x2="14" y2="31" stroke-width="1.8"/>
+          <line x1="23" y1="21" x2="21" y2="31" stroke-width="1.8"/>
+          <line x1="30" y1="21" x2="28" y2="31" stroke-width="1.8"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">KI</span>
+        <span class="sign-label">Place det.</span>
+        <span class="sign-note">Follows place names. Šu-ša-an KI = "Susa (the city)"; An-za-an KI = "Anshan"</span>
+      </div>
+    </div>
+
+    <!-- GIŠ -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <line x1="19" y1="7" x2="19" y2="31" stroke-width="2.2"/>
+          <line x1="9" y1="15" x2="29" y2="15" stroke-width="1.8"/>
+          <line x1="11" y1="22" x2="27" y2="22" stroke-width="1.8"/>
+          <line x1="14" y1="10" x2="24" y2="10" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">GIŠ</span>
+        <span class="sign-label">Wood / tree det.</span>
+        <span class="sign-note">GIŠ.TIN (GEŠTIN) = vine/wine. Fruit, timber, and wooden goods all take this determinative</span>
+      </div>
+    </div>
+
+    <!-- GEŠTIN -->
+    <div class="sign-card">
+      <div class="sign-tablet">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M7 10 C14 10 14 20 19 20 C24 20 24 10 31 10" stroke-width="2.2" fill="none"/>
+          <line x1="19" y1="20" x2="19" y2="32" stroke-width="2.2"/>
+          <circle cx="13" cy="28" r="3.5" stroke-width="1.8"/>
+          <circle cx="25" cy="28" r="3.5" stroke-width="1.8"/>
+          <circle cx="19" cy="24" r="3" stroke-width="1.8"/>
+        </svg>
+      </div>
+      <div class="sign-info">
+        <span class="sign-id">GEŠTIN</span>
+        <span class="sign-label">tin — wine</span>
+        <span class="sign-note">Wine rations recorded in QA (quart) units in PF tablets. Skilled workers and officials received wine</span>
+      </div>
+    </div>
+
+  </div><!-- /sign-grid -->
+</div>
+</section>
+
+<!-- ══════════════════════ §4 Grammar ══════════════════════ -->
+<section class="pe-section" id="grammar">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§4 — Grammar</h2>
+    <p>Elamite is an agglutinative, head-final, SOV language. Its morphology is built primarily through suffixation: nouns take case, number, and possession suffixes; verbs carry agreement suffixes for subject and sometimes object. The language distinguishes two noun classes — personal (animate) and non-personal (inanimate) — which govern pronoun choice, agreement suffixes, and copula forms.</p>
+  </div>
+
+  <!-- 4a Noun class system -->
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:0 0 .75rem;color:var(--ink)">4a — Noun Class System</h3>
+
+  <div class="pe-2col">
+    <p><strong>Class 1 — Personal / Animate:</strong> includes humans and gods. In Old and Middle Elamite the third-person singular is marked by the suffix <em>-r</em> (animate 3sg copula and possessive). In Achaemenid Elamite this shifts to <em>-p</em>. The nominative subject pronoun for Class 1 is <em>ap / ab</em> (he/she).</p>
+    <p><strong>Class 2 — Non-Personal / Inanimate:</strong> includes animals, objects, abstractions, and lands. Marked by distinct suffixes and a different set of agreement endings on verbs. Subject pronoun: <em>in</em> (this/that — non-personal). The demonstrative <em>in</em> is the single most frequent word in the Elamite corpus. Demonstratives: <em>in</em> = this (non-personal); <em>anni</em> = that (non-personal); <em>ap</em> = he/she (personal 3sg).</p>
+  </div>
+
+  <!-- 4b Pronoun table -->
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:1.5rem 0 .75rem;color:var(--ink)">4b — Personal Pronouns</h3>
+
+  <table class="el-grammar-table">
+    <thead>
+      <tr>
+        <th>Form</th>
+        <th>Nominative</th>
+        <th>Possessive suffix</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1sg</td>
+        <td><em>ú / úk</em></td>
+        <td><em>-k / -š</em></td>
+        <td>"I, my"</td>
+      </tr>
+      <tr>
+        <td>2sg</td>
+        <td><em>ni</em></td>
+        <td><em>-t</em></td>
+        <td>"you (sg), your"</td>
+      </tr>
+      <tr>
+        <td>3sg personal</td>
+        <td><em>ap / ab</em></td>
+        <td><em>-r</em> (OE), <em>-p</em> (AE)</td>
+        <td>"he/she"</td>
+      </tr>
+      <tr>
+        <td>1pl</td>
+        <td><em>nuku</em></td>
+        <td><em>-nk</em></td>
+        <td>"we, our"</td>
+      </tr>
+      <tr>
+        <td>2pl</td>
+        <td><em>niti</em></td>
+        <td><em>-nt</em></td>
+        <td>"you (pl)"</td>
+      </tr>
+      <tr>
+        <td>3pl personal</td>
+        <td><em>apir</em></td>
+        <td><em>-p</em> (OE)</td>
+        <td>"they (animate)"</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 4c Suffix strip -->
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:1.5rem 0 .75rem;color:var(--ink)">4c — Key Noun Suffixes</h3>
+
+  <div class="el-suffix-strip">
+    <div class="el-suffix-card">
+      <span class="suf-form">-na</span>
+      <span class="suf-meaning">Genitive</span>
+      <span class="suf-ex">sunki-na = "of the king"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-ki / -n</span>
+      <span class="suf-meaning">Locative</span>
+      <span class="suf-ex">Šušun-ki = "in Susa"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-na</span>
+      <span class="suf-meaning">Directive</span>
+      <span class="suf-ex">nap-na = "for the god"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-me</span>
+      <span class="suf-meaning">Ablative</span>
+      <span class="suf-ex">kik-me = "from the land"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-p</span>
+      <span class="suf-meaning">Plural (personal)</span>
+      <span class="suf-ex">sunki-p = "kings"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-p</span>
+      <span class="suf-meaning">Plural (non-personal)</span>
+      <span class="suf-ex">nap-p = "gods"</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-ka / -ra</span>
+      <span class="suf-meaning">Ergative / agent</span>
+      <span class="suf-ex">agent of transitive verb</span>
+    </div>
+    <div class="el-suffix-card">
+      <span class="suf-form">-k</span>
+      <span class="suf-meaning">1sg agreement</span>
+      <span class="suf-ex">hal-k = "I said / built"</span>
+    </div>
+  </div>
+
+  <div class="pe-infobox" style="margin-top:.4rem">
+    <b>Ambiguous suffix:</b> The suffix <em>-na</em> covers both the genitive ("of") and the directive ("for, toward"), disambiguated by context. This is one of several syntactic ambiguities that make the translation of formulaic Elamite texts require careful attention.
+  </div>
+
+  <!-- 4d Word order and example sentences -->
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:1.5rem 0 .75rem;color:var(--ink)">4d — Word Order and Glossed Sentences</h3>
+
+  <p style="font-size:.9rem;color:var(--muted);margin:0 0 .5rem">Elamite is consistently SOV in verb-containing clauses. Nominal chains (as in titulary formulas) follow the possessed–possessor order (head-final).</p>
+
+  <p style="font-size:.9rem;margin:.5rem 0 .3rem;font-weight:600">From a Middle Elamite dedicatory inscription (Chogha Zanbil):</p>
+<pre class="pe-atf"><span class="atf-sign">ú</span>  <span class="atf-sign">Un-ta-aš-nap-ir-ri-ša</span>  <span class="atf-sign">šunki</span>  <span class="atf-sign">Anzan</span>  <span class="atf-sign">Šušun</span>  <span class="atf-sign">ki</span>
+<span class="atf-annot">I   Untash-Napirisha         king    Anshan  Susa     of
+= "I, Untash-Napirisha, king of Anshan and Susa…"</span></pre>
+
+  <p style="font-size:.9rem;margin:.5rem 0 .3rem;font-weight:600">From the Bisotun Elamite column, §1:</p>
+<pre class="pe-atf"><span class="atf-sign">Dā-ri-ya-ma-uiš</span>  <span class="atf-sign">šunki</span>  <span class="atf-sign">ri-ša-ap-pi</span>  <span class="atf-sign">šunki</span>  <span class="atf-sign">šunkip</span>
+<span class="atf-annot">Darius             king    great          king    of kings
+= "Darius, the great king, king of kings…"</span></pre>
+
+  <p style="font-size:.84rem;color:var(--muted);margin:.4rem 0 0">Note: Elamite is consistently SOV in verb-containing clauses. Nominal chains (as in titulary formulas) follow possessed-before-possessor order (head-final).</p>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §5 Vocabulary ══════════════════════ -->
+<section class="pe-section" id="vocabulary">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§5 — Key Vocabulary</h2>
+    <p>Twenty core Elamite words drawn from the cuneiform corpus, listed alphabetically by English meaning. Romanised forms follow standard transliteration conventions for Middle and Achaemenid Elamite. Cuneiform sign renderings in capitals represent Sumerograms or syllabic spellings as they appear in texts.</p>
+  </div>
+
+  <div class="el-word-grid">
+
+    <div class="el-word-card">
+      <span class="el-word-rom">atta</span>
+      <span class="el-word-sign">ATT</span>
+      <span class="el-word-mean">"father"</span>
+      <span class="el-word-note">Kinship term; appears in genealogical formulas alongside <em>amme</em> (mother)</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">amme</span>
+      <span class="el-word-sign">AM-ME</span>
+      <span class="el-word-mean">"mother"</span>
+      <span class="el-word-note">Rare in surviving texts; attested in kinship and genealogical lists</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">hal</span>
+      <span class="el-word-sign">HA-AL</span>
+      <span class="el-word-mean">"to say, to speak"</span>
+      <span class="el-word-note">Core verb of royal speech-act formulas: <em>hal-k-a</em> = "thus I said / built"</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">hani</span>
+      <span class="el-word-sign">HA-NI</span>
+      <span class="el-word-mean">"lord, master"</span>
+      <span class="el-word-note">Used for divine and human lords; appears in compound divine names</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">halpi</span>
+      <span class="el-word-sign">HA-AL-PI</span>
+      <span class="el-word-mean">"inscription, stele"</span>
+      <span class="el-word-note"><em>halpi rišakka</em> = "great inscription"; self-referential use common in royal dedications</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">kik / kinik</span>
+      <span class="el-word-sign">KI (det.)</span>
+      <span class="el-word-mean">"land, earth, country"</span>
+      <span class="el-word-note">Cf. KUR logogram; <em>kik</em> predominates in Achaemenid texts</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">nap</span>
+      <span class="el-word-sign">AN (det.)</span>
+      <span class="el-word-mean">"god"</span>
+      <span class="el-word-note">Universal Elamite term for deity; plural <em>napir / napip</em></span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">napir</span>
+      <span class="el-word-sign">AN-PIR</span>
+      <span class="el-word-mean">"the god" (animate 3sg)</span>
+      <span class="el-word-note">Suffix <em>-r</em> marks animate 3sg; becomes <em>-p</em> in Achaemenid period</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">rišak</span>
+      <span class="el-word-sign">RI-ŠAK</span>
+      <span class="el-word-mean">"great, exalted"</span>
+      <span class="el-word-note">Standard royal epithet; <em>rišakka</em> = "the great one" (with emphatic suffix)</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">Ruhuratir</span>
+      <span class="el-word-sign">RU-ḪU-RA-TIR</span>
+      <span class="el-word-mean">"Elamite goddess"</span>
+      <span class="el-word-note">Protectress goddess; invoked in Old Elamite curse formulas closing royal inscriptions</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">sunki</span>
+      <span class="el-word-sign">LUGAL</span>
+      <span class="el-word-mean">"king"</span>
+      <span class="el-word-note">Elamite word for king, written with Sumerian logogram LUGAL throughout the cuneiform tradition</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">Šušun</span>
+      <span class="el-word-sign">ŠU-ŠA-AN</span>
+      <span class="el-word-mean">"Susa"</span>
+      <span class="el-word-note">Always followed by KI determinative in formal inscriptions: <em>Šu-ša-an KI</em></span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">šak</span>
+      <span class="el-word-sign">ŠAK</span>
+      <span class="el-word-mean">"I, my, me" (emphatic)</span>
+      <span class="el-word-note">Emphatic / nominalized 1sg; cf. <em>ú</em> (clitic form used before verbs)</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">tur</span>
+      <span class="el-word-sign">TUR / DU-MU</span>
+      <span class="el-word-mean">"son, child"</span>
+      <span class="el-word-note"><em>tur-ir</em> = "the son of"; frequent in royal genealogical formulas</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">ul</span>
+      <span class="el-word-sign">UL</span>
+      <span class="el-word-mean">"not, no"</span>
+      <span class="el-word-note">Negation particle; typically clause-final or immediately pre-verbal</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">ú</span>
+      <span class="el-word-sign">Ú</span>
+      <span class="el-word-mean">"I"</span>
+      <span class="el-word-note">Basic 1sg pronoun (unstressed/clitic form); possessive suffix <em>-k / -š</em></span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">un</span>
+      <span class="el-word-sign">UN</span>
+      <span class="el-word-mean">"I" (emphatic variant)</span>
+      <span class="el-word-note">Variant of <em>ú</em> in some Old/Middle Elamite texts; possibly dialectal or register-based</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">in</span>
+      <span class="el-word-sign">IN</span>
+      <span class="el-word-mean">"this" (non-personal)</span>
+      <span class="el-word-note">Most frequent Elamite word; begins most dedicatory formulas — "<em>in</em> É" = "this temple"</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">ir</span>
+      <span class="el-word-sign">IR</span>
+      <span class="el-word-mean">"I am" (1sg copula)</span>
+      <span class="el-word-note">Existential copula; <em>ú sunki-k ir</em> = "I am the king"</span>
+    </div>
+
+    <div class="el-word-card">
+      <span class="el-word-rom">Inšušinak</span>
+      <span class="el-word-sign">AN IN-ŠU-ŠI-NAK</span>
+      <span class="el-word-mean">"Inshushinak"</span>
+      <span class="el-word-note">"Lord of Susa"; principal god of Susa; protector of the city; invoked in virtually every royal inscription from Susa</span>
+    </div>
+
+  </div><!-- /el-word-grid -->
+</div>
+</section>
+
+<!-- ══════════════════════ §6 Major Inscriptions ══════════════════════ -->
+<section class="pe-section" id="inscriptions">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§6 — Major Inscriptions</h2>
+    <p>Five landmark Elamite texts spanning two thousand years — from the oldest treaty to the Achaemenid archives. ATF transcriptions follow simplified CDLI conventions; square brackets indicate restored text, round brackets are editorial notes.</p>
+  </div>
+
+  <!-- 6a Treaty of Naram-Sin -->
+  <div class="el-inscription">
+    <div class="el-inscription-head">
+      <h3>Treaty of Naram-Sin</h3>
+      <span class="el-ins-date">c. 2240 BCE</span>
+    </div>
+    <div class="el-inscription-body">
+      <p><strong>Oldest confirmed Elamite text.</strong> A treaty between the Akkadian emperor Naram-Sin and an unnamed Elamite ruler of the Awan dynasty. Written in cuneiform on clay tablets, preserved in the Louvre (Sb 11). The Elamite section commits the Elamite king to loyalty and invokes the gods as witnesses. It is the earliest text in which Elamite morphology — suffixes, personal pronouns, the copula — is clearly visible.</p>
+      <p>Key morphology: <em>-k</em> (1sg possessive/agreement suffix), <em>-ir</em> (animate 3sg copula).</p>
+    </div>
+<pre class="pe-atf"><span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@tablet
+@obverse</span>
+<span class="atf-num">1.</span> <span class="atf-sign">ú šunki-k ir</span>                 <span class="atf-annot">— I am the king</span>
+<span class="atf-num">2.</span> <span class="atf-sign">nap-ir In-šu-ši-nak</span>          <span class="atf-annot">— the god Inshushinak</span>
+<span class="atf-num">3.</span> <span class="atf-sign">rišakka hal-k-a</span>              <span class="atf-annot">— thus I, the great, speak</span></pre>
+    <div class="el-inscription-body" style="padding-top:0">
+      <p style="font-size:.82rem;color:var(--muted)">Transliteration is simplified and illustrative. The full text occupies both sides of a clay tablet and invokes Elamite deities as treaty witnesses. Source: Hinz 1967; König 1965, FGE §1.</p>
+    </div>
+  </div>
+
+  <!-- 6b Puzur-Inshushinak -->
+  <div class="el-inscription">
+    <div class="el-inscription-head">
+      <h3>Puzur-Inshushinak Inscriptions</h3>
+      <span class="el-ins-date">c. 2100 BCE</span>
+    </div>
+    <div class="el-inscription-body">
+      <p><strong>Bilingual cuneiform and Linear Elamite.</strong> Puzur-Inshushinak (also known as Kutik-Inshushinak), last king of Awan, left inscriptions in both Akkadian cuneiform and Linear Elamite — the only period where both scripts appear side-by-side on the same monuments. This bilingualism was instrumental in the 2022 decipherment of Linear Elamite. The cuneiform versions include royal proclamations and the "Table of Inshushinak" (Louvre Sb 2).</p>
+    </div>
+<pre class="pe-atf"><span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@stone inscription</span>
+<span class="atf-num">1.</span> <span class="atf-sign">ú Ku-tik-In-šu-ši-nak</span>        <span class="atf-annot">— I, Kutik-Inshushinak</span>
+<span class="atf-num">2.</span> <span class="atf-sign">šunki Anzan Šušun ki</span>          <span class="atf-annot">— king of Anshan and Susa</span>
+<span class="atf-num">3.</span> <span class="atf-sign">nap-ir In-šu-ši-nak-na</span>       <span class="atf-annot">— for the god Inshushinak</span>
+<span class="atf-num">4.</span> <span class="atf-sign">É in hal-k</span>                   <span class="atf-annot">— this temple I built</span></pre>
+  </div>
+
+  <!-- 6c Chogha Zanbil -->
+  <div class="el-inscription">
+    <div class="el-inscription-head">
+      <h3>Untash-Napirisha — Chogha Zanbil</h3>
+      <span class="el-ins-date">c. 1250 BCE</span>
+    </div>
+    <div class="el-inscription-body">
+      <p><strong>Brick inscription of the ziggurat.</strong> The bricks of the Chogha Zanbil ziggurat — the best-preserved ziggurat in the world, located ~40 km southeast of Susa — carry a repeating dedicatory inscription stamped into every brick before firing. Thousands of copies survive, making this one of the most-replicated Middle Elamite texts. Untash-Napirisha used both Elamite and Akkadian for different parts of the complex.</p>
+    </div>
+<pre class="pe-atf"><span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@brick</span>
+<span class="atf-num">1.</span> <span class="atf-sign">ú Un-ta-aš-nap-ir-ri-ša</span>      <span class="atf-annot">— I, Untash-Napirisha</span>
+<span class="atf-num">2.</span> <span class="atf-sign">tur Ḫu-um-ba-nu-me-na</span>         <span class="atf-annot">— son of Humban-numena</span>
+<span class="atf-num">3.</span> <span class="atf-sign">šunki Anzan Šušun ki</span>          <span class="atf-annot">— king of Anshan and Susa</span>
+<span class="atf-num">4.</span> <span class="atf-sign">É.ZU.AB in</span>                   <span class="atf-annot">— this temple</span>
+<span class="atf-num">5.</span> <span class="atf-sign">nap-ir In-šu-ši-nak na</span>       <span class="atf-annot">— for the god Inshushinak</span>
+<span class="atf-num">6.</span> <span class="atf-sign">hal-k-a</span>                       <span class="atf-annot">— thus I built</span></pre>
+  </div>
+
+  <!-- 6d Bisotun -->
+  <div class="el-inscription">
+    <div class="el-inscription-head">
+      <h3>Bisotun Trilingual — Elamite Column</h3>
+      <span class="el-ins-date">521–520 BCE</span>
+    </div>
+    <div class="el-inscription-body">
+      <p><strong>655 lines of Elamite carved into the cliff face at Bisotun, western Iran.</strong> Darius I's great inscription is written in three languages: Old Persian (primary), Elamite, and Babylonian. The Elamite version was translated from the Old Persian and is approximately 30% longer, due to Elamite's morphological expansion in titulary formulas. Before Old Persian was deciphered, the Elamite column played a key role in unlocking the cuneiform system.</p>
+    </div>
+<pre class="pe-atf"><span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@rock inscription
+@column 1</span>
+<span class="atf-num">1.</span> <span class="atf-sign">Dā-ri-ya-ma-uiš</span>              <span class="atf-annot">— Darius</span>
+<span class="atf-num">2.</span> <span class="atf-sign">šunki ri-ša-ap-pi</span>             <span class="atf-annot">— the great king</span>
+<span class="atf-num">3.</span> <span class="atf-sign">šunki šunki-ip</span>                <span class="atf-annot">— king of kings</span>
+<span class="atf-num">4.</span> <span class="atf-sign">šunki Par-ša-ip</span>               <span class="atf-annot">— king of Persia</span>
+<span class="atf-num">5.</span> <span class="atf-sign">šunki An-za-an Šu-ša-an ki</span>   <span class="atf-annot">— king of Anshan and Susa</span></pre>
+    <div class="el-inscription-body" style="padding-top:0">
+      <p style="font-size:.82rem;color:var(--muted)">Translation: "Darius, the great king, king of kings, king of Persia, king of Anshan and Susa." The Elamite column is ~30% longer than the Old Persian because Elamite's morphological expansion requires more signs for the same content. Source: König 1965, EKI §57; Stolper &amp; Tavernier 2007.</p>
+    </div>
+  </div>
+
+  <!-- 6e Persepolis Treasury -->
+  <div class="el-inscription">
+    <div class="el-inscription-head">
+      <h3>Persepolis Treasury Tablet (type specimen)</h3>
+      <span class="el-ins-date">4th century BCE</span>
+    </div>
+    <div class="el-inscription-body">
+      <p><strong>Administrative record from the Persepolis Treasury.</strong> Smaller and more formulaic than the Fortification tablets; records disbursements of grain, flour, silver, and other commodities from the central treasury. The ration formula [quantity] + [commodity] + [recipient] + [location] + [date] is rigidly maintained across thousands of tablets.</p>
+    </div>
+<pre class="pe-atf"><span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@tablet
+@obverse</span>
+<span class="atf-num">1.</span> <span class="atf-num">60</span> <span class="atf-sign">QA ZI-IR</span>                  <span class="atf-annot">— 60 quarts of flour</span>
+<span class="atf-num">2.</span> <span class="atf-sign">LÚ kur-ta-aš-be-na</span>           <span class="atf-annot">— for male workers</span>
+<span class="atf-num">3.</span> <span class="atf-sign">ma-ak-ša IRMAKKA</span>             <span class="atf-annot">— at the fortress / estate IRMAKKA</span>
+<span class="atf-zone">@reverse</span>
+<span class="atf-num">1.</span> <span class="atf-sign">MU 22 ITI 10</span>                 <span class="atf-annot">— year 22, month 10</span>
+<span class="atf-num">2.</span>                               <span class="atf-annot">(seal impression)</span></pre>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §7 Persepolis Archive ══════════════════════ -->
+<section class="pe-section" id="persepolis">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§7 — Persepolis Fortification Archive</h2>
+    <p>The Persepolis Fortification Tablets (PFT) are the largest Elamite corpus — approximately 6,000 clay tablets recording the day-to-day administration of the Persian Empire's heartland. Found in the fortification wall at Persepolis in 1933–34 by the Oriental Institute of Chicago excavations under Ernst Herzfeld, they illuminate an otherwise undocumented world: the lives of workers, craftspeople, and their families under Achaemenid rule.</p>
+  </div>
+
+  <div class="el-pft-stats">
+    <div class="el-pft-stat">
+      <b>~6,000</b>
+      <span>tablets total in the corpus</span>
+    </div>
+    <div class="el-pft-stat">
+      <b>~2,087</b>
+      <span>published (Hallock 1969)</span>
+    </div>
+    <div class="el-pft-stat">
+      <b>509–494 BCE</b>
+      <span>years 13–28 of Darius I</span>
+    </div>
+    <div class="el-pft-stat">
+      <b>Persepolis</b>
+      <span>fortification wall — findspot</span>
+    </div>
+    <div class="el-pft-stat">
+      <b>~17,000</b>
+      <span>tablets found in situ (1933–34)</span>
+    </div>
+    <div class="el-pft-stat">
+      <b>2021</b>
+      <span>US legal dispute resolved</span>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:0 0 .7rem;color:var(--ink)">What the tablets record</h3>
+  <div class="pe-2col">
+    <p>The PFT record the movement of commodities and people through the administrative network of Persepolis and its surrounding region. Rations of grain (ZI-IR = flour; ŠE = barley), wine (in QA units), beer, livestock, and fruit were disbursed to workers (<em>kurtaš</em>), travelling officials (<em>iramatam</em>), and royal household staff. The tablets are essentially the payroll and supply records of an empire — detailed, formulaic, and administratively rigorous.</p>
+    <p>The standard ration formula runs: [amount] [commodity] [commodity type] [recipient class] [location] [month and year]. A sealed impression by an official authenticated each record. Cross-referencing of seals and personal names has allowed scholars to trace the careers of individual officials across multiple tablets spanning years.</p>
+  </div>
+
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:1.4rem 0 .7rem;color:var(--ink)">The kurtaš system</h3>
+  <p style="font-size:.9rem;line-height:1.7;max-width:80ch;color:var(--ink)">The <em>kurtaš</em> were not slaves but a non-slave labour force of skilled artisans, craftspeople, and their families — male, female, and child workers of diverse ethnic and geographical origins (Persians, Elamites, Egyptians, Lydians, Bactrians, and many others are attested). They were paid in rations calibrated to skill and status: ordinary workers received approximately 1 BAR of grain per month; wine was reserved for skilled craftsmen and officials; nursing mothers received supplements. Children (<em>kurtaš šunkip</em> = "small workers") received half-rations. The tablets preserve a uniquely detailed portrait of a multi-ethnic imperial workforce.</p>
+
+  <div class="pe-callout">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8" y="8" width="32" height="32" rx="3" stroke-width="2.2"/>
+        <line x1="16" y1="20" x2="32" y2="20" stroke-width="2"/>
+        <line x1="16" y1="28" x2="26" y2="28" stroke-width="2"/>
+        <line x1="8" y1="14" x2="8" y2="34" stroke-width="3" stroke="var(--lapis)"/>
+      </svg>
+    </div>
+    <div>
+      <h4>Annotated PFT example</h4>
+      <p>The tablet below is a representative Persepolis Fortification-type record, annotated with morphological glosses. Seals and dockets supplement the text but are not reproduced here.</p>
+    </div>
+  </div>
+
+<pre class="pe-atf"><span class="atf-header">&amp;P123456 = PF type — Persepolis Fortification tablet</span>
+<span class="atf-header">#atf: lang elx</span>
+<span class="atf-zone">@tablet
+@obverse</span>
+<span class="atf-num">1.</span> <span class="atf-num">3</span> <span class="atf-sign">BAR ZI-IR</span>                   <span class="atf-annot">— 3 rations of flour</span>
+<span class="atf-num">2.</span> <span class="atf-num">5</span> <span class="atf-sign">MUNUS kur-ta-aš-be-na</span>       <span class="atf-annot">— for 5 female workers</span>
+<span class="atf-num">3.</span>   <span class="atf-sign">IRMAKKA šu-ut-pi-ip</span>          <span class="atf-annot">— at IRMAKKA estate</span>
+<span class="atf-zone">@reverse</span>
+<span class="atf-num">1.</span>   <span class="atf-sign">MU 22 ITI 3</span>                  <span class="atf-annot">— year 22, month 3</span>
+<span class="atf-num">2.</span>                                <span class="atf-annot">(seal: ᴾdatababiš — sealed by Datababi, official)</span></pre>
+
+  <div class="pe-infobox" style="margin-top:1.2rem">
+    <b>Fate of the archive:</b> Approximately 17,000 tablets were found in situ in 1933–34. Around 6,000 were transported to Chicago for conservation and study by the Oriental Institute. The remainder went to Tehran. A legal dispute between victims of terrorism and the Oriental Institute (who sought to seize university property as compensation) continued for nearly two decades. The matter was resolved in the US courts in 2021, allowing the tablets to remain under scholarly stewardship. The majority of tablets in Chicago have now been photographed and made available through the Persepolis Fortification Archive Project.
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §8 Linear Elamite ══════════════════════ -->
+<section class="pe-section" id="linear-elamite">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§8 — Linear Elamite and the 2022 Decipherment</h2>
+    <p>Linear Elamite is a syllabic script used c. 2200–1850 BCE, attested in approximately 43 inscriptions on silver beakers, stone monuments, and bricks. Unlike the cuneiform tradition, it appears to be an independent Elamite invention — not derived from Mesopotamian cuneiform. For over a century it was one of the major unsolved problems of ancient Near Eastern epigraphy.</p>
+  </div>
+
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:0 0 .75rem;color:var(--ink)">The 2022 breakthrough</h3>
+  <div class="pe-2col">
+    <p>François Desset (University of Tehran / Lyon 2), Kambiz Tabibzadeh, Matthieu Kervran, Gian Pietro Basello, and Gianni Marchesi published "The decipherment of Linear Elamite writing" in <em>Zeitschrift für Assyriologie</em> 112 (2022), pp. 11–60. The paper presented systematic readings for the majority of the ~100 Linear Elamite syllabic signs and translated several previously opaque inscriptions.</p>
+    <p>The key breakthrough came from the discovery of nine silver beakers (the "Mahboubian beakers," now dispersed in private collections) with bilingual cuneiform–Linear Elamite texts. Combined with the known bilingual inscriptions of Puzur-Inshushinak and the constraints of Elamite phonology established from the cuneiform record, the syllabic values were systematically decoded. The publication generated wide academic discussion through 2022–24 and is now broadly accepted as substantially correct, though some individual sign values remain debated.</p>
+  </div>
+
+  <div class="pe-callout warn" style="margin:1.2rem 0">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/>
+        <line x1="24" y1="22" x2="24" y2="32" stroke-width="2.5"/>
+        <circle cx="24" cy="37" r="1.5" fill="currentColor" stroke="none"/>
+      </svg>
+    </div>
+    <div>
+      <h4>Script characteristics</h4>
+      <p>Linear Elamite is purely syllabic — no logograms, no determinatives. Written right-to-left. Signs are incised with a pointed stylus into silver and stone. The approximately 100 syllabograms are geometrically distinct from cuneiform: strokes, angles, hooks, and curves rather than wedge-pressed impressions. No confirmed Linear Elamite text has been found on clay.</p>
+    </div>
+  </div>
+
+  <h3 style="font-family:var(--display);font-weight:400;font-size:1.15rem;margin:1.4rem 0 .75rem;color:var(--ink)">Sign sample — Desset et al. 2022 (values marked ? remain debated)</h3>
+
+  <div class="el-le-grid">
+
+    <div class="el-linear-sign">
+      <div class="el-ls-face">
+        <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linecap="round">
+          <!-- LE-001: horizontal stroke with downward left hook -->
+          <line x1="14" y1="30" x2="48" y2="30" stroke-width="2.8"/>
+          <line x1="14" y1="30" x2="14" y2="44" stroke-width="2.8"/>
+        </svg>
+      </div>
+      <div class="el-ls-info">
+        <span class="el-ls-id">LE-001</span>
+        <span class="el-ls-read">ha?</span>
+        <span class="el-ls-note">Horizontal stroke with downward left hook; reading <em>ha</em> proposed by Desset et al.</span>
+      </div>
+    </div>
+
+    <div class="el-linear-sign">
+      <div class="el-ls-face">
+        <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linecap="round">
+          <!-- LE-008: vertical stroke with two right diagonal ticks -->
+          <line x1="28" y1="12" x2="28" y2="48" stroke-width="2.8"/>
+          <line x1="28" y1="24" x2="43" y2="19" stroke-width="2.2"/>
+          <line x1="28" y1="36" x2="43" y2="31" stroke-width="2.2"/>
+        </svg>
+      </div>
+      <div class="el-ls-info">
+        <span class="el-ls-id">LE-008</span>
+        <span class="el-ls-read">ni?</span>
+        <span class="el-ls-note">Vertical stroke with two rightward diagonal ticks; reading <em>ni</em> proposed</span>
+      </div>
+    </div>
+
+    <div class="el-linear-sign">
+      <div class="el-ls-face">
+        <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linecap="round">
+          <!-- LE-015: open downward arc -->
+          <path d="M13 20 C13 50 47 50 47 20" stroke-width="2.8" fill="none"/>
+        </svg>
+      </div>
+      <div class="el-ls-info">
+        <span class="el-ls-id">LE-015</span>
+        <span class="el-ls-read">šu?</span>
+        <span class="el-ls-note">Open downward arc; reading <em>šu</em> proposed; one of the more frequent Linear Elamite signs</span>
+      </div>
+    </div>
+
+    <div class="el-linear-sign">
+      <div class="el-ls-face">
+        <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <!-- LE-022: upward chevron / inverted V -->
+          <polyline points="12,42 30,18 48,42" stroke-width="2.8"/>
+        </svg>
+      </div>
+      <div class="el-ls-info">
+        <span class="el-ls-id">LE-022</span>
+        <span class="el-ls-read">ru?</span>
+        <span class="el-ls-note">Simple upward chevron; reading <em>ru</em> proposed by Desset et al. 2022</span>
+      </div>
+    </div>
+
+  </div><!-- /el-le-grid -->
+
+  <p class="pe-source">Sign values follow Desset et al. 2022 Table 2; readings marked ? remain debated. For the full open-access decipherment paper: <a href="https://www.degruyter.com/document/doi/10.1515/za-2022-0003" target="_blank" rel="noopener">de Gruyter — ZA 112/2022</a>.</p>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §9 Language Relationships ══════════════════════ -->
+<section class="pe-section" id="relationships">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§9 — Language Relationships</h2>
+    <p>Elamite is a language isolate — the most extensively documented language of the ancient Iranian world, yet one with no confirmed living or extinct relatives. Its isolation has been established not through lack of comparative effort but through the failure of all proposed genetic connections to meet the standard criteria of historical linguistics.</p>
+  </div>
+
+  <div class="pe-status-grid">
+
+    <div class="pe-status-box known">
+      <h4>Confirmed and well-established</h4>
+      <ul>
+        <li>Language isolate — no proven genetic relationship to any known family</li>
+        <li>Agglutinative morphology (suffixes chained onto roots)</li>
+        <li>SOV word order in verbal clauses</li>
+        <li>Two-class noun system: personal (animate) vs. non-personal (inanimate)</li>
+        <li>Head-final nominal phrases (possessed before possessor)</li>
+        <li>Rich suffix morphology: case, number, possession, verbal agreement</li>
+        <li>Heavy use of Sumerian logograms (Sumerograms) in cuneiform tradition</li>
+        <li>Ergative-absolutive traces in Old Elamite; system simplifies over time</li>
+        <li>Linear Elamite deciphered 2022 — records the same language as cuneiform Elamite</li>
+      </ul>
+    </div>
+
+    <div class="pe-status-box unknown">
+      <h4>Proposed connections — rejected or undemonstrated</h4>
+      <ul>
+        <li><strong>Dravidian (Proto-Elamo-Dravidian):</strong> proposed by David McAlpin (1974–1981). Considered intriguing by some but rejected by the mainstream; proposed cognates do not satisfy standard criteria of regular sound correspondence</li>
+        <li><strong>Sumerian:</strong> proposed in 19th–early 20th century scholarship; firmly rejected. Sumerian is itself an isolate; shared vocabulary reflects loanwords only, not common ancestry</li>
+        <li><strong>Kartvelian (South Caucasian):</strong> occasionally proposed; no systematic demonstration</li>
+        <li><strong>Afroasiatic:</strong> floated in early scholarship; not pursued in mainstream research</li>
+        <li><strong>Kassite:</strong> the Kassite language (another isolate of ancient Iran) has been compared; no shared cognates demonstrated</li>
+      </ul>
+    </div>
+
+  </div><!-- /pe-status-grid -->
+
+  <div class="pe-callout warn" style="margin-top:1.2rem">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/>
+        <line x1="24" y1="22" x2="24" y2="32" stroke-width="2.5"/>
+        <circle cx="24" cy="37" r="1.5" fill="currentColor" stroke="none"/>
+      </svg>
+    </div>
+    <div>
+      <h4>On the isolation of Elamite</h4>
+      <p>The isolation of Elamite is not for lack of trying. The language has been compared to Dravidian, Sumerian, Kartvelian, Afroasiatic, and several other families. None of these proposals has garnered sufficient acceptance in mainstream historical linguistics. Elamite remains, in the current state of knowledge, a language with no surviving relatives — a solitary giant of the ancient Iranian world.</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- ══════════════════════ §10 Bibliography ══════════════════════ -->
+<section class="pe-section" id="bibliography">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>§10 — Bibliography</h2>
+    <p>A structured reading list for the Elamite language and its inscriptional record. Five essential works are highlighted; four thematic groups follow. For the digital Persepolis Fortification tablet corpus, the primary resource is the <a href="https://oi.uchicago.edu/research/projects/persepolis-fortification-archive" target="_blank" rel="noopener">Oriental Institute's Persepolis Fortification Archive Project</a>.</p>
+  </div>
+
+  <!-- Five essential works keybox -->
+  <div class="ref-keybox">
+    <p class="ref-keybox-title">Five Essential Works</p>
+    <ol class="ref-keylist">
+      <li><span class="ref-auth">Hallock, R.T.</span> (1969). <em>Persepolis Fortification Tablets.</em> Oriental Institute Publications 92. Chicago: University of Chicago Press.
+        <span class="ref-note">The primary published corpus — 2,087 PF texts with transliterations, translations, and indices. Indispensable for Achaemenid Elamite.</span></li>
+      <li><span class="ref-auth">Reiner, Erica</span> (1969). "The Elamite Language." In <em>Handbuch der Orientalistik</em> I.2. Leiden: Brill.
+        <span class="ref-note">Still the standard English-language grammar reference; covers all periods with detailed morphological analysis.</span></li>
+      <li><span class="ref-auth">Desset, F., Tabibzadeh, K., Kervran, M., Basello, G.P., &amp; Marchesi, G.</span> (2022). "The decipherment of Linear Elamite writing." <em>Zeitschrift für Assyriologie</em> 112: 11–60.
+        <span class="ref-note">The 2022 Linear Elamite decipherment — the most significant development in Elamite studies in decades. <span class="ref-tag new">2022</span> <span class="ref-tag oa">OA</span></span></li>
+      <li><span class="ref-auth">Grillot-Susini, Françoise</span> (2008). <em>L'élamite: Éléments de grammaire.</em> Paris: Geuthner.
+        <span class="ref-note">The most complete modern descriptive grammar; in French; covers Old through Achaemenid periods systematically.</span></li>
+      <li><span class="ref-auth">Potts, D.T.</span> (2016). <em>The Archaeology of Elam</em> (2nd ed.). Cambridge: Cambridge University Press.
+        <span class="ref-note">The best accessible scholarly overview of Elamite civilisation — history, archaeology, art, and language — from the Neolithic to the Achaemenid period.</span></li>
+    </ol>
+  </div>
+
+  <!-- Group 1: Grammar and Linguistics -->
+  <details class="ref-group" open>
+    <summary class="ref-group-title">Grammar and Linguistics</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Khačikjan, Margarit</span> (1998). <em>The Elamite Language.</em> Documenta Asiana IV. Rome: Istituto per gli Studi Micenei ed Egeo-Anatolici.
+        <span class="ref-note">A solid English-language descriptive grammar; useful complement to Reiner 1969 and Grillot-Susini 2008.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Paper, Herbert H.</span> (1955). <em>The Phonology and Morphology of Royal Achaemenid Elamite.</em> Ann Arbor: University of Michigan Press.
+        <span class="ref-note">Pioneering systematic study of Achaemenid Elamite phonology; influential despite its age.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stolper, Matthew W.</span> (1984). "Political history." In <em>Elam: Surveys of Political History and Archaeology.</em> Near Eastern Studies 25. Berkeley: University of California Press.
+        <span class="ref-note">Essential contextualisation of the language within Elamite political history.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Vallat, François</span> (1998). "Elamite." In <em>The Ancient Languages of Mesopotamia, Egypt, and Aksum.</em> Cambridge: Cambridge University Press.
+        <span class="ref-note">Concise survey article; good entry point for non-specialists.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">McAlpin, David W.</span> (1981). <em>Proto-Elamo-Dravidian: The Evidence and its Implications.</em> Transactions of the American Philosophical Society 71/3. Philadelphia.
+        <span class="ref-note">The most systematic presentation of the Dravidian connection hypothesis; read alongside the scholarly critiques.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- Group 2: Persepolis and Achaemenid Elamite -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Persepolis and Achaemenid Elamite</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Hallock, R.T.</span> (1978). "Selected Fortification Texts." <em>Cahiers de la Délégation archéologique française en Iran</em> 8: 109–136.
+        <span class="ref-note">Supplementary texts and analysis of formulaic patterns in the PF corpus.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Henkelman, Wouter F.M.</span> (2008). <em>The Other Gods Who Are: Studies in Elamite-Iranian Acculturation.</em> Leiden: NINO.
+        <span class="ref-note">Major study of Elamite religion and its interaction with Iranian religion as seen through the PFT. Indispensable for the Achaemenid period.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Cameron, George G.</span> (1948). <em>Persepolis Treasury Tablets.</em> OIP 65. Chicago: University of Chicago Press.
+        <span class="ref-note">The Treasury tablet corpus; companion to Hallock 1969 for the Fortification tablets.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Stolper, Matthew W. &amp; Tavernier, Jan</span> (2007). "From the Persepolis Fortification Archive project, 1: An Old Iranian administrative term." <em>ARTA</em> 2007.001.
+        <span class="ref-note">Exemplary study of Iranian loanwords entering Achaemenid Elamite administrative vocabulary from Old Persian.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- Group 3: Linear Elamite -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Linear Elamite</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Desset, F. et al.</span> (2022). "The decipherment of Linear Elamite writing." <em>ZA</em> 112: 11–60.
+        <a href="https://www.degruyter.com/document/doi/10.1515/za-2022-0003" target="_blank" rel="noopener">Open access — de Gruyter</a>
+        <span class="ref-note">The primary decipherment paper. <span class="ref-tag new">2022</span> <span class="ref-tag oa">OA</span></span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Meriggi, Piero</span> (1971–74). <em>La scrittura proto-elamitica</em> [covers Linear Elamite]. Rome: Accademia Nazionale dei Lincei.
+        <span class="ref-note">Pre-decipherment comprehensive survey of the Linear Elamite corpus; still useful for the sign catalogue and M-numbering used by subsequent scholars.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Basello, Gian Pietro</span> (2012). "Elamite as a multi-period and multi-purpose language." In <em>ILLCA</em> 2. Rome.
+        <span class="ref-note">Useful survey bridging cuneiform and Linear Elamite scholarship across all Elamite periods.</span>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- Group 4: Archaeology and History -->
+  <details class="ref-group">
+    <summary class="ref-group-title">Archaeology and History of Elam</summary>
+    <div class="ref-entries">
+
+      <div class="ref-entry">
+        <span class="ref-auth">Carter, Elizabeth &amp; Stolper, Matthew W.</span> (1984). <em>Elam: Surveys of Political History and Archaeology.</em> Near Eastern Studies 25. Berkeley: University of California Press.
+        <span class="ref-note">The standard reference for Elamite political and archaeological history; comprehensive and well-documented.</span>
+      </div>
+
+      <div class="ref-entry">
+        <span class="ref-auth">Steve, Marie-Joseph, Gasche, Hermann &amp; De Meyer, Leon</span> (1980). "La Susiane au deuxième millénaire." <em>Iranica Antiqua</em> 15.
+        <span class="ref-note">Definitive survey of Middle Elamite Susa and the Igehalkid/Shutrukid archaeological record.</span>
+      </div>
+
+      <div class="ref-entry">
+        <strong>Encyclopædia Iranica</strong> — "Elamite Language and Script."<br>
+        <a href="https://www.iranicaonline.org/articles/elamite-ii" target="_blank" rel="noopener">iranicaonline.org/articles/elamite-ii</a>
+        <span class="ref-note">Authoritative encyclopaedia entry; freely accessible online; covers grammar, scripts, and major texts. <span class="ref-tag oa">OA</span></span>
+      </div>
+
+    </div>
+  </details>
+
+  <p class="pe-source" style="margin-top:2rem">
+    <strong>Transliterations</strong> on this page follow standard cuneiform conventions (Labat/Borger sign list for sign names; standard Elamite romanisation for phonological forms). Linear Elamite sign values follow Desset et al. 2022. Elamite text citations reflect the best current scholarly consensus; some readings remain contested. This page is part of The Iranian Heritage atlas project.
+  </p>
+
+</div>
+</section>
+
+</main>
+
+<!-- Sister-page banner -->
+<div class="wrap">
+  <div class="el-sister">
+    <div>
+      <span class="el-sister-label">Sister page</span>
+      <p><a href="proto-elamite.html">Proto-Elamite Script Reference →</a> — The administrative notation system of the Iranian plateau (c. 3200–2900 BCE): sign catalogue, four counting systems, tablet anatomy, reconstructed account types, and full bibliography. Note: Proto-Elamite is not an ancestor of the Elamite language — see §1 above for the distinction.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="wrap" style="padding:2rem 0 3rem;font-size:.88rem;color:var(--muted)">
+  Elamite language data reflects published scholarship as of 2026. Transliterations follow standard cuneiform conventions (Labat/Borger sign list). Linear Elamite sign values from Desset et al. 2022. Page part of The Iranian Heritage atlas project.
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>

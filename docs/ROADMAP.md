@@ -70,3 +70,43 @@ Each event in `js/data.js` may carry:
 - [ ] i18n framework + language switcher
 - [ ] **EN / FR / FA / AR**, with full **RTL** support for Persian & Arabic
 - [ ] Translate UI chrome, then era/category names, then event content
+
+---
+
+## December 2026 plan — "complete, better, nicer"
+Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Phases run in order, one at a time.
+
+### Phase A — Fix & secure what exists
+- [x] Commit the redesign + import on a branch (not `main`)
+- [x] Ignore `*.bak*` scratch files
+- [x] Batch-audit every Commons image (`enrich.js`, `peoples.js`, `dynasties.js`) and fix or drop broken ones (e.g. Darius I)
+- [x] Fix clipped up-side timeline cards
+- [x] Phone-width pass (header, drawer, timeline, reader)
+
+### Phase B — Content completeness
+- [x] Seleucid kings (one event per king, AntikForever method)
+- [x] Persis (Frataraka) and Characene kings
+- [x] City pages: Susa, Persepolis, Pasargadae, Ecbatana, Ctesiphon, Istakhr, Nishapur, Rey, Isfahan, Tabriz, Herat, Merv, Samarkand, Bukhara
+- [x] Theme pages: Zoroastrianism, Manichaeism, Silk Road, qanat, coinage, gardens, Shahnameh, Persian language
+- [x] Inscriptions corpus: Bisotun, Naqsh-e Rostam, Ka'ba-ye Zartosht (ŠKZ), Paikuli
+- [x] Women of Iranian history
+
+### Phase C — Encyclopedia features
+- [x] Search tolerant of spelling variants (Xerxes/Khshayarsha, Ardashir/Artaxerxes…)
+- [x] Filters and period kept in the page address (shareable views)
+- [x] Inline citations in article bodies
+- [x] Family trees for the main dynasties
+- [x] "Year snapshot": what the world looked like in a chosen year
+- [x] Comparison strip: Rome / China / India alongside the timeline
+- [x] Persian-language version (RTL): interface, period/dynasty/theme names and Persian-numeral dates on the atlas page; entry texts still English
+
+### Phase D — Polish
+- [x] Per-era frieze colours (an ornament per era, following the timeline)
+- [x] Coin walls on dynasty pages
+- [x] Guided tours (four tours, 31 stops)
+- [x] Print / PDF export of articles
+
+### Phase E — Under the hood
+- [x] Lazy-load `enrich.js` (loads after the first render)
+- [x] Merge stylesheets: `style.css` + `redesign.css` → `base.css`; `tile.css` kept separate because the plateau timeline page loads it alone and the Elamite pages need it after their own styles
+- [x] Automatic data-integrity checks: `node tools/check-data.js` (add `--images` to verify every file on Wikimedia Commons)
