@@ -657,6 +657,7 @@ button.ft-name:hover,button.ft-name:focus-visible{background:color-mix(in srgb,v
 /* the map, the time axis and the period scroller keep their left-to-right geometry */
 .lang-fa #map,.lang-fa .tl-scroll,.lang-fa .timebar,.lang-fa .yr-ctl{direction:ltr}
 .lang-fa .tl-card,.lang-fa .tl-world,.lang-fa .trb{direction:rtl;unicode-bidi:plaintext}
+.lang-fa em,.lang-fa i,.lang-fa code,.lang-fa .sign-id-col,.lang-fa .variants{unicode-bidi:isolate}   /* Latin forms like -r, M288a keep their order inside Persian text */
 .lang-fa .tl-card .tl-title,.lang-fa .fp-article,.lang-fa .summary,.lang-fa .topic-evs .te-t{unicode-bidi:plaintext;text-align:start}
 .lang-fa .yr-dname,.lang-fa .yr-ruler{text-align:right}
 .lang-fa .yr-ruler::before{content:"♔ "}
