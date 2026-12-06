@@ -472,7 +472,7 @@ let qTerms=[];
 const hayCache=new WeakMap();
 function hayOf(v,er){
   const key=(v.t||"")+"|"+(v.x||"").length+"|"+(v.body?[].concat(v.body).join("").length:0); let c=hayCache.get(v);
-  if(!c||c.key!==key){c={key,h:HS?HS.hay([v.t,v.p,v.x,v.body&&[].concat(v.body).join(" "),v.d,CATS[v.c].name,er&&er.name].join(" ")):""}; hayCache.set(v,c);}
+  if(!c||c.key!==key){c={key,h:HS?HS.hay([v.t,v.p,v.x,v._en,v.body&&[].concat(v.body).join(" "),v.d,CATS[v.c].name,er&&er.name].join(" ")):""}; hayCache.set(v,c);}
   return c.h;
 }
 function setQuery(q){
@@ -1279,16 +1279,20 @@ readURL();
 urlReady=true;
 render();
 refreshAuth();
+function loadScript(src){return new Promise(ok=>{const s=document.createElement("script");s.src=src;s.async=true;
+  s.onload=()=>ok(true);s.onerror=()=>ok(false);document.head.appendChild(s);});}
 HV.enrichReady=enrichPreloaded?Promise.resolve(true):new Promise(res=>{
-  const s=document.createElement("script"); s.src=ENRICH_SRC; s.async=true;
-  s.onload=()=>{
+  loadScript(ENRICH_SRC).then(ok=>{
+    if(!ok){res(false);return null;}
+    // Persian mode: the translated article texts and captions load after the English ones
+    return (window.HVFa&&HVFa.on&&window.FA_ENRICH_SRC?loadScript(window.FA_ENRICH_SRC):Promise.resolve(false)).then(()=>{
+    if(window.HVFa)HVFa.applyEnrich();
     mergeEnrich(); applyOverrides();          // the reader's own edits win over the shipped enrichment
     render();                                 // "read more" marks and full-text search now see the articles
     if(activeId&&byId[activeId]&&panel.classList.contains("show")&&!panel.classList.contains("polity-mode"))fillPanel(byId[activeId]);
     document.dispatchEvent(new Event("hv:enriched")); res(true);
-  };
-  s.onerror=()=>res(false);
-  document.head.appendChild(s);
+    });
+  });
 });
 window.addEventListener("load",()=>map.invalidateSize());
 window.addEventListener("resize",()=>map.invalidateSize());

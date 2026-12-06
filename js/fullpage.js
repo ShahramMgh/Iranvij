@@ -388,7 +388,7 @@ function renderKingdom(){
   const tree=(window.TREES||{})[dyn.id];
   if(tree){
     h+='<h3 class="fp-h">Family tree</h3><div class="ftree-wrap">'+treeHTML(tree.root)+'</div>'+
-       '<p class="ft-legend"><span class="ft-k">●</span> reigned · <span class="ft-dl">┄</span> link debated or indirect'+(tree.note?' · '+esc(tree.note):'')+'</p>';
+       '<p class="ft-legend"><span class="ft-k">●</span> <span>reigned</span> · <span class="ft-dl">┄</span> <span>link debated or indirect</span>'+(tree.note?' · <span>'+esc(tree.note)+'</span>':'')+'</p>';
   }
   if(kings.length){
     h+='<h3 class="fp-h">Rulers &amp; kings <span class="fp-hcount">'+kings.length+'</span></h3><div class="king-grid">'+kings.map(k=>{

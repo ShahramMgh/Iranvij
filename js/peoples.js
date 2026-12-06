@@ -465,7 +465,7 @@ window.PEOPLES = [
 
 /* ===================== PRE-IRANIAN SUBSTRATE ===================== */
 {
-  id:"elamites", name:"Elamites", nameFa:"عیلامی‌ها",
+  id:"elamites", name:"Elamites", nameFa:"ایلامیان",
   family:"Elamite (language isolate)", branch:"Pre-Iranian", status:"extinct-language", langStatus:"extinct",
   lang:"Elamite (isolate, undeciphered kin)", span:"c. 3200–400 BCE", since:-3200, color:"#2F5670",
   region:[[32.6,48.1],[31.3,48.5],[29.9,49.9],[29.7,51.8],[30.9,52.6],[32.2,50.4],[32.7,49.1]],

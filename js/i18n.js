@@ -92,6 +92,35 @@ var D = {
  "All":"همه","Cereals":"دانه‌ها","Animals":"جانوران","Humans":"آدمیان","Vessels":"آوندها","Administrative":"دیوانی","Tier A (100+)":"ردهٔ A (۱۰۰+)",
  "What’s inside":"در این اطلس","What's inside":"در این اطلس","Open the atlas →":"گشودن اطلس ←","How to read the dates":"راهنمای خواندن زمان‌ها",
  "Interactive timeline & map · Zagros to the Sasanians":"گاه‌شمار و نقشهٔ میان‌کنشی · از زاگرس تا ساسانیان",
+ /* full pages, map and tools (added with the content translation) */
+ "Citation copied":"یادکرد رونوشت شد","Print / PDF":"چاپ / PDF","Print this page or save it as a PDF":"این برگه را چاپ کنید یا PDF بگیرید",
+ "Living language":"زبان زنده","Endangered language":"زبان رو به خاموشی","Extinct language":"زبان از میان رفته","Historical people":"مردمی از روزگاران کهن",
+ "Language family":"خانوادهٔ زبانی","Language":"زبان","Status":"چگونگی","Span":"گسترهٔ زمانی","Overview":"نمای فراگیر","The peoples of Iran":"مردمان ایران",
+ "Endangered":"رو به خاموشی","Topics":"زمینه‌ها","Wikimedia Commons":"ویکی‌انبار","No kingdom yet":"هنوز پادشاهی‌ای نیست","Show":"نمایش",
+ "Dynasty":"دودمان","Capital":"پایتخت","Period":"روزگار","Rulers here":"فرمانروایان","Coinage":"سکه","Date or interpretation debated":"زمان یا برداشت چالش‌برانگیز",
+ "View on the map":"دیدن روی نقشه","View on the map ↗":"دیدن روی نقشه ↖","Show on the map ↗":"نمایش روی نقشه ↖","Open full page":"گشودن برگهٔ کامل","Open full page ↗":"گشودن برگهٔ کامل ↖","Focus on map":"نمایش روی نقشه","Copy link":"رونوشت پیوند","Related events":"رویدادهای پیوسته",
+ "No entries match. Clear the search box or turn categories back on.":"هیچ نوشتاری یافت نشد. جعبهٔ جست‌وجو را پاک کنید یا دسته‌ها را دوباره روشن کنید.",
+ "Jump to":"رفتن به","Filtered to":"پالوده بر","Showing all eras":"نمایش همهٔ روزگاران","Showing all periods":"نمایش همهٔ روزگاران",
+ "Each era gets equal space here. Switch to true scale to see how thin recorded history is.":"اینجا هر روزگار جای برابر دارد. به مقیاس راستین بروید تا ببینید تاریخ نوشته‌شده چه باریک است.",
+ "Pre-Iron Age":"پیش از روزگار آهن","Later heritage":"یادگار روزگاران پسین","Alexander & the Seleucids":"اسکندر و سلوکیان",
+ "Who ruled Iran — and what was happening elsewhere — in a chosen year":"در سالی که برمی‌گزینید چه کسی بر ایران فرمان می‌راند و در جاهای دیگر چه می‌گذشت",
+ "City":"شهر","Theme":"زمینه","Inscription":"سنگ‌نبشته","Page":"برگه","Kingdom":"پادشاهی","Reset the view, filters and layout to defaults":"بازگرداندن نما، پالایه‌ها و چیدمان به حالت آغازین",
+ "Political map":"نقشهٔ فرمانروایی‌ها","Unknown":"ناشناخته","Persian Royal Road":"راه شاهی ایران","Silk Road (Iran leg)":"راه ابریشم (بخش ایران)","Lapis-lazuli route":"راه لاجورد",
+ "Achaemenid Empire":"شاهنشاهی هخامنشی","Median Kingdom":"پادشاهی ماد","Elam":"ایلام","Parthian Empire":"شاهنشاهی اشکانی","Sasanian Empire":"شاهنشاهی ساسانی",
+ "Seleucid Empire":"شاهنشاهی سلوکی","Assyrian Empire":"امپراتوری آشور","Babylonia":"بابل","Safavid Empire":"پادشاهی صفوی","Qajar Iran":"ایران قاجاری",
+ "Afsharid Empire":"پادشاهی افشاری","Zand Dynasty":"دودمان زند","Rashidun Caliphate":"خلافت راشدین","Umayyad Caliphate":"خلافت امویان","Abbasid Caliphate":"خلافت عباسیان",
+ "Samanid Empire":"پادشاهی سامانی","Ghaznavid Empire":"پادشاهی غزنوی","Seljuk Empire":"پادشاهی سلجوقی","Khwarazmian Empire":"پادشاهی خوارزمشاهی","Ilkhanate":"ایلخانان",
+ "Mongol Empire":"امپراتوری مغول","Timurid Empire":"پادشاهی تیموری","Ottoman Empire":"امپراتوری عثمانی","Byzantine Empire":"امپراتوری بیزانس","Roman Empire":"امپراتوری روم",
+ "Urartu":"اورارتو","Mannaea":"ماننا","Scythians (Saka)":"سکاها","Bactria":"باختر","Kushan Empire":"پادشاهی کوشانی","Hephthalites":"هپتالیان","Persia (Iran)":"پارس (ایران)",
+ "The great Turkish empire of Anatolia and the Near East, for centuries the western rival of Safavid and Qajar Iran.":"امپراتوری بزرگ ترکان در آناتولی و خاور نزدیک، که سده‌ها رقیب باختری ایرانِ صفوی و قاجاری بود.",
+ "The Christian Eastern Roman Empire of Constantinople, locked in centuries of frontier war with Sasanian Iran.":"امپراتوری مسیحی روم خاوری به پایتختی قسطنطنیه، که سده‌ها با ایران ساسانی بر سر مرزها می‌جنگید.",
+ "Rome, the Mediterranean superpower whose eastern frontier met the Parthian and then Sasanian empires of Iran.":"روم، ابرقدرت مدیترانه، که مرز خاوری‌اش به شاهنشاهی اشکانی و سپس ساسانی ایران می‌رسید.",
+ "An Iron Age kingdom south of Lake Urmia, caught between Assyria, Urartu and the rising Medes.":"پادشاهی‌ای از روزگار آهن در جنوب دریاچهٔ ارومیه، گرفتار میان آشور، اورارتو و مادهای رو به برآمدن.",
+ "Iranian-speaking horse nomads of the steppe whose confederations raided and traded with the settled empires of Iran.":"کوچ‌نشینان سوارکار ایرانی‌زبان دشت‌ها، که اتحادیه‌هایشان با شاهنشاهی‌های یکجانشین ایران هم می‌جنگیدند و هم داد و ستد می‌کردند.",
+ "reigned":"فرمان راند","m.":"همسر:","Event":"رویداد","debated":"چالش‌برانگیز","read more":"بیشتر بخوانید","link debated or indirect":"پیوند چالش‌برانگیز یا با میانجی","Guided tour":"گشت راهنما","Next":"پسین","Link to this view copied":"پیوند این نما رونوشت شد","Copy a link to exactly this view":"رونوشت پیوندی به همین نما",
+ "Copied to clipboard & downloaded":"رونوشت شد و بارگیری شد","Sign in":"ورود","Signed out":"بیرون آمدید","Delete":"پاک کردن","Confirm?":"مطمئنید؟","Added":"افزوده شد",
+ "Edit event":"ویرایش رویداد","Add event":"افزودن رویداد","Please enter a title.":"لطفاً عنوانی بنویسید.","Not signed in.":"وارد نشده‌اید.",
+ "The Iranian Heritage — interactive atlas":"یادگار ایران — اطلس میان‌کنشی",
  "Page texts are in English for now.":"نوشته‌های این برگه هنوز به انگلیسی است.",
  "Entry texts are in English for now.":"نوشتارها هنوز به انگلیسی است."
 };
@@ -159,7 +188,17 @@ var PATTERNS = [
   [/^§(\d+) — (.+)$/, function (m) { var r = tr(m[2]); return r == null ? null : "§" + digits(m[1]) + " — " + r; }],
   [/^(\d+) stops$/, function (m) { return digits(m[1]) + " ایستگاه"; }],
   [/^(\d+) \/ (\d+)$/, function (m) { return digits(m[1]) + " از " + digits(m[2]); }],
-  [/^Show all (\d+)$/, function (m) { return "نمایش همهٔ " + digits(m[1]); }]
+  [/^Show all (\d+)$/, function (m) { return "نمایش همهٔ " + digits(m[1]); }],
+  [/^The Iranian Heritage — interactive atlas · (.+)$/, function (m) { return "یادگار ایران — اطلس میان‌کنشی · " + m[1]; }],
+  [/^(\d+) CE[–-]now$/, function (m) { return digits(m[1]) + " م. تا امروز"; }],
+  [/^((?:c\. )?[\d,]+(?: [–-] [\d,]+)? (?:BCE|CE)) · (.+)$/, function (m) { return faDate(m[1]) + " · " + m[2]; }],
+  [/^Capital: (.+)$/, function (m) { return "پایتخت: " + m[1]; }],
+  [/^The (.+) and its reach · via Wikimedia Commons$/, function (m) { return m[1] + " و گسترهٔ آن · ویکی‌انبار"; }],
+  [/^Nothing recorded this close to (.+)\.$/, function (m) { return "در این نزدیکیِ " + faDate(m[1]) + " چیزی ثبت نشده است."; }],
+  [/^Signed in as (.+)$/, function (m) { return "واردشده با نام " + m[1]; }],
+  [/^Coinage of the (.+) · via Wikimedia Commons$/, function (m) { return "سکهٔ " + m[1] + " · ویکی‌انبار"; }],
+  [/^(.+) · Coinage of the (.+) · via Wikimedia Commons$/, function (m) { return m[1] + " · سکهٔ " + m[2] + " · ویکی‌انبار"; }],
+  [/^(.+) · Wikimedia Commons$/, function (m) { return /[A-Za-z]{3}/.test(m[1]) ? null : m[1] + " · ویکی‌انبار"; }]
 ];
 function tr(s) {
   if (D.hasOwnProperty(s)) return D[s];
@@ -175,7 +214,7 @@ if (L !== "fa") { addToggle(); return; }
 var SKIP = "script,style,textarea,[contenteditable],.fp-article,.summary,.leaflet-control-attribution,.no-i18n";
 function doText(n) {
   var raw = n.nodeValue; if (!raw || raw.length > 240) return;   // long prose is never in the dictionary
-  var t = raw.trim(); if (!t || /[؀-ۿ]/.test(t) && !/\d/.test(t)) return;
+  var t = raw.trim(); if (!t || /[؀-ۿ]/.test(t) && !/\d/.test(t) && !/[A-Za-z]{3}/.test(t)) return;
   var p = n.parentElement; if (!p || p.closest(SKIP)) return;
   var r = tr(t); if (r == null || r === t) return;
   n.nodeValue = raw.replace(t, r);
@@ -211,7 +250,7 @@ function start() {
 function addNote() {
   // a one-line note at the top of every full page: entry texts are still English
   var run = function () {
-    document.querySelectorAll(".fp-hero:not([data-fa-note])").forEach(function (h) {
+    if (!window.FA_EV) document.querySelectorAll(".fp-hero:not([data-fa-note])").forEach(function (h) {   // none once the atlas texts are translated
       h.setAttribute("data-fa-note", "1");
       var n = document.createElement("p"); n.className = "fa-note"; n.textContent = D["Entry texts are in English for now."];
       h.insertAdjacentElement("afterend", n);

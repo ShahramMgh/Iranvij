@@ -58,6 +58,7 @@ window.TOURS = [
 ];
 
 const fa = window.HV_LANG === "fa";
+if (fa && window.HVFa && window.FA_TOURS) HVFa.byKey(window.TOURS, window.FA_TOURS);   // Persian texts (js/fa/tours.js)
 const yl = y => y < 0 ? Math.abs(y) + " BCE" : y + " CE";
 let cur = null, step = 0, card = null, pick = null;
 
