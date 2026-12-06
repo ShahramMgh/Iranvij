@@ -92,13 +92,13 @@ Agreed 2026-12-05 after the AntikForever import and the Glazed-tile redesign. Ph
 - [x] Women of Iranian history
 
 ### Phase C — Encyclopedia features
-- [ ] Search tolerant of spelling variants (Xerxes/Khshayarsha, Ardashir/Artaxerxes…)
-- [ ] Filters and period kept in the page address (shareable views)
-- [ ] Inline citations in article bodies
-- [ ] Family trees for the main dynasties
-- [ ] "Year snapshot": what the world looked like in a chosen year
-- [ ] Comparison strip: Rome / China / India alongside the timeline
-- [ ] Persian-language version (RTL)
+- [x] Search tolerant of spelling variants (Xerxes/Khshayarsha, Ardashir/Artaxerxes…)
+- [x] Filters and period kept in the page address (shareable views)
+- [x] Inline citations in article bodies
+- [x] Family trees for the main dynasties
+- [x] "Year snapshot": what the world looked like in a chosen year
+- [x] Comparison strip: Rome / China / India alongside the timeline
+- [x] Persian-language version (RTL): interface, period/dynasty/theme names and Persian-numeral dates on the atlas page; entry texts still English
 
 ### Phase D — Polish
 - [ ] Per-era frieze colours

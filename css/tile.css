@@ -650,3 +650,29 @@ button.ft-name:hover,button.ft-name:focus-visible{background:color-mix(in srgb,v
   border:1px solid color-mix(in srgb,var(--rule) 70%,transparent);border-top:4px solid var(--wc)}
 .yr-wl{font-family:var(--ui);font-size:.72rem;color:var(--muted)}
 .yr-w b{font-family:var(--ui);font-size:.95rem}
+
+/* ---------- Persian interface (html.lang-fa, dir=rtl; js/i18n.js) ---------- */
+.lang-fa body{font-family:var(--ui)}
+.lang-fa .fp-hero h1,.lang-fa .section-title,.lang-fa .fp-h,.lang-fa .panel h2{font-family:var(--display);letter-spacing:0}
+/* the map, the time axis and the period scroller keep their left-to-right geometry */
+.lang-fa #map,.lang-fa .tl-scroll,.lang-fa .timebar,.lang-fa .yr-ctl{direction:ltr}
+.lang-fa .tl-card,.lang-fa .tl-world,.lang-fa .trb{direction:rtl;unicode-bidi:plaintext}
+.lang-fa .tl-card .tl-title,.lang-fa .fp-article,.lang-fa .summary,.lang-fa .topic-evs .te-t{unicode-bidi:plaintext;text-align:start}
+.lang-fa .yr-dname,.lang-fa .yr-ruler{text-align:right}
+.lang-fa .yr-ruler::before{content:"♔ "}
+.lang-fa .tl-yearbtn{margin-left:0;margin-right:auto}
+.lang-fa .tl-yearbtn+.tl-toggle{margin-left:0;margin-right:.4rem}
+.lang-fa .tl-world{border-left:0;border-right:3px solid var(--wc)}
+.lang-fa .yr-dyn{border-left:1px solid color-mix(in srgb,var(--rule) 70%,transparent);border-right:4px solid var(--dc)}
+.lang-fa .ftree li::before,.lang-fa .ftree li::after{direction:ltr}
+.lang-fa .refs-num{padding-right:1.6rem;padding-left:0}
+.fa-note{margin:.6rem 0 0;padding:.45rem .8rem;border-radius:10px;font-family:var(--ui);font-size:.8rem;color:var(--muted);
+  background:var(--surface2);border:1px dashed color-mix(in srgb,var(--rule) 80%,transparent)}
+.lang-btn{font-family:"Vazirmatn",var(--ui)}
+:root[dir="rtl"] .dash .panel{left:10px;right:auto;box-shadow:18px 0 44px rgba(20,36,72,.18)}
+/* English content inside the Persian interface: each paragraph takes its own direction */
+.lang-fa :is(.fp-scroll,.panel,.tl-card,.profile) :is(p,li,figcaption,dd,dt,blockquote,h1,h2,h3,.tl-title,.tl-place,.te-t,.yr-ruler,.fp-credit,.ft-note){unicode-bidi:plaintext;text-align:start}
+.lang-fa .ftree,.lang-fa .ft-legend{direction:ltr}
+.lang-fa .topic-fa{display:none}
+:root[dir="rtl"] .panel.show{transform:translateX(0)}
+:root[dir="rtl"] .dash .panel:not(.show){transform:translateX(calc(-100% - 24px))}
