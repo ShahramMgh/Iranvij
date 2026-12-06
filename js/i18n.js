@@ -19,114 +19,114 @@ if (L === "fa") { html.lang = "fa"; html.dir = "rtl"; html.classList.add("lang-f
 
 /* ---------- interface ---------- */
 var D = {
- "The Iranian Heritage":"میراث ایران","Interactive atlas":"اطلس تعاملی",
+ "The Iranian Heritage":"یادگار ایران","Interactive atlas":"اطلس میان‌کنشی",
  "Timeline & map of the Iranian plateau":"گاه‌شمار و نقشهٔ فلات ایران",
  "Timeline":"گاه‌شمار","Map of Time":"نقشهٔ زمان","← Home":"خانه →","Home":"خانه","Profile":"نمایه",
- "Periods & dynasties":"دوره‌ها و دودمان‌ها","tap to filter · ⤢ opens its page":"برای پالایش بزنید · ⤢ صفحه‌اش را باز می‌کند",
+ "Periods & dynasties":"روزگاران و دودمان‌ها","tap to filter · ⤢ opens its page":"برای پالایش بزنید · ⤢ برگه‌اش را می‌گشاید",
  "Expand / collapse all":"باز یا بستن همه","Hide this panel":"پنهان کردن این ستون","Show navigator":"نمایش راهنما",
- "Search any spelling: Susa, Khosrow, حافظ…":"با هر املایی بجویید: شوش، خسرو، Hafez…",
+ "Search any spelling: Susa, Khosrow, حافظ…":"با هر نگارشی بجویید: شوش، خسرو، Hafez…",
  "Search the timeline":"جست‌وجو در گاه‌شمار",
- "Filters":"پالایه‌ها","Themes":"موضوع‌ها","Show only":"فقط نمایش","UNESCO":"یونسکو","Debated":"محل بحث",
- "Political map of the region":"نقشهٔ سیاسی منطقه","Trails: link finds abroad to Iran":"ردها: پیوند یافته‌های خارج با ایران",
- "Cluster nearby sites":"گروه‌بندی جاهای نزدیک","Compare with Rome, India and China":"مقایسه با روم، هند و چین",
+ "Filters":"پالایه‌ها","Themes":"زمینه‌ها","Show only":"تنها نمایش","UNESCO":"یونسکو","Debated":"چالش‌برانگیز",
+ "Political map of the region":"نقشهٔ فرمانروایی‌های پهنه","Trails: link finds abroad to Iran":"ردها: پیوند یافته‌های برون‌مرزی با ایران",
+ "Cluster nearby sites":"گروه‌بندی جاهای نزدیک","Compare with Rome, India and China":"سنجش با روم، هند و چین",
  "Trade routes":"راه‌های بازرگانی","Royal Road":"راه شاهی","Silk Road":"جاده ابریشم","Lapis lazuli":"لاجورد",
  "Terrain":"ناهمواری","Satellite":"ماهواره","Reset":"از نو","Zoom in":"بزرگ‌نمایی","Zoom out":"کوچک‌نمایی",
- "Share view":"هم‌رسانی این نما","Year snapshot":"نمای یک سال","Collapse timeline":"جمع کردن گاه‌شمار",
- "All periods":"همهٔ دوره‌ها","Show on the map":"نمایش روی نقشه","Back":"بازگشت","‹ Back":"بازگشت ›","Close":"بستن",
- "Previous event":"رویداد پیشین","Next event":"رویداد بعدی","Profile & settings":"نمایه و تنظیمات","Account":"حساب",
+ "Share view":"هم‌رسانی این نما","Year snapshot":"نمای یک سال","Collapse timeline":"فروبستن گاه‌شمار",
+ "All periods":"همهٔ روزگاران","Show on the map":"نمایش روی نقشه","Back":"بازگشت","‹ Back":"بازگشت ›","Close":"بستن",
+ "Previous event":"رویداد پیشین","Next event":"رویداد پسین","Profile & settings":"نمایه و پیکربندی","Account":"شناسه",
  /* navigator */
- "Pre-Elam":"پیش از ایلام","deep prehistory · to 3200 BCE":"پیش‌ازتاریخ دور · تا ۳۲۰۰ پ.م.",
- "Resistance to the Caliphate":"ایستادگی در برابر خلافت","8th–9th century CE":"سده‌های هشتم و نهم م.",
- "Peoples & languages":"مردمان و زبان‌ها","ethnolinguistic groups · all Iranian":"گروه‌های قومی‌زبانی · همه ایرانی",
- "About — one heritage, many branches":"دربارهٔ این بخش: یک میراث، شاخه‌های بسیار",
- "Cities & themes":"شهرها و موضوع‌ها","places, ideas and inscriptions":"جاها، اندیشه‌ها و سنگ‌نبشته‌ها",
- "Cities":"شهرها","capitals and great cities":"پایتخت‌ها و شهرهای بزرگ","faith, trade, land and letters":"دین، بازرگانی، زمین و ادب",
+ "Pre-Elam":"پیش از ایلام","deep prehistory · to 3200 BCE":"روزگاران پیش از نوشتار · تا ۳۲۰۰ پ.م.",
+ "Resistance to the Caliphate":"ایستادگی در برابر چیرگی تازیان","8th–9th century CE":"سده‌های هشتم و نهم م.",
+ "Peoples & languages":"مردمان و زبان‌ها","ethnolinguistic groups · all Iranian":"گروه‌های تیره‌ای و زبانی · همه ایرانی",
+ "About — one heritage, many branches":"دربارهٔ این بخش: یک یادگار، شاخه‌های بسیار",
+ "Cities & themes":"شهرها و زمینه‌ها","places, ideas and inscriptions":"جاها، اندیشه‌ها و سنگ‌نبشته‌ها",
+ "Cities":"شهرها","capitals and great cities":"پایتخت‌ها و شهرهای بزرگ","faith, trade, land and letters":"دین، بازرگانی، زمین و سخن",
  "Inscriptions":"سنگ‌نبشته‌ها","the kings' own words in stone":"سخن خود شاهان بر سنگ","People":"مردم","lives across the centuries":"زندگی‌ها در گذر سده‌ها",
  "Ancient empires":"شاهنشاهی‌های باستان","Medieval dynasties":"دودمان‌های سده‌های میانه",
- "Regional & successor dynasties":"دودمان‌های محلی و جانشین","Early-modern & modern":"دوران نو و معاصر",
- "living":"زنده","endangered":"در خطر","extinct lang.":"زبان از میان رفته","ancient":"باستانی",
+ "Regional & successor dynasties":"دودمان‌های بومی و جانشین","Early-modern & modern":"روزگار نو و امروزین",
+ "living":"زنده","endangered":"رو به خاموشی","extinct lang.":"زبان از میان رفته","ancient":"باستانی",
  "Southwestern Iranian":"ایرانی جنوب‌غربی","Northwestern Iranian":"ایرانی شمال‌غربی","Eastern Iranian":"ایرانی شرقی",
- "Turkic-speaking Iranians":"ایرانیان ترک‌زبان","Semitic-speaking communities":"جامعه‌های سامی‌زبان","Other historic communities":"دیگر جامعه‌های تاریخی",
- "Pre-Iranian substrate & ancient peoples":"زیرلایهٔ پیشاایرانی و مردمان باستان","Classical & liturgical languages":"زبان‌های کلاسیک و آیینی",
+ "Turkic-speaking Iranians":"ایرانیان ترک‌زبان","Semitic-speaking communities":"گروه‌های سامی‌زبان","Other historic communities":"دیگر گروه‌های کهن",
+ "Pre-Iranian substrate & ancient peoples":"زیرلایهٔ پیشاایرانی و مردمان باستان","Classical & liturgical languages":"زبان‌های کهن ادبی و آیینی",
  "Imperial & court languages":"زبان‌های دیوانی و درباری",
  /* full pages */
- "Rulers & kings":"فرمانروایان و شاهان","Family tree":"تبار‌نامه","Gallery":"نگارخانه","Photo archive":"بایگانی عکس",
- "Historical map":"نقشهٔ تاریخی","References":"منابع","Related":"مرتبط","Connected in this atlas":"پیوندها در این اطلس",
- "Places & themes":"جاها و موضوع‌ها","In the atlas":"در اطلس","Coin wall":"دیوار سکه‌ها","Coins":"سکه‌ها","Main centres":"مرکزهای اصلی",
- "How to read the atlas":"راهنمای خواندن اطلس","Cite this page":"ارجاع به این صفحه","Copied":"رونوشت شد",
+ "Rulers & kings":"فرمانروایان و شاهان","Family tree":"تبار‌نامه","Gallery":"نگارخانه","Photo archive":"بایگانی نگاره‌ها",
+ "Historical map":"نقشهٔ کهن","References":"سرچشمه‌ها","Related":"پیوسته","Connected in this atlas":"پیوندها در این اطلس",
+ "Places & themes":"جاها و زمینه‌ها","In the atlas":"در اطلس","Coin wall":"دیوار سکه‌ها","Coins":"سکه‌ها","Main centres":"کانون‌های بزرگ",
+ "How to read the atlas":"راهنمای خواندن اطلس","Cite this page":"یادکرد این برگه","Copied":"رونوشت شد",
  "Who ruled in Iran":"فرمانروایان ایران","Elsewhere in the world":"جاهای دیگر جهان","Iran and the world in":"ایران و جهان در سال",
- "Year snapshot":"نمای یک سال","Reigned":"فرمانروایی کرد","debated or indirect link":"پیوند نامطمئن یا غیرمستقیم","reigned":"به فرمانروایی رسید",
- "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"باز کردن صفحه",
- "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن مدخل","‹ Previous":"قبلی ›","Next ›":"بعدی ‹","Finish":"پایان",
- "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"جزئیات ‹","details":"جزئیات","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
+ "Year snapshot":"نمای یک سال","Reigned":"فرمانروایی کرد","debated or indirect link":"پیوند ناروشن یا با میانجی","reigned":"به فرمانروایی رسید",
+ "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"گشودن برگه",
+ "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن نوشتار","‹ Previous":"پیشین ›","Next ›":"پسین ‹","Finish":"پایان",
+ "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
  /* home and Elamite reference pages */
- "Atlas":"اطلس","About":"درباره","Reference":"مرجع","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
- "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"ورود به اطلس ←",
- "One interactive atlas of the Iranian plateau":"یک اطلس تعاملی از فلات ایران","Reading the archive":"خواندن بایگانی",
- "100,000 years of human evidence — from Neanderthal caves in the Zagros to the fall of the Sasanians, and on to 1979":"صد هزار سال گواه انسانی: از غارهای نئاندرتال در زاگرس تا فروپاشی ساسانیان، و از آن پس تا ۱۹۷۹",
- "Writing":"خط","Periods":"دوره‌ها","Grammar":"دستور زبان","Vocabulary":"واژگان","Persepolis":"تخت جمشید","Linear Elamite":"ایلامی خطی",
+ "Atlas":"اطلس","About":"درباره","Reference":"بنمایه","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
+ "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"رفتن به اطلس ←",
+ "One interactive atlas of the Iranian plateau":"یک اطلس میان‌کنشی از فلات ایران","Reading the archive":"خواندن بایگانی",
+ "100,000 years of human evidence — from Neanderthal caves in the Zagros to the fall of the Sasanians, and on to 1979":"صد هزار سال گواه آدمی: از اشکفت‌های نئاندرتال در زاگرس تا فروپاشی ساسانیان، و از آن پس تا ۱۹۷۹",
+ "Writing":"دبیره","Periods":"روزگاران","Grammar":"دستور زبان","Vocabulary":"واژگان","Persepolis":"تخت جمشید","Linear Elamite":"ایلامی خطی",
  "← Proto-Elamite":"→ آغازایلامی","← Atlas":"→ اطلس","The Elamite Language":"زبان ایلامی",
- "Iran's oldest attested tongue — a language isolate with no known relatives":"کهن‌ترین زبان گواهی‌شده در ایران؛ زبانی منفرد بی خویشاوند شناخته‌شده",
- "Three Writing Systems":"سه نظام نوشتاری","Language Periods":"دوره‌های زبان","Cuneiform Sign System":"نظام نشانه‌های میخی",
- "Key Vocabulary":"واژگان کلیدی","Major Inscriptions":"سنگ‌نبشته‌های مهم","Persepolis Fortification Archive":"بایگانی باروی تخت جمشید",
- "Linear Elamite and the 2022 Decipherment":"ایلامی خطی و رمزگشایی ۲۰۲۲","Language Relationships":"خویشاوندی‌های زبانی","Bibliography":"کتاب‌شناسی",
- "Tablet":"لوح","Numbers":"اعداد","Content":"محتوا","Transcriptions":"آوانویسی‌ها","Decipherment":"رمزگشایی",
- "Sign List →":"فهرست نشانه‌ها ←","Corpus →":"پیکره ←","Elamite →":"ایلامی ←","Proto-Elamite Script":"خط آغازایلامی",
- "The world's oldest large-scale undeciphered writing system":"کهن‌ترین نظام نوشتاری گسترده و رمزگشایی‌نشدهٔ جهان",
- "Most Frequent Non-Numerical Signs":"پربسامدترین نشانه‌های غیرعددی","Numerical Value Signs":"نشانه‌های ارزش عددی",
- "Signs by Semantic Category":"نشانه‌ها بر پایهٔ ردهٔ معنایی","How a Tablet Works":"لوح چگونه کار می‌کند","The Four Counting Systems":"چهار نظام شمارش",
- "What the Tablets Record":"لوح‌ها چه چیزی را ثبت می‌کنند","Reading Tablet Transcriptions":"خواندن آوانویسی لوح‌ها",
- "Anthroponomical Sequences — Personal Names & Titles?":"توالی‌های نام‌شناختی: نام‌ها و عنوان‌های اشخاص؟",
- "Sites & Chronological Phases":"محوطه‌ها و مرحله‌های زمانی","State of Decipherment":"وضعیت رمزگشایی","Integrated Bibliography":"کتاب‌شناسی یکپارچه",
- "← PE Overview":"→ نمای کلی آغازایلامی","Sign List":"فهرست نشانه‌ها","Collections":"مجموعه‌ها","Key Tablets":"لوح‌های کلیدی",
- "RTI Images":"تصویرهای RTI","Live Search":"جست‌وجوی زنده","Digitization":"دیجیتال‌سازی","Proto-Elamite Tablet Corpus":"پیکرهٔ لوح‌های آغازایلامی",
- "1,755 tablets · 3D/RTI images · CDLI access gateway":"۱٬۷۵۵ لوح · تصویرهای سه‌بعدی و RTI · درگاه دسترسی به CDLI",
- "Major Collections":"مجموعه‌های مهم","Key Published Tablets":"لوح‌های کلیدی منتشرشده","3D & RTI Images":"تصویرهای سه‌بعدی و RTI",
- "Live CDLI Search — Proto-Elamite Corpus":"جست‌وجوی زنده در CDLI: پیکرهٔ آغازایلامی","How to Read a CDLI Transliteration":"چگونه حرف‌نویسی CDLI را بخوانیم",
- "Digitization History & Data Access":"تاریخچهٔ دیجیتال‌سازی و دسترسی به داده‌ها",
- "Numerical (N)":"عددی (N)","Frequent":"پربسامد","Documented":"مستند","Hapaxes":"تک‌کاربردها","Tablet Corpus →":"پیکرهٔ لوح‌ها ←",
+ "Iran's oldest attested tongue — a language isolate with no known relatives":"کهن‌ترین زبان گواهی‌شده در ایران؛ زبانی تنها، بی خویشاوندی شناخته‌شده",
+ "Three Writing Systems":"سه دبیره","Language Periods":"روزگاران زبان","Cuneiform Sign System":"دستگاه نشانه‌های میخی",
+ "Key Vocabulary":"واژگان کلیدی","Major Inscriptions":"سنگ‌نبشته‌های برجسته","Persepolis Fortification Archive":"بایگانی باروی تخت جمشید",
+ "Linear Elamite and the 2022 Decipherment":"ایلامی خطی و خوانش ۲۰۲۲","Language Relationships":"خویشاوندی‌های زبانی","Bibliography":"فهرست سرچشمه‌ها",
+ "Tablet":"گل‌نبشته","Numbers":"شماره‌ها","Content":"درون‌مایه","Transcriptions":"آوانویسی‌ها","Decipherment":"خوانش",
+ "Sign List →":"فهرست نشانه‌ها ←","Corpus →":"پیکره ←","Elamite →":"ایلامی ←","Proto-Elamite Script":"دبیرهٔ آغازایلامی",
+ "The world's oldest large-scale undeciphered writing system":"کهن‌ترین دبیرهٔ گسترده و ناخواندهٔ جهان",
+ "Most Frequent Non-Numerical Signs":"پربسامدترین نشانه‌های ناشمارشی","Numerical Value Signs":"نشانه‌های شمارشی",
+ "Signs by Semantic Category":"نشانه‌ها بر پایهٔ زمینه","How a Tablet Works":"گل‌نبشته چگونه کار می‌کند","The Four Counting Systems":"چهار شیوهٔ شمارش",
+ "What the Tablets Record":"گل‌نبشته‌ها چه می‌نگارند","Reading Tablet Transcriptions":"خواندن آوانویسی گل‌نبشته‌ها",
+ "Anthroponomical Sequences — Personal Names & Titles?":"رشته‌نام‌ها: نام‌ها و فرنام‌های کسان؟",
+ "Sites & Chronological Phases":"جایگاه‌ها و لایه‌های زمانی","State of Decipherment":"خوانش تا کجا رسیده است","Integrated Bibliography":"فهرست یکپارچهٔ سرچشمه‌ها",
+ "← PE Overview":"→ نمای فراگیر آغازایلامی","Sign List":"فهرست نشانه‌ها","Collections":"گنجینه‌ها","Key Tablets":"گل‌نبشته‌های کلیدی",
+ "RTI Images":"نگاره‌های RTI","Live Search":"جست‌وجوی زنده","Digitization":"دیجیتال‌سازی","Proto-Elamite Tablet Corpus":"پیکرهٔ گل‌نبشته‌های آغازایلامی",
+ "1,755 tablets · 3D/RTI images · CDLI access gateway":"۱٬۷۵۵ گل‌نبشته · نگاره‌های سه‌بعدی و RTI · درگاه دسترسی به CDLI",
+ "Major Collections":"گنجینه‌های بزرگ","Key Published Tablets":"گل‌نبشته‌های کلیدی چاپ‌شده","3D & RTI Images":"نگاره‌های سه‌بعدی و RTI",
+ "Live CDLI Search — Proto-Elamite Corpus":"جست‌وجوی زنده در CDLI: پیکرهٔ آغازایلامی","How to Read a CDLI Transliteration":"چگونه نویسه‌گردانی CDLI را بخوانیم",
+ "Digitization History & Data Access":"پیشینهٔ دیجیتال‌سازی و دسترسی به داده‌ها",
+ "Numerical (N)":"شمارشی (N)","Frequent":"پربسامد","Documented":"گواهی‌شده","Hapaxes":"تک‌کاربردها","Tablet Corpus →":"پیکرهٔ گل‌نبشته‌ها ←",
  "Proto-Elamite Sign Catalogue":"فهرست نشانه‌های آغازایلامی",
- "Complete reference · Meriggi M-numbers & Damerow-Englund N-numbers":"مرجع کامل · شماره‌های M مریجی و شماره‌های N دامرو و انگلوند",
- "Corpus Frequency Distribution":"توزیع بسامد در پیکره","Sign Reference Table":"جدول مرجع نشانه‌ها","Hapax Signs (~1,050)":"نشانه‌های تک‌کاربرد (حدود ۱٬۰۵۰)",
- "M-number Register — M001 to M396":"فهرست شماره‌های M: از M001 تا M396","Complete Digital Sign List — CDLI":"فهرست دیجیتال کامل نشانه‌ها: CDLI",
- "All":"همه","Cereals":"غلات","Animals":"جانوران","Humans":"انسان‌ها","Vessels":"ظرف‌ها","Administrative":"اداری","Tier A (100+)":"ردهٔ A (۱۰۰+)",
- "What’s inside":"در این اطلس","What's inside":"در این اطلس","Open the atlas →":"باز کردن اطلس ←","How to read the dates":"راهنمای خواندن تاریخ‌ها",
- "Interactive timeline & map · Zagros to the Sasanians":"گاه‌شمار و نقشهٔ تعاملی · از زاگرس تا ساسانیان",
- "Page texts are in English for now.":"متن این صفحه فعلاً به انگلیسی است.",
- "Entry texts are in English for now.":"متن مدخل‌ها فعلاً به انگلیسی است."
+ "Complete reference · Meriggi M-numbers & Damerow-Englund N-numbers":"بنمایهٔ همه‌جانبه · شماره‌های M مریجی و شماره‌های N دامرو و انگلوند",
+ "Corpus Frequency Distribution":"پخش بسامد در پیکره","Sign Reference Table":"فهرست بنمایه‌ای نشانه‌ها","Hapax Signs (~1,050)":"نشانه‌های تک‌کاربرد (نزدیک به ۱٬۰۵۰)",
+ "M-number Register — M001 to M396":"فهرست شماره‌های M: از M001 تا M396","Complete Digital Sign List — CDLI":"فهرست دیجیتال همهٔ نشانه‌ها: CDLI",
+ "All":"همه","Cereals":"دانه‌ها","Animals":"جانوران","Humans":"آدمیان","Vessels":"آوندها","Administrative":"دیوانی","Tier A (100+)":"ردهٔ A (۱۰۰+)",
+ "What’s inside":"در این اطلس","What's inside":"در این اطلس","Open the atlas →":"گشودن اطلس ←","How to read the dates":"راهنمای خواندن زمان‌ها",
+ "Interactive timeline & map · Zagros to the Sasanians":"گاه‌شمار و نقشهٔ میان‌کنشی · از زاگرس تا ساسانیان",
+ "Page texts are in English for now.":"نوشته‌های این برگه هنوز به انگلیسی است.",
+ "Entry texts are in English for now.":"نوشتارها هنوز به انگلیسی است."
 };
 
 /* periods (full and short names), dynasties, themes */
-var ERA = {pal:"پارینه‌سنگی",epi:"فراپارینه‌سنگی",neo:"نوسنگی",chal:"مس‌سنگی",bronze:"عصر مفرغ و ایلام",
- iron:"عصر آهن: مانناها، اورارتو و مادها",ach:"پارس هخامنشی",hel:"اسکندر و سلوکیان",par:"شاهنشاهی اشکانی",sas:"شاهنشاهی ساسانی",later:"میراث دوره‌های بعد"};
-var SHORT = {"Iron Age":"عصر آهن","Achaemenid":"هخامنشی","Seleucid":"سلوکی","Parthian":"اشکانی","Sasanian":"ساسانی"};
+var ERA = {pal:"پارینه‌سنگی",epi:"فراپارینه‌سنگی",neo:"نوسنگی",chal:"مس‌سنگی",bronze:"روزگار مفرغ و ایلام",
+ iron:"روزگار آهن: مانناها، اورارتو و مادها",ach:"پارس هخامنشی",hel:"اسکندر و سلوکیان",par:"شاهنشاهی اشکانی",sas:"شاهنشاهی ساسانی",later:"یادگار روزگاران پسین"};
+var SHORT = {"Iron Age":"روزگار آهن","Achaemenid":"هخامنشی","Seleucid":"سلوکی","Parthian":"اشکانی","Sasanian":"ساسانی"};
 var DYN = {elamite:"ایلام (اوان تا ایلام نو)",gutian:"پادشاهان گوتی",marhashi:"پادشاهی مرهشی",median:"پادشاهی ماد",
  achaemenid:"شاهنشاهی هخامنشی",seleucid:"شاهنشاهی سلوکی",parthian:"شاهنشاهی اشکانی",persis:"پادشاهی پارس",elymais:"پادشاهی الیمایی",
  characene:"میشان (خاراکنه)",adiabene:"حدیاب",sasanian:"شاهنشاهی ساسانی",tahirid:"طاهریان",saffarid:"صفاریان",samanid:"سامانیان",
- ziyarid:"زیاریان",buyid:"آل بویه",ghaznavid:"غزنویان",seljuk:"سلجوقیان بزرگ",khwarazmian:"خوارزمشاهیان",ilkhanate:"ایلخانان (ایران مغول)",
+ ziyarid:"زیاریان",buyid:"بوییان",ghaznavid:"غزنویان",seljuk:"سلجوقیان بزرگ",khwarazmian:"خوارزمشاهیان",ilkhanate:"ایلخانان (ایران مغول)",
  timurid:"تیموریان",aqqoyunlu:"آق‌قویونلو",dabuyid:"دابوییان طبرستان",bavandid:"باوندیان طبرستان",alavid:"علویان طبرستان",
- sajid:"ساجیان آذربایجان",sallarid:"سالاریان (مسافریان)",hasanwayhid:"حسنویه",kakuyid:"کاکوییان",ghurid:"غوریان",
+ sajid:"ساجیان آذربایجان",sallarid:"سالاریان (مسافریان)",hasanwayhid:"حسنویان",kakuyid:"کاکوییان",ghurid:"غوریان",
  seljukkerman:"سلجوقیان کرمان",eldiguzid:"ایلدگزیان (اتابکان آذربایجان)",salghurid:"سلغریان (اتابکان فارس)",
- hazaraspid:"هزاراسپیان (اتابکان لر)",kartid:"آل کرت هرات",chobanid:"چوپانیان",injuid:"اینجوییان فارس",muzaffarid:"آل مظفر",
+ hazaraspid:"هزاراسپیان (اتابکان لر)",kartid:"کرتیان هرات",chobanid:"چوپانیان",injuid:"اینجوییان فارس",muzaffarid:"مظفریان",
  jalayirid:"جلایریان",sarbadar:"سربداران خراسان",karakoyunlu:"قراقویونلو",safavid:"شاهنشاهی صفوی",afsharid:"افشاریان",
  zand:"زندیان",qajar:"ایران قاجاری",pahlavi:"پهلوی"};
-var CAT = {site:"جاها و بقایای انسانی",state:"پادشاهی‌ها و رویدادها",culture:"دین، هنر و زندگی روزانه",sage:"شاعران، دانشمندان و فرزانگان",
- writing:"خط و سنگ‌نبشته",context:"خاورمیانهٔ گسترده",env:"اقلیم و محیط زیست",diaspora:"یافته‌های ایرانی در خارج",
+var CAT = {site:"جاها و بازمانده‌های آدمی",state:"پادشاهی‌ها و رویدادها",culture:"دین، هنر و زندگی روزانه",sage:"سرایندگان، دانشمندان و فرزانگان",
+ writing:"دبیره و سنگ‌نبشته",context:"خاورمیانهٔ گسترده",env:"آب‌وهوا و زیست‌بوم",diaspora:"یافته‌های ایرانی در برون‌مرز",
  museum:"موزه‌های هنر ایرانی",resistance:"ایستادگی و شورش‌ها"};
 var WORLD = {"Mesopotamia, Greece & Rome":"میان‌رودان، یونان و روم","India":"هند","China":"چین",
- "Ubaid culture":"فرهنگ عبید","Uruk period":"دورهٔ اوروک","Sumerian city-states":"دولت‌شهرهای سومری","Akkadian empire":"شاهنشاهی اکد",
- "Gutian period":"دورهٔ گوتی","Isin–Larsa period":"دورهٔ ایسین و لارسا","Warring States, last years":"واپسین سال‌های دولت‌های متخاصم",
+ "Ubaid culture":"فرهنگ عبید","Uruk period":"روزگار اوروک","Sumerian city-states":"شهرپادشاهی‌های سومری","Akkadian empire":"شاهنشاهی اکد",
+ "Gutian period":"روزگار گوتی","Isin–Larsa period":"روزگار ایسین و لارسا","Warring States, last years":"واپسین سال‌های پادشاهی‌های ستیزنده",
  "Ur III":"دودمان سوم اور","Old Babylonian period":"بابل کهن","Kassite Babylonia":"بابل کاسی","Middle Assyria":"آشور میانه",
  "Neo-Assyrian empire":"شاهنشاهی آشور نو","Neo-Babylonian empire":"شاهنشاهی بابل نو","Persian Babylonia · Archaic Greece":"بابل در دست پارس · یونان کهن",
  "Classical Greece":"یونان کلاسیک","Hellenistic world · Roman Republic":"جهان هلنی · جمهوری روم","Roman empire":"امپراتوری روم",
  "Eastern Roman (Byzantine) empire":"روم شرقی (بیزانس)","Ottoman empire":"عثمانی","Republic of Turkey":"جمهوری ترکیه",
- "Mehrgarh and early farming":"مهرگره و نخستین کشاورزی","Indus civilisation":"تمدن سند","Vedic period":"دورهٔ ودایی","Mahajanapadas":"مهاجنپدها",
+ "Mehrgarh and early farming":"مهرگره و نخستین کشاورزی","Indus civilisation":"فرهنگ درهٔ سند","Vedic period":"روزگار ودایی","Mahajanapadas":"مهاجنپدها",
  "Maurya empire":"شاهنشاهی موریا","Shunga, Indo-Greek and Saka kingdoms":"شونگه، هندویونانیان و سکاها","Kushan empire":"شاهنشاهی کوشانی",
- "Gupta empire":"شاهنشاهی گوپته","Regional kingdoms":"پادشاهی‌های محلی","Delhi Sultanate":"سلطنت دهلی","Mughal empire":"گورکانیان هند",
- "British Raj":"هند بریتانیا","Republic of India":"جمهوری هند","Neolithic cultures":"فرهنگ‌های نوسنگی","Xia (traditional)":"شیا (سنتی)",
+ "Gupta empire":"شاهنشاهی گوپته","Regional kingdoms":"پادشاهی‌های بومی","Delhi Sultanate":"پادشاهی دهلی","Mughal empire":"گورکانیان هند",
+ "British Raj":"هند بریتانیا","Republic of India":"جمهوری هند","Neolithic cultures":"فرهنگ‌های نوسنگی","Xia (traditional)":"شیا (نیمه‌افسانه‌ای)",
  "Shang":"شانگ","Zhou":"ژو","Qin":"چین (کین)","Han":"هان","Three Kingdoms · Jin":"سه پادشاهی · جین","Northern and Southern dynasties":"دودمان‌های شمالی و جنوبی",
  "Sui":"سویی","Tang":"تانگ","Five Dynasties":"پنج دودمان","Song":"سونگ","Yuan":"یوان","Ming":"مینگ","Qing":"چینگ",
- "Republic of China":"جمهوری چین","People's Republic":"جمهوری خلق"};
+ "Republic of China":"جمهوری چین","People's Republic":"جمهوری مردم چین"};
 Object.keys(SHORT).forEach(function (k) { D[k] = SHORT[k]; });
 Object.keys(WORLD).forEach(function (k) { D[k] = WORLD[k]; });
 var tableReady = false;
@@ -143,18 +143,18 @@ var FD = "۰۱۲۳۴۵۶۷۸۹";
 function digits(s) { return String(s).replace(/\d/g, function (d) { return FD[d]; }).replace(/(\d|[۰-۹]),(?=[\d۰-۹]{3})/g, "$1٬"); }
 var DATE_RE = /^(c\.\s*|from\s+|From\s+|before\s+|Before\s+)?[\d,]+(\s*(BCE|CE|ka|years ago))?(\s*[–—-]\s*(c\.\s*)?[\d,]+(\s*(BCE|CE|ka|years ago))?)?(\s*\((est\.|origins debated)[^)]*\))?$/;
 function faDate(s) {
-  return digits(s.replace(/\bc\.\s*/g, "حدود ").replace(/^(from|From)\s+/, "از ").replace(/^(before|Before)\s+/, "پیش از ")
+  return digits(s.replace(/\bc\.\s*/g, "نزدیک به ").replace(/^(from|From)\s+/, "از ").replace(/^(before|Before)\s+/, "پیش از ")
     .replace(/\bBCE\b/g, "پ.م.").replace(/\bCE\b/g, "م.").replace(/\bka\b/g, "هزار سال پیش").replace(/years ago/g, "سال پیش")
-    .replace(/\s*[–—-]\s*/g, "\u200F – \u200F").replace(/\(est\. birth\)/, "(زادروز تخمینی)").replace(/\(origins debated\)/, "(خاستگاه محل بحث)"));
+    .replace(/\s*[–—-]\s*/g, "\u200F – \u200F").replace(/\(est\. birth\)/, "(زادروز برآوردی)").replace(/\(origins debated\)/, "(خاستگاه چالش‌برانگیز)"));
 }
 var PATTERNS = [
-  [/^(\d+) of (\d+) entries$/, function (m) { return digits(m[1]) + " از " + digits(m[2]) + " مدخل"; }],
-  [/^(.+) · (\d+) shown$/, function (m) { return tr(m[1]) + " · " + digits(m[2]) + " مدخل"; }],
+  [/^(\d+) of (\d+) entries$/, function (m) { return digits(m[1]) + " از " + digits(m[2]) + " نوشتار"; }],
+  [/^(.+) · (\d+) shown$/, function (m) { return tr(m[1]) + " · " + digits(m[2]) + " نوشتار"; }],
   [/^Snapshot of (.+)$/, function (m) { return "نمای سال " + faDate(m[1]); }],
   [/^In the atlas, within (\d+) years$/, function (m) { return "در اطلس، تا " + digits(m[1]) + " سال پیش و پس"; }],
   [/^Show (.+) on the map ↗$/, function (m) { return "نمایش " + faDate(m[1]) + " روی نقشه ↖"; }],
   [/^(early |late |mid-|mid )?(\d+)(st|nd|rd|th)(?:[–-](\d+)(?:st|nd|rd|th))? centur(y|ies) (BCE|CE)$/, function (m) {
-    var pre = {"early ":"اوایل ","late ":"اواخر ","mid-":"میانهٔ ","mid ":"میانهٔ "}[m[1] || ""] || "";
+    var pre = {"early ":"آغاز ","late ":"پایان ","mid-":"میانهٔ ","mid ":"میانهٔ "}[m[1] || ""] || "";
     return pre + (m[5] === "ies" ? "سده‌های " : "سدهٔ ") + digits(m[2]) + (m[4] ? "\u200F – \u200F" + digits(m[4]) : "") + " " + (m[6] === "BCE" ? "پ.م." : "م."); }],
   [/^§(\d+) — (.+)$/, function (m) { var r = tr(m[2]); return r == null ? null : "§" + digits(m[1]) + " — " + r; }],
   [/^(\d+) stops$/, function (m) { return digits(m[1]) + " ایستگاه"; }],
@@ -206,7 +206,7 @@ function start() {
       else m.addedNodes.forEach(queue);
     });
   }).observe(document.body, { childList: true, subtree: true, characterData: true });
-  document.title = document.title.replace("The Iranian Heritage", "میراث ایران").replace("Atlas", "اطلس");
+  document.title = document.title.replace("The Iranian Heritage", "یادگار ایران").replace("Atlas", "اطلس");
 }
 function addNote() {
   // a one-line note at the top of every full page: entry texts are still English

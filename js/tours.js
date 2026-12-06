@@ -34,7 +34,7 @@ window.TOURS = [
    {ev:"e076", text:"From about 518 BCE he built Persepolis. Its reliefs show delegations from across the empire bringing gifts, and its clay tablets record the rations of thousands of workers, women among them."},
    {ev:"e080", text:"In the west, Persia put down the revolt of the Ionian Greek cities, then lost to Athens at Marathon in 490 BCE."},
    {ev:"e085", text:"Alexander of Macedon won at the Granicus, Issus and Gaugamela. Persepolis burned in 330 BCE, and Darius III was murdered by his own satrap Bessus."}]},
- {id:"silkroad", title:"Along the Silk Road", fa:"در امتداد جاده ابریشم", color:"#146F70",
+ {id:"silkroad", title:"Along the Silk Road", fa:"در درازای راه ابریشم", color:"#146F70",
   sub:"Iran between China and the Mediterranean",
   steps:[
    {ev:"e824", text:"Long before the Silk Road had its name, Sogdiana and its walled capital Maracanda, old Samarkand, formed the northern edge of the Achaemenid empire."},
@@ -42,7 +42,7 @@ window.TOURS = [
    {ev:"e223", text:"Sasanian silver drachms became a currency of the whole route. Thousands have been found in tombs and hoards across Xinjiang and inner China."},
    {ev:"e592", text:"At Ctesiphon, the Sasanian capital, the brick vault of Khosrow I's throne hall still stands: the largest single-span unreinforced brick arch in the world."},
    {ev:"e621", text:"The Iranian-speaking Sogdians were the great middlemen of the route. Their caravans and letters carried goods, faiths and languages from China to Byzantium."}]},
- {id:"letters", title:"Poets and scholars", fa:"شاعران و دانشمندان", color:"#6A4C93",
+ {id:"letters", title:"Poets and scholars", fa:"سرایندگان و دانشمندان", color:"#6A4C93",
   sub:"Persian science and poetry, from al-Khwarizmi to Hafez",
   steps:[
    {ev:"e565", text:"Al-Khwarizmi wrote the book that gave algebra its name, and his own Latinised name gave us the word 'algorithm'."},

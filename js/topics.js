@@ -156,7 +156,7 @@ window.TOPICS=[
        "Genghis Khan took the city in 1220, but the 12th-century Kalyan minaret survived. Bukhara recovered as the capital of later khanates and of the Emirate of Bukhara, and kept its Persian-speaking scholarly culture into modern times.[1]"],
  refs:[W("Bukhara"),U(602,"Historic Centre of Bukhara")]},
 /* ---------------- Themes ---------------- */
-{id:"zoroastrianism",kind:"theme",name:"Zoroastrianism",fa:"دین زرتشتی",sub:"The ancient faith of Iran",
+{id:"zoroastrianism",kind:"theme",name:"Zoroastrianism",fa:"آیین زرتشتی",sub:"The ancient faith of Iran",
  kw:"Zoroast|Zarathust|Avesta|fire temple|Fire Temple|Kartir|Kerdir|Anahita|Mithra|Ahura|Atash|Mazdak",color:"#B5722A",
  facts:[["Founder","Zarathustra (Zoroaster)"],["Scripture","the Avesta; the Gathas are its oldest part"],["State religion","Sasanian empire"],["Today","Iran (Yazd, Kerman, Tehran), Parsis of India, diaspora"]],
  img:{file:"Faravahar_on_Fire_Temple,_Yazd.jpg",credit:"The winged Faravahar on the fire temple of Yazd"},
@@ -175,7 +175,7 @@ window.TOPICS=[
        "His church nevertheless spread astonishingly far. Augustine of Hippo was a Manichaean for nine years before becoming Christian, and in 762 the Uyghur khagan made it the state religion of his realm. In Persian tradition Mani is remembered above all as a peerless painter, and his illuminated book, the Arzhang, became proverbial.[1,2]"],
  refs:[W("Manichaeism"),W("Mani (prophet)")]},
 
-{id:"silkroad",kind:"theme",name:"The Silk Road",fa:"جاده ابریشم",sub:"Iran at the crossroads of Eurasia",
+{id:"silkroad",kind:"theme",name:"The Silk Road",fa:"راه ابریشم",sub:"Iran at the crossroads of Eurasia",
  kw:"Silk Road|caravan|Caravan|Sogdian|Sogdiana",color:"#A2672E",
  facts:[["Opened","2nd century BCE, Han China to Parthia"],["Iranian middlemen","Parthians, Sasanians, Sogdians"],["Great cities","Merv, Nishapur, Rey, Samarkand, Bukhara"],["Carried","silk, silver, spices, paper — and religions"]],
  img:{file:"Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG",credit:"The Ambassadors' Painting at Afrasiab, Samarkand, 7th century"},
@@ -233,7 +233,7 @@ window.TOPICS=[
  refs:[W("Persian language"),W("Old Persian"),W("Middle Persian")]},
 
 /* ---------------- Inscriptions ---------------- */
-{id:"bisotun",kind:"inscription",name:"The Bisotun inscription",fa:"سنگ‌نبشته بیستون",sub:"Darius I tells how he won the throne",
+{id:"bisotun",kind:"inscription",name:"The Bisotun inscription",fa:"سنگ‌نبشتهٔ بیستون",sub:"Darius I tells how he won the throne",
  lat:34.39,lng:47.43,r:2,kw:"Bisotun|Behistun|Bistun|Bisutun",color:"#7E5A12",
  facts:[["Carved","c. 520 BCE, for Darius I"],["Languages","Old Persian, Elamite, Babylonian"],["Where","a cliff above the road from Babylon to Ecbatana, Kermanshah"],["UNESCO","2006"]],
  img:{file:"Bisotun_Iran_Relief_Achamenid_Period.JPG",credit:"The relief of Darius I at Bisotun"},
@@ -263,7 +263,7 @@ window.TOPICS=[
        "Later the high priest Kartir added his own inscription on the tower, describing his campaign to strengthen the Zoroastrian church. Together they are among the most important texts of the early Sasanian state.[1]"],
  refs:[W("Ka'ba-ye Zartosht"),W("Shapur I's inscription at the Ka'ba-ye Zartosht")]},
 
-{id:"paikuli",kind:"inscription",name:"The Paikuli inscription",fa:"کتیبه پایکولی",sub:"Narseh's account of his accession",
+{id:"paikuli",kind:"inscription",name:"The Paikuli inscription",fa:"سنگ‌نبشتهٔ پایکولی",sub:"Narseh's account of his accession",
  lat:35.098,lng:45.591,r:2,kw:"Paikuli|Paykuli",color:"#7E5A12",
  facts:[["Built","c. 293 CE, for Narseh"],["Languages","Middle Persian and Parthian"],["Where","Sulaymaniyah province, Iraqi Kurdistan"],["Now","blocks kept in the Sulaymaniyah Museum"]],
  img:{file:"Paikuli_Tower.jpg",credit:"Remains of the Paikuli tower"},
@@ -272,7 +272,7 @@ window.TOPICS=[
        "The tower collapsed long ago. Its inscribed blocks were recorded by Ernst Herzfeld in the early 20th century and many are now in the Sulaymaniyah Museum, where scholars have reassembled much of the text.[1]"],
  refs:[W("Paikuli inscription")]},
 /* ---------------- People ---------------- */
-{id:"women",kind:"people",name:"Women of Iranian history",fa:"زنان در تاریخ ایران",sub:"Queens, landowners, poets and pioneers",
+{id:"women",kind:"people",name:"Women of Iranian history",fa:"زنان در گذشتهٔ ایران",sub:"Queens, landowners, poets and pioneers",
  ev:["e023","e794","e896","e897","e898","e899","e840","e341","e403","e900","e901","e551","e672","e902","e535","e668","e903","e904","e905","e906","e907","e215","e159","e908","e909"],color:"#9A3D5C",
  facts:[["Earliest records","Persepolis tablets, c. 500 BCE"],["Women monarchs","Musa (Parthia), Boran and Azarmidokht (Sasanian)"],["First woman poet in Persian","Rabia Balkhi, 10th century"],["Right to vote","1963"]],
  img:{file:"Nizami_-_Khusraw_discovers_Shirin_bathing_in_a_pool.jpg",credit:"Shirin, queen of Khosrow II, in an illustration of Nizami's poem"},
