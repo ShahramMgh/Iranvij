@@ -819,3 +819,56 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .hvu-n{color:var(--muted);font-size:.85rem}
 .hvu-more{margin-top:.35rem;background:none;border:0;padding:0;font:inherit;font-family:var(--ui);font-size:.85rem;color:var(--lapis);cursor:pointer}
 .hvu-more:focus-visible,.hvu-list a:focus-visible{outline:2px solid var(--turq);outline-offset:2px}
+
+/* ---------- home hero: the atlas itself, every entry a point (js/hero-map.js) ---------- */
+.hero-landing.hero-atlas{min-height:0}
+.hero-atlas .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(2rem,4.5vw,4.5rem);
+  align-items:center;padding-top:clamp(2.2rem,4.5vw,4rem);padding-bottom:clamp(2.2rem,4.5vw,3.6rem)}
+.hero-landing.hero-atlas .hero-in>*{max-width:none}
+.hero-atlas .inscr{margin-bottom:1.6rem}
+.hero-atlas .inscr-line{font-size:clamp(.85rem,1.1vw,1rem)}
+.hero-atlas .inscr figcaption{font-size:.8rem}
+.hero-atlas .hero-title{font-size:clamp(2.8rem,5.4vw,4.6rem)!important;line-height:.98}
+.hero-atlas .hero-title span{font-family:var(--read);font-style:italic;font-weight:400;font-size:clamp(1.05rem,1.45vw,1.25rem);
+  line-height:1.45;margin-top:.9rem;letter-spacing:0}
+.hero-atlas .hero-lead{max-width:34em;font-size:1.04rem;line-height:1.68;margin-top:1.1rem}
+.hero-atlas .hero-cta{margin-top:1.7rem}
+.hero-map{margin:0;min-width:0}
+.hero-map svg{display:block;width:100%;height:auto;aspect-ratio:486/400;overflow:visible;touch-action:manipulation}
+.hm-grid line{stroke:rgba(238,242,250,.08);stroke-width:1;vector-effect:non-scaling-stroke}
+.hm-sea{font-family:var(--read);font-style:italic;font-size:10.5px;fill:rgba(174,187,218,.6);letter-spacing:.06em}
+.hm-dots{mix-blend-mode:screen}
+.hm-dots circle{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(2.8);
+  transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.hm-dots circle.on{opacity:.82;transform:none}
+.hm-ring{fill:none;stroke-width:1.6;pointer-events:none;vector-effect:non-scaling-stroke}
+.hm-cap{display:grid;grid-template-columns:auto 1fr;column-gap:.9rem;row-gap:.15rem;align-items:baseline;min-height:4.4rem;
+  border-top:1px solid var(--glaze-line);padding-top:.75rem;margin-top:.6rem}
+.hm-year{font-family:var(--title);font-size:1.45rem;font-weight:600;color:var(--ochre);white-space:nowrap}
+.hm-era{font-family:var(--ui);font-size:.84rem;color:var(--on-glaze-muted)}
+.hm-era::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--era,transparent);
+  margin-inline-end:.45em;vertical-align:.02em}
+.hm-title{grid-column:1/-1;font-family:var(--read);font-size:.98rem;color:var(--on-glaze)}
+.hm-foot{display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;margin-top:.55rem}
+.hm-note{font-family:var(--ui);font-size:.8rem;line-height:1.5;color:var(--on-glaze-muted);margin:0;max-width:46ch}
+.hm-replay{font:500 .8rem/1 var(--ui);color:var(--glaze-turq);background:none;border:1px solid rgba(76,201,207,.45);
+  border-radius:999px;padding:.4rem .85rem;cursor:pointer;white-space:nowrap}
+.hm-replay:hover{background:rgba(76,201,207,.12)}
+.hm-playing .hm-replay{visibility:hidden}
+.lang-fa .hm-year{font-family:var(--title)}
+.lang-fa .hero-atlas .hero-title span{font-family:var(--read),var(--ui);font-style:normal}
+@media (max-width:980px){
+  .hero-atlas .hero-in{grid-template-columns:1fr}
+  .hero-map{max-width:600px}
+}
+@media (prefers-reduced-motion:reduce){.hm-dots circle{transition:none}}
+.hm-glow{filter:blur(5px)}
+.hm-glow circle{opacity:0;transition:opacity 1.2s ease}
+.hm-glow circle.on{opacity:.075}
+.hm-dots circle.on{opacity:.9}
+.hm-grid line{stroke:rgba(238,242,250,.06)}
+.hm-key .hm-title{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-family:var(--ui);font-size:.78rem;color:var(--on-glaze-muted)}
+.hm-key .hm-year,.hm-key .hm-era{display:none}
+.hm-chip{white-space:nowrap}
+.hm-chip::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--era);margin-inline-end:.35em;vertical-align:.02em}
+@media (prefers-reduced-motion:reduce){.hm-glow circle{transition:none}}

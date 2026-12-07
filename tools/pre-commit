@@ -11,6 +11,8 @@ if git diff --cached --name-only --diff-filter=ACM | grep -Eq "$DATA"; then
   trap 'rm -rf "$tmp"' EXIT
   # the "latest updates" log on the home page (adds and stages js/updates.js)
   node tools/updates.js || { echo "pre-commit: tools/updates.js failed; commit stopped."; exit 1; }
+  # the points of the home-page map (writes and stages js/home-map.js)
+  node tools/home-map.js >/dev/null && git add js/home-map.js || { echo "pre-commit: tools/home-map.js failed; commit stopped."; exit 1; }
   git checkout-index --prefix="$tmp/" -a || exit 1
   node "$tmp/tools/check-data.js" || { echo; echo "pre-commit: data check failed; commit stopped."; exit 1; }
 fi
