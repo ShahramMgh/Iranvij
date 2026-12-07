@@ -3345,7 +3345,7 @@ window.ENRICH = {
   ],
   "refs": [
    { "label": "Wikipedia — Shutruk-Nahhunte", "url": "https://en.wikipedia.org/wiki/Shutruk-Nahhunte" },
-   { "label": "Louvre — Code of Hammurabi", "url": "https://www.louvre.fr/en/explore/the-palace/the-code-of-hammurabi" }
+   { "label": "Louvre collections — Code of Hammurabi", "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436" }
   ],
   "related": [ "e032", "e044", "e262" ]
  },
@@ -3655,7 +3655,7 @@ window.ENRICH = {
    "The military consequences were immediate: the army weakened, the Ottomans took the opportunity to attack. After a series of campaigns, Baghdad was lost to the Ottomans by the Treaty of Zuhab (1639) — fixing a frontier that roughly corresponds to the modern Iran-Iraq border. Safi himself seems to have been largely passive in the face of these catastrophes, possibly struggling with alcoholism. He died in 1642, leaving his nine-year-old son Abbas II as heir."
   ],
   "refs": [
-   { "label": "Wikipedia — Safi of Iran", "url": "https://en.wikipedia.org/wiki/Safi_of_Iran" }
+   { "label": "Wikipedia — Safi of Persia", "url": "https://en.wikipedia.org/wiki/Safi_of_Persia" }
   ],
   "related": [ "e286", "e288" ]
  },
@@ -3667,7 +3667,7 @@ window.ENRICH = {
    "The Chehel Sotun palace in Isfahan, built during his reign, is decorated with extraordinary murals showing court banquets, royal hunting scenes, and the victories and royal receptions of the Safavid shahs — giving the most vivid surviving image of the Safavid court at its height. Abbas II was known for his relative religious moderation: he protected the Armenian Christian community of New Julfa and showed less hostility toward Sufism than his father's court had. He died in Damghan in October 1666, aged about 33."
   ],
   "refs": [
-   { "label": "Wikipedia — Abbas II of Iran", "url": "https://en.wikipedia.org/wiki/Abbas_II_of_Iran" }
+   { "label": "Wikipedia — Abbas II of Persia", "url": "https://en.wikipedia.org/wiki/Abbas_II_of_Persia" }
   ],
   "related": [ "e287", "e289" ]
  },
@@ -3679,7 +3679,7 @@ window.ENRICH = {
    "The German physician and naturalist Engelbert Kaempfer, secretary to a Swedish embassy, visited Isfahan in the mid-1680s and left vivid descriptions: a court of extraordinary beauty and luxury, an Isfahan still magnificent from Abbas I's construction — but a political vacuum at its centre. No capable generals emerged; no administrative reforms were made. The treasury was still full, but the institutions were atrophying. He died in 1694, reportedly unable to decide which of his sons to name as heir."
   ],
   "refs": [
-   { "label": "Wikipedia — Suleiman I of Iran", "url": "https://en.wikipedia.org/wiki/Suleiman_I_of_Iran" }
+   { "label": "Wikipedia — Suleiman I of Persia", "url": "https://en.wikipedia.org/wiki/Suleiman_I_of_Persia" }
   ],
   "related": [ "e288", "e290" ]
  },
@@ -3902,7 +3902,7 @@ window.ENRICH = {
    "His reign inaugurated a century-long pattern: whenever Babylon rose against Assyria, Elam provided military and political backing. This alliance would eventually provoke Ashurbanipal's campaign that culminated in the sack of Susa — the end of Elamite political independence."
   ],
   "refs": [
-   { "label": "Wikipedia — Humban-nikash I", "url": "https://en.wikipedia.org/wiki/Humban-nikash_I" }
+   { "label": "Wikipedia — List of Elamite kings", "url": "https://en.wikipedia.org/wiki/List_of_Elamite_kings" }
   ],
   "related": [ "e306", "e308" ]
  },
@@ -3914,7 +3914,7 @@ window.ENRICH = {
    "The escalation he helped create would culminate under his successors: the great battles of Halule (691 BCE) and Til-Tuba (653 BCE) that saw Elam fight Assyria head-on. His decision to protect Merodach-Baladan can thus be seen as the choice that set in motion the chain of events leading to the final Assyrian sack of Susa under Ashurbanipal."
   ],
   "refs": [
-   { "label": "Wikipedia — Shutruk-Nahhunte II", "url": "https://en.wikipedia.org/wiki/Shutruk-Nahhunte_II" }
+   { "label": "Wikipedia — List of Elamite kings", "url": "https://en.wikipedia.org/wiki/List_of_Elamite_kings" }
   ],
   "related": [ "e307", "e309" ]
  },
@@ -4011,7 +4011,7 @@ window.ENRICH = {
    "After Arses's death, Bagoas cast around for another candidate and settled on Darius III — a great-grandson of Darius II through a collateral line, and a man who had demonstrated personal courage as a regional official. When Bagoas tried to poison Darius too, Darius forced the eunuch to drink his own poison. He would be the last Achaemenid king — and the one who would face Alexander the Great."
   ],
   "refs": [
-   { "label": "Wikipedia — Artaxerxes IV", "url": "https://en.wikipedia.org/wiki/Artaxerxes_IV_of_Persia" }
+   { "label": "Wikipedia — Arses of Persia", "url": "https://en.wikipedia.org/wiki/Arses_of_Persia" }
   ],
   "related": [ "e273", "e274" ]
  },
@@ -4419,7 +4419,7 @@ window.ENRICH = {
    "His successor Mansur I ibn Nuh (961–976 CE) commissioned one of the most important acts of Persian literary patronage: the translation of al-Tabari's massive Arabic history into Persian. The resulting Tarikh-e Tabari in Persian — the first major Persian prose work — became the template for Persian historical writing. Abd al-Malik I's steady rule helped make that next step possible."
   ],
   "refs": [
-   { "label": "Wikipedia — Abd al-Malik I (Samanid)", "url": "https://en.wikipedia.org/wiki/Abd_al-Malik_I_(Samanid)" }
+   { "label": "Wikipedia — Abd al-Malik I (Samanid emir)", "url": "https://en.wikipedia.org/wiki/Abd_al-Malik_I_(Samanid_emir)" }
   ],
   "related": [ "e349", "e351" ]
  },
@@ -4431,7 +4431,7 @@ window.ENRICH = {
    "Mansur I also faced the growing power of the Turkic military commanders in Khorasan — particularly Alptegin, the Samanid commander-in-chief, who opposed Mansur's accession and then seized Ghazni, founding there the effectively autonomous military state that his former slave Sabuktigin would turn into the Ghaznavid dynasty from 977. He died in 976 CE, possibly assassinated, leaving his son Nuh II to manage the empire's accelerating fragmentation."
   ],
   "refs": [
-   { "label": "Wikipedia — Mansur I (Samanid)", "url": "https://en.wikipedia.org/wiki/Mansur_I_(Samanid)" }
+   { "label": "Wikipedia — Mansur I", "url": "https://en.wikipedia.org/wiki/Mansur_I" }
   ],
   "related": [ "e350", "e349", "e352" ]
  },
@@ -4455,7 +4455,7 @@ window.ENRICH = {
    "The Samanids' cultural legacy proved more durable than their dynasty. The Persian literary tradition they had nurtured — Rudaki, the prose Tarikh-e Tabari, the early Shahnameh — passed to their successors. Mahmud of Ghazni would patron Ferdowsi; the Seljuks would sustain Persian as the language of administration; the Mongols would adopt it as the language of their Iranian courts. The Samanid contribution to Persian identity outlasted the Samanid state by a thousand years."
   ],
   "refs": [
-   { "label": "Wikipedia — Mansur II (Samanid)", "url": "https://en.wikipedia.org/wiki/Mansur_II_(Samanid)" }
+   { "label": "Wikipedia — Mansur II", "url": "https://en.wikipedia.org/wiki/Mansur_II" }
   ],
   "related": [ "e352", "e358" ]
  },
@@ -4587,7 +4587,7 @@ window.ENRICH = {
    "The political fragmentation of the Seljuk world during his reign favoured the regional successor states — the Sultanate of Rum in Anatolia (in fact founded in 1077, before his reign), the later Atabegs of Azerbaijan, and others — that would each develop distinctive Iranian-influenced court cultures. The Seljuk decentralization also paradoxically preserved Iranian cultural identity by creating multiple courts that each patronized Persian poetry, architecture, and learning."
   ],
   "refs": [
-   { "label": "Wikipedia — Berk-Yaruq", "url": "https://en.wikipedia.org/wiki/Berk-Yaruq" }
+   { "label": "Wikipedia — Berkyaruq", "url": "https://en.wikipedia.org/wiki/Berkyaruq" }
   ],
   "related": [ "e363", "e365" ]
  },
@@ -4623,7 +4623,7 @@ window.ENRICH = {
    "Tekish's reign established Khwarazm's administrative and military institutions on a sound basis — the machinery of empire that his son would then overextend. The Khwarezmian Empire's collapse under the Mongols (1219–1221 CE) was the more catastrophic for being so rapid: an empire that had taken four generations to build was destroyed in two years."
   ],
   "refs": [
-   { "label": "Wikipedia — Tekish", "url": "https://en.wikipedia.org/wiki/Tekish" }
+   { "label": "Wikipedia — Ala al-Din Tekish", "url": "https://en.wikipedia.org/wiki/Ala_al-Din_Tekish" }
   ],
   "related": [ "e366", "e368" ]
  },
@@ -4647,7 +4647,7 @@ window.ENRICH = {
    "He then spent some three years in India, returned to Iran, tried to build new coalitions in Azerbaijan and Georgia, won more battles, lost more battles, and was finally hunted down and killed by a Kurdish tribesman in 1231 CE. He is one of the great tragic figures of medieval Iranian history — a man whose courage and military talent were never in doubt, whose political circumstances were simply impossible. Persian poets compared him to Rustam. His story was told by his secretary Nasawi in the most vivid political biography of the 13th-century Islamic world."
   ],
   "refs": [
-   { "label": "Wikipedia — Jalal ad-Din Mengburnu", "url": "https://en.wikipedia.org/wiki/Jalal_ad-Din_Mengburnu" }
+   { "label": "Wikipedia — Jalal al-Din Mangburni", "url": "https://en.wikipedia.org/wiki/Jalal_al-Din_Mangburni" }
   ],
   "related": [ "e368", "e370" ]
  },
@@ -4707,7 +4707,7 @@ window.ENRICH = {
    "He died in 1335 CE without a son or a designated heir. The absence of a legitimate successor triggered immediate fragmentation: within a decade the Ilkhanate had dissolved into the Jalayirid Sultanate (Iraq and Azerbaijan), the Muzaffarid dynasty (Fars and Isfahan), the Sarbedars (Khorasan), and other successor states. The Ilkhanid unification of Iran under a single authority had lasted 80 years."
   ],
   "refs": [
-   { "label": "Wikipedia — Abu Said (Ilkhanate)", "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_(Ilkhanate)" }
+   { "label": "Wikipedia — Abu Sa'id Bahadur Khan", "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_Bahadur_Khan" }
   ],
   "related": [ "e373", "e375" ]
  },
@@ -4743,7 +4743,7 @@ window.ENRICH = {
    "He also maintained the Jalayirid state's territorial integrity against both the Muzaffarids to the south and the Kara Koyunlu Turkmens to the north — a considerable feat of military and diplomatic management. His death in 1374 CE without a clear succession led to the internecine conflicts that gradually weakened the Jalayirid Sultanate before Timur's invasions in the 1380s effectively destroyed it."
   ],
   "refs": [
-   { "label": "Wikipedia — Sultan Uvays", "url": "https://en.wikipedia.org/wiki/Sultan_Uvays" }
+   { "label": "Wikipedia — Shaykh Uways Jalayir", "url": "https://en.wikipedia.org/wiki/Shaykh_Uways_Jalayir" }
   ],
   "related": [ "e374", "e378" ]
  },
@@ -4828,7 +4828,7 @@ window.ENRICH = {
    "His grandson Kai Ka'us ibn Iskandar named after him the Qabus Nama (completed 1082 CE, some seventy years after Qabus's death) — a book of practical wisdom addressed to Kai Ka'us's own son Gilanshah that covers everything from horsemanship and hunting to medicine, music, astrology, and the proper conduct of a prince. It is one of the finest examples of the 'mirrors for princes' genre in Persian literature. His tomb tower at Gorgan — the Gonbad-e Qabus, built 1006 CE — is a 52-metre fluted cylinder of brick that stands without mortar reinforcement and has survived earthquakes and centuries intact. It was inscribed as a UNESCO World Heritage Site in 2012."
   ],
   "refs": [
-   { "label": "Wikipedia — Qabus ibn Vushmgir", "url": "https://en.wikipedia.org/wiki/Qabus_ibn_Vushmgir" }
+   { "label": "Wikipedia — Qabus", "url": "https://en.wikipedia.org/wiki/Qabus" }
   ],
   "related": [ "e383" ]
  },
@@ -4876,7 +4876,7 @@ window.ENRICH = {
    "His brother Ibrahim Khan rose against him and defeated him in 1748 CE; Adil Shah fled to Tehran, where its governor captured and blinded him — the same fate Adil Shah had inflicted on others. Ibrahim Khan then seized the throne but lasted only a few months before the Afsharid prince Shahrokh (grandson of Nader Shah) took control in Khorasan. The imperial Afsharid state — which had stretched from India to the Ottoman border — dissolved within months of Nader's death."
   ],
   "refs": [
-   { "label": "Wikipedia — Adil Shah (Afsharid)", "url": "https://en.wikipedia.org/wiki/Adil_Shah_(Afsharid)" }
+   { "label": "Wikipedia — Adel Shah", "url": "https://en.wikipedia.org/wiki/Adel_Shah" }
   ],
   "related": [ "e291", "e389" ]
  },
@@ -4888,7 +4888,7 @@ window.ENRICH = {
    "Shah Rukh died shortly after this torture — an ending appropriate to the bleakness of the post-Nader Afsharid legacy. His long nominal reign at Mashhad, sustained by the holy city's religious prestige (home of the shrine of Imam Reza) and by the practical irrelevance of distant Khorasan to the main contestants for power, preserved a thin thread of Afsharid legitimacy that ultimately meant nothing when the Qajars moved to consolidate their control."
   ],
   "refs": [
-   { "label": "Wikipedia — Shahrokh (Afsharid)", "url": "https://en.wikipedia.org/wiki/Shahrokh_(Afsharid_Shah)" }
+   { "label": "Wikipedia — Shahrokh Shah", "url": "https://en.wikipedia.org/wiki/Shahrokh_Shah" }
   ],
   "related": [ "e388", "e291", "e293" ]
  },
@@ -4900,7 +4900,7 @@ window.ENRICH = {
    "His reign was consumed by the growing threat of Agha Mohammad Khan Qajar from the north, who was systematically building Qajar power in northern Iran. Ali Murad Khan was unable to prevent this expansion. He died in 1785 CE — probably of natural causes, though the historical record is unclear — leaving the Zand succession to further contestants before Lotf Ali Khan emerged as the dynasty's last, heroic figurehead."
   ],
   "refs": [
-   { "label": "Wikipedia — Ali Murad Khan Zand", "url": "https://en.wikipedia.org/wiki/Ali_Murad_Khan_Zand" }
+   { "label": "Wikipedia — Ali-Morad Khan Zand", "url": "https://en.wikipedia.org/wiki/Ali-Morad_Khan_Zand" }
   ],
   "related": [ "e292", "e391" ]
  },
@@ -5284,7 +5284,7 @@ window.ENRICH = {
    "Ya'qub Beg also confronted the growing power of the militant Safavid Sufi order. The Safavids, under Shaykh Haydar (Ya'qub's own brother-in-law, married to Uzun Hasan's daughter), had transformed from a quietist Sufi brotherhood into a militarized messianic movement whose Qizilbash followers were a threat to Aq Qoyunlu authority. In 1488 CE, Ya'qub's forces defeated and killed Shaykh Haydar — the father of the future Shah Ismail. But after Ya'qub's own death in 1490 CE (possibly by poisoning), the Aq Qoyunlu collapsed into civil war among rival claimants. That fratricidal chaos gave the young Ismail — Haydar's surviving son — the opening to raise his Qizilbash army, destroy the Aq Qoyunlu, and found the Safavid Empire in 1501 CE. The dynasty that killed his father was undone by its own disunity, and he inherited its capital and its artists."
   ],
   "refs": [
-   { "label": "Wikipedia — Ya'qub Beg (Aq Qoyunlu)", "url": "https://en.wikipedia.org/wiki/Ya%27qub_Beg_(Aq_Qoyunlu)" }
+   { "label": "Wikipedia — Yaqub Aq Qoyunlu", "url": "https://en.wikipedia.org/wiki/Yaqub_Aq_Qoyunlu" }
   ],
   "related": [ "e420", "e284" ]
  },
@@ -5392,7 +5392,7 @@ window.ENRICH = {
    "The importance of the kings of Persis lies in their role as the direct political and cultural ancestors of the Sasanians. Ardashir I, who founded the Sasanian Empire in 224 CE, rose from this world: Papak, usually named as his father (Sasan is variously called Ardashir's grandfather or ancestor), was a minor local ruler at Kheir, a vassal of Gochihr, the Bazrangid king of Persis at Istakhr, whom he overthrew in 205/6 CE. When Ardashir overthrew the Parthians, Persis was in a real sense finally reclaiming the imperial throne that the Achaemenids had lost to Alexander five and a half centuries earlier."
   ],
   "refs": [
-   { "label": "Wikipedia — Kingdom of Persis", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Pars" }
+   { "label": "Wikipedia — Persis", "url": "https://en.wikipedia.org/wiki/Persis" }
   ],
   "related": [ "e430", "e277" ]
  },
@@ -5524,7 +5524,7 @@ window.ENRICH = {
    "The Alavid state he founded endured in various forms until 928 CE. Its historical importance is considerable: it planted Shi'ism firmly in the Caspian region, where it took deep root, and it provided a model of Alid Shi'a statehood that influenced later Iranian Shi'a movements. The Caspian provinces would remain a stronghold of Shi'ism, and the region's religious character — shaped in part by Hasan ibn Zayd's emirate — fed into the broader current of Iranian Shi'ism that the Safavids would one day make the national faith."
   ],
   "refs": [
-   { "label": "Wikipedia — Hasan ibn Zayd (Alid)", "url": "https://en.wikipedia.org/wiki/Hasan_ibn_Zayd_(Alid)" }
+   { "label": "Wikipedia — Hasan ibn Zayd", "url": "https://en.wikipedia.org/wiki/Hasan_ibn_Zayd" }
   ],
   "related": [ "e343", "e354", "e356" ]
  },
@@ -5838,7 +5838,7 @@ window.ENRICH = {
    "The Igihalkid dynasty would culminate two generations later in Untash-Napirisha, who built the great ziggurat city of Chogha Zanbil — the best-preserved ziggurat in the world and one of Iran's first three UNESCO World Heritage Sites. Igi-halki's restoration of Elamite power was thus the foundation on which that golden age was built. His descendants carefully recorded their descent from him in their royal inscriptions, marking him as the founder of their legitimacy."
   ],
   "refs": [
-   { "label": "Wikipedia — Igi-halki", "url": "https://en.wikipedia.org/wiki/Igi-halki" }
+   { "label": "Wikipedia — Igi-Halki", "url": "https://en.wikipedia.org/wiki/Igi-Halki" }
   ],
   "related": [ "e469", "e262" ]
  },
@@ -5850,7 +5850,7 @@ window.ENRICH = {
    "Humban-numena thus stands at the threshold of the Middle Elamite golden age. Under his son Untash-Napirisha and later the Shutrukid kings Shutruk-Nahhunte I and Shilhak-Inshushinak, Elam would reach the height of its power, carrying off the treasures of Babylon — including the Law Code of Hammurabi — to adorn the temples of Susa. The foundations of that greatness were laid in Humban-numena's reign."
   ],
   "refs": [
-   { "label": "Wikipedia — Humban-numena I", "url": "https://en.wikipedia.org/wiki/Humban-numena_I" }
+   { "label": "Wikipedia — Humban-Numena", "url": "https://en.wikipedia.org/wiki/Humban-Numena" }
   ],
   "related": [ "e468", "e262" ]
  },
@@ -5862,7 +5862,7 @@ window.ENRICH = {
    "Kutir-Nahhunte's conquest marked the high tide of Elamite power over Mesopotamia — Elam, the perennial rival of the great river-valley empires, briefly dominated them both. But the triumph was not permanent. Within a generation, the Babylonian king Nebuchadnezzar I would launch the counter-offensive that sacked Susa, recovered the Marduk statue, and ended Middle Elamite supremacy. Kutir-Nahhunte was succeeded by his brother Shilhak-Inshushinak, under whom Elam enjoyed its last great flourishing before the Babylonian recovery."
   ],
   "refs": [
-   { "label": "Wikipedia — Kutir-Nahhunte", "url": "https://en.wikipedia.org/wiki/Kutir-Nahhunte_II" }
+   { "label": "Wikipedia — List of Elamite kings", "url": "https://en.wikipedia.org/wiki/List_of_Elamite_kings" }
   ],
   "related": [ "e263", "e305", "e306" ]
  },
@@ -5924,7 +5924,7 @@ window.ENRICH = {
    "The chaos of the interregnum was the decisive backdrop for the Arab conquest. While Sasanian factions fought over the throne, the armies of the nascent Islamic caliphate were gathering strength in Arabia. By the time the nobility finally united behind the young Yazdegerd III in 632 CE, the empire had been fatally weakened by the very succession struggles in which figures like Khosrow III played their small, obscure parts. Within two decades the Sasanian Empire would cease to exist."
   ],
   "refs": [
-   { "label": "Wikipedia — Sasanian interregnum (628–632)", "url": "https://en.wikipedia.org/wiki/Sasanian_Civil_War_of_628%E2%80%93632" }
+   { "label": "Wikipedia — Sasanian civil war of 628–632", "url": "https://en.wikipedia.org/wiki/Sasanian_civil_war_of_628%E2%80%93632" }
   ],
   "related": [ "e477", "e283" ]
  },
@@ -5936,7 +5936,7 @@ window.ENRICH = {
    "Farrukhzad Khosrow V was swept away like the others, assassinated after his brief tenure. The relentless cycle of enthronement and murder — children, usurping generals, queens, and obscure princes succeeding one another in rapid and bloody succession — left the Sasanian Empire without effective leadership at the most dangerous moment in its history. When the Arab armies struck in earnest a few years later, the empire that had rivalled Rome for four centuries proved unable to mount a sustained defence."
   ],
   "refs": [
-   { "label": "Wikipedia — Farrukh Hormizd", "url": "https://en.wikipedia.org/wiki/Sasanian_Civil_War_of_628%E2%80%93632" }
+   { "label": "Wikipedia — Sasanian civil war of 628–632", "url": "https://en.wikipedia.org/wiki/Sasanian_civil_war_of_628%E2%80%93632" }
   ],
   "related": [ "e476", "e283", "e282" ]
  },
@@ -5984,7 +5984,7 @@ window.ENRICH = {
    "Sa'd ibn Zangi's reign exemplifies the role of the provincial atabeg dynasties as patrons and protectors of Persian culture during the fragmented post-Seljuk period. While central authority collapsed and the Mongol storm gathered on the horizon, rulers like the Salghurids of Fars sustained the courts, schools, and libraries in which the Persian literary tradition continued to flourish. The golden age of Shiraz — the city of Sa'di and, a century later, of Hafez — owed much to the stability the Salghurids provided."
   ],
   "refs": [
-   { "label": "Wikipedia — Sa'd I", "url": "https://en.wikipedia.org/wiki/Sa%27d_I" }
+   { "label": "Wikipedia — Salghurids", "url": "https://en.wikipedia.org/wiki/Salghurids" }
   ],
   "related": [ "e482", "e375" ]
  },
@@ -6008,7 +6008,7 @@ window.ENRICH = {
    "The Eldiguzid dynasty he founded ruled Azerbaijan for nearly a century and was a notable patron of Persian culture. The great poet Nizami Ganjavi — author of the Khamsa (the Quintet), including the romances of Khosrow and Shirin and Layla and Majnun — lived under Eldiguzid rule in Ganja and dedicated works to members of the dynasty and their circle. Eldiguz and his successors, particularly his sons Muhammad Jahan Pahlavan and Qizil Arslan, represent the atabeg phenomenon at its most powerful: slave-soldiers who became the true rulers of Iran behind the façade of Seljuk legitimacy, and who sustained the brilliant Persianate court culture of the age."
   ],
   "refs": [
-   { "label": "Wikipedia — Shams al-Din Eldiguz", "url": "https://en.wikipedia.org/wiki/Shams_al-Din_Eldiguz" }
+   { "label": "Wikipedia — Eldiguz", "url": "https://en.wikipedia.org/wiki/Eldiguz" }
   ],
   "related": [ "e409", "e425", "e456" ]
  },
@@ -6110,7 +6110,7 @@ window.ENRICH = {
    "Kutir-Nahhunte I was a king of the Sukkalmah (Epartid) dynasty of Elam. Some scholars, notably van Koppen and De Graef, identify him with the Kutir-Nahhunte mentioned by the Assyrian king Ashurbanipal in connection with the statue of Nanaya, goddess of Uruk, which had been carried off to Elam; others think Ashurbanipal meant the 12th-century BCE king of the same name.",
    "If he was the culprit, the memory of this loss endured for more than a thousand years. When the Assyrian king Ashurbanipal finally destroyed Susa around 646 BCE, he claimed in his inscriptions to have brought the goddess Nanaya home to her temple in Uruk after 'one thousand six hundred and thirty-five years' in Elam. Some scholars think the figure exaggerated, and whether the Kutir-Nahhunte Ashurbanipal mentions is this sukkalmah or the 12th-century BCE king of the same name is debated."
   ],
-  "refs": [ { "label": "Wikipedia — Kutir-Nahhunte I", "url": "https://en.wikipedia.org/wiki/Kutir-Nahhunte_I" } ],
+  "refs": [ { "label": "Wikipedia — List of Elamite kings", "url": "https://en.wikipedia.org/wiki/List_of_Elamite_kings" } ],
   "related": [ "e304", "e491" ]
  },
  "e493": {
@@ -6118,7 +6118,7 @@ window.ENRICH = {
    "Attar-Kittah was a king of the Igihalkid dynasty of Elam in the 14th century BCE, a son of the dynasty's founder Igi-halki. He continued the recovery of Elamite power that his father had begun.",
    "His chief historical importance is dynastic: he was the father of both Humban-numena and, through him, grandfather of Untash-Napirisha — the king who would build the great ziggurat city of Chogha Zanbil, the crowning monument of the Middle Elamite golden age."
   ],
-  "refs": [ { "label": "Wikipedia — Igihalkid dynasty", "url": "https://en.wikipedia.org/wiki/Igihalkid_dynasty" } ],
+  "refs": [ { "label": "Wikipedia — List of Elamite kings", "url": "https://en.wikipedia.org/wiki/List_of_Elamite_kings" } ],
   "related": [ "e468", "e469", "e262" ]
  },
  "e494": {
@@ -6134,7 +6134,7 @@ window.ENRICH = {
    "Ummanigash (the Elamite form is Humban-nikash II) was placed on the Elamite throne by Ashurbanipal himself, after the Assyrians defeated and beheaded the Elamite king Teumman at the Battle of Ulai (653 BCE). He was installed as a client king, expected to keep Elam quiet and loyal to Assyria.",
    "Instead he rebelled. When the Babylonian king Shamash-shum-ukin — Ashurbanipal's own brother — rose in the great revolt against Assyria (652 BCE), Ummanigash joined the Babylonian side, sending Elamite troops to fight the Assyrians. The betrayal drew Assyrian vengeance down on Elam and accelerated the kingdom's final destruction."
   ],
-  "refs": [ { "label": "Wikipedia — Humban-nikash II", "url": "https://en.wikipedia.org/wiki/Humban-nikash_II" } ],
+  "refs": [ { "label": "Wikipedia — Ummanigash (son of Urtak)", "url": "https://en.wikipedia.org/wiki/Ummanigash_(son_of_Urtak)" } ],
   "related": [ "e309", "e494", "e496" ]
  },
  "e496": {
@@ -6246,7 +6246,7 @@ window.ENRICH = {
    "Hormizd VI was one of the many rival claimants of the catastrophic Sasanian interregnum of 628–632 CE, the four years in which the throne changed hands at least a dozen times following the overthrow of Khosrow II. He is known mainly from the coins he struck.",
    "The ceaseless civil war among these ephemeral kings — princes, generals, and queens succeeding one another in rapid and bloody succession — left the Sasanian Empire without effective leadership at the most dangerous moment in its history, just as the Arab Muslim armies were gathering in Arabia."
   ],
-  "refs": [ { "label": "Wikipedia — Sasanian interregnum (628–632)", "url": "https://en.wikipedia.org/wiki/Sasanian_Civil_War_of_628%E2%80%93632" } ],
+  "refs": [ { "label": "Wikipedia — Sasanian civil war of 628–632", "url": "https://en.wikipedia.org/wiki/Sasanian_civil_war_of_628%E2%80%93632" } ],
   "related": [ "e340", "e510", "e283" ]
  },
  "e510": {
@@ -6254,7 +6254,7 @@ window.ENRICH = {
    "Khosrow IV was a Sasanian claimant of the empire's last years. Islamic-era texts give him a reign of a month or a year, but his coins, struck mostly at mints in Pars, Kerman and the south-west, show that he held parts of southern Iran, and his claim is now dated c. 632–642, overlapping the first decade of Yazdegerd III's reign. Like the other fleeting rulers of these years, he is a shadowy figure attested by little more than coins and brief notices.",
    "His brief reign is one more symptom of the terminal disintegration of the Sasanian state, when regional factions each raised their own candidate and no king could command the loyalty of the whole realm — the fatal weakness that the Arab conquest would exploit within a few years."
   ],
-  "refs": [ { "label": "Wikipedia — Sasanian interregnum (628–632)", "url": "https://en.wikipedia.org/wiki/Sasanian_Civil_War_of_628%E2%80%93632" } ],
+  "refs": [ { "label": "Wikipedia — Sasanian civil war of 628–632", "url": "https://en.wikipedia.org/wiki/Sasanian_civil_war_of_628%E2%80%93632" } ],
   "related": [ "e509", "e283" ]
  },
  "e511": {
@@ -6286,7 +6286,7 @@ window.ENRICH = {
    "Bisutun was a Ziyarid ruler of the Caspian region (reigned 967–977 CE), a son of the long-lived Vushmgir. He held the mountain principality of Gorgan and Tabaristan as a Buyid ally, navigating the perilous politics between the great powers that surrounded his small kingdom.",
    "His reign falls between those of the dynasty's two most memorable figures — his father Vushmgir and his successor Qabus, the learned prince who would build the soaring Gonbad-e Qabus tomb-tower and patronize al-Biruni."
   ],
-  "refs": [ { "label": "Wikipedia — Bisutun (Ziyarid)", "url": "https://en.wikipedia.org/wiki/Bisutun_(Ziyarid_ruler)" } ],
+  "refs": [ { "label": "Wikipedia — Bisutun", "url": "https://en.wikipedia.org/wiki/Bisutun" } ],
   "related": [ "e451", "e384" ]
  },
  "e515": {
@@ -6294,7 +6294,7 @@ window.ENRICH = {
    "Manuchihr ibn Qabus was a Ziyarid ruler of the Caspian (reigned 1012–1031 CE), son of the celebrated Qabus ibn Vushmgir. He preserved his dynasty through the dangerous rise of Mahmud of Ghazni by submitting to the great conqueror and marrying one of Mahmud's daughters.",
    "His policy of accommodation kept the Ziyarid principality intact through an age when far larger powers were being swallowed by the Ghaznavid empire. His nephew Kai Kavus, son of his brother Iskandar, later wrote the Qabus Nama — the dynasty's most famous literary monument."
   ],
-  "refs": [ { "label": "Wikipedia — Manuchihr (Ziyarid)", "url": "https://en.wikipedia.org/wiki/Manuchihr_(Ziyarid_ruler)" } ],
+  "refs": [ { "label": "Wikipedia — Manuchihr", "url": "https://en.wikipedia.org/wiki/Manuchihr" } ],
   "related": [ "e384", "e452" ]
  },
  "e516": {
@@ -6374,7 +6374,7 @@ window.ENRICH = {
    "Abd al-Rashid was a son of Mahmud of Ghazni who came to the Ghaznavid throne (reigned 1049–1052 CE) in the dynasty's post-imperial phase, after the loss of its Iranian heartland of Khorasan to the Seljuks.",
    "His reign ended in murder: the Turkic slave-commander Toghrul, whom he had trusted with military command, usurped the throne and killed him. Order was soon restored by Farrukhzad, but the episode shows the chronic danger the Ghaznavids faced from their own powerful slave-generals."
   ],
-  "refs": [ { "label": "Wikipedia — Abd al-Rashid of Ghazna", "url": "https://en.wikipedia.org/wiki/Abd_al-Rashid_of_Ghazna" } ],
+  "refs": [ { "label": "Wikipedia — Ghaznavid Empire", "url": "https://en.wikipedia.org/wiki/Ghaznavid_Empire" } ],
   "related": [ "e360", "e526" ]
  },
  "e526": {
@@ -6382,7 +6382,7 @@ window.ENRICH = {
    "Farrukhzad was a Ghaznavid sultan (reigned 1053–1059 CE) who restored order after the usurper Toghrul had murdered his uncle Abd al-Rashid. He stabilized the dynasty's Afghan and northern Indian domains and maintained an uneasy peace with the Seljuks who now ruled Iran.",
    "His steady reign helped the Ghaznavid state settle into its long second life as an Indo-Afghan power, no longer an Iranian empire but still a wealthy and durable sultanate that would endure for another century and a quarter."
   ],
-  "refs": [ { "label": "Wikipedia — Farrukhzad (Ghaznavid)", "url": "https://en.wikipedia.org/wiki/Farrukhzad_(Ghaznavid_sultan)" } ],
+  "refs": [ { "label": "Wikipedia — Farrukh-Zad of Ghazna", "url": "https://en.wikipedia.org/wiki/Farrukh-Zad_of_Ghazna" } ],
   "related": [ "e525", "e527" ]
  },
  "e527": {
@@ -6406,7 +6406,7 @@ window.ENRICH = {
    "Muhammad II was a Seljuk sultan of Iraq (reigned 1153–1159 CE) who made a last serious attempt to reassert Seljuk authority over the resurgent Abbasid caliphate. He besieged Baghdad, aiming to bring the caliph — who under al-Muqtafi had rebuilt an independent military power — back under Seljuk control.",
    "The siege failed, and with it the Seljuk hope of restoring their old dominance over the caliphate. The episode marked the effective end of Seljuk supremacy in Iraq and the final rise of the Abbasid caliphs as independent temporal rulers of their own territory."
   ],
-  "refs": [ { "label": "Wikipedia — Muhammad II (Seljuk sultan)", "url": "https://en.wikipedia.org/wiki/Muhammad_II_(Seljuk_sultan)" } ],
+  "refs": [ { "label": "Wikipedia — Muhammad II ibn Mahmud", "url": "https://en.wikipedia.org/wiki/Muhammad_II_ibn_Mahmud" } ],
   "related": [ "e456", "e530" ]
  },
  "e530": {
@@ -6414,7 +6414,7 @@ window.ENRICH = {
    "Arslan-Shah was a late Seljuk sultan of Iraq (reigned 1161–1176 CE) who reigned as little more than a figurehead under the domination of the Eldiguzid atabegs, the Turkic slave-dynasty that had become the real power in northwestern Iran.",
    "His powerless reign illustrates the final stage of Seljuk decline, when the sultans survived only as legitimizing symbols in the hands of their atabeg masters, until the last of the line, Toghrul III, was killed by the Khwarazmshah Tekish in 1194, ending the dynasty in Iran."
   ],
-  "refs": [ { "label": "Wikipedia — Arslan-Shah (Seljuk sultan)", "url": "https://en.wikipedia.org/wiki/Arslan-Shah_(Seljuk_sultan_of_Iraq)" } ],
+  "refs": [ { "label": "Wikipedia — Arslan-Shah (Seljuk sultan)", "url": "https://en.wikipedia.org/wiki/Arslan-Shah_(Seljuk_sultan)" } ],
   "related": [ "e529", "e425", "e483" ]
  },
  "e531": {
@@ -6430,7 +6430,7 @@ window.ENRICH = {
    "Qutb al-Din Muhammad I was the first of Anushtegin's line to hold the title Khwarazmshah as a hereditary governor (reigned 1097–1127 CE). He ruled Khwarazm loyally on behalf of the Seljuk sultan Sanjar, paying tribute and acknowledging Seljuk overlordship.",
    "Under his careful stewardship Khwarazm grew in wealth and strength, laying the foundations on which his son Atsiz would begin the long march toward independence — the first step in the rise of the Khwarazmian Empire."
   ],
-  "refs": [ { "label": "Wikipedia — Qutb al-Din Muhammad I", "url": "https://en.wikipedia.org/wiki/Qutb_al-Din_Muhammad_I" } ],
+  "refs": [ { "label": "Wikipedia — Muhammad I of Khwarazm", "url": "https://en.wikipedia.org/wiki/Muhammad_I_of_Khwarazm" } ],
   "related": [ "e531", "e366" ]
  },
  "e533": {
@@ -6486,7 +6486,7 @@ window.ENRICH = {
    "Sultan Khalil was a son of Uzun Hasan who briefly held the Aq Qoyunlu throne in 1478, immediately after his father's death. His reign lasted only a few months.",
    "He was defeated and killed in the war of succession by his brother Ya'qub Beg, who then took the throne and presided over the cultural peak of the Aq Qoyunlu at Tabriz. Sultan Khalil's quick fall is a first sign of the dynastic strife that would ultimately destroy the White Sheep confederation."
   ],
-  "refs": [ { "label": "Wikipedia — Khalil Sultan (Aq Qoyunlu)", "url": "https://en.wikipedia.org/wiki/Khalil_Sultan_(Aq_Qoyunlu)" } ],
+  "refs": [ { "label": "Wikipedia — Sultan Khalil", "url": "https://en.wikipedia.org/wiki/Sultan_Khalil" } ],
   "related": [ "e420", "e421" ]
  },
  "e540": {
@@ -6494,7 +6494,7 @@ window.ENRICH = {
    "Rustam was a grandson of Uzun Hasan who held the Aq Qoyunlu throne (reigned 1493–1497 CE) during the dynasty's terminal civil wars, when the White Sheep confederation was tearing itself apart among rival claimants of Uzun Hasan's line.",
    "The incessant fratricidal conflict of these years fatally weakened the Aq Qoyunlu, clearing the way for the young Shah Ismail — himself a grandson of Uzun Hasan through the female line — to raise his Qizilbash army and conquer the exhausted dynasty, founding the Safavid empire on its ruins."
   ],
-  "refs": [ { "label": "Wikipedia — Rustam Beg (Aq Qoyunlu)", "url": "https://en.wikipedia.org/wiki/Rustam_Beg_(Aq_Qoyunlu)" } ],
+  "refs": [ { "label": "Wikipedia — Rustam Beg", "url": "https://en.wikipedia.org/wiki/Rustam_Beg" } ],
   "related": [ "e421", "e541" ]
  },
  "e541": {
@@ -6502,7 +6502,7 @@ window.ENRICH = {
    "Alvand was one of the last Aq Qoyunlu rulers, holding Azerbaijan and eastern Anatolia as the White Sheep empire disintegrated. He faced the rising messianic movement of the young Shah Ismail and his Qizilbash followers.",
    "At the Battle of Sharur in 1501, Ismail decisively defeated Alvand, and entered Tabriz to proclaim himself Shah — the founding act of the Safavid dynasty. Alvand's defeat marked the effective end of Aq Qoyunlu power in Iran and the birth of the Safavid state that would reunify the country and make it Shia."
   ],
-  "refs": [ { "label": "Wikipedia — Alvand (Aq Qoyunlu)", "url": "https://en.wikipedia.org/wiki/Alvand_(Aq_Qoyunlu)" } ],
+  "refs": [ { "label": "Wikipedia — Alvand Beg", "url": "https://en.wikipedia.org/wiki/Alvand_Beg" } ],
   "related": [ "e540", "e489", "e284" ]
  },
  "e542": {
@@ -6571,7 +6571,7 @@ window.ENRICH = {
    "Badi al-Zaman Mirza (reigned 1506–1507 CE) was a son of Sultan Husayn Bayqarah and the last Timurid ruler of Herat, inheriting the most brilliant cultural capital of the 15th-century Islamic world at the very moment it fell.",
    "He could not withstand the Uzbek conqueror Muhammad Shaybani Khan, who took Herat in 1507 and ended Timurid rule in Khorasan. Badi al-Zaman fled — first to the Safavid Shah Ismail, then to the Ottoman court in Istanbul, where he died. With him the Timurid dynasty's rule over Iran and Central Asia came to its close, though his kinsman Babur would carry the line on to India."
   ],
-  "refs": [ { "label": "Wikipedia — Badi al-Zaman Mirza", "url": "https://en.wikipedia.org/wiki/Badi_al-Zaman_Mirza" } ],
+  "refs": [ { "label": "Wikipedia — Badi' al-Zaman Mirza", "url": "https://en.wikipedia.org/wiki/Badi%27_al-Zaman_Mirza" } ],
   "related": [ "e382", "e284" ]
  },
 
@@ -7647,7 +7647,7 @@ window.ENRICH = {
    "He composed more than five hundred ghazals and numerous quatrains, but his enduring fame rests on his prose masterpiece Mafatih al-i'jaz fi sharh Gulshan-i Raz, a wide-ranging philosophical and mystical commentary on Mahmud Shabistari's Gulshan-i Raz that remains a standard key to that foundational Sufi poem.",
    "He was buried in his own Shiraz hospice. His work transmits the theosophy of Ibn Arabi into the Nurbakhshi and wider Persian mystical tradition."
   ],
-  "refs": [ { "label": "Ganjoor — Asiri Lahiji", "url": "https://ganjoor.net/asiri" }, { "label": "Wikipedia — Asiri Lahiji", "url": "https://en.wikipedia.org/wiki/Shams_al-Din_Muhammad_Lahiji" } ],
+  "refs": [ { "label": "Ganjoor — Asiri Lahiji", "url": "https://ganjoor.net/asiri" }, { "label": "Wikipedia — Shaikh Asiri Lahiji", "url": "https://en.wikipedia.org/wiki/Shaikh_Asiri_Lahiji" } ],
   "related": [ "e673", "e675" ]
  },
  "e675": {
