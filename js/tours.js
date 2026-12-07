@@ -53,7 +53,7 @@ window.TOURS = [
    {ev:"e570", text:"Ibn Sina's Canon of Medicine was a standard textbook in Europe and Asia for six centuries."},
    {ev:"e571", text:"Omar Khayyam solved cubic equations, worked on the Jalali calendar, and is credited with the quatrains the West knows as the Rubaiyat, though how many are really his is debated."},
    {ev:"e559", text:"Rumi, who settled in Konya, wrote the Masnavi, which many readers count the greatest poem of mystical love in world literature."},
-   {ev:"e153", text:"Saadi of Shiraz wrote the Golestan and the Bustan. A line of his on the kinship of all people is displayed at the United Nations."},
+   {ev:"e560", text:"Saadi of Shiraz wrote the Golestan and the Bustan. A line of his on the kinship of all people is displayed at the United Nations."},
    {ev:"e561", text:"Hafez of Shiraz wrote the ghazals kept in nearly every Iranian home, opened at random for a fal, a reading of fortune. His tomb in Shiraz is a place of pilgrimage."}]}
 ];
 

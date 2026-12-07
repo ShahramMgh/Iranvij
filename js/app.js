@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=36";
+const ENRICH_SRC="js/enrich.js?v=37";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
@@ -1222,7 +1222,7 @@ function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.hidden=fals
 Object.assign(HV,{
   CATS,ERAS,
   events:()=>EV.slice(),
-  eventById:id=>byId[id],
+  eventById:id=>byId[id]||byId[(window.EV_ALIAS||{})[id]],   // EV_ALIAS: ids of merged entries
   eraById:id=>ERAS.find(e=>e.id===id),
   eraShort,ERA_ICON,
   selectEvent,render,toast,clearFilters,
@@ -1296,6 +1296,7 @@ HV.enrichReady=enrichPreloaded?Promise.resolve(true):new Promise(res=>{
 });
 window.addEventListener("load",()=>map.invalidateSize());
 window.addEventListener("resize",()=>map.invalidateSize());
-window.addEventListener("hashchange",()=>{const id=location.hash.replace("#","");if(byId[id])selectEvent(id);});
-(function initHash(){const id=location.hash.replace("#","");if(byId[id])setTimeout(()=>selectEvent(id),300);})();
+const aliasId=id=>(window.EV_ALIAS||{})[id]||id;
+window.addEventListener("hashchange",()=>{const id=aliasId(location.hash.replace("#",""));if(byId[id])selectEvent(id);});
+(function initHash(){const id=aliasId(location.hash.replace("#",""));if(byId[id])setTimeout(()=>selectEvent(id),300);})();
 })();

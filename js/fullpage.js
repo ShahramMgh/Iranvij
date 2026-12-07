@@ -50,6 +50,7 @@ function eraOfYear(y){ const e=(HV.ERAS||[]).find(e=>y>=e.start&&y<e.end); retur
 
 function open(id){
   const v=HV.eventById(id); if(!v)return;
+  id=v.id;   // an old id of a merged entry opens the entry it became
   curId=id; curDyn=null; curPeople=null; editing=false;
   render(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
   try{history.replaceState(null,"","#full="+id);}catch(e){}
