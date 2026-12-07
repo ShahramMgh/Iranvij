@@ -112,7 +112,7 @@ var D = {
  "Samanid Empire":"پادشاهی سامانی","Ghaznavid Empire":"پادشاهی غزنوی","Seljuk Empire":"پادشاهی سلجوقی","Khwarazmian Empire":"پادشاهی خوارزمشاهی","Ilkhanate":"ایلخانان",
  "Mongol Empire":"امپراتوری مغول","Timurid Empire":"پادشاهی تیموری","Ottoman Empire":"امپراتوری عثمانی","Byzantine Empire":"امپراتوری بیزانس","Roman Empire":"امپراتوری روم",
  "Urartu":"اورارتو","Mannaea":"ماننا","Scythians (Saka)":"سکاها","Bactria":"باختر","Kushan Empire":"پادشاهی کوشانی","Hephthalites":"هپتالیان","Persia (Iran)":"پارس (ایران)",
- "The great Turkish empire of Anatolia and the Near East, for centuries the western rival of Safavid and Qajar Iran.":"امپراتوری بزرگ ترکان در آناتولی و خاور نزدیک، که سده‌ها رقیب باختری ایرانِ صفوی و قاجاری بود.",
+ "The great Turkish empire of Anatolia and the Arab lands, for centuries the western rival of Safavid and Qajar Iran.":"امپراتوری بزرگ ترکان در آناتولی و سرزمین‌های عرب، که سده‌ها رقیب باختری ایرانِ صفوی و قاجاری بود.",
  "The Christian Eastern Roman Empire of Constantinople, locked in centuries of frontier war with Sasanian Iran.":"امپراتوری مسیحی روم خاوری به پایتختی قسطنطنیه، که سده‌ها با ایران ساسانی بر سر مرزها می‌جنگید.",
  "Rome, the Mediterranean superpower whose eastern frontier met the Parthian and then Sasanian empires of Iran.":"روم، ابرقدرت مدیترانه، که مرز خاوری‌اش به شاهنشاهی اشکانی و سپس ساسانی ایران می‌رسید.",
  "An Iron Age kingdom south of Lake Urmia, caught between Assyria, Urartu and the rising Medes.":"پادشاهی‌ای از روزگار آهن در جنوب دریاچهٔ ارومیه، گرفتار میان آشور، اورارتو و مادهای رو به برآمدن.",
@@ -210,7 +210,7 @@ var DYN = {elamite:"ایلام (اوان تا ایلام نو)",gutian:"پادش
  jalayirid:"جلایریان",sarbadar:"سربداران خراسان",karakoyunlu:"قراقویونلو",safavid:"شاهنشاهی صفوی",afsharid:"افشاریان",
  zand:"زندیان",qajar:"ایران قاجاری",pahlavi:"پهلوی"};
 var CAT = {site:"جاها و بازمانده‌های آدمی",state:"پادشاهی‌ها و رویدادها",culture:"دین، هنر و زندگی روزانه",sage:"سرایندگان، دانشمندان و فرزانگان",
- writing:"دبیره و سنگ‌نبشته",context:"خاورمیانهٔ گسترده",env:"آب‌وهوا و زیست‌بوم",diaspora:"یافته‌های ایرانی در برون‌مرز",
+ writing:"دبیره و سنگ‌نبشته",context:"آسیای باختری گسترده",env:"آب‌وهوا و زیست‌بوم",diaspora:"یافته‌های ایرانی در برون‌مرز",
  museum:"موزه‌های هنر ایرانی",resistance:"ایستادگی و شورش‌ها"};
 var WORLD = {"Mesopotamia, Greece & Rome":"میان‌رودان، یونان و روم","India":"هند","China":"چین",
  "Ubaid culture":"فرهنگ عبید","Uruk period":"روزگار اوروک","Sumerian city-states":"شهرپادشاهی‌های سومری","Akkadian empire":"شاهنشاهی اکد",

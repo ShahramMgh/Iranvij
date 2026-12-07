@@ -206,7 +206,7 @@ window.ENRICH = {
  "e020": {
   "body": [
    "Ali Kosh is an early farming village on the Deh Luran plain, the lowland edge of the Zagros in Ilam, occupied from roughly 7500 BCE. Excavations by Frank Hole, Kent Flannery and James Neely in the 1960s produced one of the most influential studies of early agriculture anywhere, tracing the shift from gathering wild seeds to cultivating emmer wheat and barley and herding goats.",
-   "Careful sieving of the deposits recovered charred seeds and tiny animal bones that let the excavators reconstruct diet and environment season by season — a method that became a model for archaeology across the Near East."
+   "Careful sieving of the deposits recovered charred seeds and tiny animal bones that let the excavators reconstruct diet and environment season by season — a method that became a model for archaeology across Southwest Asia."
   ],
   "refs": [
    { "label": "Wikipedia — Ali Kosh", "url": "https://en.wikipedia.org/wiki/Ali_Kosh" }
@@ -232,7 +232,7 @@ window.ENRICH = {
  "e023": {
   "body": [
    "From an early village at Tepe Sarab near Kermanshah comes a small baked-clay figurine of a seated, full-bodied woman, among the best-known Neolithic figurines of Iran. Nicknamed the ‘Venus of Sarab’, it is now in the National Museum of Iran.",
-   "Such figurines, found across the Neolithic Near East, are usually read as expressions of fertility or simply of the human figure in early village art, though their precise meaning is unknown."
+   "Such figurines, found across Neolithic Southwest Asia, are usually read as expressions of fertility or simply of the human figure in early village art, though their precise meaning is unknown."
   ],
   "related": [ "e019", "e018", "e025" ]
  },
@@ -320,7 +320,7 @@ window.ENRICH = {
  },
  "e043": {
   "body": [
-   "Around 2200 BCE a widespread dry phase — the ‘4.2-kiloyear event’ — is recorded across the Near East. It is often linked to the collapse of the Akkadian empire and to changes in settlement on the Iranian plateau.",
+   "Around 2200 BCE a widespread dry phase — the ‘4.2-kiloyear event’ — is recorded across Southwest Asia. It is often linked to the collapse of the Akkadian empire and to changes in settlement on the Iranian plateau.",
    "How severe it was locally, and how directly it caused political upheavals, remains debated among specialists."
   ],
   "refs": [ { "label": "Wikipedia — 4.2-kiloyear event", "url": "https://en.wikipedia.org/wiki/4.2-kiloyear_event" } ],
@@ -360,7 +360,7 @@ window.ENRICH = {
  },
  "e047": {
   "body": [
-   "In the Sukkalmah or Epartid period (c. 1970–1500 BCE), Elam — ruled by ‘grand regents’ — stood among the great powers of the Near East, in diplomatic contact with Mari and Babylon.",
+   "In the Sukkalmah or Epartid period (c. 1970–1500 BCE), Elam — ruled by ‘grand regents’ — stood among the great powers of Southwest Asia, in diplomatic contact with Mari and Babylon.",
    "Around 1764 BCE Hammurabi of Babylon defeated an Elamite-led coalition, a measure of how seriously Elam was taken by its western neighbours."
   ],
   "refs": [ { "label": "Wikipedia — Sukkalmah dynasty", "url": "https://en.wikipedia.org/wiki/Sukkalmah_dynasty" } ],
@@ -512,7 +512,7 @@ window.ENRICH = {
  },
  "e065": {
   "body": [
-   "Between 614 and 612 BCE the Median king Cyaxares (Uvakhshtra) and Nabopolassar of Babylon combined to bring down the Assyrian Empire, the terror of the Near East. Cyaxares took the old religious capital Assur in 614; together the allies stormed and destroyed Nineveh in 612.",
+   "Between 614 and 612 BCE the Median king Cyaxares (Uvakhshtra) and Nabopolassar of Babylon combined to bring down the Assyrian Empire, the terror of Southwest Asia. Cyaxares took the old religious capital Assur in 614; together the allies stormed and destroyed Nineveh in 612.",
    "Assyria’s fall echoed across the ancient world and in the Hebrew prophets, and it left the Medes the dominant power of the Iranian plateau — until Cyrus."
   ],
   "refs": [ { "label": "Wikipedia — Battle of Nineveh (612 BC)", "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)" } ],
@@ -1525,7 +1525,7 @@ window.ENRICH = {
 
  "e131": {
   "body": [
-   "Anshan — the mound of Tal-e Malyan in the Beyza district of Fars — was the highland half of Elam, twinned with lowland Susa in the ancient royal title “king of Anshan and of Susa”. Survey and excavation revealed a city whose walls at its height enclosed some 200 hectares, among the largest of the Bronze Age Near East.",
+   "Anshan — the mound of Tal-e Malyan in the Beyza district of Fars — was the highland half of Elam, twinned with lowland Susa in the ancient royal title “king of Anshan and of Susa”. Survey and excavation revealed a city whose walls at its height enclosed some 200 hectares, among the largest of Bronze Age Southwest Asia.",
    "Its levels span the Proto-Elamite period, when inscribed tablets record an early accounting system, through the great days of Elam in the 2nd millennium BCE. Centuries later the significance of Anshan endured: the ancestors of Cyrus the Great called themselves kings of Anshan, planting the Persian dynasty in Elam’s old highland seat."
   ],
   "refs": [
@@ -1668,7 +1668,7 @@ window.ENRICH = {
  "e125": {
   "body": [
    "Sang-e Chakhmaq, a pair of mounds near Shahroud on the northern edge of the plateau, preserves deep Neolithic deposits spanning roughly 7200 to 5300 BCE. The ‘west’ and ‘east’ mounds together document the arrival and long development of farming and herding on the Semnan steppe.",
-   "Its importance lies in its position: Sang-e Chakhmaq was a key stepping-stone along which the Neolithic way of life spread eastward from the Zagros and northern Iran toward Central Asia, linking the farming villages of the Near East with those that would later arise beyond the Kopet Dag."
+   "Its importance lies in its position: Sang-e Chakhmaq was a key stepping-stone along which the Neolithic way of life spread eastward from the Zagros and northern Iran toward Central Asia, linking the farming villages of Southwest Asia with those that would later arise beyond the Kopet Dag."
   ],
   "related": [ "e123", "e124", "e013" ]
  },
@@ -2344,7 +2344,7 @@ window.ENRICH = {
    { "file": "HulaguInBagdad.JPG", "alt": "Siege of Baghdad", "credit": "Hulagu’s siege of Baghdad, 1258 · Wikimedia Commons" }
   ],
   "body": [
-   "Hulagu Khan, a grandson of Genghis Khan, led the Mongol conquest of the Middle East. In 1256 he destroyed the mountain fortresses of the Ismaili Assassins, including impregnable Alamut, and in 1258 he stormed Baghdad, sacking the city and executing the last Abbasid caliph — ending a caliphate five centuries old.",
+   "Hulagu Khan, a grandson of Genghis Khan, led the Mongol conquest of Southwest Asia. In 1256 he destroyed the mountain fortresses of the Ismaili Assassins, including impregnable Alamut, and in 1258 he stormed Baghdad, sacking the city and executing the last Abbasid caliph — ending a caliphate five centuries old.",
    "From these conquests Hulagu founded the Ilkhanate, the Mongol dynasty that ruled Iran for the next eighty years. Though the invasion was devastating, his court at Maragheh, where he built Nasir al-Din al-Tusi’s great observatory, soon became a centre of learning."
   ],
   "refs": [ { "label": "Wikipedia — Hulagu Khan", "url": "https://en.wikipedia.org/wiki/Hulagu_Khan" } ],
@@ -2892,7 +2892,7 @@ window.ENRICH = {
   ],
   "body": [
    "When the Sasanian empire fell to the Arab conquest, its last heirs looked east. Prince Peroz, a son of the final king Yazdegerd III, fled to the Tang court at Chang'an (modern Xi'an), where he was received with honour, given a title and even a short-lived 'governorship of Persia' as the Tang tried to use him against the caliphate.",
-   "A Persian community lived in cosmopolitan Chang'an, and a statue identified with Peroz stood among the foreign envoys carved at the imperial Qianling tombs. Sasanian coins and silver circulated in Tang China, and for a generation an exiled fragment of the Iranian royal house kept its memory alive at the far eastern edge of Asia."
+   "A Persian community lived in cosmopolitan Chang'an, and a statue identified with Peroz stood among the foreign envoys carved at the imperial Qianling tombs. Sasanian coins and silver circulated in Tang China, and for a generation an exiled fragment of the Iranian royal house kept its memory alive at the eastern edge of Asia."
   ],
   "refs": [ { "label": "Wikipedia — Peroz III", "url": "https://en.wikipedia.org/wiki/Peroz_III" } ],
   "related": [ "e118", "e223", "e117" ]
@@ -2992,7 +2992,7 @@ window.ENRICH = {
    { "file": "Archers frieze Darius palace Louvre AOD487.jpg", "alt": "Archers frieze detail", "credit": "Detail of the Susa archers frieze, Louvre · Wikimedia Commons" }
   ],
   "body": [
-   "The Louvre's Department of Near Eastern Antiquities grew out of the French excavations at Susa, and its Persian galleries are among the richest anywhere. The star attractions are the glazed-brick friezes from the palace of Darius the Great at Susa — the famous procession of royal guards, the 'Immortals', in richly patterned robes, and panels of striding lions and winged bulls.",
+   "The Louvre's collection of ancient Iranian art grew out of the French excavations at Susa, and its Persian galleries are among the richest anywhere. The star attractions are the glazed-brick friezes from the palace of Darius the Great at Susa — the famous procession of royal guards, the 'Immortals', in richly patterned robes, and panels of striding lions and winged bulls.",
    "The museum also displays a colossal bull-headed column capital from the Apadana at Susa, Elamite masterpieces such as the bronze statue of Queen Napir-Asu, and large collections of Luristan bronzes, Sasanian silver and Islamic Persian art. The nearby Code of Hammurabi was itself found at Susa, carried there as war booty in antiquity.",
    "A whole suite of galleries thus walks the visitor from ancient Elam through the splendour of the Achaemenid court."
   ],
@@ -3027,7 +3027,7 @@ window.ENRICH = {
   ],
   "body": [
    "Berlin's Museum of Islamic Art, housed in a wing of the Pergamon Museum, holds one of the most important collections of Islamic and Persian art in Europe. Its strengths include Persian carpets, lustre and lajvardina ceramics from Kashan, and architectural tilework and stuccos from the Iranian world.",
-   "Among its treasures are Il-khanid and Timurid mihrabs and tile panels, Persian miniatures and book arts, and metalwork of the Seljuk and later periods. The collection sits alongside the museum's ancient Near Eastern holdings, so that a single building spans Mesopotamian antiquity and the Islamic art of Iran.",
+   "Among its treasures are Il-khanid and Timurid mihrabs and tile panels, Persian miniatures and book arts, and metalwork of the Seljuk and later periods. The collection sits alongside the museum's ancient holdings from Mesopotamia and Iran, so that a single building spans Mesopotamian antiquity and the Islamic art of Iran.",
    "For the Persian ceramic and architectural arts of the medieval period, Berlin is one of the richest destinations outside Iran."
   ],
   "refs": [ { "label": "Wikipedia — Pergamon Museum", "url": "https://en.wikipedia.org/wiki/Pergamon_Museum" } ],
@@ -3043,7 +3043,7 @@ window.ENRICH = {
    { "file": "\"Khusrau Parviz's Charge against Bahram Chubina\", Folio 707v from the Shahnama (Book of Kings) of Shah Tahmasp MET DP120257.jpg", "alt": "Shahnameh of Shah Tahmasp folio", "credit": "A folio from the royal Shahnameh of Shah Tahmasp · The Met · Wikimedia Commons" }
   ],
   "body": [
-   "The Metropolitan Museum of Art in New York holds a major collection of Iranian art across its ancient Near Eastern and Islamic galleries. Its ancient holdings include Sasanian silver — among them a silver bust of a Sasanian king and plates of royal hunts — Achaemenid and Elamite objects, and Luristan bronzes.",
+   "The Metropolitan Museum of Art in New York holds a major collection of Iranian art across its galleries of ancient and Islamic art. Its ancient holdings include Sasanian silver — among them a silver bust of a Sasanian king and plates of royal hunts — Achaemenid and Elamite objects, and Luristan bronzes.",
    "A special strength is the material from the Met's own excavations at Nishapur in the 1930s and 40s, which fills galleries with early Islamic Iranian pottery, glass, stucco and wall painting. The Islamic wing adds superb Persian carpets, tilework, metalwork and a celebrated collection of illustrated manuscripts, including folios from the great Shahnameh of Shah Tahmasp.",
    "Together these galleries make the Met one of the foremost collections of Iranian art in the Americas."
   ],
@@ -3339,7 +3339,7 @@ window.ENRICH = {
 
  "e263": {
   "body": [
-   "Shutruk-Nahhunte I ('Protection of the god Nahhunte') was the founding king of the Shutrukid dynasty and the most powerful ruler of the Middle Elamite period, reigning approximately 1184–1155 BCE. His campaigns into Babylonia — then under the weakening Kassite dynasty — produced one of the greatest hauls of plunder in ancient Near Eastern history.",
+   "Shutruk-Nahhunte I ('Protection of the god Nahhunte') was the founding king of the Shutrukid dynasty and the most powerful ruler of the Middle Elamite period, reigning approximately 1184–1155 BCE. His campaigns into Babylonia — then under the weakening Kassite dynasty — produced one of the greatest hauls of plunder in ancient Southwest Asian history.",
    "He carried back to Susa the Victory Stele of Naram-Sin (c. 2254–2218 BCE), the Law Code stele of Hammurabi, and the stele of Manishtusu, among others. On the Naram-Sin stele he added an Elamite inscription recording that, with the help of Inshushinak, he had taken it from Sippar and brought it to Elam; on the Hammurabi stele several columns of the laws were erased, apparently for a similar text that was never carved. These objects — rediscovered by Jacques de Morgan's excavations at Susa between 1898 and 1902 — are now among the prize possessions of the Louvre.",
    "His son Kutir-Nahhunte deposed the last Kassite king of Babylon, bringing Mesopotamian kingship briefly under Elamite control. Shutruk-Nahhunte's conquests represent the high-water mark of Elamite political power in Mesopotamia — a dominance that the Babylonian counter-attack of Nebuchadnezzar I reversed within a few decades."
   ],
@@ -3354,7 +3354,7 @@ window.ENRICH = {
   "body": [
    "Cyaxares (Old Iranian: Huvakhshtra) was son of Phraortes and grandson of Deioces, the traditional founder of the Median kingdom. He is the first Median ruler for whom there is substantial historical evidence, and in the traditional account he transformed what had been a loose confederacy of Iranian-speaking tribes into the first true empire of the Iranian plateau — though how unified and lasting this Median 'empire' was is debated.",
    "According to Herodotus, his key innovation was the reorganization of the army: instead of the traditional tribal levy where each clan fought together, he separated soldiers by weapon type — spearmen, archers, cavalry. Modern writers often see in this the making of a more flexible, effective fighting force.",
-   "His great triumph came in 612 BCE. In alliance with Nabopolassar of Babylon, he besieged and destroyed Nineveh — capital of the Assyrian Empire that had terrorized the Near East for two centuries. Two centuries later, when the Greek soldier Xenophon passed the ruins in 401 BCE, he described them as 'Mespila', a deserted city once inhabited by the Medes, without naming Nineveh. Cyaxares also fought Lydia to the west; a solar eclipse in 585 BCE during one battle is said to have caused both sides to negotiate — the peace cemented, according to Herodotus, by the marriage of the Lydian king Alyattes's daughter Aryenis to Cyaxares's son Astyages. He died around 585 BCE, leaving his son Astyages an empire from Anatolia to the edges of the Iranian plateau."
+   "His great triumph came in 612 BCE. In alliance with Nabopolassar of Babylon, he besieged and destroyed Nineveh — capital of the Assyrian Empire that had terrorized Southwest Asia for two centuries. Two centuries later, when the Greek soldier Xenophon passed the ruins in 401 BCE, he described them as 'Mespila', a deserted city once inhabited by the Medes, without naming Nineveh. Cyaxares also fought Lydia to the west; a solar eclipse in 585 BCE during one battle is said to have caused both sides to negotiate — the peace cemented, according to Herodotus, by the marriage of the Lydian king Alyattes's daughter Aryenis to Cyaxares's son Astyages. He died around 585 BCE, leaving his son Astyages an empire from Anatolia to the edges of the Iranian plateau."
   ],
   "refs": [
    { "label": "Wikipedia — Cyaxares", "url": "https://en.wikipedia.org/wiki/Cyaxares" },
@@ -3382,7 +3382,7 @@ window.ENRICH = {
    { "file": "Pasargad_Tomb_Cyrus3.jpg", "alt": "Tomb of Cyrus the Great at Pasargadae", "credit": "Tomb of Cyrus the Great, Pasargadae · Wikimedia Commons" }
   ],
   "body": [
-   "Cyrus II, known to history as Cyrus the Great, was born around 600 BCE to Cambyses I, king of Anshan (a vassal of the Median Empire), and Mandane, daughter of the Median king Astyages. Herodotus tells a largely legendary story of his childhood: raised in secret by a herdsman, then recognized by Astyages. When he became king of Anshan in 559 BCE, he was a relatively minor regional ruler in the shadow of the Median Empire — within a decade he had overturned the entire world order of the Near East.",
+   "Cyrus II, known to history as Cyrus the Great, was born around 600 BCE to Cambyses I, king of Anshan (a vassal of the Median Empire), and Mandane, daughter of the Median king Astyages. Herodotus tells a largely legendary story of his childhood: raised in secret by a herdsman, then recognized by Astyages. When he became king of Anshan in 559 BCE, he was a relatively minor regional ruler in the shadow of the Median Empire — within a decade he had overturned the entire world order of Southwest Asia.",
    "In 550 BCE he defeated and captured his grandfather Astyages of Media (whom he treated with honour). Probably in the 540s BCE (traditionally 547) he defeated Croesus of Lydia — reputedly the world's richest king — at Sardis, adding all of Anatolia to his empire. In 539 BCE his armies entered Babylon without a battle: the city opened its gates, and, in Cyrus's own account, he was welcomed as a liberator from the unpopular Babylonian king Nabonidus. The famous Cyrus Cylinder, a clay document found at Babylon in 1879, records his restoration of temples and peoples in Mesopotamia; it does not mention the Judeans, but the Hebrew Bible records that the Judean exiles were permitted to return to Jerusalem and rebuild their temple (Ezra 1:1–4). Isaiah calls him 'the anointed of the Lord' (45:1).",
    "His empire stretched from the Aegean to the Indus, from the Caucasus to the Persian Gulf — the largest the world had seen. He died in 530 BCE on campaign in Central Asia — according to Herodotus in battle against the Massagetae nomads, though other ancient writers tell it differently. According to Herodotus, their queen Tomyris placed his severed head in a skin full of blood, saying 'You thirsted for blood; now drink your fill.' He was buried at Pasargadae in a plain stone tomb that survived two and a half millennia; when Alexander visited it, the inscription reportedly read: 'O man, whoever you are and wherever you come from — for I know you will come — I am Cyrus, son of Cambyses, who founded the Persian Empire. Do not begrudge me this little earth that covers my body.'"
   ],
@@ -3584,7 +3584,7 @@ window.ENRICH = {
  "e282": {
   "body": [
    "Khosrow II, born around 570 CE in Ctesiphon, was the son of Hormizd IV (a capable but unpopular king). When his general Bahram Chubin seized the throne in 590 CE, Khosrow II fled to Byzantium and appealed to the Emperor Maurice — who restored him with a Byzantine army in exchange for territorial concessions on the Armenian frontier. This personal bond would have fatal consequences.",
-   "When Maurice was overthrown and murdered by the usurper Phocas in 602 CE, Khosrow declared war to avenge his patron. His generals Shahrbaraz and Shahin swept across the Near East in the greatest Sasanian expansion in history: Mesopotamia, Syria, Palestine, Egypt and part of Anatolia fell within a decade. Jerusalem was taken in 614 CE — the True Cross and thousands of Christian captives were carried to Ctesiphon. By 626 CE, Sasanian forces were besieging Constantinople in alliance with the Avars.",
+   "When Maurice was overthrown and murdered by the usurper Phocas in 602 CE, Khosrow declared war to avenge his patron. His generals Shahrbaraz and Shahin swept across Southwest Asia in the greatest Sasanian expansion in history: Mesopotamia, Syria, Palestine, Egypt and part of Anatolia fell within a decade. Jerusalem was taken in 614 CE — the True Cross and thousands of Christian captives were carried to Ctesiphon. By 626 CE, Sasanian forces were besieging Constantinople in alliance with the Avars.",
    "The Byzantine Emperor Heraclius responded with one of antiquity's most brilliant counter-campaigns: striking through Anatolia and Azerbaijan directly into the Sasanian heartland, he reached within reach of Ctesiphon and burned the great fire temple of Adur Gushnasp at Takht-e Soleyman. Defeated at Nineveh (627 CE), Khosrow was deposed by his son Shiruya (Kavad II) and executed in 628 CE, a few days after his deposition, on Kavad's orders. The 26-year war had drained both empires: when the Arab Muslim armies emerged from Arabia six years later, neither had the strength to stop them."
   ],
   "refs": [
@@ -3597,7 +3597,7 @@ window.ENRICH = {
   "body": [
    "Yazdegerd III was born around 624 CE, a grandson of Khosrow II through his son Shahriyar. The decade after Khosrow II's death (628 CE) was catastrophic: at least a dozen rulers in rapid succession, palace coups, civil war between factions loyal to different princes, plague, and floods. Yazdegerd was kept in relative obscurity at Istakhr in Fars — hidden from the political violence — until the Sasanian nobility settled on him as king in 632 CE.",
    "The Arab Muslim armies struck almost immediately. At al-Qadisiyyah (636 CE), the Sasanian general Rustam Farrokhzad was defeated and killed; the capital Ctesiphon was taken. At the Battle of Nahavand (642 CE) — called by the Arabs 'the victory of victories' — the last substantial Sasanian army was destroyed. Yazdegerd spent the next nine years in flight: from Mesopotamia to Khuzestan, to Persia, to Isfahan, to Khorasan, always trying to raise troops, always a few steps ahead of the Arab cavalry.",
-   "He appealed for help to the Western Turk qaghan and to the Tang emperor of China — neither could intervene effectively in time. In 651 CE, near Merv, his last supporters abandoned him. According to the traditional accounts he took refuge with a miller, who murdered him — for his valuables, or, in other versions, at the instigation of the local marzban Mahoe Suri. The last Sasanian heirs escaped to the Tang court in Chang'an, where a Zoroastrian Persian community persisted for generations. With Yazdegerd's death ended an empire that had shaped Iranian culture, Zoroastrianism, and the political imagination of the entire Near East for 427 years."
+   "He appealed for help to the Western Turk qaghan and to the Tang emperor of China — neither could intervene effectively in time. In 651 CE, near Merv, his last supporters abandoned him. According to the traditional accounts he took refuge with a miller, who murdered him — for his valuables, or, in other versions, at the instigation of the local marzban Mahoe Suri. The last Sasanian heirs escaped to the Tang court in Chang'an, where a Zoroastrian Persian community persisted for generations. With Yazdegerd's death ended an empire that had shaped Iranian culture, Zoroastrianism, and the political imagination of the whole of Southwest Asia for 427 years."
   ],
   "refs": [
    { "label": "Wikipedia — Yazdegerd III", "url": "https://en.wikipedia.org/wiki/Yazdegerd_III" }
@@ -3848,7 +3848,7 @@ window.ENRICH = {
 
  "e303": {
   "body": [
-   "Kindattu was king of the Simashki dynasty, which had supplanted the Awan dynasty and established its power base in the highland regions east of Susa — probably in modern Luristan and Fars. The Simashki kings are poorly known, but Kindattu stands out for one of the most historically consequential acts in the ancient Near East: around 2004 BCE he captured Ibbi-Sin, the last king of the Third Dynasty of Ur.",
+   "Kindattu was king of the Simashki dynasty, which had supplanted the Awan dynasty and established its power base in the highland regions east of Susa — probably in modern Luristan and Fars. The Simashki kings are poorly known, but Kindattu stands out for one of the most historically consequential acts in ancient Southwest Asia: around 2004 BCE he captured Ibbi-Sin, the last king of the Third Dynasty of Ur.",
    "The sack of Ur ended what had been the last great Sumerian renaissance — a bureaucratically sophisticated civilization that had unified southern Mesopotamia under a single crown for more than a century. The Sumerian scribes who witnessed or remembered the catastrophe composed the 'Lamentation over the Destruction of Ur,' one of the earliest works of historical poetry in any language. Its verses grieve for temples burned, gods fled, and populations scattered — a text that would influence later Hebrew lament literature.",
    "With Ibbi-Sin in captivity, Kindattu effectively ended Sumerian political dominance in Mesopotamia. The successor states that arose — the Isin, Larsa and eventually Old Babylonian kingdoms — were all Semitic Akkadian-speaking powers. Elam's role in this transition, often overlooked in Mesopotamian-centric histories, was decisive."
   ],
@@ -3897,7 +3897,7 @@ window.ENRICH = {
 
  "e307": {
   "body": [
-   "Humban-Nikash I (742–717 BCE) was the first Neo-Elamite king to engage prominently with the Assyrian superpower that now dominated the Near East. The Neo-Elamite period (roughly 800–539 BCE) saw Elam emerge from its three-century silence to become Assyria's most persistent and dangerous rival in the east — a rivalry conducted through a series of alliances with the Babylonians, who also chafed under Assyrian dominance.",
+   "Humban-Nikash I (742–717 BCE) was the first Neo-Elamite king to engage prominently with the Assyrian superpower that now dominated Southwest Asia. The Neo-Elamite period (roughly 800–539 BCE) saw Elam emerge from its three-century silence to become Assyria's most persistent and dangerous rival in the east — a rivalry conducted through a series of alliances with the Babylonians, who also chafed under Assyrian dominance.",
    "His most significant engagement was the Battle of Der in 720 BCE, against the Assyrian king Sargon II. According to the Babylonian Chronicle, Humban-Nikash fought the battle on his own — his Babylonian ally Merodach-Baladan arrived too late and withdrew — and inflicted a major defeat on Assyria; Sargon's inscriptions, however, claim the victory for Assyria. Either way, the battle established Elam as a military check on Assyrian ambitions.",
    "His reign inaugurated a century-long pattern: whenever Babylon rose against Assyria, Elam provided military and political backing. This alliance would eventually provoke Ashurbanipal's campaign that culminated in the sack of Susa — the end of Elamite political independence."
   ],
@@ -3946,7 +3946,7 @@ window.ENRICH = {
 
  "e311": {
   "body": [
-   "Phraortes (Old Iranian: Fravartish) was the son of Deioces and the second king of the Medes. According to Herodotus, he first subjugated the Persians, bringing them under Median rule. Having secured the Iranian plateau, he turned westward against the Assyrian Empire, the dominant power of the Near East.",
+   "Phraortes (Old Iranian: Fravartish) was the son of Deioces and the second king of the Medes. According to Herodotus, he first subjugated the Persians, bringing them under Median rule. Having secured the Iranian plateau, he turned westward against the Assyrian Empire, the dominant power of Southwest Asia.",
    "According to Herodotus, his campaign against Assyria failed dramatically: he attacked Nineveh, was defeated, and was killed in battle — around 653 BCE on Herodotus' chronology. The Median kingdom survived but was then invaded by the Scythians, a nomadic people from the Pontic steppe who dominated Media for 28 years according to Herodotus — a period of disruption that delayed Median expansion until Cyaxares expelled or absorbed the Scythians and reorganized the army.",
    "In Herodotus' account, Phraortes is the first Iranian ruler to make war against Assyria — establishing the pattern that his son Cyaxares would complete. His failure against Nineveh was also the Medes' first military encounter with the Assyrian army at its strongest. By the time Cyaxares returned to Nineveh 40 years later, the Assyrian empire had weakened enough to be destroyed."
   ],
@@ -4031,7 +4031,7 @@ window.ENRICH = {
  "e318": {
   "body": [
    "Phraates I was the son of Phriapatius and elder brother of Mithridates I the Great. He ruled Parthia approximately 176–171 BCE and expanded the kingdom through campaigns against the Mardians, a Caspian mountain people who had previously resisted Seleucid control. He is notable primarily for the succession decision he made at his death.",
-   "Rather than passing the throne to any of his own sons — who apparently existed — Phraates I designated his brother Mithridates as heir. This was unusual in ancient Near Eastern succession practice, though the Arsacid dynasty maintained an assembly of nobles and Parthian aristocracy that had some say in royal succession. His decision proved momentous: Mithridates I transformed Parthia from a regional kingdom into the dominant empire of western Asia.",
+   "Rather than passing the throne to any of his own sons — who apparently existed — Phraates I designated his brother Mithridates as heir. This was unusual in ancient Southwest Asian succession practice, though the Arsacid dynasty maintained an assembly of nobles and Parthian aristocracy that had some say in royal succession. His decision proved momentous: Mithridates I transformed Parthia from a regional kingdom into the dominant empire of western Asia.",
    "Ancient sources give Phraates I's reign as five years — too short to be definitively assessed. What can be said is that his campaigns in the Caspian region continued the Arsacid policy of expanding northward and eastward before turning to the richer Seleucid territories to the west — the expansion his brother would then dramatically accelerate."
   ],
   "refs": [
@@ -5376,7 +5376,7 @@ window.ENRICH = {
  "e430": {
   "body": [
    "Baydad (Bagadates) was among the earliest of the Fratarakas — a Persian word meaning something like 'governors' or 'sub-rulers' — who governed Persis (Fars), the Achaemenid heartland, under the nominal overlordship of the Seleucid Greek kings in the century or two after Alexander's conquest. From their base at Istakhr, near the ruins of Persepolis, the Fratarakas kept alive a distinctly Persian political and religious identity through the Hellenistic period.",
-   "His coinage is historically eloquent. On the reverse of his silver issues, Baydad is depicted standing in worship before a Zoroastrian fire temple, with the royal banner (the derafsh) and Achaemenid-style architectural motifs. This imagery was a deliberate statement: amid a Near East dominated by Greek kings and Hellenistic culture, the rulers of Persis asserted continuity with the Achaemenid past and with the Zoroastrian faith. They used the Aramaic script and Persian religious symbols rather than Greek.",
+   "His coinage is historically eloquent. On the reverse of his silver issues, Baydad is depicted standing in worship before a Zoroastrian fire temple, with the royal banner (the derafsh) and Achaemenid-style architectural motifs. This imagery was a deliberate statement: amid a Southwest Asia dominated by Greek kings and Hellenistic culture, the rulers of Persis asserted continuity with the Achaemenid past and with the Zoroastrian faith. They used the Aramaic script and Persian religious symbols rather than Greek.",
    "The Fratarakas and their successors, the kings of Persis, maintained this tradition of Persian kingship for roughly four centuries — through the Seleucid and then the Parthian periods — as semi-autonomous vassals. This unbroken thread of Persian royal and Zoroastrian identity in Fars was the seedbed from which Ardashir I would emerge in the early 3rd century CE to overthrow the Parthians and found the Sasanian Empire. Baydad stands near the beginning of that long continuity."
   ],
   "refs": [
@@ -5449,7 +5449,7 @@ window.ENRICH = {
   "body": [
    "Pacorus II (reigned c. 78–110 CE) held the Parthian throne for over three decades — one of the longer and more stable Arsacid reigns — spanning the Roman emperors from Vespasian through Trajan's early years. For much of this period, relations between Parthia and Rome were relatively peaceful, with the two empires maintaining their uneasy frontier along the Euphrates without major war.",
    "His reign was not without rivals: like most Arsacid kings he faced competing claimants, and for periods he shared or contested the throne with figures such as Vologases II and Artabanus III. The Parthian 'empire' was always as much a loose confederation of noble houses and vassal kingdoms under an Arsacid overlord as it was a centralized state, and multiple kings striking coins simultaneously was a recurring feature.",
-   "Pacorus II was the father of Vologases III, who reigned for nearly four decades. Osroes I, who faced Trajan's great invasion, rose against Pacorus in 109 CE; some accounts make him Pacorus's brother and successor, others a rival claimant of uncertain parentage. The rivalry between Osroes and Vologases would divide the empire. Pacorus II also had dealings with the far east — it was during his reign that the Chinese general Ban Chao's envoy Gan Ying reportedly reached the Parthian domains (97 CE) while seeking a route to Rome, only to turn back when Parthian sailors warned him of a long and dangerous sea voyage. The Chinese annals elsewhere say that Parthia wished to control the silk trade, and some historians suspect the warning served that interest."
+   "Pacorus II was the father of Vologases III, who reigned for nearly four decades. Osroes I, who faced Trajan's great invasion, rose against Pacorus in 109 CE; some accounts make him Pacorus's brother and successor, others a rival claimant of uncertain parentage. The rivalry between Osroes and Vologases would divide the empire. Pacorus II also had dealings with China — it was during his reign that the Chinese general Ban Chao's envoy Gan Ying reportedly reached the Parthian domains (97 CE) while seeking a route to Rome, only to turn back when Parthian sailors warned him of a long and dangerous sea voyage. The Chinese annals elsewhere say that Parthia wished to control the silk trade, and some historians suspect the warning served that interest."
   ],
   "refs": [
    { "label": "Wikipedia — Pacorus II", "url": "https://en.wikipedia.org/wiki/Pacorus_II" }
@@ -5823,7 +5823,7 @@ window.ENRICH = {
   "body": [
    "Khita is the name traditionally given to the king of Awan who concluded a treaty with Naram-Sin of Akkad around 2250 BCE — a document that holds a special place in world history as one of the oldest surviving international treaties and the earliest substantial text written in the Elamite language. The treaty tablet, found at Susa and now in the Louvre, is written in Elamite cuneiform; the king's name is partly damaged, and 'Khita' (or Hita) is a scholarly reconstruction.",
    "The treaty's most famous clause — 'The enemy of Naram-Sin is my enemy; the friend of Naram-Sin is my friend' — establishes a bond of alliance between the Elamite kingdom of Awan and the Akkadian Empire, then the dominant power of Mesopotamia under Naram-Sin, grandson of Sargon of Akkad. It invokes dozens of Elamite gods as witnesses, giving us one of our earliest glimpses of the Elamite pantheon.",
-   "The document reflects a moment when Elam was both a rival and a partner of the Mesopotamian empires. Awan — one of the earliest Elamite dynastic centres — would later produce Puzur-Inshushinak, who built the first Elamite empire. The treaty of Khita stands near the beginning of recorded diplomacy (only a few older treaties are known, such as that between Ebla and Abarsal of about 2350 BCE), a reminder that the Iranian plateau was party to the international politics of the ancient Near East from its earliest written history."
+   "The document reflects a moment when Elam was both a rival and a partner of the Mesopotamian empires. Awan — one of the earliest Elamite dynastic centres — would later produce Puzur-Inshushinak, who built the first Elamite empire. The treaty of Khita stands near the beginning of recorded diplomacy (only a few older treaties are known, such as that between Ebla and Abarsal of about 2350 BCE), a reminder that the Iranian plateau was party to the international politics of ancient Southwest Asia from its earliest written history."
   ],
   "refs": [
    { "label": "Wikipedia — Elam (Awan dynasty)", "url": "https://en.wikipedia.org/wiki/Awan_dynasty" }
@@ -5858,7 +5858,7 @@ window.ENRICH = {
  "e470": {
   "body": [
    "Kutir-Nahhunte II was a son of Shutruk-Nahhunte I, the great conqueror of the Shutrukid dynasty, and he completed what his father had begun: the Elamite conquest of Babylonia. Around 1155 BCE, Kutir-Nahhunte led the campaign that deposed the last king of the Kassite dynasty — which had ruled Babylon for over four centuries — and carried off the sacred cult statue of Marduk, the chief god of Babylon, to Susa.",
-   "The abduction of Marduk's statue was an act of profound symbolic significance in the ancient Near Eastern world. A city's chief deity, embodied in its cult statue, was believed to reside with and protect its people; to carry off the statue was to carry off the god's favour and the city's very identity. The Babylonians would remember Kutir-Nahhunte's act with lasting bitterness, and the recovery of the Marduk statue became a sacred cause.",
+   "The abduction of Marduk's statue was an act of profound symbolic significance in the ancient Southwest Asian world. A city's chief deity, embodied in its cult statue, was believed to reside with and protect its people; to carry off the statue was to carry off the god's favour and the city's very identity. The Babylonians would remember Kutir-Nahhunte's act with lasting bitterness, and the recovery of the Marduk statue became a sacred cause.",
    "Kutir-Nahhunte's conquest marked the high tide of Elamite power over Mesopotamia — Elam, the perennial rival of the great river-valley empires, briefly dominated them both. But the triumph was not permanent. Within a generation, the Babylonian king Nebuchadnezzar I would launch the counter-offensive that sacked Susa, recovered the Marduk statue, and ended Middle Elamite supremacy. Kutir-Nahhunte was succeeded by his brother Shilhak-Inshushinak, under whom Elam enjoyed its last great flourishing before the Babylonian recovery."
   ],
   "refs": [
@@ -6972,7 +6972,7 @@ window.ENRICH = {
  },
  "e598": {
   "body": [
-   "The Historic Bazaar of Tabriz is one of the oldest and most complete roofed commercial complexes of the Middle East — a vast, interconnected labyrinth of brick-vaulted halls, caravanserais, mosques and schools covering some 29 hectares at the heart of the city. Standing at a great crossroads of the Silk Road, Tabriz grew rich on the trade between Asia and Europe.",
+   "The Historic Bazaar of Tabriz is one of the oldest and most complete roofed commercial complexes of Southwest Asia — a vast, interconnected labyrinth of brick-vaulted halls, caravanserais, mosques and schools covering some 29 hectares at the heart of the city. Standing at a great crossroads of the Silk Road, Tabriz grew rich on the trade between Asia and Europe.",
    "For centuries the bazaar was the commercial, social and political heart of northwestern Iran, the haunt of generations of merchants, and a market Marco Polo described and claimed to have passed through. Still a working marketplace, it was inscribed by UNESCO as a World Heritage Site as an outstanding example of the traditional Iranian bazaar."
   ],
   "refs": [ { "label": "Wikipedia — Bazaar of Tabriz", "url": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz" } ],
@@ -7100,7 +7100,7 @@ window.ENRICH = {
  },
  "e614": {
   "body": [
-   "Mount Damavand, a dormant volcano in the Alborz range northeast of Tehran, is the highest peak in the Middle East (about 5,610 m) and the most sacred mountain of Iranian myth. In the Shahnameh, the tyrant-serpent Zahhak is chained beneath its summit until the end of time, and the hero-king Fereydun is reared at its foot.",
+   "Mount Damavand, a dormant volcano in the Alborz range northeast of Tehran, is the highest peak in Iran (about 5,610 m) and the most sacred mountain of Iranian myth. In the Shahnameh, the tyrant-serpent Zahhak is chained beneath its summit until the end of time, and the hero-king Fereydun is reared at its foot.",
    "A symbol of resistance, endurance and the Iranian land itself, Damavand appears on banknotes and in countless poems. It is the natural emblem of Iran, its snow-capped cone a presence in the national imagination for three thousand years."
   ],
   "refs": [ { "label": "Wikipedia — Mount Damavand", "url": "https://en.wikipedia.org/wiki/Mount_Damavand" } ],

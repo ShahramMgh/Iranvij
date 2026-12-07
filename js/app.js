@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=29";
+const ENRICH_SRC="js/enrich.js?v=30";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
@@ -603,7 +603,7 @@ applyMapTheme();
 /* ---- Time-driven political map of the region (real historical borders) ----
    Borders come from the open historical-basemaps project (CC-BY-SA): one
    GeoJSON snapshot per key year. The slider picks the nearest snapshot; we
-   render just the polities intersecting the Middle East / plateau region. */
+   render just the polities intersecting Southwest Asia and the plateau. */
 const HB_YEARS=[-10000,-8000,-5000,-4000,-3000,-2000,-1500,-1000,-700,-500,-400,-323,-300,-200,-100,-1,100,200,300,400,500,600,700,800,900,1000,1100,1200,1279,1300,1400,1492,1500,1530,1600,1650,1700,1715,1783,1800,1815,1878,1880,1900,1914,1920,1930,1938,1945,1960,1994,2000,2010];
 const ERA_YEAR={chal:-3000,bronze:-1250,iron:-650,ach:-500,hel:-300,par:-100,sas:400,later:1600};
 const HB_CACHE={}, REGION=[22,8,80,48];   // [W,S,E,N]
@@ -642,12 +642,12 @@ async function loadPolitical(year){
 const POLITY_INFO=[
  {kw:["achaemenid"],name:"Achaemenid Empire",url:"https://en.wikipedia.org/wiki/Achaemenid_Empire",body:["The first Persian Empire (c. 550–330 BCE), founded by Cyrus the Great — the largest the world had yet seen, uniting the plateau with Mesopotamia, Egypt, Anatolia and Central Asia.","It was run through satrapies, the Royal Road, gold coinage and a multilingual bureaucracy, and fell to Alexander the Great in 330 BCE."]},
  {kw:["median","medes","media"],name:"Median Kingdom",url:"https://en.wikipedia.org/wiki/Medes",body:["The kingdom of the Medes (c. 700–550 BCE), Iranian-speakers of the north-western Zagros who, with Babylon, destroyed Assyria before being absorbed by their Persian kin under Cyrus."]},
- {kw:["elam"],name:"Elam",url:"https://en.wikipedia.org/wiki/Elam",body:["One of the oldest civilisations of the Near East (c. 3200–540 BCE), joining lowland Susa to highland Anshan in Fars, and for millennia the great eastern rival of Mesopotamia."]},
+ {kw:["elam"],name:"Elam",url:"https://en.wikipedia.org/wiki/Elam",body:["One of the oldest civilisations of Southwest Asia (c. 3200–540 BCE), joining lowland Susa to highland Anshan in Fars, and for millennia the great eastern rival of Mesopotamia."]},
  {kw:["parthia"],name:"Parthian Empire",url:"https://en.wikipedia.org/wiki/Parthian_Empire",body:["The Parthian (Arsacid) Empire (c. 247 BCE–224 CE), an Iranian dynasty from the north-east that mastered mounted archery, controlled the Silk Road, and held Rome at bay for centuries."]},
  {kw:["sasan"],name:"Sasanian Empire",url:"https://en.wikipedia.org/wiki/Sasanian_Empire",body:["The last pre-Islamic Persian empire (224–651 CE), a superpower rivalling Rome and Byzantium that gave Zoroastrianism an official, codified form before the Arab conquest."]},
  {kw:["seleucid"],name:"Seleucid Empire",url:"https://en.wikipedia.org/wiki/Seleucid_Empire",body:["The Hellenistic empire (312–63 BCE) of Alexander's general Seleucus, which planted Greek cities, coinage and art across Iran and Mesopotamia."]},
- {kw:["neo-assyria","assyria"],name:"Assyrian Empire",url:"https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",body:["The Neo-Assyrian Empire (c. 911–609 BCE), the dominant military power of the Near East, which repeatedly campaigned into the Zagros before falling to the Medes and Babylonians."]},
- {kw:["babylon"],name:"Babylonia",url:"https://en.wikipedia.org/wiki/Babylonia",body:["Babylonia of the lower Euphrates; its Neo-Babylonian empire (626–539 BCE) briefly ruled the Near East before Cyrus the Great took the city in 539 BCE."]},
+ {kw:["neo-assyria","assyria"],name:"Assyrian Empire",url:"https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",body:["The Neo-Assyrian Empire (c. 911–609 BCE), the dominant military power of Southwest Asia, which repeatedly campaigned into the Zagros before falling to the Medes and Babylonians."]},
+ {kw:["babylon"],name:"Babylonia",url:"https://en.wikipedia.org/wiki/Babylonia",body:["Babylonia of the lower Euphrates; its Neo-Babylonian empire (626–539 BCE) briefly ruled Southwest Asia before Cyrus the Great took the city in 539 BCE."]},
  {kw:["safavid"],name:"Safavid Empire",url:"https://en.wikipedia.org/wiki/Safavid_Iran",body:["The Safavid Empire (1501–1736) that reunified Iran, made Twelver Shi'ism the state religion, and raised the incomparable capital of Isfahan."]},
  {kw:["qajar"],name:"Qajar Iran",url:"https://en.wikipedia.org/wiki/Qajar_dynasty",body:["The Qajar dynasty (1789–1925), which made Tehran the capital and ruled Iran through an age of European pressure, lost territory, and the 1906 Constitutional Revolution."]},
  {kw:["afsharid","afshar"],name:"Afsharid Empire",url:"https://en.wikipedia.org/wiki/Afsharid_dynasty",body:["The empire of Nader Shah (1736–1796), the military genius who expelled invaders, seized the throne, and sacked Delhi in 1739."]},
@@ -657,12 +657,12 @@ const POLITY_INFO=[
  {kw:["abbasid"],name:"Abbasid Caliphate",url:"https://en.wikipedia.org/wiki/Abbasid_Caliphate",body:["The caliphate (750–1258 CE) whose Baghdad court — deeply shaped by Persian administration and scholars — presided over the Islamic Golden Age."]},
  {kw:["samanid"],name:"Samanid Empire",url:"https://en.wikipedia.org/wiki/Samanid_Empire",body:["A Persian dynasty (819–999) centred on Bukhara that led the renaissance of the New Persian language, nurturing Rudaki, Ferdowsi and Avicenna."]},
  {kw:["ghaznavid","ghazna"],name:"Ghaznavid Empire",url:"https://en.wikipedia.org/wiki/Ghaznavids",body:["A Turko-Persian empire (977–1186) based at Ghazni that carried Persianate court culture deep into India."]},
- {kw:["seljuk","seljuq"],name:"Seljuk Empire",url:"https://en.wikipedia.org/wiki/Seljuk_Empire",body:["The Great Seljuk Empire (1037–1194), a Turkic dynasty that ruled Iran and the Near East, patronising Persian administration and Sunni learning."]},
+ {kw:["seljuk","seljuq"],name:"Seljuk Empire",url:"https://en.wikipedia.org/wiki/Seljuk_Empire",body:["The Great Seljuk Empire (1037–1194), a Turkic dynasty that ruled Iran and the lands to its west, patronising Persian administration and Sunni learning."]},
  {kw:["khwarazm","khwarezm","khwarizm"],name:"Khwarazmian Empire",url:"https://en.wikipedia.org/wiki/Khwarazmian_Empire",body:["A vast but short-lived empire (c. 1077–1231) of the east, destroyed by the Mongol invasion it provoked."]},
  {kw:["ilkhan"],name:"Ilkhanate",url:"https://en.wikipedia.org/wiki/Ilkhanate",body:["The Mongol state ruling Iran (1256–1335), founded by Hulagu Khan; its later khans converted to Islam and rebuilt Persian cultural life."]},
  {kw:["mongol"],name:"Mongol Empire",url:"https://en.wikipedia.org/wiki/Mongol_Empire",body:["The largest contiguous land empire in history, whose 13th-century conquests devastated and then reshaped Iran under the Ilkhans."]},
  {kw:["timurid","timur"],name:"Timurid Empire",url:"https://en.wikipedia.org/wiki/Timurid_Empire",body:["The empire of Timur (Tamerlane) and his heirs (1370–1507), an age of dazzling art and science centred on Samarkand and Herat."]},
- {kw:["ottoman"],name:"Ottoman Empire",url:"https://en.wikipedia.org/wiki/Ottoman_Empire",body:["The great Turkish empire of Anatolia and the Near East, for centuries the western rival of Safavid and Qajar Iran."]},
+ {kw:["ottoman"],name:"Ottoman Empire",url:"https://en.wikipedia.org/wiki/Ottoman_Empire",body:["The great Turkish empire of Anatolia and the Arab lands, for centuries the western rival of Safavid and Qajar Iran."]},
  {kw:["byzantine","eastern roman"],name:"Byzantine Empire",url:"https://en.wikipedia.org/wiki/Byzantine_Empire",body:["The Christian Eastern Roman Empire of Constantinople, locked in centuries of frontier war with Sasanian Iran."]},
  {kw:["roman"],name:"Roman Empire",url:"https://en.wikipedia.org/wiki/Roman_Empire",body:["Rome, the Mediterranean superpower whose eastern frontier met the Parthian and then Sasanian empires of Iran."]},
  {kw:["urartu","van"],name:"Urartu",url:"https://en.wikipedia.org/wiki/Urartu",body:["The Iron Age kingdom (9th–6th c. BCE) centred on Lake Van, which built fortresses across today's north-western Iran."]},
