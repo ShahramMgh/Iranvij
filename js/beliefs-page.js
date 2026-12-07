@@ -16,14 +16,14 @@
   var img = function (file, w) { return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file) + "?width=" + (w || 900); };
   var L = fa ? {
     title: "باورهای ایران", sub: "از آیین‌های پیش از تاریخ تا کیش‌هایی که در ایرانِ روزگار نو زاده شدند",
-    lead: "آنچه مردمان این سرزمین پرستیدند و باور داشتند، تا آنجا که سنگ‌نبشته‌ها، کتاب‌ها و یافته‌های باستان‌شناسی نشان می‌دهند. برای هر باور، نخست می‌گوییم آن را از کجا می‌شناسیم، و جداگانه می‌گوییم چه چیزهایی هنوز جای گفت‌وگوست. اسلام در این بخش نیامده است.",
+    lead: "آنچه مردمان این سرزمین پرستیدند و باور داشتند، تا آنجا که سنگ‌نبشته‌ها، کتاب‌ها و یافته‌های باستان‌شناسی نشان می‌دهند. برای هر باور، نخست می‌گوییم آن را از کجا می‌شناسیم، و جداگانه می‌گوییم چه چیزهایی هنوز جای گفت‌وگوست. از اسلام، دین بیشتر ایرانیان امروز، تنها کوتاه یاد شده است: این صفحه بیشتر به باورهایی می‌پردازد که تاریخ در سایه‌شان گذاشته است.",
     chart: "باورها در گذر زمان", chartNote: "هر نوار روزگاری را نشان می‌دهد که آن باور در سرچشمه‌ها دیده می‌شود؛ آغاز نوارهای کم‌رنگ ناروشن است. مقیاس زمان در پیش از تاریخ فشرده شده است.",
     today: "امروز", conquest: "گشوده شدن ایران به دست عرب‌ها، ۶۵۱ م.", open: "این باور در اطلس", refs: "سرچشمه‌ها", contents: "در این صفحه",
     method: "چگونه این صفحه را بخوانیم", methodP: "یافتهٔ باستان‌شناسی یک چیز است و برداشت از آن چیز دیگر. جایی که دانشمندان هم‌داستان نیستند، دیدگاه‌ها را با نام می‌آوریم. شمار پیروان را تنها با سرچشمه و سال آن می‌نویسیم.",
     living: "زنده", bce: "پ.م.", ce: "م."
   } : {
     title: "Beliefs of Iran", sub: "From prehistoric ritual to the faiths born in modern Iran",
-    lead: "What the people of this land worshipped and believed, as far as inscriptions, texts and archaeology let us see. For each belief we first say what we know it from, and then, separately, what is still debated. Islam is not covered here.",
+    lead: "What the people of this land worshipped and believed, as far as inscriptions, texts and archaeology let us see. For each belief we first say what we know it from, and then, separately, what is still debated. Islam, the faith of most Iranians today, is given only briefly: the page dwells on the beliefs that history has left in the shadow.",
     chart: "Beliefs through time", chartNote: "Each bar spans the time a belief is attested in the sources; faded starts mean the beginning is unclear. The time scale is compressed in prehistory.",
     today: "today", conquest: "Arab conquest of Iran, 651 CE", open: "This belief in the atlas", refs: "Sources", contents: "On this page",
     method: "How to read this page", methodP: "A find is one thing, its interpretation another. Where scholars disagree we name the views. Numbers of followers are given only with their source and year.",
