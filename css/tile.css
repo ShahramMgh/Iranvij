@@ -822,7 +822,7 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 
 /* ---------- home hero: the atlas itself, every entry a point (js/hero-map.js) ---------- */
 .hero-landing.hero-atlas{min-height:0}
-.hero-atlas .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(2rem,4.5vw,4.5rem);
+.hero-atlas .hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(2rem,4.5vw,4.5rem);
   align-items:center;padding-top:clamp(2.2rem,4.5vw,4rem);padding-bottom:clamp(2.2rem,4.5vw,3.6rem)}
 .hero-landing.hero-atlas .hero-in>*{max-width:none}
 .hero-atlas .inscr{margin-bottom:1.6rem}
@@ -831,44 +831,50 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .hero-atlas .hero-title{font-size:clamp(2.8rem,5.4vw,4.6rem)!important;line-height:.98}
 .hero-atlas .hero-title span{font-family:var(--read);font-style:italic;font-weight:400;font-size:clamp(1.05rem,1.45vw,1.25rem);
   line-height:1.45;margin-top:.9rem;letter-spacing:0}
+.lang-fa .hero-atlas .hero-title span{font-family:var(--read),var(--ui);font-style:normal}
 .hero-atlas .hero-lead{max-width:34em;font-size:1.04rem;line-height:1.68;margin-top:1.1rem}
 .hero-atlas .hero-cta{margin-top:1.7rem}
+
+/* the map: a framed glaze panel; the canvas never changes size on hover */
 .hero-map{margin:0;min-width:0}
-.hero-map svg{display:block;width:100%;height:auto;aspect-ratio:486/400;overflow:visible;touch-action:manipulation}
-.hm-grid line{stroke:rgba(238,242,250,.08);stroke-width:1;vector-effect:non-scaling-stroke}
-.hm-sea{font-family:var(--read);font-style:italic;font-size:10.5px;fill:rgba(174,187,218,.6);letter-spacing:.06em}
-.hm-dots{mix-blend-mode:screen}
-.hm-dots circle{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(2.8);
-  transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.hm-dots circle.on{opacity:.82;transform:none}
-.hm-ring{fill:none;stroke-width:1.6;pointer-events:none;vector-effect:non-scaling-stroke}
-.hm-cap{display:grid;grid-template-columns:auto 1fr;column-gap:.9rem;row-gap:.15rem;align-items:baseline;min-height:4.4rem;
-  border-top:1px solid var(--glaze-line);padding-top:.75rem;margin-top:.6rem}
-.hm-year{font-family:var(--title);font-size:1.45rem;font-weight:600;color:var(--ochre);white-space:nowrap}
-.hm-era{font-family:var(--ui);font-size:.84rem;color:var(--on-glaze-muted)}
-.hm-era::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--era,transparent);
-  margin-inline-end:.45em;vertical-align:.02em}
-.hm-title{grid-column:1/-1;font-family:var(--read);font-size:.98rem;color:var(--on-glaze)}
-.hm-foot{display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;margin-top:.55rem}
-.hm-note{font-family:var(--ui);font-size:.8rem;line-height:1.5;color:var(--on-glaze-muted);margin:0;max-width:46ch}
-.hm-replay{font:500 .8rem/1 var(--ui);color:var(--glaze-turq);background:none;border:1px solid rgba(76,201,207,.45);
-  border-radius:999px;padding:.4rem .85rem;cursor:pointer;white-space:nowrap}
-.hm-replay:hover{background:rgba(76,201,207,.12)}
-.hm-playing .hm-replay{visibility:hidden}
+.hm-stage{position:relative;aspect-ratio:486/400;border-radius:var(--r-lg);overflow:hidden;isolation:isolate;
+  background:radial-gradient(70% 65% at 50% 52%,rgba(76,201,207,.07),transparent 70%),rgba(7,16,44,.35);
+  box-shadow:inset 0 0 0 1px var(--glaze-line),0 24px 60px -30px rgba(0,0,0,.6)}
+.hm-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:manipulation}
+.hm-stage canvas:focus-visible{outline:2px solid var(--glaze-turq);outline-offset:-2px}
+/* ring and card move with transform only (no layout); they fade, they never blink */
+.hm-ring{position:absolute;left:0;top:0;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;
+  border:1.5px solid var(--era,#fff);box-shadow:0 0 0 4px color-mix(in srgb,var(--era,#fff) 18%,transparent),0 0 18px var(--era,#fff);
+  pointer-events:none;opacity:0;transition:opacity .18s ease,transform .16s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.hm-ring.on{opacity:1}
+.hm-tip{position:absolute;left:0;top:0;max-width:min(270px,80%);padding:.6rem .8rem .65rem;border-radius:var(--r-md);
+  background:rgba(10,22,58,.94);border:1px solid rgba(238,242,250,.16);border-inline-start:3px solid var(--era,#fff);
+  box-shadow:0 14px 34px rgba(0,0,0,.45);backdrop-filter:blur(6px);pointer-events:none;
+  display:flex;flex-direction:column;gap:.2rem;opacity:0;transition:opacity .18s ease,transform .16s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.hm-tip.on{opacity:1}
+.hm-tip-d{font:600 .78rem/1.3 var(--ui);color:var(--ochre)}
+.hm-tip-t{font:500 .98rem/1.32 var(--read);color:var(--on-glaze)}
+.hm-tip-e{font:500 .72rem/1.3 var(--ui);color:var(--on-glaze-muted)}
+.hm-tip-e::before,.hm-era::before,.hm-chip::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;
+  background:var(--era,transparent);margin-inline-end:.4em;vertical-align:.02em}
+/* the running date during the opening sweep, in the map's top corner */
+.hm-clock{position:absolute;top:.9rem;inset-inline-end:1rem;text-align:end;pointer-events:none;
+  display:flex;flex-direction:column;gap:.15rem;transition:opacity .6s ease}
+.hm-year{font:600 clamp(1.3rem,2.2vw,1.75rem)/1.1 var(--title);color:var(--ochre);white-space:nowrap}
 .lang-fa .hm-year{font-family:var(--title)}
-.lang-fa .hero-atlas .hero-title span{font-family:var(--read),var(--ui);font-style:normal}
+.hm-era{font:500 .8rem/1.3 var(--ui);color:var(--on-glaze-muted)}
+.hm-done .hm-clock{opacity:0}
+/* the key and the note sit under the map, always the same */
+.hm-key{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.9rem;font:500 .78rem/1.4 var(--ui);color:var(--on-glaze-muted)}
+.hm-chip{white-space:nowrap}
+.hm-foot{display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;margin-top:.7rem}
+.hm-note{font:400 .8rem/1.5 var(--ui);color:var(--on-glaze-muted);margin:0;max-width:48ch}
+.hm-replay{font:500 .8rem/1 var(--ui);color:var(--glaze-turq);background:none;border:1px solid rgba(76,201,207,.45);
+  border-radius:999px;padding:.45rem .9rem;cursor:pointer;white-space:nowrap;transition:opacity .3s ease,background .2s ease}
+.hm-replay:hover{background:rgba(76,201,207,.12)}
+.hm-playing .hm-replay{opacity:0;pointer-events:none}
 @media (max-width:980px){
   .hero-atlas .hero-in{grid-template-columns:1fr}
-  .hero-map{max-width:600px}
+  .hero-map{max-width:620px}
 }
-@media (prefers-reduced-motion:reduce){.hm-dots circle{transition:none}}
-.hm-glow{filter:blur(5px)}
-.hm-glow circle{opacity:0;transition:opacity 1.2s ease}
-.hm-glow circle.on{opacity:.075}
-.hm-dots circle.on{opacity:.9}
-.hm-grid line{stroke:rgba(238,242,250,.06)}
-.hm-key .hm-title{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-family:var(--ui);font-size:.78rem;color:var(--on-glaze-muted)}
-.hm-key .hm-year,.hm-key .hm-era{display:none}
-.hm-chip{white-space:nowrap}
-.hm-chip::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--era);margin-inline-end:.35em;vertical-align:.02em}
-@media (prefers-reduced-motion:reduce){.hm-glow circle{transition:none}}
+@media (prefers-reduced-motion:reduce){.hm-ring,.hm-tip,.hm-clock{transition:none}}
