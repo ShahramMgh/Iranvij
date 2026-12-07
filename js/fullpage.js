@@ -436,7 +436,7 @@ function renderKingdom(){
 const NOWY=new Date().getFullYear();
 const ySpan=(a,b)=>b-a-(a<0&&b>0?1:0);   // no year 0
 function agoText(v){
-  const ago=ySpan(v.y,NOWY); if(ago<1)return "";
+  const ago=ySpan(v.y,NOWY); if(ago<1||v.nd)return "";   // nd: no agreed date, so no "years ago" or "at the same time"
   const rough=v.db||/c\.|centur|millenn|–|-|\?|uncertain|before|after|early|late|mid/i.test(v.d||"");
   const step=!rough?1:ago>20000?1000:ago>3000?100:ago>300?10:5, n=Math.round(ago/step)*step;
   return (rough?"about ":"")+n.toLocaleString("en-US")+" years ago";
@@ -454,7 +454,7 @@ function contextBox(v){
   if(reign&&isFinite(reign[0])&&isFinite(reign[1])){const n=ySpan(reign[0],reign[1]);
     g+=row("Reign",esc(n<1?"less than a year":"about "+n+(n===1?" year":" years")),esc(yLabel(reign[0])+" – "+yLabel(reign[1])));}
   let h='<section class="ctx-box" aria-label="In context"><h3 class="fp-h">In context</h3><dl class="ctx-grid">'+g+'</dl>';
-  if(dyn&&dyn.start!=null&&dyn.end>dyn.start){   // where this entry falls in its kingdom's span
+  if(dyn&&dyn.start!=null&&dyn.end>dyn.start&&!v.nd){   // where this entry falls in its kingdom's span
     const kin=(dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(x=>x&&x.c==="state"&&isFinite(x.y)).sort((a,b)=>a.y-b.y);
     const at=Math.max(0,Math.min(1,(v.y-dyn.start)/(dyn.end-dyn.start)));
     h+='<div class="ctx-span" style="--dc:'+esc(dyn.color||"#142B63")+'"><div class="ctx-track">'+
@@ -467,7 +467,7 @@ function contextBox(v){
   }
   const others=D.filter(d=>d!==dyn&&d.start!=null&&v.y>=d.start&&v.y<=d.end);
   const world=(window.WORLD||[]).map(r=>({r,p:r.periods.find(p=>v.y>=p[1]&&v.y<p[2])})).filter(x=>x.p);
-  if(others.length||world.length){
+  if((others.length||world.length)&&!v.nd){
     h+='<div class="ctx-same"><h4>At the same time</h4>';
     if(others.length)h+='<p><span class="ctx-k">In Iran and its neighbours</span> '+others.map(d=>'<button type="button" class="ctx-chip" data-kd="'+esc(d.id)+'" style="--dc:'+esc(d.color||"#142B63")+'">'+esc(d.name)+'</button>').join("")+'</p>';
     if(world.length)h+='<p><span class="ctx-k">Elsewhere in the world</span> '+world.map(x=>'<span class="ctx-w"><i style="background:'+esc(x.r.color)+'"></i>'+esc(x.p[0])+' <em>'+esc(x.r.label)+'</em></span>').join("")+'</p>';
