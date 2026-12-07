@@ -50,6 +50,7 @@ function eraOfYear(y){ const e=(HV.ERAS||[]).find(e=>y>=e.start&&y<e.end); retur
 
 function open(id){
   const v=HV.eventById(id); if(!v)return;
+  id=v.id;   // an old id of a merged entry opens the entry it became
   curId=id; curDyn=null; curPeople=null; editing=false;
   render(); root.hidden=false; document.body.style.overflow="hidden"; root.scrollTop=0;
   try{history.replaceState(null,"","#full="+id);}catch(e){}
@@ -245,7 +246,11 @@ function renderTopic(){
      '<h1>'+esc(t.name)+'</h1>'+(t.sub?'<div class="fp-place">'+esc(t.sub)+'</div>':'')+'</div></header>';
   if(t.img&&t.img.credit)h+='<p class="fp-credit">'+esc(t.img.credit)+' · Wikimedia Commons</p>';
   if(t.facts&&t.facts.length)h+='<div class="king-facts">'+t.facts.map(f=>'<div><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div>';
-  h+='<div class="fp-article">'+paras(t.body,t.refs)+'</div>';
+  if(t.sections){   // belief pages (js/beliefs.js): a lead, then headed sections, and the way to the overview page
+    h+='<div class="fp-article">'+(t.summary?'<p class="topic-lead">'+cited(t.summary,t.refs)+'</p>':'')+
+      t.sections.map(s=>'<h3 class="fp-h">'+esc(s.h)+'</h3>'+paras(s.p,t.refs)).join("")+
+      '<p class="topic-overview"><a href="beliefs.html#'+esc(t.id)+'">All the beliefs of Iran, on one page</a></p></div>';
+  } else h+='<div class="fp-article">'+paras(t.body,t.refs)+'</div>';
   if(t.coinWall){
     const wall=evs.map(v=>({v,im:coinOf(t,v)})).filter(x=>x.im);
     if(wall.length)h+='<h3 class="fp-h">Coin wall <span class="fp-hcount">'+wall.length+'</span></h3><div class="coin-wall">'+wall.map(x=>
@@ -388,7 +393,7 @@ function renderKingdom(){
   const tree=(window.TREES||{})[dyn.id];
   if(tree){
     h+='<h3 class="fp-h">Family tree</h3><div class="ftree-wrap">'+treeHTML(tree.root)+'</div>'+
-       '<p class="ft-legend"><span class="ft-k">●</span> reigned · <span class="ft-dl">┄</span> link debated or indirect'+(tree.note?' · '+esc(tree.note):'')+'</p>';
+       '<p class="ft-legend"><span class="ft-k">●</span> <span>reigned</span> · <span class="ft-dl">┄</span> <span>link debated or indirect</span>'+(tree.note?' · <span>'+esc(tree.note)+'</span>':'')+'</p>';
   }
   if(kings.length){
     h+='<h3 class="fp-h">Rulers &amp; kings <span class="fp-hcount">'+kings.length+'</span></h3><div class="king-grid">'+kings.map(k=>{
@@ -425,6 +430,52 @@ function renderKingdom(){
   }));
 }
 
+
+/* ===== "In context": what the atlas itself knows about an entry's time and place =====
+   Everything here is derived from the atlas data (date, era, kingdom, reign table, the
+   world strip), so even a ruler known only by name gets a when, where and among whom. */
+const NOWY=new Date().getFullYear();
+const ySpan=(a,b)=>b-a-(a<0&&b>0?1:0);   // no year 0
+function agoText(v){
+  const ago=ySpan(v.y,NOWY); if(ago<1||v.nd)return "";   // nd: no agreed date, so no "years ago" or "at the same time"
+  const rough=v.db||/c\.|centur|millenn|–|-|\?|uncertain|before|after|early|late|mid/i.test(v.d||"");
+  const step=!rough?1:ago>20000?1000:ago>3000?100:ago>300?10:5, n=Math.round(ago/step)*step;
+  return (rough?"about ":"")+n.toLocaleString("en-US")+" years ago";
+}
+function contextBox(v){
+  const er=HV.eraById(v.e), D=HV.DYNASTIES||[];
+  const dyn=D.find(d=>(d.kingIds||[]).indexOf(v.id)>=0);
+  const reign=(HV.REIGNS||window.REIGNS||{})[v.id];
+  const row=(k,val,sub)=>'<div><dt>'+esc(k)+'</dt><dd>'+val+(sub?'<small>'+sub+'</small>':'')+'</dd></div>';
+  let g=row("When",esc(v.d),esc(agoText(v)));
+  if(er)g+=row("Period",esc(er.name),esc(er.span||""));
+  if(v.p)g+=row("Where",esc(v.p),isFinite(v.lat)?esc(Math.abs(v.lat).toFixed(1)+"° "+(v.lat>=0?"N":"S")+", "+Math.abs(v.lng).toFixed(1)+"° "+(v.lng>=0?"E":"W")):"");
+  if(dyn)g+=row("Kingdom",'<button type="button" class="ctx-link" data-kd="'+esc(dyn.id)+'">'+esc(dyn.name)+'</button>',
+    esc(dyn.years||"")+(dyn.capital?'<br>'+esc("Capital: "+dyn.capital):""));
+  if(reign&&isFinite(reign[0])&&isFinite(reign[1])){const n=ySpan(reign[0],reign[1]);
+    g+=row("Reign",esc(n<1?"less than a year":"about "+n+(n===1?" year":" years")),esc(yLabel(reign[0])+" – "+yLabel(reign[1])));}
+  let h='<section class="ctx-box" aria-label="In context"><h3 class="fp-h">In context</h3><dl class="ctx-grid">'+g+'</dl>';
+  if(dyn&&dyn.start!=null&&dyn.end>dyn.start&&!v.nd){   // where this entry falls in its kingdom's span
+    const kin=(dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(x=>x&&x.c==="state"&&isFinite(x.y)).sort((a,b)=>a.y-b.y);
+    const at=Math.max(0,Math.min(1,(v.y-dyn.start)/(dyn.end-dyn.start)));
+    h+='<div class="ctx-span" style="--dc:'+esc(dyn.color||"#142B63")+'"><div class="ctx-track">'+
+      kin.map(x=>'<i style="left:'+(Math.max(0,Math.min(1,(x.y-dyn.start)/(dyn.end-dyn.start)))*100).toFixed(2)+'%"></i>').join("")+
+      '<b style="left:'+(at*100).toFixed(2)+'%" title="'+esc(v.d)+'"></b></div></div>';
+    const i=kin.findIndex(x=>x.id===v.id), prev=i>0?kin[i-1]:null, next=i>=0&&i<kin.length-1?kin[i+1]:null;
+    if(prev||next)h+='<div class="ctx-nb">'+
+      (prev?'<button type="button" class="ctx-link ctx-prev" data-tev="'+esc(prev.id)+'"><small>Earlier in this kingdom</small>'+esc(prev.t)+'</button>':'<span></span>')+
+      (next?'<button type="button" class="ctx-link ctx-next" data-tev="'+esc(next.id)+'"><small>Later in this kingdom</small>'+esc(next.t)+'</button>':'')+'</div>';
+  }
+  const others=D.filter(d=>d!==dyn&&d.start!=null&&v.y>=d.start&&v.y<=d.end);
+  const world=(window.WORLD||[]).map(r=>({r,p:r.periods.find(p=>v.y>=p[1]&&v.y<p[2])})).filter(x=>x.p);
+  if((others.length||world.length)&&!v.nd){
+    h+='<div class="ctx-same"><h4>At the same time</h4>';
+    if(others.length)h+='<p><span class="ctx-k">In Iran and its neighbours</span> '+others.map(d=>'<button type="button" class="ctx-chip" data-kd="'+esc(d.id)+'" style="--dc:'+esc(d.color||"#142B63")+'">'+esc(d.name)+'</button>').join("")+'</p>';
+    if(world.length)h+='<p><span class="ctx-k">Elsewhere in the world</span> '+world.map(x=>'<span class="ctx-w"><i style="background:'+esc(x.r.color)+'"></i>'+esc(x.p[0])+' <em>'+esc(x.r.label)+'</em></span>').join("")+'</p>';
+    h+='<button type="button" class="btn ctx-year" data-year="'+v.y+'">See this year across Iran and the world</button></div>';
+  }
+  return h+'</section>';
+}
 function render(){
   const v=HV.eventById(curId); if(!v){close();return;}
   setFrieze(v.e);
@@ -444,6 +495,7 @@ function render(){
      (v.p?'<div class="fp-place">'+esc(v.p)+'</div>':'')+'<div class="tags">'+tags+'</div></div></header>';
   if(hero&&hero.credit)h+='<p class="fp-credit">'+esc(hero.credit)+(hero.file&&!/Wikimedia Commons/.test(hero.credit)?' — via Wikimedia Commons':'')+'</p>';
   h+='<p class="fp-lead">'+esc(v.x)+'</p>';
+  if(!editing)h+=contextBox(v);
   if(editing){
     h+='<div class="fp-toolbar" id="fpTools">'+
        '<button data-cmd="formatBlock" data-val="h2" title="Heading">H</button>'+
@@ -493,7 +545,10 @@ function render(){
   const editBtn=root.querySelector("#fpEdit");
   if(editBtn)editBtn.onclick=()=>{ if(editing){doSave();} else {editing=true;wGallery=((v.gallery&&v.gallery.slice())||(v.img&&v.img.slice())||[]);wRefs=(v.refs?v.refs.slice():[]);render();} };
 
-  if(editing) wireEditor(v); else {wireReader(); wireCites();}
+  if(editing) wireEditor(v); else {wireReader(); wireCites();
+    root.querySelectorAll(".ctx-box [data-tev]").forEach(b=>b.onclick=()=>open(b.dataset.tev));
+    root.querySelectorAll(".ctx-box [data-kd]").forEach(b=>b.onclick=()=>openKingdom(b.dataset.kd));
+    root.querySelectorAll(".ctx-box [data-year]").forEach(b=>b.onclick=()=>openYear(+b.dataset.year));}
 }
 
 function wireReader(){

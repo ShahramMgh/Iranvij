@@ -14,7 +14,7 @@
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
-const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "topics.js", "trees.js", "world.js", "tours.js", "coins.js", "i18n.js"];
+const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "beliefs.js", "topics.js", "trees.js", "world.js", "tours.js", "coins.js", "i18n.js"];
 
 /* ---------- load ---------- */
 const store = {};
@@ -139,7 +139,14 @@ TOPICS.forEach(t => {
   if (t.lat != null && (!isNum(t.lat) || !isNum(t.lng))) err("topics", t.id + " has bad coordinates");
   const nRefs = (t.refs || []).length;
   (t.refs || []).forEach((r, i) => { if (!r || !r.url || !/^https?:\/\//.test(r.url) || !r.label) err("topics", t.id + " reference " + (i + 1) + " is incomplete"); });
-  [].concat(t.body || []).forEach((p, i) => {
+  if (t.kind === "belief") {   // js/beliefs.js
+    if (!isNum(t.from) || (t.to != null && !isNum(t.to)) || (t.to != null && t.to < t.from)) err("beliefs", t.id + " needs numeric from/to years");
+    if (!isNum(t.order)) err("beliefs", t.id + " has no order");
+    if (!(t.sections || []).length) err("beliefs", t.id + " has no sections");
+    (t.sections || []).forEach((s, i) => { if (!s.h || !(s.p || []).length) err("beliefs", t.id + " section " + (i + 1) + " needs a heading and text");
+      (s.p || []).forEach(p => { if (!/\[\d/.test(p)) warn("beliefs", t.id + " section '" + s.h + "' has a paragraph without a source marker"); }); });
+  }
+  [].concat(t.body || [], t.summary || [], ...(t.sections || []).map(s => s.p || [])).forEach((p, i) => {
     (String(p).match(/\[(\d+(?:,\s*\d+)*)\]/g) || []).forEach(m => m.replace(/[\[\]]/g, "").split(/,\s*/).forEach(n => {
       if (+n < 1 || +n > nRefs) err("topics", t.id + " paragraph " + (i + 1) + " cites [" + n + "] but has " + nRefs + " references");
     }));
@@ -239,10 +246,41 @@ async function checkImages() {
   return missing;
 }
 
+/* ---------- Persian overlay (js/fa/*.js) ---------- */
+let faCount = 0;
+(function () {
+  const dir = path.join(ROOT, "js", "fa"); if (!fs.existsSync(dir)) return;
+  const fw = {}; const fctx = vm.createContext({ window: fw });
+  fs.readdirSync(dir).filter(f => f.endsWith(".js")).forEach(f => {
+    try { vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), fctx, { filename: "fa/" + f }); }
+    catch (e) { err("persian", "cannot load js/fa/" + f + ": " + e.message); }
+  });
+  // every translated item must mirror an English one: same keys, arrays no longer than the English
+  const mirror = (en, fa, at) => {
+    if (fa == null) return;
+    if (typeof fa === "string") { faCount++; if (typeof en !== "string") err("persian", at + " has no English counterpart");
+      else if (/[يك]/.test(fa)) warn("persian", at + " uses Arabic ي/ك"); return; }
+    if (Array.isArray(fa)) { if (!Array.isArray(en)) { err("persian", at + " is an array, the English is not"); return; }
+      if (fa.length > en.length) err("persian", at + " has " + fa.length + " items, the English " + en.length);
+      fa.forEach((x, i) => mirror(en[i], x, at + "[" + i + "]")); return; }
+    if (!en || typeof en !== "object") { err("persian", at + " has no English counterpart"); return; }
+    Object.keys(fa).forEach(k => mirror(en[k], fa[k], at + "." + k));
+  };
+  const byIdOf = (list, key) => Object.fromEntries((list || []).map(o => [o[key || "id"], o]));
+  const pairs = [["FA_EV", byIdOf(EV)], ["FA_ENRICH", ENRICH], ["FA_DYNASTIES", byIdOf(DYN)], ["FA_PEOPLES", byIdOf(PEOPLES)],
+    ["FA_PEOPLE_GROUPS", byIdOf(PGROUPS, "key")], ["FA_PEOPLES_INTRO", W.PEOPLES_INTRO], ["FA_PEOPLE_PLACES", W.PEOPLE_PLACES],
+    ["FA_TOPICS", byIdOf(TOPICS.filter(t => t.kind !== "belief"))], ["FA_BELIEFS", byIdOf(W.BELIEFS)], ["FA_TREES", TREES], ["FA_TOURS", byIdOf(TOURS)], ["FA_COIN_WALL", W.COIN_WALL]];
+  pairs.forEach(([name, en]) => { if (fw[name]) mirror(en, fw[name], name); });
+  const missing = EV.filter(v => !(fw.FA_EV || {})[v.id]).map(v => v.id);
+  if (fw.FA_EV && missing.length) warn("persian", missing.length + " entries have no Persian title yet: " + missing.slice(0, 8).join(", "));
+  const noBody = Object.keys(ENRICH).filter(id => ENRICH[id].body && !((fw.FA_ENRICH || {})[id] || {}).body);
+  if (fw.FA_ENRICH && noBody.length) warn("persian", noBody.length + " articles have no Persian text yet: " + noBody.slice(0, 8).join(", "));
+})();
+
 (async () => {
   console.log("histoviz data check — " + EV.length + " entries, " + Object.keys(ENRICH).length + " enriched, " +
     DYN.length + " dynasties, " + TOPICS.length + " topic pages, " + Object.keys(TREES).length + " trees, " +
-    TOURS.length + " tours, " + images.size + " image files");
+    TOURS.length + " tours, " + images.size + " image files, " + faCount + " Persian strings");
   if (process.argv.includes("--images")) await checkImages();
   const show = (list, mark, limit) => { list.slice(0, limit).forEach(l => console.log("  " + mark + " " + l)); if (list.length > limit) console.log("  … and " + (list.length - limit) + " more"); };
   if (warns.length) { console.log("\nWarnings (" + warns.length + "):"); show(warns, "!", process.argv.includes("--all") ? 1e9 : 40); }

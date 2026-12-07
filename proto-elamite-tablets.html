@@ -7,7 +7,7 @@
 <meta name="description" content="Gateway to the Proto-Elamite tablet corpus: 1,755 tablets on CDLI, 3D/RTI images, key published tablets with P-numbers, and collection access guides.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <style>
 /* ── Hero ────────────────────────────────────────────────── */
@@ -146,8 +146,10 @@
 .tc-tl-item .year{font-family:var(--display);color:var(--lapis);font-size:.9rem}
 .tc-tl-item p{margin:0;color:var(--muted)}
 </style>
-<link rel="stylesheet" href="css/tile.css?v=47">
-<script src="js/i18n.js?v=14"></script>
+<link rel="stylesheet" href="css/tile.css?v=63">
+<script src="js/i18n.js?v=24"></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/pages.js?v=7"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script src="js/discuss.js?v=1" defer></script>
 </head>
 <body>
 <span id="top"></span>
@@ -408,7 +410,7 @@
   <div class="tc-timeline">
     <div class="tc-tl-item">
       <span class="year">2011</span>
-      <p><strong style="color:var(--ink)">Oxford / CDLI crowdsourced project.</strong> Jacob Dahl (Oxford) led a major digitization effort, capturing RTI images of ~1,200 Proto-Elamite tablets at the Louvre. The project used a purpose-built hemispherical LED dome. Images were uploaded to CDLI alongside structured crowdsourced transliteration. The project generated 8.57 million JPEG files for 1,085 individual artifacts. Although no phonetic breakthrough resulted, the digital corpus became the foundation for all subsequent computational analysis.</p>
+      <p><strong style="color:var(--ink)">Oxford / CDLI crowdsourced project.</strong> Jacob Dahl (Oxford) led a major digitization effort, capturing RTI images of ~1,100 Proto-Elamite tablets at the Louvre. The project used a purpose-built hemispherical LED dome. Images were uploaded to CDLI alongside structured crowdsourced transliteration. The project generated 8.57 million JPEG files for 1,085 individual artifacts. Although no phonetic breakthrough resulted, the digital corpus became the foundation for all subsequent computational analysis.</p>
     </div>
     <div class="tc-tl-item">
       <span class="year">2016</span>
@@ -544,7 +546,7 @@
     <a href="https://github.com/MahmoodKhalil57/ProtoElamite" target="_blank" rel="noopener"
        style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
       <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">GitHub: ProtoElamite</strong>
-      <span style="font-size:.8rem;color:var(--muted)">Computational analysis of 1,467 Susa tablets — reproducible Python notebooks, frequency tables, numerical system assignments</span>
+      <span style="font-size:.8rem;color:var(--muted)">Computational analysis of 1,467 Susa tablets — reproducible TypeScript scripts, frequency tables, numerical system assignments</span>
     </a>
     <a href="https://www.unicode.org/L2/L2023/23196-proto-elamite.pdf" target="_blank" rel="noopener"
        style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
@@ -559,7 +561,7 @@
     <a href="https://arxiv.org/pdf/2502.00090" target="_blank" rel="noopener"
        style="display:block;padding:.85rem 1rem;border:1px solid var(--rule);border-radius:var(--r-sm);text-decoration:none;background:var(--surface2)">
       <strong style="font-family:var(--display);color:var(--lapis);display:block;margin-bottom:.3rem">ArXiv 2025 — Numeral Disambiguation</strong>
-      <span style="font-size:.8rem;color:var(--muted)">Bayesian methods for disambiguating PE numeral system assignments across 1,467 Susa tablets (2025)</span>
+      <span style="font-size:.8rem;color:var(--muted)">Subset-sum and bootstrapped-classifier methods for disambiguating PE numeral system assignments across the CDLI corpus (2025)</span>
     </a>
   </div>
 </section>

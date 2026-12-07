@@ -6,7 +6,7 @@
 <title>The Iranian Plateau: 100,000 years of human history</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
@@ -155,13 +155,13 @@ th,td{text-align:left;padding:.35rem .8rem .35rem 0;border-bottom:1px solid var(
 th{font-family:var(--display);font-weight:400;color:var(--muted)}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
 </style>
-<link rel="stylesheet" href="css/tile.css?v=47">
+<link rel="stylesheet" href="css/tile.css?v=63">
 </head>
 <body>
 
 <header class="hero wrap">
   <h1>The Iranian Plateau<span>100,000 years of human evidence, from Neanderthal caves in the Zagros to the fall of the Sasanians</span></h1>
-  <p>A timeline of what archaeology, inscriptions and ancient writers tell us about the people of the Iranian plateau and its borderlands: the Zagros, Susiana, the Caspian shore, Sistan and Kerman. Events from neighbouring Mesopotamia and Anatolia appear as “Wider Middle East” where they shaped Iran. Dates marked <em>debated</em> are genuinely uncertain among specialists.</p>
+  <p>A timeline of what archaeology, inscriptions and ancient writers tell us about the people of the Iranian plateau and its borderlands: the Zagros, Susiana, the Caspian shore, Sistan and Kerman. Events from neighbouring Mesopotamia and Anatolia appear as “Wider Southwest Asia” where they shaped Iran. Dates marked <em>debated</em> are genuinely uncertain among specialists.</p>
   <p class="hint"><b>How to explore:</b> scroll the timeline sideways, then click any event — its card, its dot, or its pin on the map — to place it in space and read the full note.</p>
 
   <div class="ribbon-block">
@@ -255,7 +255,7 @@ const CATS = {
   state:{name:"Kingdoms & events", color:"#23408E"},
   culture:{name:"Religion, art & daily life", color:"#135F63"},
   writing:{name:"Writing & inscriptions", color:"#7E5A12"},
-  context:{name:"Wider Middle East", color:"#5E5242"},
+  context:{name:"Wider Southwest Asia", color:"#5E5242"},
   env:{name:"Climate & environment", color:"#4E6A35"}
 };
 
@@ -335,7 +335,7 @@ const EV = [
  {e:"bronze",y:-2150,lat:34.50,lng:46.00,d:"c. 22nd century BCE",t:"The Gutians",p:"Zagros Mountains",x:"A people from the Zagros take control of parts of Mesopotamia after Akkad falls.",c:"context"},
  {e:"bronze",y:-2100,lat:32.19,lng:48.25,d:"c. 2100 BCE",t:"Puzur-Inshushinak and Linear Elamite",p:"Susa",x:"The last Awan king briefly makes Elam a regional power. His bilingual inscriptions in Akkadian and Linear Elamite (such as the ‘Table au Lion’ in the Louvre) were the starting point for a decipherment published by François Desset and colleagues in 2022, helped by inscribed silver beakers that surfaced in 2004.",c:"writing",url:"elamite.html#linear-elamite"},
  {e:"bronze",y:-2004,lat:30.96,lng:46.10,d:"c. 2004 BCE",t:"Elam sacks Ur",p:"Ur, southern Mesopotamia",x:"Elamite and Shimashki forces destroy Ur, ending the last Sumerian empire. The ‘Lament for Ur’ mourns the city.",c:"state"},
- {e:"bronze",y:-1900,lat:32.19,lng:48.25,d:"c. 1970 – 1500 BCE",t:"The Sukkalmah (Epartid) period",p:"Susa and Anshan",x:"Elam, ruled by ‘grand regents’, is one of the great powers of the Near East, in contact with Mari and Babylon. Hammurabi of Babylon defeats an Elamite coalition around 1764 BCE.",c:"state"},
+ {e:"bronze",y:-1900,lat:32.19,lng:48.25,d:"c. 1970 – 1500 BCE",t:"The Sukkalmah (Epartid) period",p:"Susa and Anshan",x:"Elam, ruled by ‘grand regents’, is one of the great powers of Southwest Asia, in contact with Mari and Babylon. Hammurabi of Babylon defeats an Elamite coalition around 1764 BCE.",c:"state"},
  {e:"bronze",y:-1700,lat:30.00,lng:51.55,d:"c. 17th century BCE, with later additions",t:"Kurangun sanctuary",p:"Mamasani, Fars",x:"An open-air Elamite relief of a seated god on a serpent throne with rows of worshippers.",c:"culture",db:1},
  {e:"bronze",y:-1595,lat:32.54,lng:44.42,d:"c. 1595 – 1155 BCE",t:"Kassites rule Babylon",p:"Babylon and the central Zagros",x:"A people from the central Zagros govern Babylonia for over four centuries.",c:"context"},
  {e:"bronze",y:-1500,lat:36.50,lng:58.50,d:"2nd millennium BCE",t:"Iranian-speaking peoples arrive",p:"northeastern plateau (contact with the Oxus/BMAC)",x:"Speakers of Iranian languages spread onto the plateau from Central Asia and the steppe during the 2nd and early 1st millennium BCE. Timing and routes are debated; the Oxus civilization (BMAC) to the northeast was a probable contact zone.",c:"culture",db:1},

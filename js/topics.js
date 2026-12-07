@@ -15,6 +15,7 @@ window.TOPIC_KINDS=[
   {key:"theme", label:"Themes",        sub:"faith, trade, land and letters"},
   {key:"inscription", label:"Inscriptions", sub:"the kings' own words in stone"},
   {key:"people", label:"People",       sub:"lives across the centuries"},
+  {key:"belief", label:"Beliefs",      sub:"faiths of Iran, from prehistory on"},
 ];
 
 window.TOPICS=[
@@ -45,8 +46,8 @@ window.TOPICS=[
  facts:[["Province","Fars, Iran"],["Founded","c. 546 BCE by Cyrus the Great"],["Known for","Tomb of Cyrus; the earliest Persian garden"],["UNESCO","2004"]],
  img:{file:"Pasargad_Tomb_Cyrus3.jpg",credit:"The tomb of Cyrus the Great"},
  body:["Cyrus the Great founded Pasargadae on the Murghab plain after his victory over the Median king Astyages, traditionally on the site of the battle. It was the first capital of the Achaemenid empire.[1]",
-       "Rather than a walled city it was a royal park: palaces and pavilions set among water channels laid out in a four-part plan — the earliest known form of the Persian garden, the chahar bagh. On the plain stands the stepped stone tomb of Cyrus, which Alexander visited and ordered restored.[1]",
-       "Darius moved the ceremonial centre to Persepolis, but Pasargadae kept its role as the place where Achaemenid kings were invested.[1]"],
+       "Rather than a walled city it was a royal park: palaces and pavilions set among stone water channels, the earliest known Persian royal garden. Its excavator reconstructed a four-part plan, which would make it the first chahar bagh, but the channels found divide it into two parts and the fourfold layout is debated. On the plain stands the stepped stone tomb of Cyrus, which Alexander visited and ordered restored.[1]",
+       "Darius moved the ceremonial centre to Persepolis, but according to Plutarch Pasargadae kept its role as the place where Achaemenid kings were invested.[1]"],
  refs:[W("Pasargadae"),U(1106,"Pasargadae")]},
 
 {id:"ecbatana",kind:"city",name:"Ecbatana (Hamadan)",fa:"هگمتانه",sub:"Capital of the Medes, summer seat of kings",
@@ -156,25 +157,6 @@ window.TOPICS=[
        "Genghis Khan took the city in 1220, but the 12th-century Kalyan minaret survived. Bukhara recovered as the capital of later khanates and of the Emirate of Bukhara, and kept its Persian-speaking scholarly culture into modern times.[1]"],
  refs:[W("Bukhara"),U(602,"Historic Centre of Bukhara")]},
 /* ---------------- Themes ---------------- */
-{id:"zoroastrianism",kind:"theme",name:"Zoroastrianism",fa:"آیین زرتشتی",sub:"The ancient faith of Iran",
- kw:"Zoroast|Zarathust|Avesta|fire temple|Fire Temple|Kartir|Kerdir|Anahita|Mithra|Ahura|Atash|Mazdak",color:"#B5722A",
- facts:[["Founder","Zarathustra (Zoroaster)"],["Scripture","the Avesta; the Gathas are its oldest part"],["State religion","Sasanian empire"],["Today","Iran (Yazd, Kerman, Tehran), Parsis of India, diaspora"]],
- img:{file:"Faravahar_on_Fire_Temple,_Yazd.jpg",credit:"The winged Faravahar on the fire temple of Yazd"},
- gallery:[{file:"Zoroastrian_Fire_Temple,_Yazd_(2).jpg",credit:"The Atash Behram fire temple of Yazd"}],
- body:["Zoroastrianism grew from the teaching of Zarathustra, a priest-poet whose hymns, the Gathas, are composed in Old Avestan. Their language suggests a date well before the Persian empire, perhaps late in the second millennium BCE, though the question is still debated. At their heart is Ahura Mazda, the Wise Lord, and the choice every person makes between asha, truth and order, and druj, the lie.[1,2]",
-       "The Achaemenid kings invoked Ahuramazda in their inscriptions, and under the Sasanians a Zoroastrian church became a pillar of the state: high priests such as Kartir shaped its doctrine, fire temples were endowed across the empire, and the Avesta was finally written down in a script invented for the purpose.[1,2]",
-       "After the Arab conquest the faith slowly became a minority. Communities endured in Yazd and Kerman, and groups who migrated to Gujarat became the Parsis of India. Much of Iran's living culture — Nowruz, Yalda, Chaharshanbe Suri, the reverence for fire, water and light — carries its imprint.[1]"],
- refs:[W("Zoroastrianism"),W("Avesta")]},
-
-{id:"manichaeism",kind:"theme",name:"Manichaeism",fa:"آیین مانی",sub:"A world religion born in Sasanian Iran",
- kw:"\\bMani\\b|Manich",color:"#5B4B8A",
- facts:[["Founder","Mani (216 – c. 274/277 CE)"],["Born","near Seleucia-Ctesiphon, in a Parthian family"],["Spread","from the Roman west to China"],["Known for","dualism of Light and Darkness; illuminated books"]],
- img:{file:"Seal_of_Mani_(cleaned_up)._Seal_with_figure_of_Mani,_possibly_3rd_century_CE,_possibly_Irak._Cabinet_des_Médailles,_Paris.jpg",credit:"Rock-crystal seal with the figure of Mani, probably 3rd century"},
- body:["Mani was born in 216 near the Sasanian capital to a family of Parthian descent and grew up in a Judaeo-Christian baptist community. He came to see himself as the last in a line of prophets after Zoroaster, the Buddha and Jesus, and preached a religion of two principles, Light and Darkness, mixed in the world and to be separated again.[1,2]",
-       "Shapur I received him and allowed him to preach; Mani dedicated to the king a book in Middle Persian, the Shabuhragan. Under Bahram I the Zoroastrian priesthood led by Kartir turned against him, and Mani died in prison around 274–277.[1,2]",
-       "His church nevertheless spread astonishingly far. Augustine of Hippo was a Manichaean for nine years before becoming Christian, and in 762 the Uyghur khagan made it the state religion of his realm. In Persian tradition Mani is remembered above all as a peerless painter, and his illuminated book, the Arzhang, became proverbial.[1,2]"],
- refs:[W("Manichaeism"),W("Mani (prophet)")]},
-
 {id:"silkroad",kind:"theme",name:"The Silk Road",fa:"راه ابریشم",sub:"Iran at the crossroads of Eurasia",
  kw:"Silk Road|caravan|Caravan|Sogdian|Sogdiana",color:"#A2672E",
  facts:[["Opened","2nd century BCE, Han China to Parthia"],["Iranian middlemen","Parthians, Sasanians, Sogdians"],["Great cities","Merv, Nishapur, Rey, Samarkand, Bukhara"],["Carried","silk, silver, spices, paper — and religions"]],
@@ -186,10 +168,10 @@ window.TOPICS=[
 
 {id:"qanat",kind:"theme",name:"The qanat",fa:"قنات",sub:"Underground rivers that made the plateau green",
  kw:"qanat|Qanat|kariz|Kariz|Gonabad|windcatcher|ab anbar",color:"#2F6E7A",
- facts:[["What","gently sloping tunnels that bring groundwater to the surface by gravity"],["Origin","Iran, by the early 1st millennium BCE"],["Spread","Egypt, Arabia, Central Asia, North Africa, Spain"],["UNESCO","2016 — The Persian Qanat"]],
+ facts:[["What","gently sloping tunnels that bring groundwater to the surface by gravity"],["Origin","probably Iran, by the early 1st millennium BCE (debated)"],["Spread","Egypt, Arabia, Central Asia, North Africa, Spain"],["UNESCO","2016 — The Persian Qanat"]],
  img:{file:"Ghasabe_Qanats_of_Gonabad2.jpg",credit:"Shafts of the Qasabeh qanat at Gonabad"},
  body:["A qanat taps the water table at the foot of the mountains and leads it, through a tunnel dug at a slight slope, to fields and villages kilometres away. A line of vertical shafts, like a string of craters across the desert, marks its course and gave the diggers air and a way to remove spoil.[1]",
-       "The technique was developed on the Iranian plateau by the early first millennium BCE and spread with the Achaemenid empire, reaching as far as the oases of Egypt. The Greek historian Polybius records that the Persian kings granted land tax-free for five generations to anyone who brought water to it.[1]",
+       "The technique was most likely developed on the Iranian plateau by the early first millennium BCE, though some scholars argue for south-east Arabia, and spread with the Achaemenid empire, reaching as far as the oases of Egypt. The Greek historian Polybius records that the Persian kings granted land tax-free for five generations to anyone who brought water to it.[1]",
        "For three thousand years qanats, together with cisterns and windcatchers, made life possible in Iran's dry interior. Some still flow; eleven of them, including the deep Qasabeh qanat of Gonabad, were inscribed together as a World Heritage site.[1,2]"],
  refs:[W("Qanat"),U(1506,"The Persian Qanat")]},
 
@@ -227,7 +209,7 @@ window.TOPICS=[
  kw:"Persian language|Old Persian|Middle Persian|New Persian|Pahlavi script|\\bDari\\b|Rudaki|Farsi",color:"#1F4E79",
  facts:[["Old Persian","Achaemenid royal inscriptions, 6th–4th c. BCE"],["Middle Persian","language of the Sasanian state and Zoroastrian books"],["New Persian","from the 9th century, in Arabic script"],["Today","Iran, Afghanistan (Dari), Tajikistan (Tajik)"]],
  img:{file:"Reza Abbasi Museum (Calligraphy of Mir Emad Hassani) (6223578423).jpg",credit:"Nastaliq calligraphy by Mir Emad, Reza Abbasi Museum, Tehran"},
- body:["Persian has been written for two and a half thousand years. Old Persian survives in the cuneiform inscriptions of Darius I and his successors, above all at Bisotun. Its descendant, Middle Persian, was the language of the Sasanian court and of the Zoroastrian scriptures and commentaries, written in the Pahlavi scripts.[1,2,3]",
+ body:["Persian has been written for two and a half thousand years. Old Persian survives in the cuneiform inscriptions of Darius I and his successors, above all at Bisotun. Its descendant, Middle Persian, was the language of the Sasanian court and of the Zoroastrian translations of the scriptures, their commentaries and religious books, written in the Pahlavi scripts.[1,2,3]",
        "After the Arab conquest Persian re-emerged in the 9th and 10th centuries as New Persian, written in an adapted Arabic alphabet. Under the Samanids of Bukhara poets such as Rudaki made it a language of high literature, and Ferdowsi's Shahnameh gave it its epic.[1]",
        "For centuries Persian was the language of culture and government from Ottoman Anatolia to Mughal India and Central Asia — the tongue of Rumi, Saadi and Hafez. Today it is spoken as Farsi in Iran, Dari in Afghanistan and Tajik in Tajikistan.[1]"],
  refs:[W("Persian language"),W("Old Persian"),W("Middle Persian")]},
@@ -274,11 +256,19 @@ window.TOPICS=[
 /* ---------------- People ---------------- */
 {id:"women",kind:"people",name:"Women of Iranian history",fa:"زنان در گذشتهٔ ایران",sub:"Queens, landowners, poets and pioneers",
  ev:["e023","e794","e896","e897","e898","e899","e840","e341","e403","e900","e901","e551","e672","e902","e535","e668","e903","e904","e905","e906","e907","e215","e159","e908","e909"],color:"#9A3D5C",
- facts:[["Earliest records","Persepolis tablets, c. 500 BCE"],["Women monarchs","Musa (Parthia), Boran and Azarmidokht (Sasanian)"],["First woman poet in Persian","Rabia Balkhi, 10th century"],["Right to vote","1963"]],
+ facts:[["Earliest records","Persepolis tablets, c. 500 BCE"],["Women monarchs","Musa (Parthia), Boran and Azarmidokht (Sasanian)"],["Earliest known woman poet in Persian","Rabia Balkhi, 10th century"],["Right to vote","1963"]],
  img:{file:"Nizami_-_Khusraw_discovers_Shirin_bathing_in_a_pool.jpg",credit:"Shirin, queen of Khosrow II, in an illustration of Nizami's poem"},
  body:["Women appear in Iranian history far earlier and more vividly than many expect. The Persepolis tablets of Darius I's reign show royal women such as Irdabama and Artystone running estates, commanding workers and issuing rations under their own seals, and women workers receiving rations, sometimes with extra allowances for new mothers.[1]",
-       "Three women ruled Iran as monarchs in their own right: Musa in Parthia, and the Sasanian queens Boran and Azarmidokht in the turmoil of the 630s. Many more governed as regents or as the power behind the throne — Sayyida Shirin at Rey, Terken Khatun in Khwarazm, Pari Khan Khanum at the Safavid court — while Gawhar Shad endowed some of the finest buildings of the Timurid age.[1]",
+       "Three women ruled Iran as monarchs: Musa in Parthia, jointly with her son Phraataces, and the Sasanian queens Boran and Azarmidokht, in their own right, in the turmoil of the 630s. Many more governed as regents or as the power behind the throne — Sayyida Shirin at Rey, Terken Khatun in Khwarazm, Pari Khan Khanum at the Safavid court — while Gawhar Shad endowed some of the finest buildings of the Timurid age.[1]",
        "From Rabia Balkhi and Mahsati to Parvin E'tesami and Forough Farrokhzad, women helped shape Persian poetry, and in the 19th and 20th centuries writers and teachers such as Bibi Khanum Astarabadi and Taj al-Saltaneh opened the way to schooling and civic rights. This page gathers the women who appear in the atlas; it will keep growing.[1]"],
  refs:[W("Women in Iran")]},
 ];
+/* belief pages come from js/beliefs.js (load it first): each belief is a topic of kind "belief" and
+   replaces an older theme page with the same id (zoroastrianism, manichaeism) */
+(window.BELIEFS||[]).forEach(b=>{
+  b.kind="belief"; b.color=b.color||"#7A4E1E";
+  const i=window.TOPICS.findIndex(t=>t.id===b.id);
+  if(i>=0)window.TOPICS.splice(i,1);
+  window.TOPICS.push(b);
+});
 })();
