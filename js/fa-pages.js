@@ -18,10 +18,15 @@
   window.HVFaPages = function (root) {
     var M = window.HV_LANG === "fa" && window.FA_PAGES && window.FA_PAGES[page];
     if (!M) return false;
+    document.documentElement.classList.add("fa-paged");
     root = root || document.body;
     root.querySelectorAll(BLOCK).forEach(function (el) {
       if (el.hasAttribute("data-fa") || el.querySelector(BLOCK) || el.closest(SKIP)) return;
       var fa = M[norm(el.textContent)];
+      if (!fa && el.querySelector("code,pre,script,svg")) {   // keys were taken without code fragments
+        var c = el.cloneNode(true); c.querySelectorAll("code,pre,script,svg").forEach(function (x) { x.remove(); });
+        fa = M[norm(c.textContent)];
+      }
       if (fa) { el.innerHTML = fa; el.setAttribute("data-fa", ""); }
     });
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, todo = [];

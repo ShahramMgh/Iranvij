@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=28";
+const ENRICH_SRC="js/enrich.js?v=29";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules

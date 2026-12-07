@@ -15,7 +15,7 @@ window.DYNASTIES = [
    map:"", coins:[],
    body:[
     "Elam was the first great civilization of the Iranian plateau, joining the lowland of Susa to the highland of Anshan in Fars, and for two thousand years the eastern rival of the Mesopotamian empires.",
-    "Across the Awan, Shimashki, Sukkalmah, Middle Elamite and Neo-Elamite dynasties, its kings raised the ziggurat of Chogha Zanbil and carried the spoils of Babylon — including the Law Code of Hammurabi — back to Susa, until the Assyrian sack of 646 BCE and final absorption into Persia."
+    "Across the Awan, Shimashki, Sukkalmah, Middle Elamite and Neo-Elamite dynasties, its kings raised the ziggurat of Chogha Zanbil and carried spoils from the cities of Babylonia — including the Law Code of Hammurabi, probably taken from Sippar — back to Susa, until the Assyrian sack of 646 BCE and final absorption into Persia."
    ] },
  { id:"gutian", era:"bronze", group:"Ancient empires", name:"Gutian Kings (Gutium)", years:"c. 2220–2109 BCE", start:-2220, end:-2109,
    color:"#6B5A3A", capital:"Gutium (central Zagros)", eraYear:-2160, kingIds:[],
@@ -38,7 +38,7 @@ window.DYNASTIES = [
    url:"https://en.wikipedia.org/wiki/Medes",
    map:"Median (empire) (kingdom) at its beginning.png", coins:[],
    body:[
-    "The kingdom of the Medes (c. 678–550 BCE) was the first great Iranian-speaking power. From Ecbatana the Median kings united the tribes of the plateau and, with Babylon, destroyed the Assyrian Empire in 612 BCE.",
+    "The kingdom of the Medes (c. 678–550 BCE) is traditionally counted as the first great Iranian-speaking power. According to Greek tradition the Median kings united the tribes of the plateau from Ecbatana, though how unified their state was is debated; under Cyaxares the Medes, with Babylon, captured Nineveh in 612 BCE and brought down the Assyrian Empire.",
     "Much of what we know comes from Greek writers, especially Herodotus. The Median realm was absorbed around 550 BCE by its Persian kinsman Cyrus the Great."
    ] },
  { id:"achaemenid", era:"ach", group:"Ancient empires", name:"Achaemenid Empire", years:"c. 705–330 BCE", start:-550, end:-330,
@@ -46,7 +46,7 @@ window.DYNASTIES = [
    url:"https://en.wikipedia.org/wiki/Achaemenid_Empire",
    map:"Persian Empire, 490 BC-it.png", coins:["Achaemenid_coin_daric_420BC_front.jpg","AchaemenidDaric4thCenturyBCE.jpg"],
    body:[
-    "The Achaemenid dynasty took its name from the semi-legendary Achaemenes, and before it became a world empire it was a line of Persian kings of Anshan in Fars — Teispes, Cyrus I and Cambyses I of the senior line, Ariaramnes and Arsames of the junior line — who ruled as vassals of the Medes.",
+    "The Achaemenid dynasty took its name from the semi-legendary Achaemenes, and before it became a world empire it was a line of Persian kings of Anshan in Fars — Teispes, Cyrus I and Cambyses I — who, according to Greek accounts, ruled as vassals of the Medes. Darius I later claimed a junior line, Ariaramnes and Arsames, as kings too, but their kingship is not directly attested.",
     "From this small kingdom Cyrus II the Great rose in 550 BCE to overthrow Media and build the Achaemenid Empire (550–330 BCE), the first world empire, uniting the Iranian plateau with Mesopotamia, Egypt, Anatolia and Central Asia under a single King of Kings. Governed through satrapies, the Royal Road, a gold and silver coinage and a multilingual bureaucracy, and crowned by the ceremonial capital of Persepolis, it fell to Alexander in 330 BCE."
    ] },
  { id:"seleucid", era:"hel", group:"Ancient empires", name:"Seleucid Empire", years:"312–63 BCE", start:-312, end:-63,
@@ -72,7 +72,7 @@ window.DYNASTIES = [
    map:"", coins:[],
    body:[
     "The Fratarakas and later kings of Persis ruled Fars as Seleucid and then Parthian vassals, keeping alive Persian kingship and Zoroastrian symbolism on their coins through four centuries.",
-    "They were the direct political ancestors of Ardashir I, who rose from this line to found the Sasanian Empire."
+    "They were the political predecessors of Ardashir I, whose family, local lords in Persis, overthrew its last king and went on to found the Sasanian Empire."
    ] },
  { id:"elymais", era:"par", group:"Ancient empires", name:"Kingdom of Elymais", years:"c. 147 BCE – 224 CE", start:-147, end:224,
    color:"#2e8a7a", capital:"Susa (region)", eraYear:-20, kingIds:[],
@@ -87,14 +87,14 @@ window.DYNASTIES = [
    url:"https://en.wikipedia.org/wiki/Characene",
    map:"", coins:[],
    body:[
-    "Characene was a wealthy trading kingdom at the head of the Persian Gulf, founded by Hyspaosines as a Parthian vassal, controlling the maritime commerce between Mesopotamia, Arabia and India."
+    "Characene was a wealthy trading kingdom at the head of the Persian Gulf, founded by Hyspaosines, a former Seleucid governor who later accepted Parthian overlordship, controlling the maritime commerce between Mesopotamia, Arabia and India."
    ] },
  { id:"adiabene", era:"par", group:"Ancient empires", name:"Adiabene", years:"c. 160 BCE – 224 CE", start:-160, end:224,
    color:"#4aaa9a", capital:"Arbela (Erbil)", eraYear:20, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Adiabene",
    map:"", coins:[],
    body:[
-    "Adiabene was a Parthian vassal kingdom around Arbela whose royal house, under Izates II and Queen Helena, famously converted to Judaism in the 1st century CE."
+    "Adiabene was a Parthian vassal kingdom around Arbela whose royal house, under Izates II and Queen Helena, converted to Judaism in the 1st century CE, according to Josephus."
    ] },
  { id:"sasanian", era:"sas", group:"Ancient empires", name:"Sasanian Empire", years:"224–651 CE", start:224, end:651,
    color:"#8a6a1a", capital:"Ctesiphon", eraYear:500, kingIds:[],
@@ -103,7 +103,7 @@ window.DYNASTIES = [
    coins:["Dinar_of_Ardashir_I_(cropped).jpg","Gold_coin_of_Shapur_II,_struck_c._320.jpg","KhosrauIIGoldCoinCroppedHistoryofIran.jpg"],
    body:[
     "The Sasanian Empire (224–651 CE), founded by Ardashir I of Fars, was the last and one of the greatest of the pre-Islamic Persian empires — a superpower that rivalled Rome and Byzantium for four centuries.",
-    "The Sasanians revived Achaemenid imperial ambition, built great cities, founded the academy of Gondishapur and codified Zoroastrianism, until the Arab conquest ended the empire with the death of Yazdegerd III in 651."
+    "The Sasanians revived Achaemenid imperial ambition, built great cities, including Gondishapur, later famed in tradition as a centre of learning, and codified Zoroastrianism, until the Arab conquest ended the empire with the death of Yazdegerd III in 651."
    ] },
 
  /* ---------- Medieval empires ---------- */
@@ -112,7 +112,7 @@ window.DYNASTIES = [
    url:"https://en.wikipedia.org/wiki/Tahirid_dynasty",
    map:"", coins:["TahiribnHusaynCoinHistoryofIran.jpg"],
    body:[
-    "The Tahirids (821–873), founded by the general Tahir ibn Husayn, were the first effectively independent Iranian dynasty of the Islamic era, ruling Khorasan from Nishapur under nominal Abbasid overlordship — the beginning of the 'Iranian Intermezzo'."
+    "The Tahirids (821–873), founded by the general Tahir ibn Husayn, are often called the first independent Iranian dynasty of the Islamic era, though they were really autonomous governors loyal to the Abbasids, ruling Khorasan from Nishapur — the beginning of the 'Iranian Intermezzo'."
    ] },
  { id:"saffarid", era:"later", group:"Medieval dynasties", name:"Saffarid Dynasty", years:"861–1003 CE", start:861, end:1003,
    color:"#7a6a2e", capital:"Zaranj", eraYear:880, kingIds:[],
@@ -192,7 +192,7 @@ window.DYNASTIES = [
  { id:"dabuyid", era:"later", group:"Regional & successor dynasties", name:"Dabuyids of Tabaristan", years:"642–760 CE", start:642, end:760,
    color:"#4a7a6a", capital:"Sari", eraYear:720, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Dabuyid_dynasty", map:"", coins:[],
-   body:["The Dabuyids held the Caspian forests of Tabaristan as independent Zoroastrian rulers for over a century after the Arab conquest; their last ispahbad, Khurshid, was the last independent Zoroastrian sovereign of Iran."] },
+   body:["The Dabuyids held the Caspian forests of Tabaristan as independent Zoroastrian rulers for over a century after the Arab conquest; their last ispahbad, Khurshid, was one of the last independent Zoroastrian sovereigns of Iran."] },
  { id:"bavandid", era:"later", group:"Regional & successor dynasties", name:"Bavandids of Tabaristan", years:"651–1349 CE", start:651, end:1349,
    color:"#5a8a7a", capital:"Sari · Firrim", eraYear:900, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Bavand_dynasty", map:"", coins:[],
@@ -216,7 +216,7 @@ window.DYNASTIES = [
  { id:"kakuyid", era:"later", group:"Regional & successor dynasties", name:"Kakuyid Dynasty", years:"1008–1141 CE", start:1008, end:1141,
    color:"#6a7a8a", capital:"Isfahan · Yazd", eraYear:1030, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Kakuyids", map:"", coins:[],
-   body:["A Daylamite dynasty of Isfahan whose ruler Ala al-Dawla employed Ibn Sina (Avicenna) as his vizier — for whom Avicenna wrote the Danishnama, the first philosophical encyclopaedia in Persian."] },
+   body:["A Daylamite dynasty of Isfahan whose ruler Ala al-Dawla kept Ibn Sina (Avicenna) at his court as adviser — for whom Avicenna wrote the Danishnama, the first philosophical encyclopaedia in Persian."] },
  { id:"ghurid", era:"later", group:"Regional & successor dynasties", name:"Ghurid Dynasty", years:"1011–1215 CE", start:1011, end:1215,
    color:"#8a5a3a", capital:"Firuzkuh · Herat", eraYear:1175, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Ghurid_dynasty", map:"", coins:[],

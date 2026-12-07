@@ -282,7 +282,7 @@ window.ENRICH = {
  },
  "e035": {
   "body": [
-   "Around 3300 BCE the world’s first writing appears at Uruk in Mesopotamia as proto-cuneiform — pictographic marks pressed into clay to record goods and transactions. At Susa the same steps are visible: counting tokens, sealed clay envelopes (bullae) and the first numerical tablets.",
+   "Around 3300 BCE one of the world’s first writing systems appears at Uruk in Mesopotamia as proto-cuneiform — pictographic marks pressed into clay to record goods and transactions; Egyptian hieroglyphs emerged at about the same time. At Susa the same steps are visible: counting tokens, sealed clay envelopes (bullae) and the first numerical tablets.",
    "Writing was born not from literature but from accounting, and the Iranian lowlands took part from the very beginning."
   ],
   "refs": [ { "label": "Wikipedia — Cuneiform", "url": "https://en.wikipedia.org/wiki/Cuneiform" } ],
@@ -304,7 +304,7 @@ window.ENRICH = {
  },
  "e040": {
   "body": [
-   "The Awan dynasty is the first royal line of Elam recorded in the king lists, ruling in the second half of the 3rd millennium BCE. Its kings bound together Elam’s two poles — the lowland around Susa and the highland of Anshan in Fars.",
+   "The Awan dynasty is the first royal line of Elam recorded in the king lists, ruling in the second half of the 3rd millennium BCE. Its exact location is uncertain; under its last king, Puzur-Inshushinak, it bound together Elam’s two poles — the lowland around Susa and the highland of Anshan in Fars.",
    "Little survives of Awan beyond names and Mesopotamian references, but it marks the emergence of Elam as a state and a rival to Sumer and Akkad."
   ],
   "refs": [ { "label": "Wikipedia — Awan dynasty", "url": "https://en.wikipedia.org/wiki/Awan_dynasty" } ],
@@ -369,7 +369,7 @@ window.ENRICH = {
  "e048": {
   "body": [
    "Kurangun, high on a rock face in Mamasani, Fars, bears an open-air Elamite relief of a seated god enthroned on a coiled serpent, offering the water of life to rows of worshippers. First carved around the 17th century BCE, it was enlarged with later figures.",
-   "With Naqsh-e Rostam and Kul-e Farah, it belongs to a tradition of Elamite rock art in the highlands of Fars."
+   "With Naqsh-e Rostam in Fars and Kul-e Farah near Izeh in Khuzestan, it belongs to a tradition of Elamite rock art in the Zagros highlands."
   ],
   "related": [ "e045", "e053", "e081" ]
  },
@@ -432,7 +432,7 @@ window.ENRICH = {
  },
  "e057": {
   "body": [
-   "In 843 and 835 BCE the annals of the Assyrian king Shalmaneser III name, for the first time, Parsua (the Persians, then living in the central Zagros) and Madai (the Medes). These are the earliest written references to the two Iranian-speaking peoples who would later found great empires.",
+   "In 843 and 835 BCE the annals of the Assyrian king Shalmaneser III name, for the first time, Parsua (a land in the central Zagros, often — though not by all scholars — linked with the Persians) and Madai (the Medes). These are often taken as the earliest written references to the two Iranian-speaking peoples who would later found great empires.",
    "At this stage they were scattered tribal groups paying tribute to Assyria, not the unified kingdoms of later Greek accounts — the very beginning of the Persians and Medes in recorded history."
   ],
   "refs": [ { "label": "Wikipedia — Medes", "url": "https://en.wikipedia.org/wiki/Medes" } ],
@@ -469,7 +469,7 @@ window.ENRICH = {
   ],
   "body": [
    "Urartu was a powerful kingdom of the 9th–6th centuries BCE centred on Lake Van, whose rulers raised massive stone fortresses, rock-cut temples and irrigation works across the highlands of eastern Anatolia and today’s north-western Iran.",
-   "In Iran, fortresses such as Bastam (built under Rusa II) marked the Urartian frontier. A rival and sometimes overlord of the local Iron Age kingdoms, Urartu was finally eclipsed by the Medes."
+   "In Iran, fortresses such as Bastam (built under Rusa II) marked the Urartian frontier. A rival and sometimes overlord of the local Iron Age kingdoms, Urartu came to an obscure end around 600 BCE or later — Scythians, Medes and, finally, Cyrus the Great's Persians have all been proposed."
   ],
   "refs": [ { "label": "Wikipedia — Urartu", "url": "https://en.wikipedia.org/wiki/Urartu" } ],
   "related": [ "e058", "e059", "e065" ]
@@ -520,8 +520,8 @@ window.ENRICH = {
  },
  "e066": {
   "body": [
-   "In 585 BCE a long war between the Medes under Cyaxares and the Lydians of Anatolia was halted when a total solar eclipse suddenly darkened the battlefield on the Halys river. Both armies took it as an omen, made peace, and fixed the Halys as their border.",
-   "The eclipse — said to have been foretold by the Greek philosopher Thales — lets astronomers date the battle exactly, making it one of the earliest precisely dated events in history."
+   "According to Herodotus, a long war between the Medes under Cyaxares and the Lydians of Anatolia was halted when a total solar eclipse suddenly darkened the battlefield. Both armies took it as an omen, made peace, and fixed the Halys as their border.",
+   "The eclipse is said to have been foretold by the Greek philosopher Thales, a claim historians of science doubt. It is usually identified with the eclipse of 28 May 585 BCE, which would make the battle one of the earliest events in history dated to the day, though other dates have been proposed."
   ],
   "refs": [ { "label": "Wikipedia — Battle of Halys", "url": "https://en.wikipedia.org/wiki/Battle_of_Halys" } ],
   "related": [ "e065", "e068" ]
@@ -555,7 +555,7 @@ window.ENRICH = {
    { "file": "Kroisos._Circa_564-53-550-39_BC._AV_Stater_(16mm,_10.76_g)._Heavy_series._Sardes_mint.jpg", "alt": "Lydian gold coin", "credit": "Gold stater of Croesus, Sardis mint, c. 550 BCE — among the first coins · Wikimedia Commons" }
   ],
   "body": [
-   "About 547–546 BCE Cyrus marched west and defeated Croesus, the fabulously rich king of Lydia, capturing his capital Sardis; the Greek cities of Ionia then came under Persian rule.",
+   "Probably in the 540s BCE (traditionally 547–546) Cyrus marched west and defeated Croesus, the fabulously rich king of Lydia, capturing his capital Sardis; the Greek cities of Ionia then came under Persian rule.",
    "Lydia had minted some of the world’s first coins. With its conquest Persia gained the wealth of Anatolia and a frontier facing the Greek world — the seed of later conflict."
   ],
   "refs": [ { "label": "Wikipedia — Croesus", "url": "https://en.wikipedia.org/wiki/Croesus" } ],
@@ -693,9 +693,9 @@ window.ENRICH = {
  "e086": {
   "img": [ { "file": "The_weddings_at_Susa,_Alexander_to_Stateira_and_Hephaistion_to_Drypetis_(late_19th_century_engraving).jpg", "alt": "The weddings at Susa", "credit": "The mass weddings at Susa, 324 BCE — late 19th-century engraving · Wikimedia Commons" } ],
   "body": [
-   "In 324 BCE, at Susa, Alexander the Great staged one of antiquity’s most famous political spectacles: a mass wedding in which he and some ninety of his officers married Persian and Median noblewomen in a single Persian-rite ceremony. Alexander himself took two Achaemenid princesses, Stateira and Parysatis.",
+   "In 324 BCE, at Susa, Alexander the Great staged one of antiquity’s most famous political spectacles: a mass wedding in which he and some eighty of his officers (by Arrian's count) married Persian and Median noblewomen in a single Persian-rite ceremony. Alexander himself took two Achaemenid princesses, Stateira and Parysatis.",
    "The Susa weddings were the boldest expression of Alexander’s policy of fusing Macedonian and Iranian elites into a single ruling class. He also enrolled 30,000 young Persians trained in Macedonian arms and paid the debts of his soldiers.",
-   "The experiment barely outlived him — most of the Macedonians repudiated their Iranian wives after his death in 323 BCE — but it signalled how thoroughly Iran had absorbed its conqueror, and it prefigured the mixed Greco-Iranian world of the Hellenistic age."
+   "It was long assumed that most of the Macedonians repudiated their Iranian wives after his death in 323 BCE, but no ancient source says so, and Seleucus, Nearchus and Eumenes are known to have kept theirs. The mass wedding signalled how thoroughly Iran had absorbed its conqueror, and it prefigured the mixed Greco-Iranian world of the Hellenistic age."
   ],
   "refs": [ { "label": "Wikipedia — Susa weddings", "url": "https://en.wikipedia.org/wiki/Susa_weddings" } ],
   "related": [ "e085", "e087", "e032" ]
@@ -724,14 +724,14 @@ window.ENRICH = {
   "body": [
    "Around 250 BCE the Greek governor of Bactria (northern Afghanistan) broke away from the Seleucids to found an independent kingdom. Cut off from the Mediterranean, these Greco-Bactrian rulers created a remarkable fusion of Greek and Central Asian culture.",
    "Their city at Ai-Khanoum on the Oxus — with its gymnasium, theatre, Greek inscriptions and Corinthian columns beside Iranian and Indian forms — is one of the easternmost Greek cities ever excavated.",
-   "Greco-Bactrian and later Indo-Greek kings pushed into India and struck some of the finest coins of the ancient world, before steppe nomads (the Yuezhi/Kushans) overran Bactria in the 2nd century BCE."
+   "Greco-Bactrian and later Indo-Greek kings pushed into India and struck some of the finest coins of the ancient world, before steppe nomads (the Yuezhi, later founders of the Kushan empire) overran Bactria in the 2nd century BCE."
   ],
   "refs": [ { "label": "Wikipedia — Greco-Bactrian Kingdom", "url": "https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom" } ],
   "related": [ "e087", "e092", "e050" ]
  },
  "e089": {
   "body": [
-   "On a low rock beside the great cliff of Bisotun reclines a life-size carving of Herakles, cup in hand, a lion-skin beneath him and his club and bow nearby. A Greek inscription dates it to 148 BCE and dedicates it to a Seleucid official.",
+   "On a low rock beside the great cliff of Bisotun reclines a life-size carving of Herakles, cup in hand, a lion-skin beneath him and his club and bow nearby. A Greek inscription dates it to 148 BCE: a certain Hyakinthos dedicated this image of Herakles 'glorious in victory' for the safety of Kleomenes, the Seleucid governor of the Upper Satrapies.",
    "It is one of the last Seleucid monuments in Iran, carved just as the Parthians were taking over the region — a small but vivid trace of the Greek presence on the plateau.",
    "The Herakles sits within the Bisotun World Heritage landscape, a short distance below the far more famous Achaemenid inscription of Darius the Great."
   ],
@@ -746,7 +746,7 @@ window.ENRICH = {
    { "file": "Parthian_mounted_archer.jpg", "alt": "Parthian mounted archer", "credit": "A Parthian mounted archer · Wikimedia Commons" }
   ],
   "body": [
-   "Around 247 BCE the Parni, a nomadic people of the north-east, seized the Seleucid province of Parthia. Their chief Arsaces I founded a dynasty — the Arsacids — that would count its years from this date and rule Iran for almost five centuries.",
+   "In the mid-3rd century BCE the Parni, a nomadic people of the north-east, seized the Seleucid province of Parthia (the conquest is usually dated c. 238 BCE). Their chief Arsaces I founded a dynasty — the Arsacids — that would count its years from his coronation around 247 BCE and rule Iran for almost five centuries.",
    "Early royal centres such as Nisa, near modern Ashgabat, have yielded ivories, wine vessels and archives that show a court blending Iranian and Hellenistic tastes.",
    "The Parthians made mounted archery and heavy armoured cavalry the terror of their enemies, and from these modest beginnings built the empire that would face Rome across the Euphrates."
   ],
@@ -762,7 +762,7 @@ window.ENRICH = {
   ],
   "body": [
    "Between about 148 and 141 BCE Mithridates I transformed Parthia from a frontier principality into an empire, taking Media and then Babylonia from the crumbling Seleucids.",
-   "He founded Ctesiphon on the Tigris, across from the Greek city of Seleucia, which grew into one of the great capitals of the ancient world and the Parthian (and later Sasanian) seat of power.",
+   "Ctesiphon was founded in his reign on the Tigris, across from the Greek city of Seleucia, and grew into one of the great capitals of the ancient world and the Parthian (and later Sasanian) seat of power.",
    "Adopting the title ‘King of Kings’ and a tolerant policy toward Greek cities and diverse faiths, Mithridates set the pattern for the long Arsacid ascendancy."
   ],
   "refs": [ { "label": "Wikipedia — Mithridates I of Parthia", "url": "https://en.wikipedia.org/wiki/Mithridates_I_of_Parthia" } ],
@@ -775,7 +775,7 @@ window.ENRICH = {
    { "file": "Tetradrachm_of_Mithridates_II_of_Parthia,_minted_at_Seleucia_between_120_and_109_BC.jpg", "alt": "Coin of Mithridates II", "credit": "Tetradrachm of Mithridates II of Parthia, Seleucia mint · Wikimedia Commons" }
   ],
   "body": [
-   "Under Mithridates II (r. c. 124–91 BCE) Parthia reached its height and threw the long-distance trade routes wide open. In 121 BCE a Parthian embassy met envoys of Han China, formally linking the two great empires.",
+   "Under Mithridates II (r. c. 124–91 BCE) Parthia reached its height and threw the long-distance trade routes wide open. Around 120 BCE (the exact year is uncertain) envoys of Han China reached the Parthian court, formally linking the two great empires.",
    "Parthia sat astride the overland route between China and the Mediterranean, and the Parthians grew rich as the essential middlemen of the Silk Road — passing on Chinese silk to Rome while jealously guarding the secret of its origin.",
    "Merv and other caravan cities flourished on this traffic, which carried not only goods but ideas, religions and art across the whole of Asia."
   ],
@@ -791,7 +791,7 @@ window.ENRICH = {
   ],
   "body": [
    "In 53 BCE the Roman triumvir Crassus invaded Parthia in search of glory. On the plain of Carrhae (Harran) the Parthian general Surena met him with a small, all-cavalry army: horse-archers who shot from the saddle and armoured cataphracts who charged home.",
-   "Kept supplied with arrows by a camel train, the archers rained shafts on the tightly packed legions all day — the origin of the ‘Parthian shot’, fired backward at full gallop. Crassus’s army was annihilated and he himself was killed.",
+   "Kept supplied with arrows by a camel train, the archers rained shafts on the tightly packed legions all day — including the famous ‘Parthian shot’, fired backward at full gallop. Crassus’s army was annihilated and he himself was killed.",
    "Carrhae was one of Rome’s worst defeats and set the Euphrates as the long frontier between the two empires — a border contested for the next seven centuries."
   ],
   "refs": [ { "label": "Wikipedia — Battle of Carrhae", "url": "https://en.wikipedia.org/wiki/Battle_of_Carrhae" } ],
@@ -835,7 +835,7 @@ window.ENRICH = {
  },
  "e098": {
   "body": [
-   "In 116–117 CE the Roman emperor Trajan invaded Parthia, captured the capital Ctesiphon and marched all the way to the Persian Gulf — the furthest east a Roman army ever reached.",
+   "Between 114 and 117 CE the Roman emperor Trajan invaded Parthia, captured the capital Ctesiphon and marched all the way to the Persian Gulf — the furthest east a Roman army ever reached.",
    "But his gains were shallow: revolts erupted behind him, the fortress-city of Hatra defied his siege, and after his death in 117 his successor Hadrian abandoned the conquests and pulled the frontier back to the Euphrates.",
    "The campaign showed both the reach of Rome and the resilience of Parthia, which absorbed the blow and endured for another century."
   ],
@@ -937,7 +937,7 @@ window.ENRICH = {
   ],
   "body": [
    "At Gondishapur in Khuzestan the Sasanians created what became the greatest centre of learning in the empire. Tradition credits Shapur I, and later Khosrow I, with settling Greek prisoners and welcoming Nestorian Christian and Indian scholars there.",
-   "Its academy and hospital brought together Greek, Syriac, Indian and Persian medicine, philosophy and astronomy, and helped pioneer the teaching hospital as an institution. When the pagan schools of Athens were closed in 529 CE, some of their philosophers found refuge here.",
+   "Its academy and hospital are said to have brought together Greek, Syriac, Indian and Persian medicine, philosophy and astronomy, and to have helped pioneer the teaching hospital as an institution, though the evidence comes from later sources and some historians doubt that a formal academy existed. When the pagan schools of Athens were closed in 529 CE, some of their philosophers took refuge at the court of Khosrow I — nothing places them at Gondishapur — and soon returned home under a Roman-Persian peace treaty.",
    "The learning gathered at Gondishapur passed, after the Islamic conquest, into the great translation movement of Baghdad — making the city a crucial bridge between the ancient and the medieval worlds."
   ],
   "refs": [ { "label": "Wikipedia — Academy of Gondishapur", "url": "https://en.wikipedia.org/wiki/Academy_of_Gondishapur" } ],
@@ -951,16 +951,16 @@ window.ENRICH = {
   ],
   "body": [
    "As the priest Kartir rose to power under a succession of kings, Zoroastrianism was forged into a militant state church. In a series of rock inscriptions — a rare honour for a commoner — Kartir boasted of founding fires, promoting the priesthood and striking down ‘heretics’.",
-   "Under his influence Bahram I had the prophet Mani arrested and executed around 276 CE, and Kartir claimed to have acted against Jews, Christians, Buddhists, Brahmins and Manichaeans alike.",
+   "Under his influence Bahram I had the prophet Mani arrested and imprisoned; Mani died in prison around 274–277 CE (some accounts say he was executed), and Kartir claimed to have acted against Jews, Christians, Buddhists, Brahmins and Manichaeans alike.",
    "His campaign fixed Zoroastrian orthodoxy at the heart of the Sasanian state — a fusion of throne and altar that would shape Iran for centuries."
   ],
   "refs": [ { "label": "Wikipedia — Kartir", "url": "https://en.wikipedia.org/wiki/Kartir" } ],
   "related": [ "e100", "e099", "e113" ]
  },
  "e106": {
-  "img": [ { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Bust of Shapur II", "credit": "Silver bust of Shapur II, Metropolitan Museum of Art · Wikimedia Commons" } ],
+  "img": [ { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Head of a Sasanian king", "credit": "Silver bust of Shapur II, Metropolitan Museum of Art · Wikimedia Commons" } ],
   "gallery": [
-   { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Bust of Shapur II", "credit": "Silver bust of Shapur II · Wikimedia Commons" },
+   { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Head of a Sasanian king", "credit": "Silver bust of Shapur II · Wikimedia Commons" },
    { "file": "British_Museum_Shapur_II_Plate.jpg", "alt": "Shapur II hunting plate", "credit": "Silver plate of Shapur II hunting, British Museum · Wikimedia Commons" },
    { "file": "Gold_coin_of_Shapur_II,_struck_c._320.jpg", "alt": "Coin of Shapur II", "credit": "Gold coin of Shapur II, c. 320 CE · Wikimedia Commons" },
    { "file": "Taq-e_Bostan_-_High-relief_Shapur_II_and_Shapur_III.jpg", "alt": "Relief of Shapur II and III", "credit": "Rock relief of Shapur II and Shapur III, Taq-e Bostan · Wikimedia Commons" }
@@ -982,7 +982,7 @@ window.ENRICH = {
   ],
   "body": [
    "Bahram V (r. 420–438 CE), remembered as Bahram Gur (‘the wild ass’) for his love of the hunt, became one of the most beloved kings of Persian legend — hero of countless tales and of Nezami’s romance ‘Haft Peykar’ (The Seven Beauties).",
-   "History records a capable ruler who won the throne with Arab help, threw back an invasion by the Hephthalites in the east, and eased the persecution of Christians. Tradition credits him with bringing Luri musicians from India to bring music to his people.",
+   "History records a capable ruler who won the throne with Arab help, threw back an invasion by eastern nomads (probably Kidarites), and, after an early persecution of Christians, agreed in the peace of 422 to guarantee their freedom of worship. Tradition credits him with bringing Luri musicians from India to bring music to his people.",
    "Silverware and manuscript paintings across the centuries return again and again to Bahram Gur — hunting with the harpist Azadeh, or seizing the crown from between two lions — showing how firmly he lodged in the Iranian imagination."
   ],
   "refs": [ { "label": "Wikipedia — Bahram V", "url": "https://en.wikipedia.org/wiki/Bahram_V" } ],
@@ -995,7 +995,7 @@ window.ENRICH = {
    { "file": "Great_Wall_of_Gorgan_-_panoramio.jpg", "alt": "Wall of Gorgan landscape", "credit": "The line of the Wall of Gorgan across the plain · Wikimedia Commons" }
   ],
   "body": [
-   "Across the plain south-east of the Caspian runs the Great Wall of Gorgan, the ‘Red Snake’ — a brick barrier nearly 200 km long, among the greatest frontier walls of the ancient world, rivalling Hadrian’s Wall and the Great Wall of China in scale.",
+   "Across the plain south-east of the Caspian runs the Great Wall of Gorgan, the ‘Red Snake’ — a brick barrier nearly 200 km long, among the greatest frontier walls of the ancient world, longer than Hadrian’s Wall and the Antonine Wall combined.",
    "Built most likely in the 5th–6th centuries CE, it was fed by its own canal and studded with more than thirty forts garrisoned by tens of thousands of soldiers, defending the settled empire against the nomads of the northern steppe.",
    "Its sophisticated brick kilns, water supply and logistics reveal the organisational might of the late Sasanian state at the height of its power."
   ],
@@ -1021,7 +1021,7 @@ window.ENRICH = {
   "img": [ { "file": "The_Iranian_prophet_Mazdak_being_executed.png", "alt": "Execution of Mazdak", "credit": "The execution of Mazdak and his followers, Shahnameh manuscript · Wikimedia Commons" } ],
   "body": [
    "Around the turn of the 6th century the priest Mazdak preached a radical reform — a religion of light and justice that condemned greed and called for the sharing of wealth (and, his enemies charged, of women) to end the inequalities tearing the empire apart.",
-   "For a time King Kavad I embraced the movement, using it to break the power of the great nobles and priests. But the backlash was fierce, and around 524–528 CE the future Khosrow I lured the Mazdakites to a gathering and massacred them, executing Mazdak himself.",
+   "For a time King Kavad I embraced the movement, using it to break the power of the great nobles and priests. But the backlash was fierce, and around 524–528 CE according to later accounts, the future Khosrow I lured the Mazdakites to a gathering and massacred them, executing Mazdak himself.",
    "Mazdakism was crushed, but its memory as an early movement for social equality echoed through later Iranian revolts for centuries."
   ],
   "refs": [ { "label": "Wikipedia — Mazdak", "url": "https://en.wikipedia.org/wiki/Mazdak" } ],
@@ -1069,8 +1069,8 @@ window.ENRICH = {
    { "file": "Piero_della_Francesca_021.jpg", "alt": "Return of the True Cross", "credit": "Heraclius returns the True Cross — fresco by Piero della Francesca · Wikimedia Commons" }
   ],
   "body": [
-   "The reign of Khosrow II (Parviz) climaxed in the last and greatest of the Roman–Persian wars (602–628 CE). Sasanian armies overran the Levant, taking Jerusalem in 614 and carrying off the relic of the True Cross, then conquered Egypt and reached the very walls of Constantinople.",
-   "For a moment it seemed the empire might restore the borders of the Achaemenids. But in 626 the great siege of Constantinople failed, and the emperor Heraclius struck deep into Iran, sacking Khosrow’s palaces and burning the fire temple of Adur Gushnasp.",
+   "The reign of Khosrow II (Parviz) climaxed in the last and greatest of the Roman–Persian wars (602–628 CE). Sasanian armies overran the Levant, taking Jerusalem in 614 and carrying off the relic of the True Cross, then conquered Egypt and reached Chalcedon, on the Asian shore of the Bosporus within sight of Constantinople.",
+   "For a moment it seemed the empire might restore the borders of the Achaemenids. But the emperor Heraclius struck deep into Iran, burning the fire temple of Adur Gushnasp in 624; in 626 the great siege of Constantinople by the Avars and Persians failed, and in 627–628 Heraclius sacked Khosrow’s palace at Dastagerd.",
    "Khosrow was overthrown and killed in 628, the conquests were surrendered, and both empires emerged utterly exhausted — just as a new power was rising in Arabia."
   ],
   "refs": [ { "label": "Wikipedia — Byzantine–Sasanian War of 602–628", "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628" } ],
@@ -1106,7 +1106,7 @@ window.ENRICH = {
   ],
   "body": [
    "Yazdegerd III, a grandson of Khosrow II placed on the throne as a boy in 632 CE, was the last Sasanian King of Kings. His reign was spent in flight, retreating ever eastward as the caliphate’s armies overran his empire.",
-   "He appealed for help to the Tang court of China and to the Turks, but none came in time. In 651 CE, near Merv, the hunted king was murdered by a miller for his jewels — an ignoble end to a dynasty that had ruled for four centuries.",
+   "He appealed for help to the Tang court of China and to the Turks, but none came in time. In 651 CE, near Merv, the hunted king was murdered by a miller — for his jewels, the chroniclers say, though some accounts make the local governor Mahoe Suri the instigator — an ignoble end to a dynasty that had ruled for four centuries.",
    "His son Peroz fled to China, where a Sasanian government-in-exile lingered for a generation. With Yazdegerd’s death the Iranian empire fell, and the long transformation of Iran into an Islamic land began — though its language, culture and memory endured."
   ],
   "refs": [ { "label": "Wikipedia — Yazdegerd III", "url": "https://en.wikipedia.org/wiki/Yazdegerd_III" } ],
@@ -1333,8 +1333,8 @@ window.ENRICH = {
    { "file": "Bull_with_elamite_inscription_-_Late_2nd_millen_BC_-_National_museum_of_Iran_-_inventory_number_3213.JPG", "alt": "Elamite bull figure", "credit": "Bull with Elamite inscription, late 2nd millennium BCE, National Museum of Iran · Wikimedia Commons" }
   ],
   "body": [
-   "Around 1250 BCE the Elamite king Untash-Napirisha founded a sacred city, Dur-Untash, near Susa and raised at its heart a ziggurat dedicated to the gods Inshushinak and Napirisha. Built of millions of mud bricks faced with fired brick and bands of cuneiform, it still stands more than 25 metres high — the best-preserved ziggurat in the world.",
-   "The city was never fully completed and was later damaged by the Assyrian king Ashurbanipal. Excavated by Roman Ghirshman, Chogha Zanbil became Iran’s first UNESCO World Heritage Site in 1979."
+   "Around 1250 BCE the Elamite king Untash-Napirisha founded a sacred city, Dur-Untash, near Susa and raised at its heart a ziggurat dedicated to the gods Inshushinak and Napirisha. Built of millions of mud bricks faced with fired brick and bands of cuneiform, it still stands almost 25 metres high — the best-preserved ziggurat in the world.",
+   "The city was never fully completed and was later damaged by the Assyrian king Ashurbanipal. Excavated by Roman Ghirshman, Chogha Zanbil became one of Iran’s first three UNESCO World Heritage Sites in 1979."
   ],
   "refs": [
    { "label": "Elamite Language — Iranian Heritage encyclopedia", "url": "elamite.html#inscriptions" },
@@ -1461,7 +1461,7 @@ window.ENRICH = {
   "body": [
    "At Taq-e Bostan near Kermanshah, the late Sasanian kings cut a series of grottoes and reliefs into the rock beside a spring. The larger grotto, usually linked to Khosrow II (r. 590–628 CE), shows an investiture scene above — the king flanked by the gods Ahura Mazda and Anahita — and, below, a heavily armoured royal horseman, a vivid picture of the cataphract cavalry that made Sasanian armies feared.",
    "The side walls carry two great hunting scenes: a royal boar hunt in the marshes and a deer hunt, crowded with elephants, boats, beaters and musicians. Carved almost in the round, they are among the finest and liveliest works of Sasanian art.",
-   "Taq-e Bostan marks the last flowering of Sasanian rock relief, a tradition of royal image-making on stone that had begun eight centuries earlier under the Achaemenids and here reached its sumptuous close on the eve of the empire’s fall."
+   "Taq-e Bostan marks the last flowering of Sasanian rock relief, a tradition of royal image-making on stone that had begun more than eleven centuries earlier under the Achaemenids and here reached its sumptuous close on the eve of the empire’s fall."
   ],
   "refs": [
    { "label": "Wikipedia — Taq-e Bostan", "url": "https://en.wikipedia.org/wiki/Taq-e_Bostan" }
@@ -1525,7 +1525,7 @@ window.ENRICH = {
 
  "e131": {
   "body": [
-   "Anshan — the mound of Tal-e Malyan in the Beyza district of Fars — was the highland half of Elam, twinned with lowland Susa in the ancient royal title “king of Anshan and of Susa”. Survey and excavation revealed a walled city that at its height covered more than 200 hectares, among the largest of the Bronze Age Near East.",
+   "Anshan — the mound of Tal-e Malyan in the Beyza district of Fars — was the highland half of Elam, twinned with lowland Susa in the ancient royal title “king of Anshan and of Susa”. Survey and excavation revealed a city whose walls at its height enclosed some 200 hectares, among the largest of the Bronze Age Near East.",
    "Its levels span the Proto-Elamite period, when inscribed tablets record an early accounting system, through the great days of Elam in the 2nd millennium BCE. Centuries later the significance of Anshan endured: the ancestors of Cyrus the Great called themselves kings of Anshan, planting the Persian dynasty in Elam’s old highland seat."
   ],
   "refs": [
@@ -1637,7 +1637,7 @@ window.ENRICH = {
  "e119": {
   "img": [ { "file": "Darband_cave,_Gilan.jpg", "alt": "Darband Cave", "credit": "Darband Cave on the Caspian slopes of Gilan · Wikimedia Commons" } ],
   "body": [
-   "Darband Cave, set on the forested Caspian slopes above Rudbar in Gilan, has yielded Lower Palaeolithic stone tools — among the oldest securely documented traces of humans in northern Iran. Its hand-axes and flakes push the story of the region back deep into the age of archaic hominins.",
+   "Darband Cave, set on the forested Caspian slopes above Rudbar in Gilan, has yielded Lower Palaeolithic stone tools — among the oldest known traces of humans in northern Iran, though the deposit has not yet been securely dated. Its hand-axes and flakes push the story of the region back deep into the age of archaic hominins.",
    "The find matters because it shows early humans ranging well beyond the Zagros heartland, into the humid, wooded environments of the Caspian littoral — a very different world from the caves of the mountains, and proof of how widely these first populations spread across the Iranian plateau."
   ],
   "refs": [ { "label": "Wikipedia — Darband Cave", "url": "https://en.wikipedia.org/wiki/Darband_Cave" } ],
@@ -1773,7 +1773,7 @@ window.ENRICH = {
   ],
   "body": [
    "Abu Abdollah Rudaki, who flourished at the Samanid court of Bukhara in the early 10th century, is remembered as the ‘father of Persian poetry’ — the first great master to compose in the New Persian language written in the Arabic script.",
-   "Though only a fraction of his reputed output survives, his clear, musical verse — lyric, panegyric, and the famous poem said to have drawn the king homeward to Bukhara — set the pattern for a thousand years of Persian poetry. Tradition holds that he was blind in later life, and he died in poverty in his native Panjakent."
+   "Though only a fraction of his reputed output survives, his clear, musical verse — lyric, panegyric, and the famous poem said to have drawn the king homeward to Bukhara — set the pattern for a thousand years of Persian poetry. Tradition holds that he was blind in later life, and he died in poverty in his native village of Panjrud, near Panjakent."
   ],
   "refs": [ { "label": "Wikipedia — Rudaki", "url": "https://en.wikipedia.org/wiki/Rudaki" } ],
   "related": [ "e181", "e144", "e147" ]
@@ -1794,7 +1794,7 @@ window.ENRICH = {
    { "file": "Mausolée_Baba_Taher_Hamedan.jpg", "alt": "Tomb of Baba Taher", "credit": "The modern mausoleum of Baba Taher at Hamadan · Wikimedia Commons" }
   ],
   "body": [
-   "Baba Taher ‘Oryan’ (‘the Naked’) was an 11th-century mystic and wandering dervish of Hamadan, remembered above all for his do-baytis — plaintive quatrains in a local Luri-Persian dialect that are still sung across Iran today.",
+   "Baba Taher ‘Oryan’ (‘the Naked’) was an 11th-century mystic and wandering dervish of Hamadan, remembered above all for his do-baytis — plaintive quatrains in a local dialect, traditionally called Luri but identified by some scholars as an old dialect of Hamadan, that are still sung across Iran today.",
    "Little of his life is certain, but his simple, deeply felt verse on love and longing for the divine has made him one of the best-loved folk poets of the Persian-speaking world. His domed tomb in Hamadan is a place of pilgrimage."
   ],
   "refs": [ { "label": "Wikipedia — Baba Taher", "url": "https://en.wikipedia.org/wiki/Baba_Taher" } ],
@@ -1977,7 +1977,7 @@ window.ENRICH = {
    { "file": "Al-Razi_book_illumination,_Torino_D.I.14.jpg", "alt": "Al-Razi manuscript illumination", "credit": "Al-Razi teaching, manuscript illumination, Turin · Wikimedia Commons" }
   ],
   "body": [
-   "Abu Bakr Muhammad ibn Zakariya al-Razi, born at Rey near modern Tehran, was the greatest clinician of the medieval world. His vast medical encyclopaedia, the ‘Hawi’ (Continens), and his practical handbooks were studied in Europe for centuries, and he wrote the first clear account distinguishing smallpox from measles.",
+   "Abu Bakr Muhammad ibn Zakariya al-Razi, born at Rey near modern Tehran, was the greatest clinician of the medieval world. His vast medical encyclopaedia, the ‘Hawi’ (Continens), and his practical handbooks were studied in Europe for centuries, and he wrote one of the first clear accounts distinguishing smallpox from measles.",
    "A bold, independent thinker, he made pioneering contributions to chemistry — describing distillation and many compounds — and wrote philosophical works so freethinking that they scandalised the orthodox. He is said to have gone blind in old age and died in his native Rey."
   ],
   "refs": [ { "label": "Wikipedia — Muhammad ibn Zakariya al-Razi", "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Zakariya_al-Razi" } ],
@@ -1990,8 +1990,8 @@ window.ENRICH = {
    { "file": "Book_Al_Sufi.jpg", "alt": "Book of Fixed Stars", "credit": "A page from al-Sufi’s ‘Book of the Fixed Stars’ · Wikimedia Commons" }
   ],
   "body": [
-   "Abd al-Rahman al-Sufi, known in Europe as Azophi, was the leading astronomer of 10th-century Iran, working under the Buyid court at Rey and Isfahan. His ‘Book of the Fixed Stars’ carefully revised Ptolemy’s catalogue, giving corrected magnitudes and beautiful drawings of every constellation.",
-   "It contains the first known record of the Andromeda Galaxy and of the Large Magellanic Cloud — the earliest sightings of galaxies beyond our own. Many star names still in use, and the lunar crater Azophi, preserve his memory."
+   "Abd al-Rahman al-Sufi, known in Europe as Azophi, was the leading astronomer of 10th-century Iran, working under the Buyid court at Isfahan and Shiraz. His ‘Book of the Fixed Stars’ carefully revised Ptolemy’s catalogue, giving corrected magnitudes and beautiful drawings of every constellation.",
+   "It contains the first known record of the Andromeda Galaxy — the earliest recorded sighting of a galaxy beyond our own. (The often-repeated claim that he also recorded the Large Magellanic Cloud seems to rest on a misreading of a note on southern stars that he admits he never saw.) Many star names still in use, and the lunar crater Azophi, preserve his memory."
   ],
   "refs": [ { "label": "Wikipedia — Abd al-Rahman al-Sufi", "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi" } ],
   "related": [ "e169", "e171", "e166" ]
@@ -2005,7 +2005,7 @@ window.ENRICH = {
   ],
   "body": [
    "Abu Rayhan al-Biruni of Khwarazm was one of the universal geniuses of the medieval world — astronomer, mathematician, geographer, historian and pioneering anthropologist. Travelling to India in the entourage of Mahmud of Ghazni, he mastered Sanskrit and wrote the ‘Tarikh al-Hind’, a remarkably objective study of Indian science, religion and society.",
-   "He measured the Earth’s radius with impressive accuracy, discussed the possibility that the Earth turns and circles the Sun, compiled exhaustive works on astronomy and mineralogy, and computed geographic coordinates for hundreds of places. His rigour and breadth were unmatched in his age."
+   "He measured the Earth’s radius with what is often judged impressive accuracy, discussed the possibility that the Earth turns and circles the Sun, compiled exhaustive works on astronomy and mineralogy, and computed geographic coordinates for hundreds of places. His rigour and breadth were unmatched in his age."
   ],
   "refs": [ { "label": "Wikipedia — Al-Biruni", "url": "https://en.wikipedia.org/wiki/Al-Biruni" } ],
   "related": [ "e184", "e161", "e169" ]
@@ -2057,7 +2057,7 @@ window.ENRICH = {
    { "file": "Al-Shirazi's_Tomb.jpg", "alt": "Tomb of al-Shirazi", "credit": "The tomb of Qutb al-Din al-Shirazi · Wikimedia Commons" }
   ],
   "body": [
-   "Qutb al-Din al-Shirazi, a pupil of Nasir al-Din al-Tusi at Maragheh, was a leading astronomer, physician and polymath. He proposed influential non-Ptolemaic models of planetary motion and is celebrated for producing, with his teacher’s circle, one of the first scientific explanations of the rainbow as refraction and reflection within raindrops.",
+   "Qutb al-Din al-Shirazi, a pupil of Nasir al-Din al-Tusi at Maragheh, was a leading astronomer, physician and polymath. He proposed influential non-Ptolemaic models of planetary motion and is celebrated for producing, with his pupil Kamal al-Din al-Farisi, one of the first scientific explanations of the rainbow as refraction and reflection within raindrops (scholars disagree over each one's share).",
    "He wrote a monumental commentary on Avicenna’s ‘Canon of Medicine’ and important works on optics, philosophy and music, and was remembered too as a Sufi and a genial, witty companion."
   ],
   "refs": [ { "label": "Wikipedia — Qutb al-Din al-Shirazi", "url": "https://en.wikipedia.org/wiki/Qutb_al-Din_al-Shirazi" } ],
@@ -2137,7 +2137,7 @@ window.ENRICH = {
    { "file": "Abuseyit_Abulhayir_Myane_Baba.jpg", "alt": "Tomb of Abu Sa'id", "credit": "The tomb of Abu Sa'id at Mayhana (Meana), Turkmenistan · Wikimedia Commons" }
   ],
   "body": [
-   "Abu Sa'id Abu’l-Khayr, from Mayhana in Khorasan, was among the most beloved of the early Sufi masters and one of the first to express mystical experience in Persian quatrains. He gathered disciples in a khanaqah (Sufi lodge) for which tradition credits him with one of the earliest sets of rules.",
+   "Abu Sa'id Abu’l-Khayr, from Mayhana in Khorasan, was among the most beloved of the early Sufi masters and one of the first to make Persian quatrains part of Sufi teaching, though he seems mostly to have recited verses by others. He gathered disciples in a khanaqah (Sufi lodge) for which tradition credits him with one of the earliest sets of rules.",
    "His warm, humane teaching stressed generosity, love and the service of others over dry asceticism, and many ecstatic robā‘is are attributed to him. His life became a treasury of Sufi anecdote retold for centuries."
   ],
   "refs": [ { "label": "Wikipedia — Abu Sa'id Abu'l-Khayr", "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_Abu%27l-Khayr" } ],
@@ -2151,7 +2151,7 @@ window.ENRICH = {
   ],
   "body": [
    "Shah Ni'matullah Wali was a poet and Sufi master who founded the Ni'matullahi order, one of the most widespread Sufi brotherhoods in Iran to this day. Widely travelled, he settled at Mahan near Kerman, where he lived to a great age, revered as a saint.",
-   "He left a large body of mystical poetry and prose, and a set of visionary verses foretelling the future became famous in Iranian popular tradition. His turquoise-domed shrine at Mahan, embellished by the Safavids and Qajars, is a masterpiece of Persian architecture."
+   "He left a large body of mystical poetry and prose, and a set of visionary verses foretelling the future, attributed to him, became famous in Iranian popular tradition. His turquoise-domed shrine at Mahan, embellished by the Safavids and Qajars, is a masterpiece of Persian architecture."
   ],
   "refs": [ { "label": "Wikipedia — Shah Ni'matullah Wali", "url": "https://en.wikipedia.org/wiki/Shah_Ni%27matullah_Wali" } ],
   "related": [ "e178", "e155", "e172" ]
@@ -2260,7 +2260,7 @@ window.ENRICH = {
    { "file": "TughrilCoin.jpg", "alt": "Coin of Tughril", "credit": "Coin of Tughril Beg · Wikimedia Commons" }
   ],
   "body": [
-   "Tughril Beg, chief of the Oghuz Turkish Seljuks, led his nomadic followers out of Central Asia to conquer Khorasan and then all of Iran. In 1055 CE he entered Baghdad, freed the Abbasid caliph from his overlords, and was proclaimed sultan and ‘King of the East and West’.",
+   "Tughril Beg, chief of the Oghuz Turkish Seljuks, led his nomadic followers out of Central Asia to conquer Khorasan and then all of Iran. In 1055 CE he entered Baghdad, freed the Abbasid caliph from his overlords, and was proclaimed sultan; in 1058 the caliph named him ‘King of the East and West’.",
    "He founded the Great Seljuk Empire, which reunited the Iranian lands and the heart of the Islamic world under a single Turkic dynasty that nonetheless embraced Persian administration and culture. The brick Tughrul Tower at Rey is traditionally held to mark his grave."
   ],
   "refs": [ { "label": "Wikipedia — Tughril", "url": "https://en.wikipedia.org/wiki/Tughril" } ],
@@ -2302,7 +2302,7 @@ window.ENRICH = {
    { "file": "Sultan_Sanjar_and_the_old_woman_(folio_15v,_ruler_detail)._Khamsah_of_Nizami,_1485,_Shiraz_(Berlin,_Staatsbibliothek,_Ms._or._quart._1665).jpg", "alt": "Sanjar and the old woman", "credit": "Sultan Sanjar and the old woman, from a Khamsa of Nizami, 1485 · Wikimedia Commons" }
   ],
   "body": [
-   "Ahmad Sanjar was the last of the great Seljuk sultans, ruling the eastern empire from Merv for some forty years. His reign began in splendour but ended in disaster: in 1141 CE he was crushed by the Kara-Khitai at the Battle of Qatwan, the first major defeat of a Muslim army by a Central Asian power.",
+   "Ahmad Sanjar was the last of the great Seljuk sultans, ruling the eastern empire from Merv for some forty years. His reign began in splendour but ended in disaster: in 1141 CE he was crushed by the Kara-Khitai at the Battle of Qatwan.",
    "Worse followed when rebellious Oghuz nomads captured him in 1153 and plundered Khorasan. He died in 1157, and with him the Great Seljuk Empire effectively dissolved. His vast domed mausoleum at Merv survives as a monument of Seljuk architecture."
   ],
   "refs": [ { "label": "Wikipedia — Ahmad Sanjar", "url": "https://en.wikipedia.org/wiki/Ahmad_Sanjar" } ],
@@ -2331,7 +2331,7 @@ window.ENRICH = {
   ],
   "body": [
    "Jalal al-Din Mangburni, son of Muhammad II, was the last Khwarazmshah and the bravest Iranian resistance leader against the Mongols. Where his father had fled, Jalal al-Din fought, winning a rare victory over a Mongol force at Parwan in 1221.",
-   "Cornered at last on the banks of the Indus, he is said to have spurred his horse off a cliff into the river and swum to safety — a feat that reportedly won even Genghis Khan’s admiration. He spent a decade fighting on across Iran and the Caucasus before he was killed in 1231."
+   "Cornered at last on the banks of the Indus, he is said to have spurred his horse off a cliff into the river and swum to safety — a feat that reportedly won even Genghis Khan’s admiration. He fought on for another decade, first from India and then across Iran and the Caucasus, before he was killed in 1231."
   ],
   "refs": [ { "label": "Wikipedia — Jalal al-Din Mangburni", "url": "https://en.wikipedia.org/wiki/Jalal_al-Din_Mangburni" } ],
   "related": [ "e189", "e191", "e151" ]
@@ -2527,7 +2527,7 @@ window.ENRICH = {
   ],
   "body": [
    "Naser al-Din Shah reigned for almost fifty years, the longest of any Qajar, straddling the collision of Iran with the modern world. His early years were marked by the reforms of his great chief minister Amir Kabir, who founded the Dar ol-Fonun polytechnic before the shah had him killed.",
-   "A curious and cultivated man — a keen diarist, painter and one of the first royal photographers — he travelled to Europe three times, yet his sale of concessions to foreign powers stirred deep resentment, most famously in the Tobacco Protest of 1890–92, when a nationwide boycast forced him to cancel a British monopoly. He was assassinated in 1896."
+   "A curious and cultivated man — a keen diarist, painter and one of the first royal photographers — he travelled to Europe three times, yet his sale of concessions to foreign powers stirred deep resentment, most famously in the Tobacco Protest of 1890–92, when a nationwide boycott forced him to cancel a British monopoly. He was assassinated in 1896."
   ],
   "refs": [ { "label": "Wikipedia — Naser al-Din Shah Qajar", "url": "https://en.wikipedia.org/wiki/Naser_al-Din_Shah_Qajar" } ],
   "related": [ "e211", "e206", "e212" ]
@@ -2540,7 +2540,7 @@ window.ENRICH = {
   ],
   "body": [
    "Mozaffar ad-Din Shah, a mild and ailing ruler, ran the state deep into debt with extravagant tours of Europe financed by foreign loans, deepening popular anger at Qajar misrule and foreign influence.",
-   "When merchants, clergy and reformers rose up in the Constitutional Revolution of 1906, he gave way: days before his death he signed the decree creating Iran’s first constitution and its first elected parliament, the Majlis — a landmark in the country’s political history."
+   "When merchants, clergy and reformers rose up in the Constitutional Revolution of 1906, he gave way: in August 1906 he decreed the creation of Iran’s first elected parliament, the Majlis, and days before his death he signed its first constitution — a landmark in the country’s political history."
   ],
   "refs": [ { "label": "Wikipedia — Mozaffar ad-Din Shah Qajar", "url": "https://en.wikipedia.org/wiki/Mozaffar_ad-Din_Shah_Qajar" } ],
   "related": [ "e212", "e205", "e207" ]
@@ -2634,7 +2634,7 @@ window.ENRICH = {
   ],
   "body": [
    "Mohammad Mossadegh was the popular nationalist statesman who, as prime minister in 1951, led the movement to nationalise the Anglo-Iranian Oil Company, asserting Iran’s right to control its own oil after decades of British domination. His stand made him a hero across the developing world.",
-   "Britain organised a boycott of Iranian oil, and in 1953 a coup backed by the American CIA and British MI6 (Operation Ajax) overthrew him and restored the Shah’s absolute power. Mossadegh spent the rest of his life under house arrest, but he remains an enduring symbol of Iranian nationalism and of the struggle for democracy and sovereignty."
+   "Britain organised a boycott of Iranian oil, and in 1953 a coup backed by the American CIA and British MI6 (Operation Ajax) overthrew him and restored the Shah’s absolute power. Mossadegh served three years in prison and spent the rest of his life under house arrest, but he remains an enduring symbol of Iranian nationalism and of the struggle for democracy and sovereignty."
   ],
   "refs": [ { "label": "Wikipedia — Mohammad Mosaddegh", "url": "https://en.wikipedia.org/wiki/Mohammad_Mosaddegh" } ],
   "related": [ "e209", "e216", "e212" ]
@@ -2646,7 +2646,7 @@ window.ENRICH = {
    { "file": "Sadegh-hedayat-grave.jpg", "alt": "Grave of Hedayat", "credit": "The grave of Sadegh Hedayat, Père Lachaise, Paris · Wikimedia Commons" }
   ],
   "body": [
-   "Sadegh Hedayat is widely regarded as the greatest modern Iranian prose writer and the father of the Persian short story. Educated in Europe and steeped in both Western literature and Iranian folklore, he brought modernist techniques and a piercing, often bleak sensibility to Persian fiction.",
+   "Sadegh Hedayat is widely regarded as the greatest modern Iranian prose writer and one of the founders of the modern Persian short story. Educated in Europe and steeped in both Western literature and Iranian folklore, he brought modernist techniques and a piercing, often bleak sensibility to Persian fiction.",
    "His masterpiece, ‘The Blind Owl’ (Buf-e Kur, 1936), a haunting, surreal novella, is one of the most celebrated works of 20th-century Iranian literature. A pessimist tormented by the gap between his vision and his society, he took his own life in Paris in 1951."
   ],
   "refs": [ { "label": "Wikipedia — Sadegh Hedayat", "url": "https://en.wikipedia.org/wiki/Sadegh_Hedayat" } ],
@@ -2673,7 +2673,7 @@ window.ENRICH = {
   ],
   "body": [
    "The Iranian Revolution of 1978–79 overthrew Mohammad Reza Shah and brought to an end some 2,500 years of Iranian monarchy. A vast coalition of religious, leftist, liberal and nationalist forces, drawing millions into the streets in strikes and demonstrations, united in opposition to the Shah’s autocratic rule, inequality and dependence on foreign powers.",
-   "The movement coalesced around the exiled cleric Ayatollah Ruhollah Khomeini, who returned in triumph in February 1979. A referendum that April established the Islamic Republic, a new order founded on the principle of clerical rule (velayat-e faqih) that transformed Iran’s government, society and place in the world — the point at which this atlas draws to a close."
+   "The movement coalesced around the exiled cleric Ayatollah Ruhollah Khomeini, who returned in triumph in February 1979. A referendum at the end of March established the Islamic Republic, and a constitution approved that December founded the new order on the principle of clerical rule (velayat-e faqih), an order that transformed Iran’s government, society and place in the world — the point at which this atlas draws to a close."
   ],
   "refs": [ { "label": "Wikipedia — Iranian Revolution", "url": "https://en.wikipedia.org/wiki/Iranian_Revolution" } ],
   "related": [ "e209", "e213", "e208" ]
@@ -2715,7 +2715,7 @@ window.ENRICH = {
   ],
   "body": [
    "The gold daric and its silver companion, the siglos, were the coinage of the Achaemenid empire, stamped with the image of the Great King as an archer. Among the first truly imperial currencies, they were trusted far beyond Iran's borders and are found in hoards across Anatolia, the Aegean, mainland Greece and Egypt.",
-   "The darics' influence on history was as much political as economic: Persian gold funded fleets and armies and bought the loyalty of Greek city-states, so that a Spartan king could grumble that he had been driven from Asia by 'ten thousand archers' — the figures stamped on Persian coins. These scattered coins trace the long financial reach of the Iranian empire."
+   "The darics' influence on history was as much political as economic: Persian gold funded fleets and armies and bought the loyalty of Greek city-states, so that, according to Plutarch, the Spartan king Agesilaus grumbled that he had been driven from Asia by 'ten thousand archers' — the figures stamped on Persian coins. These scattered coins trace the long financial reach of the Iranian empire."
   ],
   "refs": [ { "label": "Wikipedia — Daric", "url": "https://en.wikipedia.org/wiki/Daric" } ],
   "related": [ "e074", "e220", "e217" ]
@@ -2820,8 +2820,8 @@ window.ENRICH = {
    { "file": "Silver_bars_Spillings_Hoard_2.jpg", "alt": "Silver bars", "credit": "Silver ingots from the Spillings Hoard · Wikimedia Commons" }
   ],
   "body": [
-   "Unearthed on the island of Gotland in Sweden in 1999, the Spillings Hoard is the largest Viking silver treasure ever found — more than 14,000 coins and over 80 kilograms of silver. The overwhelming majority of the coins are Islamic dirhams, and among them are many struck by the Samanid dynasty of Persia and Central Asia.",
-   "The hoard, buried around 870 CE, is spectacular proof of the river trade that carried torrents of Iranian and Central Asian silver up the Volga and across the Baltic to Scandinavia, paid out for furs, amber and slaves. On a Swedish island, the coins of Nishapur, Samarkand and Bukhara ended their long journey from the Iranian world."
+   "Unearthed on the island of Gotland in Sweden in 1999, the Spillings Hoard is the largest Viking silver treasure ever found — more than 14,000 coins and some 67 kilograms of silver in all. The overwhelming majority of the coins are Islamic dirhams from the mints of the caliphate; the latest date from about 870, before the Samanids began striking their own silver.",
+   "The hoard, buried some time after 870 CE, is spectacular proof of the river trade that carried torrents of Islamic silver up the Volga and across the Baltic to Scandinavia, paid out for furs, amber and slaves — the same route by which Samanid dirhams from Nishapur, Samarkand and Bukhara would soon flow north from the Iranian world."
   ],
   "refs": [ { "label": "Wikipedia — Spillings Hoard", "url": "https://en.wikipedia.org/wiki/Spillings_Hoard" } ],
   "related": [ "e181", "e229", "e234" ]
@@ -2921,11 +2921,11 @@ window.ENRICH = {
    { "file": "The_Kiani_Crown_at_the_Treasury_of_National_Jewels.jpg", "alt": "The Kiani Crown", "credit": "The Kiani Crown · Wikimedia Commons" },
    { "file": "The_Daria-e_Noor_(Sea_of_Light)_Diamond_from_the_collection_of_the_national_jewels_of_Iran_at_Central_Bank_of_Islamic_Republic_of_Iran.jpg", "alt": "The Darya-ye Noor diamond", "credit": "The Darya-ye Noor (Sea of Light) diamond · Wikimedia Commons" },
    { "file": "Pahlavi_Crown.jpg", "alt": "The Pahlavi Crown", "credit": "The Pahlavi Crown · Wikimedia Commons" },
-   { "file": "Fath-Ali Shah, enthroned in a garden on the Naderi Throne, with two princes in attendance, receiving presents from Mirza Reza Qoli Nava'i.jpg", "alt": "The Naderi Throne", "credit": "Fath-Ali Shah enthroned on the jewelled Naderi (Peacock) Throne · Wikimedia Commons" }
+   { "file": "Fath-Ali Shah, enthroned in a garden on the Naderi Throne, with two princes in attendance, receiving presents from Mirza Reza Qoli Nava'i.jpg", "alt": "The Naderi Throne", "credit": "Fath-Ali Shah enthroned on the jewelled Naderi Throne · Wikimedia Commons" }
   ],
   "body": [
    "Kept in a vault beneath the Central Bank in Tehran, the Treasury of National Jewels is one of the most valuable collections of royal regalia on earth — a hoard assembled by the Safavid, Afsharid, Zand, Qajar and Pahlavi dynasties and long used to back the national currency.",
-   "Its centrepieces include the Naderi (Peacock) Throne; the Kiani Crown of the Qajars; the pink Darya-ye Noor ('Sea of Light'), one of the largest pink diamonds in the world, cut from the same great stone as the Koh-i-Noor; the Nur-ol-Ain tiara; and the Globe of Jewels, a terrestrial globe set with over 51,000 gemstones. Much of the collection traces back to the plunder Nader Shah brought from his invasion of Mughal India in 1739.",
+   "Its centrepieces include the Naderi Throne, a jewelled throne of the early Qajar period; the Kiani Crown of the Qajars; the pink Darya-ye Noor ('Sea of Light'), one of the largest pink diamonds in the world, probably cut, together with the Nur-ol-Ain diamond, from the 'Great Table' that Tavernier saw in India in 1642; the Nur-ol-Ain tiara; and the Globe of Jewels, a terrestrial globe set with over 51,000 gemstones. Much of the collection traces back to the plunder Nader Shah brought from his invasion of Mughal India in 1739.",
    "The treasury is a dazzling record of Iranian craftsmanship and the wealth of its courts, a complement to the ancient collections of the National Museum a short distance away."
   ],
   "refs": [ { "label": "Wikipedia — Iranian Crown Jewels", "url": "https://en.wikipedia.org/wiki/Iranian_Crown_Jewels" } ],
@@ -2958,7 +2958,7 @@ window.ENRICH = {
    { "file": "Master of Animals, 9th-8th Century BCE, Luristan, British Museum.jpg", "alt": "Luristan bronze", "credit": "A Luristan bronze 'Master of Animals', 9th–8th c. BCE · British Museum · Wikimedia Commons" }
   ],
   "body": [
-   "The British Museum holds one of the finest collections of ancient Iranian art outside Iran. Its most celebrated Persian object is the Cyrus Cylinder — the clay barrel inscribed with Cyrus the Great's proclamation after taking Babylon in 539 BCE, often called the first charter of its kind.",
+   "The British Museum holds one of the finest collections of ancient Iranian art outside Iran. Its most celebrated Persian object is the Cyrus Cylinder — the clay barrel inscribed with Cyrus the Great's proclamation after taking Babylon in 539 BCE, popularly hailed as the first charter of human rights, a modern reading that scholars regard as anachronistic.",
    "Alongside it stand the Oxus Treasure, the richest surviving hoard of Achaemenid gold and silver; Achaemenid reliefs and glazed bricks; and extensive holdings of Elamite, Parthian and Sasanian art, seals and coins. The museum's Islamic collections add Persian ceramics, metalwork and manuscripts.",
    "Assembled from excavation, purchase and the great 19th-century expeditions, the Persian galleries make the museum a key destination for understanding ancient Iran — even as the display of objects such as the Cyrus Cylinder continues to raise questions of cultural ownership."
   ],
@@ -2993,7 +2993,7 @@ window.ENRICH = {
   ],
   "body": [
    "The Louvre's Department of Near Eastern Antiquities grew out of the French excavations at Susa, and its Persian galleries are among the richest anywhere. The star attractions are the glazed-brick friezes from the palace of Darius the Great at Susa — the famous procession of royal guards, the 'Immortals', in richly patterned robes, and panels of striding lions and winged bulls.",
-   "The museum also displays a colossal bull-headed column capital from the Apadana at Susa, the statue of Darius (shared with Tehran in casts), Elamite masterpieces such as the bronze statue of Queen Napir-Asu, and large collections of Luristan bronzes, Sasanian silver and Islamic Persian art. The nearby Code of Hammurabi was itself found at Susa, carried there as war booty in antiquity.",
+   "The museum also displays a colossal bull-headed column capital from the Apadana at Susa, Elamite masterpieces such as the bronze statue of Queen Napir-Asu, and large collections of Luristan bronzes, Sasanian silver and Islamic Persian art. The nearby Code of Hammurabi was itself found at Susa, carried there as war booty in antiquity.",
    "A whole suite of galleries thus walks the visitor from ancient Elam through the splendour of the Achaemenid court."
   ],
   "refs": [ { "label": "Wikipedia — Louvre", "url": "https://en.wikipedia.org/wiki/Louvre" } ],
@@ -3010,7 +3010,7 @@ window.ENRICH = {
   ],
   "body": [
    "The State Hermitage in Saint Petersburg, founded by Catherine the Great in 1764, holds the world's greatest collection of Sasanian silver. Dozens of gilded plates showing kings hunting and enthroned, together with ewers and bowls, were gathered from the Perm and Ural regions of Russia, where they had been traded north for furs and preserved for over a thousand years.",
-   "The museum is also home to the Pazyryk Carpet — the oldest knotted-pile carpet in the world, of Achaemenid design, found frozen in a Scythian tomb in the Altai — along with the astonishing organic finds from the same burials: felts, saddles, a horse mask and textiles. Its Oriental collections add Achaemenid metalwork, Central Asian art and Islamic Persian material.",
+   "The museum is also home to the Pazyryk Carpet — probably the oldest surviving knotted-pile carpet in the world, found frozen in a Scythian tomb in the Altai; its designs recall Achaemenid art, though where it was woven (Persia, Armenia or elsewhere) is debated. With it are the astonishing organic finds from the same burials: felts, saddles, a horse mask and textiles. Its Oriental collections add Achaemenid metalwork, Central Asian art and Islamic Persian material.",
    "For Sasanian art in particular, the Hermitage is the indispensable collection, holding more royal silver than Iran itself."
   ],
   "refs": [ { "label": "Wikipedia — Hermitage Museum", "url": "https://en.wikipedia.org/wiki/Hermitage_Museum" } ],
@@ -3038,7 +3038,7 @@ window.ENRICH = {
   "gallery": [
    { "file": "Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg", "alt": "The Met", "credit": "The Metropolitan Museum of Art, New York · Wikimedia Commons" },
    { "file": "Plate_with_a_hunting_scene_from_the_tale_of_Bahram_Gur_and_Azadeh_MET_DT1634.jpg", "alt": "Sasanian plate", "credit": "Sasanian plate of Bahram Gur and Azadeh, The Met · Wikimedia Commons" },
-   { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Bust of Shapur II", "credit": "Silver bust of Shapur II, The Met · Wikimedia Commons" },
+   { "file": "Bust_of_Shapur_II_the_Great_in_the_Metropolitan_Museum_of_Art.jpg", "alt": "Head of a Sasanian king", "credit": "Silver head of a Sasanian king, perhaps Shapur II, The Met · Wikimedia Commons" },
    { "file": "Inkwell Nishapur MET 40-170-116.jpg", "alt": "Nishapur inkwell", "credit": "Early Islamic inkwell excavated by the Met at Nishapur · The Met · Wikimedia Commons" },
    { "file": "\"Khusrau Parviz's Charge against Bahram Chubina\", Folio 707v from the Shahnama (Book of Kings) of Shah Tahmasp MET DP120257.jpg", "alt": "Shahnameh of Shah Tahmasp folio", "credit": "A folio from the royal Shahnameh of Shah Tahmasp · The Met · Wikimedia Commons" }
   ],
@@ -3155,7 +3155,7 @@ window.ENRICH = {
  "e252": {
   "body": [
    "Within months of Abu Muslim's murder, a Zoroastrian noble named Sunpadh (Sinbad) rose in revolt near Nishapur in 755, vowing to avenge him. Gathering followers from among both Zoroastrians and discontented Muslims, he seized the treasure Abu Muslim had left at Rey and marched against the caliph's forces.",
-   "The rising blended several currents — personal loyalty to Abu Muslim, Zoroastrian hopes of a return of the old order, and the egalitarian dreams of the Mazdakite tradition. It lasted only about seventy days before the Abbasid army crushed it, but it set the pattern for the religiously-tinged Iranian revolts of the century that followed."
+   "The rising blended several currents — personal loyalty to Abu Muslim, Zoroastrian hopes of a return of the old order, and, if the later hostile accounts are to be believed, the egalitarian dreams of the Mazdakite tradition. It lasted only about seventy days before the Abbasid army crushed it, but it set the pattern for the religiously-tinged Iranian revolts of the century that followed."
   ],
   "refs": [ { "label": "Wikipedia — Sunpadh", "url": "https://en.wikipedia.org/wiki/Sunpadh" } ],
   "related": [ "e251", "e255", "e259" ]
@@ -3180,7 +3180,7 @@ window.ENRICH = {
   "img": [ { "file": "Chronology_of_Ancient_Nations,_Or.Ms.161,_f.93v.jpg", "alt": "Al-Biruni manuscript", "credit": "A folio of al-Biruni's ‘Chronology of Ancient Nations’, which records al-Muqanna · Wikimedia Commons" } ],
   "body": [
    "Hashim ibn Hakim, nicknamed al-Muqanna, ‘the Veiled One’, for the mask or veil he always wore — said to hide a disfigurement, or a light too dazzling to look upon — led a messianic revolt in Transoxiana from about 776. He claimed that the divine spirit, having passed through the prophets and through Abu Muslim, now dwelt in him.",
-   "His followers, the white-clad Sepid-Jamegan, joined these claims to the social teachings of Mazdak — the sharing of property and an end to the old inequalities. They held out for years in the hill fortresses between the Oxus and Samarkand against repeated Abbasid armies.",
+   "His followers, the white-clad Sepid-Jamegan, are said by hostile Muslim chroniclers to have joined these claims to the social teachings of Mazdak — the sharing of property and an end to the old inequalities. They held out for years in the hill fortresses between the Oxus and Samarkand against repeated Abbasid armies.",
    "When his last stronghold fell around 783, al-Muqanna is said to have chosen death over surrender. His memory lingered long in Central Asia, and the Veiled Prophet of Khorasan later entered European Romantic literature through Thomas Moore's ‘Lalla Rookh’."
   ],
   "refs": [ { "label": "Wikipedia — Al-Muqanna", "url": "https://en.wikipedia.org/wiki/Al-Muqanna" } ],
@@ -3220,7 +3220,7 @@ window.ENRICH = {
   ],
   "body": [
    "Babak Khorramdin led the longest and most formidable of all the risings against the caliphate. From about 816 he headed the Khorram-dini — the ‘glad religion’, an egalitarian faith descended from Mazdak that preached justice, the sharing of goods and the return of the old Iranian order — and turned the mountains of Azerbaijan, from his fortress of Badd (Qal'eh Babak), into a realm of his own.",
-   "For more than twenty years he defeated army after army sent against him by the caliph al-Mu'tasim, inflicting some of the heaviest defeats the Abbasids ever suffered. He was brought down at last not by an Arab but by Afshin, the Iranian prince of Ushrusana in caliphal service, who besieged and stormed Badd in 837. Babak was carried to Samarra and executed with great cruelty in 838.",
+   "For more than twenty years he defeated army after army sent against him by the caliphs al-Ma'mun and al-Mu'tasim, inflicting some of the heaviest defeats the Abbasids ever suffered. He was brought down at last not by an Arab but by Afshin, the Iranian prince of Ushrusana in caliphal service, who besieged and stormed Badd in 837. Babak was carried to Samarra and executed with great cruelty in 838.",
    "His memory has been claimed in many ways — by the medieval chroniclers as a dangerous heretic, and in modern times as a hero of resistance in both Iran and the Republic of Azerbaijan. The ruin of his cliff-top castle above Kalibar is today a place of pilgrimage."
   ],
   "refs": [ { "label": "Wikipedia — Babak Khorramdin", "url": "https://en.wikipedia.org/wiki/Babak_Khorramdin" } ],
@@ -3258,7 +3258,7 @@ window.ENRICH = {
    { "file": "Turkey.Konya008.jpg", "alt": "Rumi's tomb", "credit": "Rumi’s tomb under the green dome, Konya · Wikimedia Commons" }
   ],
   "body": [
-   "Jalal al-Din Muhammad, called Mowlana (“our master”) and in the West Rumi, was born near Balkh and settled in Konya in Anatolia. His meeting with the wandering mystic Shams-e Tabrizi transformed him into an ecstatic poet of divine love.",
+   "Jalal al-Din Muhammad, called Mowlana (“our master”) and in the West Rumi, was born at Wakhsh in the Balkh region (in present-day Tajikistan) and settled in Konya in Anatolia. His meeting with the wandering mystic Shams-e Tabrizi transformed him into an ecstatic poet of divine love.",
    "His vast Masnavi is often called “the Persian Qur’an”, and the Mevlevi order he inspired is known for its meditative whirling dance. Centuries on, he is among the most widely read poets in the world."
   ],
   "refs": [ { "label": "Encyclopædia Iranica — Rumi", "url": "https://www.iranicaonline.org/articles/rumi" }, { "label": "Wikipedia — Rumi", "url": "https://en.wikipedia.org/wiki/Rumi" } ],
@@ -3274,7 +3274,7 @@ window.ENRICH = {
   ],
   "body": [
    "Saadi of Shiraz travelled for decades across the Islamic world before returning home to write his two masterpieces: the Bustan (“Orchard”), in verse, and the Golestan (“Rose Garden”), a blend of prose and poetry. Both mix worldly wisdom, wit and moral tales.",
-   "His humane vision endures in the lines beginning “The children of Adam are limbs of one body” — verses associated with the entrance of the United Nations."
+   "His humane vision endures in the lines beginning “The children of Adam are limbs of one body” — verses woven into a carpet installed at the United Nations headquarters in 2005 (the popular belief that they are inscribed over its entrance is unfounded)."
   ],
   "refs": [ { "label": "Encyclopædia Iranica — Saʿdi", "url": "https://www.iranicaonline.org/articles/sadi-sirazi" }, { "label": "Wikipedia — Saadi Shirazi", "url": "https://en.wikipedia.org/wiki/Saadi_Shirazi" } ],
   "related": [ "e154", "e152", "e183" ]
@@ -3326,9 +3326,9 @@ window.ENRICH = {
 
  "e262": {
   "body": [
-   "Untash-Napirisha ('the one pleasing to Napirisha') was king of Elam during the Kidinuid dynasty of the Middle Elamite period. Son of Humban-numena, he ruled from approximately 1275 to 1240 BCE. His great ambition was to create an entirely new sacred city — Dur-Untash ('Fortress of Untash') — on the Khuzestan plain between Susa and Anshan, dedicated to the supreme god Inshushinak but incorporating shrines to deities of both the highland (Anshan) and lowland (Susa) traditions, an act of political as much as religious diplomacy.",
-   "The centrepiece was the great ziggurat, 105 metres per side at its base and originally rising through five stages to a height of perhaps 52 metres. Every single brick — tens of thousands of them — was stamped with Untash-Napirisha's name and titles in Elamite cuneiform. The site was never fully completed: the outer court temples were unfinished when he died, perhaps suggesting the project outlasted its patron.",
-   "Chogha Zanbil (as the site is known today) was never densely inhabited and fell into disuse after the Assyrian sack of Susa in 647 BCE. It remained buried until excavated by Roman Ghirshman (1951–1962). It is the best-preserved ziggurat in the world and was designated a UNESCO World Heritage Site in 1979 — the first Iranian site to be so honoured."
+   "Untash-Napirisha ('the one pleasing to Napirisha') was king of Elam during the Igihalkid dynasty of the Middle Elamite period. Son of Humban-numena, he ruled from approximately 1275 to 1240 BCE. His great ambition was to create an entirely new sacred city — Dur-Untash ('Fortress of Untash') — on the Khuzestan plain between Susa and Anshan, dedicated to the supreme god Inshushinak but incorporating shrines to deities of both the highland (Anshan) and lowland (Susa) traditions, an act of political as much as religious diplomacy.",
+   "The centrepiece was the great ziggurat, 105 metres per side at its base and originally rising through five stages to a height of perhaps 52 metres. At regular intervals the courses included bricks inscribed with Untash-Napirisha's name and titles in Elamite cuneiform — more than five thousand have been found. The site was never fully completed: the outer court temples were unfinished when he died, perhaps suggesting the project outlasted its patron.",
+   "Chogha Zanbil (as the site is known today) was never densely inhabited and fell into disuse after the Assyrian sack of Susa in 647 BCE. It remained buried until excavated by Roman Ghirshman (1951–1962). It is the best-preserved ziggurat in the world and was designated a UNESCO World Heritage Site in 1979 — one of the first three Iranian sites to be so honoured, alongside Persepolis and Naqsh-e Jahan Square in Isfahan."
   ],
   "refs": [
    { "label": "Wikipedia — Untash-Napirisha", "url": "https://en.wikipedia.org/wiki/Untash-Napirisha" },
@@ -3340,8 +3340,8 @@ window.ENRICH = {
  "e263": {
   "body": [
    "Shutruk-Nahhunte I ('Protection of the god Nahhunte') was the founding king of the Shutrukid dynasty and the most powerful ruler of the Middle Elamite period, reigning approximately 1184–1155 BCE. His campaigns into Babylonia — then under the weakening Kassite dynasty — produced one of the greatest hauls of plunder in ancient Near Eastern history.",
-   "He carried back to Susa the Victory Stele of Naram-Sin (c. 2254–2218 BCE), the Law Code stele of Hammurabi, and the stele of Manishtusu, among others. Each was re-inscribed to record Shutruk-Nahhunte's 'donation' to Inshushinak. His inscription on the Hammurabi stele reads: 'I subdued [the land]... and carried it off to Elam.' These objects — rediscovered by Jacques de Morgan's excavations at Susa in 1901 — are now among the prize possessions of the Louvre.",
-   "His son Kutir-Nahhunte deposed the last Kassite king of Babylon, bringing Mesopotamian kingship briefly under Elamite control. Shutruk-Nahhunte's conquests represent the high-water mark of Elamite political power in Mesopotamia — a dominance that would not recur before Assyrian pressure reversed the balance a century later."
+   "He carried back to Susa the Victory Stele of Naram-Sin (c. 2254–2218 BCE), the Law Code stele of Hammurabi, and the stele of Manishtusu, among others. On the Naram-Sin stele he added an Elamite inscription recording that, with the help of Inshushinak, he had taken it from Sippar and brought it to Elam; on the Hammurabi stele several columns of the laws were erased, apparently for a similar text that was never carved. These objects — rediscovered by Jacques de Morgan's excavations at Susa between 1898 and 1902 — are now among the prize possessions of the Louvre.",
+   "His son Kutir-Nahhunte deposed the last Kassite king of Babylon, bringing Mesopotamian kingship briefly under Elamite control. Shutruk-Nahhunte's conquests represent the high-water mark of Elamite political power in Mesopotamia — a dominance that the Babylonian counter-attack of Nebuchadnezzar I reversed within a few decades."
   ],
   "refs": [
    { "label": "Wikipedia — Shutruk-Nahhunte", "url": "https://en.wikipedia.org/wiki/Shutruk-Nahhunte" },
@@ -3352,9 +3352,9 @@ window.ENRICH = {
 
  "e264": {
   "body": [
-   "Cyaxares (Old Iranian: Huvakhshtra) was son of Phraortes and grandson of Deioces, the traditional founder of the Median kingdom. He is the first Median ruler for whom there is substantial historical evidence, and he transformed what had been a loose confederacy of Iranian-speaking tribes into the first true empire of the Iranian plateau.",
-   "His key innovation was the reorganization of the army: instead of the traditional tribal levy where each clan fought together, he separated soldiers by weapon type — spearmen, archers, cavalry — creating a professional, tactically flexible force. This reform made the Median army the most effective in the Near East.",
-   "His great triumph came in 612 BCE. In alliance with Nabopolassar of Babylon, he besieged and destroyed Nineveh — capital of the Assyrian Empire that had terrorized the Near East for two centuries. The city was so thoroughly burned and buried that Alexander the Great, marching past in 331 BCE, did not know what the mound was. Cyaxares also fought Lydia to the west; a solar eclipse in 585 BCE during one battle is said to have caused both sides to negotiate — the peace cemented by his daughter's marriage to the Lydian prince Astyages's son. He died around 585 BCE, leaving his son Astyages an empire from Anatolia to the edges of the Iranian plateau."
+   "Cyaxares (Old Iranian: Huvakhshtra) was son of Phraortes and grandson of Deioces, the traditional founder of the Median kingdom. He is the first Median ruler for whom there is substantial historical evidence, and in the traditional account he transformed what had been a loose confederacy of Iranian-speaking tribes into the first true empire of the Iranian plateau — though how unified and lasting this Median 'empire' was is debated.",
+   "According to Herodotus, his key innovation was the reorganization of the army: instead of the traditional tribal levy where each clan fought together, he separated soldiers by weapon type — spearmen, archers, cavalry. Modern writers often see in this the making of a more flexible, effective fighting force.",
+   "His great triumph came in 612 BCE. In alliance with Nabopolassar of Babylon, he besieged and destroyed Nineveh — capital of the Assyrian Empire that had terrorized the Near East for two centuries. Two centuries later, when the Greek soldier Xenophon passed the ruins in 401 BCE, he described them as 'Mespila', a deserted city once inhabited by the Medes, without naming Nineveh. Cyaxares also fought Lydia to the west; a solar eclipse in 585 BCE during one battle is said to have caused both sides to negotiate — the peace cemented, according to Herodotus, by the marriage of the Lydian king Alyattes's daughter Aryenis to Cyaxares's son Astyages. He died around 585 BCE, leaving his son Astyages an empire from Anatolia to the edges of the Iranian plateau."
   ],
   "refs": [
    { "label": "Wikipedia — Cyaxares", "url": "https://en.wikipedia.org/wiki/Cyaxares" },
@@ -3365,7 +3365,7 @@ window.ENRICH = {
 
  "e265": {
   "body": [
-   "Astyages (Old Iranian: Ishtumegu) was the son of Cyaxares and the last king of the Medes (reigned c. 585–550 BCE). He inherited the largest empire west Asia had known to that point, but his reign would end in betrayal and conquest.",
+   "Astyages (Babylonian: Ishtumegu) was the son of Cyaxares and the last king of the Medes (reigned c. 585–550 BCE). He inherited the largest empire west Asia had known to that point, but his reign would end in betrayal and conquest.",
    "According to Herodotus, Astyages twice dreamed that his descendants would rule Asia — and in trying to prevent the prophecy, he brought it about. He married his daughter Mandane to the Persian vassal Cambyses I of Anshan, keeping the offspring of a great royal line subordinate. The child born of that marriage was Cyrus. When Cyrus rebelled in 550 BCE, Astyages sent his general Harpagus to crush him — but Harpagus, nursing a private grievance against Astyages (the king had once served him his own son at a banquet), defected with the Median army to Cyrus.",
    "Astyages was captured and brought before his grandson. Cyrus — in a decision that defined his reputation for clemency — spared Astyages's life. The former Median king lived out his days at the Achaemenid court, a symbol of the continuity Cyrus wished to project between Median and Persian power. The transfer was presented less as a conquest than as a change of dynasty within a continuous Iranian imperial tradition."
   ],
@@ -3382,9 +3382,9 @@ window.ENRICH = {
    { "file": "Pasargad_Tomb_Cyrus3.jpg", "alt": "Tomb of Cyrus the Great at Pasargadae", "credit": "Tomb of Cyrus the Great, Pasargadae · Wikimedia Commons" }
   ],
   "body": [
-   "Cyrus II, known to history as Cyrus the Great, was born around 600 BCE to Cambyses I, king of Anshan (a vassal of the Median Empire), and Mandane, daughter of the Median king Astyages. He grew up at the Median court, absorbing both Persian and Median traditions. When he became king of Anshan in 559 BCE, he was a relatively minor regional ruler in the shadow of the Median Empire — within a decade he had overturned the entire world order of the Near East.",
-   "In 550 BCE he defeated and captured his grandfather Astyages of Media (whom he treated with honour). In 547 BCE he defeated Croesus of Lydia — reputedly the world's richest king — at Sardis, adding all of Anatolia to his empire. In 539 BCE his armies entered Babylon without a battle: the city opened its gates, and Cyrus was welcomed as a liberator from the unpopular Babylonian king Nabonidus. The famous Cyrus Cylinder, a clay document found at Babylon in 1879, records his restoration of temples and peoples — the Judean exiles were permitted to return to Jerusalem and rebuild their temple, an event recorded in the Hebrew Bible (Ezra 1:1–4). Isaiah calls him 'the anointed of the Lord' (45:1).",
-   "His empire stretched from the Aegean to the Indus, from the Caucasus to the Persian Gulf — the largest the world had seen. He fell in battle against the Massagetae nomads of Central Asia in 530 BCE. According to Herodotus, their queen Tomyris placed his severed head in a skin full of blood, saying 'You thirsted for blood; now drink your fill.' He was buried at Pasargadae in a plain stone tomb that survived two and a half millennia; when Alexander visited it, the inscription reportedly read: 'O man, whoever you are and wherever you come from — for I know you will come — I am Cyrus, son of Cambyses, who founded the Persian Empire. Do not begrudge me this little earth that covers my body.'"
+   "Cyrus II, known to history as Cyrus the Great, was born around 600 BCE to Cambyses I, king of Anshan (a vassal of the Median Empire), and Mandane, daughter of the Median king Astyages. Herodotus tells a largely legendary story of his childhood: raised in secret by a herdsman, then recognized by Astyages. When he became king of Anshan in 559 BCE, he was a relatively minor regional ruler in the shadow of the Median Empire — within a decade he had overturned the entire world order of the Near East.",
+   "In 550 BCE he defeated and captured his grandfather Astyages of Media (whom he treated with honour). Probably in the 540s BCE (traditionally 547) he defeated Croesus of Lydia — reputedly the world's richest king — at Sardis, adding all of Anatolia to his empire. In 539 BCE his armies entered Babylon without a battle: the city opened its gates, and, in Cyrus's own account, he was welcomed as a liberator from the unpopular Babylonian king Nabonidus. The famous Cyrus Cylinder, a clay document found at Babylon in 1879, records his restoration of temples and peoples in Mesopotamia; it does not mention the Judeans, but the Hebrew Bible records that the Judean exiles were permitted to return to Jerusalem and rebuild their temple (Ezra 1:1–4). Isaiah calls him 'the anointed of the Lord' (45:1).",
+   "His empire stretched from the Aegean to the Indus, from the Caucasus to the Persian Gulf — the largest the world had seen. He died in 530 BCE on campaign in Central Asia — according to Herodotus in battle against the Massagetae nomads, though other ancient writers tell it differently. According to Herodotus, their queen Tomyris placed his severed head in a skin full of blood, saying 'You thirsted for blood; now drink your fill.' He was buried at Pasargadae in a plain stone tomb that survived two and a half millennia; when Alexander visited it, the inscription reportedly read: 'O man, whoever you are and wherever you come from — for I know you will come — I am Cyrus, son of Cambyses, who founded the Persian Empire. Do not begrudge me this little earth that covers my body.'"
   ],
   "refs": [
    { "label": "Wikipedia — Cyrus the Great", "url": "https://en.wikipedia.org/wiki/Cyrus_the_Great" },
@@ -3398,7 +3398,7 @@ window.ENRICH = {
   "body": [
    "Cambyses II was born around 558 BCE at Pasargadae, son of Cyrus the Great and Cassandane. When Cassandane died, Cyrus declared a period of six days' national mourning — an unusual expression of personal grief from a king. Cambyses served as his father's co-regent in Babylon from 538 BCE, learning the workings of empire before inheriting it in 530 BCE.",
    "His great achievement was the conquest of Egypt in 525 BCE. At the Battle of Pelusium he defeated Pharaoh Psamtik III with the help of Greek mercenaries, Phoenician sailors, and reportedly a psychological stratagem involving cats sacred to the Egyptians. He was crowned pharaoh in full Egyptian style, adopted the cartouche name Mesuti-Ra ('Son of Re'), and was recognized by Egyptian priests as the legitimate successor to the pharaonic line. His expedition into Nubia met supply problems; a planned campaign against Carthage was abandoned when the Phoenician fleet refused to fight their colonists.",
-   "In 522 BCE news reached him that a pretender named Gaumata — claiming to be his brother Bardiya (Smerdis), whom Cambyses had secretly had murdered — had seized power in Persia. Cambyses died on his return march, at Ecbatana in Syria, of an infected sword wound (accidentally self-inflicted, according to Herodotus) or possibly by his own hand. The mystery of his death and the question of whether Bardiya/Smerdis was real or a fiction were debated for centuries. His reign left the empire intact and Egypt firmly in Persian hands."
+   "In 522 BCE news reached him that a man whom Darius later called the pretender Gaumata — claiming to be his brother Bardiya (Smerdis), whom, according to Darius, Cambyses had secretly had murdered — had seized power in Persia. Cambyses died on his return march, at Ecbatana in Syria, of an infected sword wound (accidentally self-inflicted, according to Herodotus) or possibly by his own hand. The mystery of his death and the question of whether Bardiya/Smerdis was real or a fiction were debated for centuries. His reign left the empire intact and Egypt firmly in Persian hands."
   ],
   "refs": [
    { "label": "Wikipedia — Cambyses II", "url": "https://en.wikipedia.org/wiki/Cambyses_II" }
@@ -3412,8 +3412,8 @@ window.ENRICH = {
    { "file": "Darius_I_the_Great's_inscription.jpg", "alt": "Darius inscription detail", "credit": "Detail of the Bisotun inscription of Darius I · Wikimedia Commons" }
   ],
   "body": [
-   "Darius I was born around 550 BCE, son of Hystaspes (Vistaspa), satrap of Parthia and Bactria, and of a mother whose name is not recorded. He was of Achaemenid lineage — tracing his descent from Teispes, the ancestor he shared with Cyrus — but not of Cyrus's direct line. He was serving as a royal bodyguard with Cambyses in Egypt when the pretender Gaumata seized the throne in 522 BCE.",
-   "Together with six Persian nobles, Darius organized the conspiracy that killed Gaumata and seized the throne. What followed was a year of brutal civil war recorded on the great cliff at Bisotun: nineteen revolts in nineteen battles — in Persia, Media, Elam, Babylonia, Bactria, Scythia and Margiana simultaneously — all suppressed. The Bisotun inscription, carved 100 metres above the road in three languages (Old Persian, Elamite, Babylonian), was the text that unlocked cuneiform when deciphered by Henry Rawlinson in the 1840s.",
+   "Darius I was born around 550 BCE, son of Hystaspes (Vistaspa), who commanded in Parthia, and of a mother whose name is not recorded. He was of Achaemenid lineage — tracing his descent from Teispes, the ancestor he shared with Cyrus — but not of Cyrus's direct line. He was serving as a royal bodyguard with Cambyses in Egypt when the pretender Gaumata seized the throne in 522 BCE.",
+   "Together with six Persian nobles, Darius organized the conspiracy that killed Gaumata and seized the throne. What followed was a year of brutal civil war recorded on the great cliff at Bisotun: nineteen battles against nine rebel kings — in Persia, Media, Elam, Babylonia, Parthia, Margiana, Scythia and elsewhere — all won, by Darius's own account. The Bisotun inscription, carved 100 metres above the road in three languages (Old Persian, Elamite, Babylonian), was the text that unlocked cuneiform when deciphered by Henry Rawlinson in the 1840s.",
    "Darius then built the empire into a structured system: 20 satrapies with fixed annual tribute assessed by productivity, a network of roads linking every corner (the Royal Road from Susa to Sardis was 2,700 km and took a royal courier seven days), standardized weights and coinage (the gold daric), and a postal relay system. He founded Persepolis as the ceremonial capital, adding Susa, Ecbatana and Babylon as seasonal courts. His invasion of mainland Greece failed at Marathon in 490 BCE. He died in 486 BCE, still preparing a second expedition, and was buried in the rock-cut tomb at Naqsh-e Rostam."
   ],
   "refs": [
@@ -3425,9 +3425,9 @@ window.ENRICH = {
 
  "e269": {
   "body": [
-   "Xerxes I was born around 519 BCE in Persia, son of Darius I and Atossa — herself a daughter of Cyrus the Great, making Xerxes doubly Achaemenid. His mother's royal blood was the decisive factor in his selection as crown prince over his older brothers (born before Darius became king), a choice that caused lasting resentment.",
-   "His reign began with revolts: Egypt in 484 BCE was suppressed harshly; Babylon in 482 BCE saw its great temple of Marduk dismantled and the sacred golden statue of Bel-Marduk melted down — a deliberate break from the religious conciliation of Cyrus and Darius. Then came the great invasion of Greece (480 BCE): an army Herodotus describes with legendary numbers crossed the Hellespont on a bridge of boats, passed Thermopylae where Leonidas and 300 Spartans held the pass, burned Athens, and suffered naval defeat at the Battle of Salamis when the Athenian general Themistocles lured the Persian fleet into a narrow channel. The following summer the Persian land army was defeated at Plataea and the invasion abandoned.",
-   "Xerxes turned from conquest to building. At Persepolis his additions include the Gate of All Nations (inscribed in three languages 'I, Xerxes, great king'), the magnificent Apadana reliefs showing tribute-bearers from all nations, and the Throne Hall (Hundred-Column Hall). His assassination in 465 BCE by the commander Artabanus and the eunuch Aspamitres in his own bedchamber was the first act of regicide in Achaemenid history."
+   "Xerxes I was born around 519 BCE in Persia, son of Darius I and Atossa — herself a daughter of Cyrus the Great, making Xerxes doubly Achaemenid. According to Herodotus, his mother's royal blood was the decisive factor in his selection as crown prince over his older brothers (born before Darius became king), a choice disputed by the eldest of them, Artobazanes.",
+   "His reign began with revolts: Egypt in 484 BCE was suppressed harshly; Babylon rebelled in 482 BCE, and Greek writers claim that Xerxes then damaged the great temple of Marduk and carried off a golden statue — though several historians (among them Amélie Kuhrt) doubt that he broke so sharply with the religious conciliation of Cyrus and Darius. Then came the great invasion of Greece (480 BCE): an army Herodotus describes with legendary numbers crossed the Hellespont on a bridge of boats, forced the pass of Thermopylae (held, by Herodotus's count, by several thousand Greeks under the Spartan king Leonidas, 300 of them Spartans), burned Athens, and suffered naval defeat at the Battle of Salamis when — as Herodotus tells it — the Athenian general Themistocles lured the Persian fleet into a narrow channel with a deceptive message. The following summer the Persian land army was defeated at Plataea and the invasion abandoned.",
+   "Xerxes turned from conquest to building. At Persepolis his additions include the Gate of All Nations (inscribed in three languages 'I, Xerxes, great king'), the completion of the Apadana begun by Darius, with its magnificent reliefs showing tribute-bearers from all nations, and the Throne Hall (Hundred-Column Hall). He was assassinated in 465 BCE by the commander Artabanus with the help of the eunuch Aspamitres, according to Greek sources (Ctesias, Aristotle) that disagree on the details."
   ],
   "refs": [
    { "label": "Wikipedia — Xerxes I", "url": "https://en.wikipedia.org/wiki/Xerxes_I" },
@@ -3439,8 +3439,8 @@ window.ENRICH = {
  "e270": {
   "body": [
    "Artaxerxes I was born around 483 BCE, the third son of Xerxes I. After his father's assassination he executed the murderers and eliminated his brothers who challenged him. The Greeks called him 'Makrocheir' — Longimanus, or Long-hand — whether referring to a physical asymmetry or the long reach of his power.",
-   "His 40-year reign (465–424 BCE) was the longest of the Achaemenid high period and largely peaceful. He concluded the Peace of Callias with Athens around 449 BCE, formally ending the Persian Wars; Greece was to remain autonomous while the Aegean cities would be Persian. He employed Ezra the scribe and Nehemiah as governors of Judah, granting them authority to rebuild Jerusalem's walls — events attested in the Hebrew Bible (Nehemiah 2:1–8). His court physician was Ctesias of Cnidus, who later wrote a history of Persia from memory.",
-   "The Persepolis Fortification Tablets — some 30,000 clay tablets recording rations, travel orders and administrative accounts in Elamite — date largely from his reign (509–458 BCE) and constitute our most detailed window into the daily workings of the Achaemenid administration. He died in 424 BCE; within months, two of his sons were killed in succession struggles, leaving the throne to Darius II."
+   "His 40-year reign (465–424 BCE) was the longest of the Achaemenid high period and largely peaceful. Around 449 BCE a peace with Athens — the 'Peace of Callias', whose very existence historians still debate — is said to have formally ended the Persian Wars. According to the Hebrew Bible he sent the scribe Ezra to Jerusalem (some scholars place Ezra under Artaxerxes II instead) and appointed Nehemiah governor of Judah, with authority to rebuild Jerusalem's walls (Nehemiah 2:1–8).",
+   "The Persepolis administrative tablets, which record rations, travel orders and administrative accounts in Elamite, mostly predate his reign: the Fortification Tablets date from 509–493 BCE under Darius I, and only the Treasury Tablets (492–457 BCE) reach into his early years. Together they constitute our most detailed window into the daily workings of the Achaemenid administration. He died in 424 BCE; within months, two of his sons were killed in succession struggles, leaving the throne to Darius II."
   ],
   "refs": [
    { "label": "Wikipedia — Artaxerxes I", "url": "https://en.wikipedia.org/wiki/Artaxerxes_I" }
@@ -3450,7 +3450,7 @@ window.ENRICH = {
 
  "e271": {
   "body": [
-   "Darius II was born around 457 BCE, an illegitimate son of Artaxerxes I by a Babylonian concubine. He came to the throne in 423 BCE under the name Ochus, after the deaths of Xerxes II (murdered after 45 days) and Sogdianus (murdered after six months) — both legitimate sons of Artaxerxes I. He ruled jointly with his powerful wife and half-sister Parysatis.",
+   "Darius II was born around 457 BCE, an illegitimate son of Artaxerxes I by a Babylonian concubine. Known until then as Ochus, he came to the throne in 423 BCE after the deaths of Xerxes II (murdered after 45 days), Artaxerxes I's only legitimate son, and Sogdianus (murdered after six months), like Ochus a son by a Babylonian concubine. He ruled jointly with his powerful wife and half-sister Parysatis.",
    "His reign (423–404 BCE) coincided with the Peloponnesian War between Athens and Sparta. Darius exploited the conflict with great skill: through the satrap Tissaphernes and later through his younger son Cyrus the Younger (whom he appointed to command the Aegean satrapy), he funded first one side then the other, keeping Greece divided. The Spartans eventually received Persian gold sufficient to build the fleet that defeated Athens in 404 BCE — the year Darius himself died.",
    "Parysatis was the dominant political figure of his reign, engineering the downfall of nobles she distrusted and working to position her favourite son Cyrus the Younger (rather than the elder Artaxerxes) as heir. When Darius died, Artaxerxes II took the throne — and Parysatis spent the next years taking savage revenge on everyone connected with the subsequent death of Cyrus at Cunaxa (401 BCE)."
   ],
@@ -3464,7 +3464,7 @@ window.ENRICH = {
   "body": [
    "Artaxerxes II was born around 436 BCE, the eldest son of Darius II and Parysatis. His personal name was Arsaces. He reigned for 45 years (404–358 BCE) — the longest of any Achaemenid king — and was nicknamed 'Mnemon' (the Mindful) for his exceptional memory.",
    "His reign began with the most famous episode in late Achaemenid history: the revolt of his younger brother Cyrus the Younger, who assembled 10,000 Greek mercenary hoplites and marched from Sardis to claim the throne. At the Battle of Cunaxa (401 BCE) near Babylon, Cyrus was killed while charging his brother's position — but the Greek hoplites, who had routed the wing opposite them, were undefeated. Their march home through hostile Persia, Mesopotamia, Armenia and Anatolia was recorded by Xenophon in the Anabasis, the most famous military memoir of antiquity.",
-   "His mother Parysatis extracted savage revenge on the Persians who had betrayed Cyrus, poisoning Artaxerxes's own wife Stateira among others. The long reign also saw the King's Peace (387/386 BCE) with Sparta, which returned the Aegean Greek cities to Persian control; repeated Egyptian revolts that he failed to suppress; and a 'revolt of the satraps' in the 360s BCE. He introduced the goddess Anahita prominently into Achaemenid religious practice and built extensively at Susa and Ecbatana. He died in 358 BCE."
+   "His mother Parysatis extracted savage revenge on the Persians who had betrayed Cyrus, poisoning — according to Plutarch, who drew on Ctesias — Artaxerxes's own wife Stateira among others. The long reign also saw the King's Peace (387/386 BCE) with Sparta, which returned the Greek cities of Asia Minor, and Cyprus, to Persian control; repeated Egyptian revolts that he failed to suppress; and a 'revolt of the satraps' in the 360s BCE. He introduced the goddess Anahita prominently into Achaemenid religious practice and built extensively at Susa and Ecbatana. He died in 358 BCE."
   ],
   "refs": [
    { "label": "Wikipedia — Artaxerxes II", "url": "https://en.wikipedia.org/wiki/Artaxerxes_II" }
@@ -3475,8 +3475,8 @@ window.ENRICH = {
  "e273": {
   "body": [
    "Artaxerxes III was born around 425 BCE, son of Artaxerxes II. When he came to the throne in 358 BCE he methodically eliminated all his brothers — reportedly more than 80 half-brothers and their families — to prevent future challenges. He was the most energetic and decisive Achaemenid king of the 4th century.",
-   "His greatest achievement was the reconquest of Egypt in 343 BCE. Egypt had been independent under native pharaohs for 60 years (since the reign of Artaxerxes II). Three previous Persian attempts had failed; Artaxerxes III succeeded by employing both Greek and Phoenician forces, isolating Egyptian strongholds, and personally commanding the campaign. He was crowned pharaoh; Egyptian sources describe him as brutal, slaughtering the sacred Apis bull and eating it at a feast (though this may be Greek propaganda).",
-   "He also suppressed revolts in Cyprus and Phoenicia — the city of Sidon was destroyed and its inhabitants enslaved. His financial skills rebuilt the Persian treasury depleted by his father's wars. He was poisoned in 338 BCE by his powerful chief minister, the eunuch Bagoas, who placed his son Arses on the throne as a puppet — and then killed Arses too, before raising Darius III. His campaigns demonstrated that the Achaemenid Empire remained capable of effective military action to the very eve of Alexander's conquest."
+   "His greatest achievement was the reconquest of Egypt in 343 BCE. Egypt had been independent under native pharaohs for 60 years (since the reign of Artaxerxes II). Three previous Persian attempts had failed; Artaxerxes III succeeded by employing both Greek and Phoenician forces, isolating Egyptian strongholds, and personally commanding the campaign. He was crowned pharaoh; later Greek writers, chiefly Aelian, describe him as brutal, slaughtering the sacred Apis bull and eating it at a feast — a story probably modelled on the older Greek tale of Cambyses and the Apis.",
+   "He also suppressed revolts in Cyprus and Phoenicia — the city of Sidon was destroyed and its inhabitants enslaved. His financial skills rebuilt the Persian treasury depleted by his father's wars. According to Greek sources, he was poisoned in 338 BCE by his powerful chief minister, the eunuch Bagoas (a Babylonian tablet says only that he 'went to his fate'), who placed his son Arses on the throne as a puppet — and then killed Arses too, before raising Darius III. His campaigns demonstrated that the Achaemenid Empire remained capable of effective military action to the very eve of Alexander's conquest."
   ],
   "refs": [
    { "label": "Wikipedia — Artaxerxes III", "url": "https://en.wikipedia.org/wiki/Artaxerxes_III" }
@@ -3486,9 +3486,9 @@ window.ENRICH = {
 
  "e274": {
   "body": [
-   "Darius III (personal name Artashata) was born around 380 BCE, a great-great-grandson of Darius II through a collateral branch of the Achaemenid family. He was satrap of Armenia when the eunuch Bagoas, having poisoned Artaxerxes III and then his son Arses, raised him to the throne in 336 BCE. Darius promptly had Bagoas executed before the eunuch could poison him too.",
+   "Darius III (personal name Artashata) was born around 380 BCE, a great-grandson of Darius II through a collateral branch of the Achaemenid family. He was satrap of Armenia when the eunuch Bagoas, having poisoned Artaxerxes III and then his son Arses, raised him to the throne in 336 BCE. Darius promptly had Bagoas executed before the eunuch could poison him too.",
    "He inherited an intact and functioning empire, and faced Alexander of Macedon, who invaded Asia in 334 BCE. At the Battle of the Granicus River, the Persian satraps made a stand but were defeated; at the Battle of Issus (333 BCE), Darius commanded personally with a large army but the battle's flanking movements went against him and he retreated, abandoning his mother Sisygambis, his wife Stateira, and his daughters — whom Alexander treated with honour. He sent peace terms offering half the empire; Alexander refused.",
-   "At Gaugamela (331 BCE), on a plain Darius had specifically chosen and levelled for his chariots and cavalry, he commanded perhaps 250,000 men against Alexander's 47,000. The battle again turned against him when a gap opened in the Persian line near his position; he fled. He was captured and murdered by his own general Bessus near Damghan in 330 BCE, found dying in a cart by Alexander's cavalry. Alexander gave him a royal funeral at Persepolis, declaring himself the avenger of the last Achaemenid king — and simultaneously claiming the legitimacy of the empire he had destroyed."
+   "At Gaugamela (331 BCE), on a plain Darius had specifically chosen and levelled for his chariots and cavalry, he commanded an army that Greek and Roman writers put at 250,000 up to a million men — modern estimates range from about 50,000 to 250,000 — against Alexander's roughly 47,000. The battle again turned against him when a gap opened in the Persian line near his position; he fled. He was captured and murdered by his own general Bessus near Damghan in 330 BCE, found dying in a cart by Alexander's cavalry. Alexander gave him a royal funeral at Persepolis, declaring himself the avenger of the last Achaemenid king — and simultaneously claiming the legitimacy of the empire he had destroyed."
   ],
   "refs": [
    { "label": "Wikipedia — Darius III", "url": "https://en.wikipedia.org/wiki/Darius_III" }
@@ -3499,8 +3499,8 @@ window.ENRICH = {
  "e275": {
   "body": [
    "Mithridates I was born around 195 BCE and became the sixth ruler of the Arsacid dynasty around 171 BCE. The Parthians at that point controlled only the region of ancient Parthia (northeastern Iran) — a minor kingdom under constant pressure from the Seleucid Empire to the west and the Bactrian Greek kingdom to the east. Mithridates transformed this situation entirely.",
-   "Between 148 and 138 BCE he conquered Media, Mesopotamia, and Elymais (the ancient Elamite region of Khuzestan), making himself master of the entire Iranian plateau and the Fertile Crescent. When the Seleucid king Demetrius II attempted to reconquer Babylonia in 139 BCE, Mithridates captured him in battle and held him as a royal hostage — treated honourably, married to a Parthian princess, and even briefly released to campaign in Syria before being recaptured.",
-   "Mithridates was the first Arsacid to take the title 'King of Kings' (Shahanshah), deliberately claiming the Achaemenid succession. His coins are notable for replacing the Hellenic diadem with the Median felt tiara — a visual statement of Iranian over Greek identity. He died around 138 BCE, leaving a transformed Parthia on the verge of its greatest age."
+   "Between 148 and 138 BCE he conquered Media, Mesopotamia, and Elymais (the ancient Elamite region of Khuzestan), making himself master of the entire Iranian plateau and the Fertile Crescent. When the Seleucid king Demetrius II attempted to reconquer Babylonia in 139 BCE, Mithridates captured him in battle and held him as a royal hostage — treated honourably and married to a Parthian princess; Demetrius twice tried to escape and was recaptured, and he was released only by Mithridates' successor Phraates II, to reclaim his throne in Syria.",
+   "Mithridates is credited as the first Arsacid to take the title 'King of Kings' (Shahanshah), deliberately claiming the Achaemenid succession, though his coins call him 'Great King' and the title became regular only under Mithridates II. His coins show him bearded in the Iranian manner and, in later issues, wearing the Hellenistic royal diadem — the Iranian tiara appears only under Mithridates II. He died in 132 BCE (some reckonings say 138), leaving a transformed Parthia on the verge of its greatest age."
   ],
   "refs": [
    { "label": "Wikipedia — Mithridates I of Parthia", "url": "https://en.wikipedia.org/wiki/Mithridates_I_of_Parthia" }
@@ -3510,8 +3510,8 @@ window.ENRICH = {
 
  "e276": {
   "body": [
-   "Mithridates II, born around 138 BCE and reigning from about 124 to 91 BCE, is called 'the Great' by modern scholars — the only Arsacid to receive this designation, and for good reason. He came to power after a period of dynastic instability and Saka nomad invasions that had killed two previous Parthian kings.",
-   "He restored order in the east, forcing the Saka to settle in Seistan (which takes its name from them: 'Sakestan') and bringing Bactrian and Sogdian territories under Parthian suzerainty. He imposed Parthian overlordship on Armenia, forcing the Armenian king Tigranes to serve as a Parthian hostage for years. In the west he pushed to the Euphrates, receiving in 96–92 BCE the first Roman embassy — led by the general Sulla — on the river bank; the two empires recognized each other as the twin poles of the western world.",
+   "Mithridates II, born around 138 BCE and reigning from about 124 to 91 BCE, is called 'the Great' — an epithet already given him in antiquity — and for good reason. He came to power after a period of dynastic instability and Saka nomad invasions that had killed two previous Parthian kings.",
+   "He restored order in the east, forcing the Saka to settle in Seistan (which takes its name from them: 'Sakestan') and bringing Bactrian and Sogdian territories under Parthian suzerainty. He imposed Parthian overlordship on Armenia, forcing the Armenian king Tigranes to serve as a Parthian hostage for years. In the west he pushed to the Euphrates, and in about 96 BCE sent his envoy Orobazus to the Roman general Sulla on the river bank — the first official contact between Rome and Parthia.",
    "He also opened the Silk Road in its recognizably historic form: caravans from China's Han dynasty brought silk and spices through Parthian territory to Rome in exchange for gold and glass. The Han court sent its own ambassadors through Parthian intermediaries. Mithridates' coins — showing him with a full beard and a lined, forceful face under the royal diadem — convey a sense of the authority that made Parthia Rome's equal for nearly three centuries."
   ],
   "refs": [
@@ -3524,7 +3524,7 @@ window.ENRICH = {
   "body": [
    "Ardashir I was born around 180 CE at Kheir (Khir), a village near Istakhr in Fars — the ancient Persian heartland, within sight of the ruins of Persepolis. His father Papak was a local ruler and Zoroastrian priest who claimed descent from the legendary ancestor Sasan, giving the dynasty its name. Whether this genealogy was authentic or constructed for political legitimacy is debated, but Ardashir promoted it consistently.",
    "He served as governor of Darabgird under Parthian overlordship, then expanded his territory in a series of battles against neighbouring rulers of Fars. When the Parthian king Artabanus IV moved to suppress him, Ardashir met him at the Battle of Hormozdgan on 28 April 224 CE — the date traditionally treated as the founding of the Sasanian Empire. Artabanus was killed, and Ardashir captured the Parthian capital Ctesiphon.",
-   "He established Zoroastrianism as the state religion with a formal hierarchy of priests and fire temples, a significant departure from the relatively decentralized Parthian religious landscape. He built Ardashir-Khwarrah (Firuzabad in Fars), a circular city designed on Mesopotamian models with a great fire temple and his palace — the earliest surviving Sasanian architectural monument. His rock reliefs at Firuzabad and Naqsh-e Rajab show him receiving the ring of power (varanus/khvarenah) from the supreme god Ahura Mazda. He died around 241–242 CE."
+   "Later tradition credits him with establishing Zoroastrianism as the state religion with a formal hierarchy of priests and fire temples, a significant departure from the relatively decentralized Parthian religious landscape; scholars debate how far this went in his own reign, since the great priestly offices are not yet attested under him. He built Ardashir-Khwarrah (Firuzabad in Fars), a circular city designed on Mesopotamian models with a great fire temple and his palace — the earliest surviving Sasanian architectural monument. His rock reliefs at Firuzabad and Naqsh-e Rajab show him receiving the ring of kingship from the supreme god Ahura Mazda. He died around 241–242 CE."
   ],
   "refs": [
    { "label": "Wikipedia — Ardashir I", "url": "https://en.wikipedia.org/wiki/Ardashir_I" }
@@ -3536,8 +3536,8 @@ window.ENRICH = {
   "img": [ { "file": "Naqshe_Rajab_Darafsh_Ordibehesht_93_(1).jpg", "alt": "Sasanian rock reliefs at Naqsh-e Rajab", "credit": "Sasanian reliefs at Naqsh-e Rajab, Fars · Wikimedia Commons" } ],
   "body": [
    "Shapur I ('son of the king' in Middle Persian) was born around 215 CE, the eldest son of Ardashir I, and ruled jointly with his father before inheriting the empire alone around 241–242 CE. His reign defined the Sasanian Empire as Rome's great rival.",
-   "He fought three wars against Rome. In the first (241–244 CE) he defeated the Emperor Gordian III at the Battle of Misiche (which he renamed Peroz-Shapur, 'Shapur's victory') and then concluded a treaty with Gordian's successor Philip the Arab. In the second (252–256 CE) he sacked Antioch, Dura-Europos and other great cities of Syria. In the third (260 CE) — the most extraordinary — he met the Emperor Valerian at the Battle of Edessa. Valerian was defeated and captured in person: the only time in Roman history that a sitting emperor was taken prisoner by a foreign enemy. Shapur's great rock reliefs at Naqsh-e Rajab and Naqsh-e Rostam show him on horseback, with Valerian kneeling before him and Philip the Arab prostrate beneath his horse's hoofs.",
-   "He used his Roman prisoners — engineers, architects, craftsmen — to build bridges, dams and the new city of Bishapur in Fars. He was notably tolerant of religion: the prophet Mani dedicated his Shabuhragan to Shapur, and the Manichaean faith spread under royal protection. He also ruled over the codification of the first Avestan religious texts. He died around 270–272 CE and is commemorated in magnificent reliefs at Bishapur, Naqsh-e Rajab, and Naqsh-e Rostam."
+   "He fought three wars against Rome. In the first (241–244 CE) he defeated the Emperor Gordian III at the Battle of Misiche (which he renamed Peroz-Shapur, 'Shapur's victory') and then concluded a treaty with Gordian's successor Philip the Arab. In the second (252–256 CE) he sacked Antioch, Dura-Europos and other great cities of Syria. In the third (260 CE) — the most extraordinary — he met the Emperor Valerian at the Battle of Edessa. Valerian was defeated and captured in person: the only time in Roman history that a sitting emperor was taken prisoner by a foreign enemy. Shapur's great rock reliefs at Naqsh-e Rostam, Bishapur and Darabgird show him on horseback, with Philip the Arab kneeling before him and Valerian held captive; on one Bishapur relief the dead Gordian III lies beneath his horse's hoofs.",
+   "He used his Roman prisoners — engineers, architects, craftsmen — to build bridges, dams and the new city of Bishapur in Fars. He was notably tolerant of religion: the prophet Mani dedicated his Shabuhragan to Shapur, and the Manichaean faith spread under royal protection. Later Zoroastrian tradition (the Denkard) also credits him with gathering writings on medicine, astronomy and other sciences from India and the Roman world. He died around 270–272 CE and is commemorated in magnificent reliefs at Bishapur, Naqsh-e Rajab, and Naqsh-e Rostam."
   ],
   "refs": [
    { "label": "Wikipedia — Shapur I", "url": "https://en.wikipedia.org/wiki/Shapur_I" }
@@ -3547,9 +3547,9 @@ window.ENRICH = {
 
  "e279": {
   "body": [
-   "Shapur II holds the extraordinary distinction of being crowned before his birth. When his father Hormizd II died suddenly in 309 CE with no accepted adult heir, the Sasanian nobility placed the royal crown on the belly of his pregnant wife and declared the unborn child king — one of history's most unusual successions. He was born into kingship and died still reigning, 70 years later.",
+   "According to a story recorded by the Byzantine historian Agathias, Shapur II was crowned before his birth: when his father Hormizd II died suddenly in 309 CE with no accepted adult heir, the Sasanian nobility placed the royal crown on the belly of his pregnant wife and declared the unborn child king. Modern historians regard the tale as legend. He was born into kingship and died still reigning, 70 years later.",
    "His early reign was governed by regents. When he came to personal power as a teenager, he first led campaigns against the Arab tribes who had been raiding the Persian Gulf coast — punitive expeditions that earned him the epithet 'Shoulder-piercer' (reportedly for having captured enemies' shoulders pierced and roped). His great conflict was with Rome: he fought three campaigns against the emperors Constantius II and Julian, recovering the strategic border city of Nisibis and northern Mesopotamia by the peace of 363 CE — after Julian's catastrophic invasion of Mesopotamia ended with the emperor's death and the Roman army's disastrous retreat.",
-   "Within Iran he persecuted Christians more harshly than any previous Sasanian king — partly in reaction to Constantine's adoption of Christianity as the Roman state religion, which made Iranian Christians politically suspect. He also codified Zoroastrian religious practice more formally, establishing the fire temple hierarchy. He died in 379 CE having outlasted four Roman emperors. His 70-year reign is the longest in Sasanian history and one of the longest in all Iranian history."
+   "Within Iran he persecuted Christians more harshly than any previous Sasanian king — partly in reaction to Constantine's conversion to and patronage of Christianity, which made Iranian Christians politically suspect. He also codified Zoroastrian religious practice more formally, establishing the fire temple hierarchy. He died in 379 CE having outlasted four Roman emperors. His 70-year reign is the longest in Sasanian history and one of the longest in all Iranian history."
   ],
   "refs": [
    { "label": "Wikipedia — Shapur II", "url": "https://en.wikipedia.org/wiki/Shapur_II" }
@@ -3560,8 +3560,8 @@ window.ENRICH = {
  "e280": {
   "body": [
    "Bahram V, called 'Gur' (the wild ass, or onager) for his passion for hunting that animal, was born around 400 CE, son of Yazdegerd I (whom the Zoroastrian clergy called 'the Sinner' for his tolerance of Christians and Jews). Fearing his father's court hostility, the young Bahram was sent to be raised at the Lakhmid Arab court of al-Mundhir at al-Hira in Mesopotamia, where he grew up speaking Arabic and becoming an accomplished horseman.",
-   "He reclaimed the Sasanian throne in 420 CE by popular acclamation — reportedly competing in the arena for the right to the crown. He repelled a Hephthalite invasion from the east (c. 427 CE) by a bold surprise attack. His reign was otherwise relatively peaceful: he negotiated a treaty with Byzantium fixing religious freedom for Christians in Persia and Zoroastrians in the Roman Empire.",
-   "His greatest legacy is cultural. The story of Bahram and the harpist Azadeh — she challenges him to shoot an animal so it appears to have its feet nailed to its ears, he succeeds with two arrows, then kills her for mocking him, then mourns — became one of the canonical tales of Persian literature, retold by Ferdowsi in the Shahnameh and Nizami in the Khamsa. He disappeared in a marsh while hunting around 438 CE; his body was never found. The mystery of his disappearance gave his legend an added poignancy that Persian poets exploited for centuries."
+   "He reclaimed the Sasanian throne in 420 CE with the backing of the Lakhmid army of al-Mundhir — legend says he won the crown by taking it from between two lions. He repelled an invasion of eastern nomads (al-Tabari calls them 'Turks'; most likely Kidarites) around 427 CE by a bold surprise attack. His reign was otherwise relatively peaceful: he negotiated a treaty with Byzantium fixing religious freedom for Christians in Persia and Zoroastrians in the Roman Empire.",
+   "His greatest legacy is cultural. The story of Bahram and the harpist Azadeh — she challenges him to shoot an animal so it appears to have its feet nailed to its ears, he succeeds with two arrows, then kills her for mocking him, then mourns — became one of the canonical tales of Persian literature, told by Ferdowsi in the Shahnameh and reworked by Nizami in the Haft Peykar, where the girl, renamed Fitna, survives. He died around 438 CE, and the accounts of his death differ: Ferdowsi has him die in his sleep, Nizami has him vanish into a cave while chasing an onager, and early historians say variously that he sank in a swamp, fell into a pit or drowned. The mystery of his end gave his legend an added poignancy that Persian poets exploited for centuries."
   ],
   "refs": [
    { "label": "Wikipedia — Bahram V", "url": "https://en.wikipedia.org/wiki/Bahram_V" }
@@ -3572,7 +3572,7 @@ window.ENRICH = {
  "e281": {
   "body": [
    "Khosrow I, born around 501 CE in Ctesiphon, was the son of Kavad I and came to the throne in 531 CE after suppressing the Mazdakite religious reform movement (a radical egalitarian faith that had threatened to overturn Sasanian social order). His epithet Anushirvan — 'of immortal soul' — was bestowed by his subjects and sustained by tradition for fourteen centuries.",
-   "He reorganized the Sasanian state on new foundations. His tax reform assessed agricultural land by type, quality and yield rather than an arbitrary levy — producing stable, fair revenue and reducing the power of great landowners to exploit peasants. He divided the empire into four military commands, each under a professional general (marzban), replacing the old system of royal princes as commanders. He attracted scholars from across the world: when the Emperor Justinian closed the Platonic Academy in Athens in 529 CE, its last Neoplatonist philosophers found refuge at Khosrow's court, where he debated philosophy with them. The Panchatantra (Sanskrit animal fables from India) was translated into Middle Persian on his orders by his court physician Burzoe — later retranslated into Arabic as the Kalila wa Dimna, one of the most influential books of the medieval world.",
+   "He reorganized the Sasanian state on new foundations. His tax reform assessed agricultural land by type, quality and yield rather than an arbitrary levy — producing stable, fair revenue and reducing the power of great landowners to exploit peasants. He divided the empire into four military commands, each under a professional general (spahbed), replacing the old system of royal princes as commanders. He attracted scholars from across the world: when the Emperor Justinian closed the Platonic Academy in Athens in 529 CE, its last Neoplatonist philosophers found refuge at Khosrow's court, where he debated philosophy with them. The Panchatantra (Sanskrit animal fables from India) was translated into Middle Persian on his orders by his court physician Burzoe — later retranslated into Arabic as the Kalila wa Dimna, one of the most influential books of the medieval world.",
    "His wars with Byzantium included the sack of Antioch in 540 CE and a 'Fifty-Year Peace' in 562 CE. He destroyed the Hephthalite Empire in alliance with the Western Turks, securing the northeastern frontier. He died in 579 CE — mourned, unusually, by his enemies as well as his subjects, and remembered in Islamic tradition as the model of the just king (Khosrow Adel). His palace at Ctesiphon, the Arch of Khosrow (Taq Kasra), stands to this day."
   ],
   "refs": [
@@ -3585,7 +3585,7 @@ window.ENRICH = {
   "body": [
    "Khosrow II, born around 570 CE in Ctesiphon, was the son of Hormizd IV (a capable but unpopular king). When his general Bahram Chubin seized the throne in 590 CE, Khosrow II fled to Byzantium and appealed to the Emperor Maurice — who restored him with a Byzantine army in exchange for territorial concessions on the Armenian frontier. This personal bond would have fatal consequences.",
    "When Maurice was overthrown and murdered by the usurper Phocas in 602 CE, Khosrow declared war to avenge his patron. His generals Shahrbaraz and Shahin swept across the Near East in the greatest Sasanian expansion in history: Mesopotamia, Syria, Palestine, Egypt and part of Anatolia fell within a decade. Jerusalem was taken in 614 CE — the True Cross and thousands of Christian captives were carried to Ctesiphon. By 626 CE, Sasanian forces were besieging Constantinople in alliance with the Avars.",
-   "The Byzantine Emperor Heraclius responded with one of antiquity's most brilliant counter-campaigns: striking through Anatolia and Azerbaijan directly into the Sasanian heartland, he reached within reach of Ctesiphon and burned the great fire temple of Adur Gushnasp at Takht-e Soleyman. Defeated at Nineveh (627 CE), Khosrow was deposed by his son Shiruya (Kavad II) and executed in 628 CE — stabbed slowly over three days according to sources. The 26-year war had drained both empires: when the Arab Muslim armies emerged from Arabia six years later, neither had the strength to stop them."
+   "The Byzantine Emperor Heraclius responded with one of antiquity's most brilliant counter-campaigns: striking through Anatolia and Azerbaijan directly into the Sasanian heartland, he reached within reach of Ctesiphon and burned the great fire temple of Adur Gushnasp at Takht-e Soleyman. Defeated at Nineveh (627 CE), Khosrow was deposed by his son Shiruya (Kavad II) and executed in 628 CE, a few days after his deposition, on Kavad's orders. The 26-year war had drained both empires: when the Arab Muslim armies emerged from Arabia six years later, neither had the strength to stop them."
   ],
   "refs": [
    { "label": "Wikipedia — Khosrow II", "url": "https://en.wikipedia.org/wiki/Khosrow_II" }
@@ -3595,9 +3595,9 @@ window.ENRICH = {
 
  "e283": {
   "body": [
-   "Yazdegerd III was born around 624 CE, a grandson of Khosrow II through his son Shahriyar. The decade after Khosrow II's death (628 CE) was catastrophic: at least a dozen rulers in rapid succession, palace coups, civil war between factions loyal to different princes, plague, and floods. Yazdegerd was raised in relative obscurity in the fire temple at Ardashir-Khwarrah in Fars — hidden from the political violence — until the Sasanian nobility settled on him as king in 632 CE.",
+   "Yazdegerd III was born around 624 CE, a grandson of Khosrow II through his son Shahriyar. The decade after Khosrow II's death (628 CE) was catastrophic: at least a dozen rulers in rapid succession, palace coups, civil war between factions loyal to different princes, plague, and floods. Yazdegerd was kept in relative obscurity at Istakhr in Fars — hidden from the political violence — until the Sasanian nobility settled on him as king in 632 CE.",
    "The Arab Muslim armies struck almost immediately. At al-Qadisiyyah (636 CE), the Sasanian general Rustam Farrokhzad was defeated and killed; the capital Ctesiphon was taken. At the Battle of Nahavand (642 CE) — called by the Arabs 'the victory of victories' — the last substantial Sasanian army was destroyed. Yazdegerd spent the next nine years in flight: from Mesopotamia to Khuzestan, to Persia, to Isfahan, to Khorasan, always trying to raise troops, always a few steps ahead of the Arab cavalry.",
-   "He appealed for help to the Western Turk qaghan and to the Tang emperor of China — neither could intervene effectively in time. In 651 CE, near Merv, his last supporters abandoned him. He was found by a miller, who murdered him for the few silver coins he carried. The last Sasanian heirs escaped to the Tang court in Chang'an, where a Zoroastrian Persian community persisted for generations. With Yazdegerd's death ended an empire that had shaped Iranian culture, Zoroastrianism, and the political imagination of the entire Near East for 427 years."
+   "He appealed for help to the Western Turk qaghan and to the Tang emperor of China — neither could intervene effectively in time. In 651 CE, near Merv, his last supporters abandoned him. According to the traditional accounts he took refuge with a miller, who murdered him — for his valuables, or, in other versions, at the instigation of the local marzban Mahoe Suri. The last Sasanian heirs escaped to the Tang court in Chang'an, where a Zoroastrian Persian community persisted for generations. With Yazdegerd's death ended an empire that had shaped Iranian culture, Zoroastrianism, and the political imagination of the entire Near East for 427 years."
   ],
   "refs": [
    { "label": "Wikipedia — Yazdegerd III", "url": "https://en.wikipedia.org/wiki/Yazdegerd_III" }
@@ -3608,7 +3608,7 @@ window.ENRICH = {
  "e284": {
   "img": [ { "file": "Shah_Ismail_I_Safavid,_Behzad.jpg", "alt": "Portrait of Shah Ismail I", "credit": "Portrait of Shah Ismail I, Safavid dynasty · Wikimedia Commons" } ],
   "body": [
-   "Shah Ismail I was born on 17 July 1487 in Ardabil, to Sheikh Haydar (leader of the Safaviyya Sufi order) and Halima Begum (a daughter of the Aq Qoyunlu ruler Uzun Hasan). When his father was killed in battle in 1488, the infant Ismail was hidden with his brothers — first in the Safavid stronghold of Gilan, then in the mountain castle of Lahijan — under the protection of Karkiya Mohammad, who schooled him in religion, poetry and politics for more than a decade.",
+   "Shah Ismail I was born on 17 July 1487 in Ardabil, to Sheikh Haydar (leader of the Safaviyya Sufi order) and Halima Begum (a daughter of the Aq Qoyunlu ruler Uzun Hasan). When his father was killed in battle in 1488, the infant Ismail was held captive with his mother and brothers by the Aq Qoyunlu until 1493; from 1494 he was hidden — first in Ardabil, then at Lahijan in Gilan — under the protection of Gilan's ruler Karkiya Mirza Ali, at whose court he was schooled in religion, poetry and politics for about five years.",
    "He emerged from hiding in 1500, aged 12, at the head of a small force of Qizilbash ('Red Hat') Turkmen warriors who were fanatically devoted to the Safavid sheikhs as quasi-divine figures. His first battle was at Sharur (1501) where he defeated the Aq Qoyunlu; he entered Tabriz at 14 and proclaimed himself Shah. His two founding acts were inseparable: he united Iran under one crown and made Twelver Shi'ism the compulsory state religion — a decision that defined Iranian religious identity to this day and created an enduring frontier with the Sunni Ottoman world.",
    "Within ten years his armies had conquered all of Iran, Iraq, Azerbaijan and parts of Afghanistan. His expansion westward was stopped at the Battle of Chaldiran (1514) against Sultan Selim I, whose Ottoman artillery devastated the Qizilbash cavalry. Ismail never fully recovered: the defeat shattered the aura of invincibility he had cultivated, and his remaining decade was spent in relative seclusion, composing poetry in Azerbaijani Turkish under the pen name 'Khatayi'. He died in 1524, aged 36."
   ],
@@ -3620,8 +3620,8 @@ window.ENRICH = {
 
  "e285": {
   "body": [
-   "Shah Tahmasp I was born on 22 February 1514 in Shahabad (near modern Shahrood in Khorasan), while his father Shah Ismail was on campaign — a military childhood that presaged his own embattled reign. He was crowned at age 10 after his father's death in 1524, immediately becoming the focal point of savage competition among the Qizilbash tribal factions who had made the Safavid dynasty but now dominated its councils.",
-   "His 52-year reign (1524–1576) — the longest of any Safavid — was shaped by four Ottoman invasions under Suleiman the Magnificent (1533, 1535, 1548, 1553). Tahmasp consistently refused pitched battle, retreating before the superior Ottoman artillery and scorching the earth behind him, a strategy of exhaustion that denied the Ottomans a decisive victory while bleeding their supply lines. The Peace of Amasya (1555) confirmed Safavid Iran while ceding western Azerbaijan, Iraq and parts of Georgia to the Ottomans — a painful but pragmatic settlement.",
+   "Shah Tahmasp I was born on 22 February 1514 in Shahabad (a village near Isfahan), while his father Shah Ismail was on campaign — a military childhood that presaged his own embattled reign. He was crowned at age 10 after his father's death in 1524, immediately becoming the focal point of savage competition among the Qizilbash tribal factions who had made the Safavid dynasty but now dominated its councils.",
+   "His 52-year reign (1524–1576) — the longest of any Safavid — was shaped by four Ottoman invasions under Suleiman the Magnificent (1533, 1535, 1548, 1553). Tahmasp consistently refused pitched battle, retreating before the superior Ottoman artillery and scorching the earth behind him, a strategy of exhaustion that denied the Ottomans a decisive victory while bleeding their supply lines. The Peace of Amasya (1555) confirmed Safavid Iran while ceding Iraq, western Armenia and western Georgia to the Ottomans — a painful but pragmatic settlement.",
    "He was an exceptional patron of the arts. The great illustrated Shahnameh he commissioned (c. 1525–1535, now known as the Houghton Shahnameh after its later American owner) contained 258 paintings by the finest artists of the age — Mir Musavvir, Sultan Mohammad, Aqa Mirak — and is among the most magnificent manuscripts ever produced. He gave sanctuary to the Mughal emperor Humayun (1544–1555), who returned to India with a Persian court and Persian artistic traditions that shaped Mughal culture permanently. He moved the capital from Tabriz (too exposed to Ottoman raids) to Qazvin in 1555. He died in 1576, leaving a stable Iran but factional successors."
   ],
   "refs": [
@@ -3638,8 +3638,8 @@ window.ENRICH = {
   ],
   "body": [
    "Shah Abbas I was born on 27 January 1571 in Herat, where his father Mohammad Khodabanda was governor of Khorasan. He came of age amid factional violence — his mother and eldest brother were murdered by rival Qizilbash chiefs — and was brought to the throne at 16 in 1587 by the Ustajlu tribe, who expected to use him as a puppet. He spent his first years making strategic concessions: yielding territories to the Uzbeks in the east and the Ottomans in the west to buy time.",
-   "He then rebuilt the army. His key innovation was the ghulaman ('servants of the royal household') — Caucasian slave-soldiers, mostly Georgian, Armenian and Circassian converts to Islam — who were trained personally for the Shah and loyal to him alone, breaking the Qizilbash monopoly on military power. Equipped with firearms and artillery, the new army was more effective than anything the Safavids had fielded before. By 1598 he had reconquered Khorasan from the Uzbeks; by 1607 he had retaken Tabriz, Azerbaijan and Baghdad from the Ottomans.",
-   "He moved the capital to Isfahan in 1598 and spent three decades transforming it. The Naqsh-e Jahan square (roughly 560 × 160 metres, among the largest public squares built before the modern era), the Sheikh Lotfollah mosque, the Imam mosque, the Ali Qapu palace, the bazaar, and the Chehel Sotun pavilion — all reflect his vision of an imperial capital to rival any in the world. He established diplomatic and commercial relations with England, the Netherlands, Portugal and the Papacy, attracting European merchants and ambassadors, and expelled the Portuguese from Hormuz with English naval help in 1622. He died on 19 January 1629 in Mazandarn, having created the most powerful Iranian state since the Sasanians."
+   "He then rebuilt the army. His key innovation was the ghulaman ('servants of the royal household') — Caucasian slave-soldiers, mostly Georgian, Armenian and Circassian converts to Islam — who were trained personally for the Shah and loyal to him alone, breaking the Qizilbash monopoly on military power. Equipped with firearms and artillery, the new army was more effective than anything the Safavids had fielded before. By 1598 he had reconquered Khorasan from the Uzbeks; by 1607 he had retaken Tabriz (1603) and Azerbaijan from the Ottomans, and in 1624 he took Baghdad as well.",
+   "He moved the capital to Isfahan in 1598 and spent three decades transforming it. The Naqsh-e Jahan square (roughly 560 × 160 metres, among the largest public squares built before the modern era), the Sheikh Lotfollah mosque, the Imam mosque, the Ali Qapu palace, the bazaar, and the Chehel Sotun pavilion — all reflect his vision of an imperial capital to rival any in the world. He established diplomatic and commercial relations with England, the Netherlands, Portugal and the Papacy, attracting European merchants and ambassadors, and expelled the Portuguese from Hormuz with English naval help in 1622. He died on 19 January 1629 in Mazandaran, having created the most powerful Iranian state since the Sasanians."
   ],
   "refs": [
    { "label": "Wikipedia — Abbas I of Iran", "url": "https://en.wikipedia.org/wiki/Abbas_I_of_Iran" },
@@ -3650,7 +3650,7 @@ window.ENRICH = {
 
  "e287": {
   "body": [
-   "Shah Safi I was born around 1611 in Ardabil, grandson of Shah Abbas I through his eldest son Safi Mirza (whom the suspicious Abbas had blinded and eventually executed in 1615). Safi grew up hidden in the harem from his grandfather's increasingly paranoid violence against the royal family.",
+   "Shah Safi I was born around 1611 in Ardabil, grandson of Shah Abbas I through his eldest son Safi Mirza (whom the suspicious Abbas had killed in 1615). Safi grew up hidden in the harem from his grandfather's increasingly paranoid violence against the royal family.",
    "When Abbas I died in 1629, Safi came to the throne aged about 18. His first acts were to purge: capable generals, governors and statesmen who had served his grandfather were executed or blinded in a wave of court violence that eliminated much of the institutional experience built up under Abbas I. Among the victims was Imam Quli Khan, governor of Fars, who had expelled the Portuguese from Hormuz — executed on a trumped-up charge.",
    "The military consequences were immediate: the army weakened, the Ottomans took the opportunity to attack. After a series of campaigns, Baghdad was lost to the Ottomans by the Treaty of Zuhab (1639) — fixing a frontier that roughly corresponds to the modern Iran-Iraq border. Safi himself seems to have been largely passive in the face of these catastrophes, possibly struggling with alcoholism. He died in 1642, leaving his nine-year-old son Abbas II as heir."
   ],
@@ -3662,9 +3662,9 @@ window.ENRICH = {
 
  "e288": {
   "body": [
-   "Shah Abbas II was born in December 1632 in Isfahan, the son of Shah Safi I. He was crowned in May 1642 at age nine, with effective power initially held by the Grand Vizier Saru Taqi — who was assassinated in 1645, after which Abbas II gradually asserted direct control as he matured.",
-   "His reign (1642–1666) is regarded as the last genuinely effective Safavid period. His great military achievement was the reconquest of Kandahar from the Mughal Emperor Shah Jahan in 1649, after a 67-day siege — a Persian triumph that reversed a humiliation of his grandfather's era. He also maintained the Safavid frontier against Ottoman pressure and kept the state's finances relatively stable.",
-   "The Chehel Sotun palace in Isfahan, built during his reign, is decorated with extraordinary murals showing court banquets, royal hunting scenes, and military victories — including the Kandahar campaign — giving the most vivid surviving image of the Safavid court at its height. Abbas II was known for his relative religious moderation: he protected the Armenian Christian community of New Julfa and showed less hostility toward Sufism than his father's court had. He died in Damghan in October 1666, aged about 33."
+   "Shah Abbas II, the son of Shah Safi I, was born on 30 August 1632 in Qazvin, according to a Dutch East India Company report (a date of 5 January 1633 has also been proposed). He was crowned in May 1642 at age nine, with effective power initially held by the Grand Vizier Saru Taqi — who was assassinated in 1645, after which Abbas II gradually asserted direct control as he matured.",
+   "His reign (1642–1666) is regarded as the last genuinely effective Safavid period. His great military achievement was the reconquest of Kandahar from the Mughal Emperor Shah Jahan in 1649, after a 67-day siege — a Persian triumph that reversed a humiliation of his father's reign, when Kandahar had been surrendered to the Mughals in 1638. He also maintained the Safavid frontier against Ottoman pressure and kept the state's finances relatively stable.",
+   "The Chehel Sotun palace in Isfahan, built during his reign, is decorated with extraordinary murals showing court banquets, royal hunting scenes, and the victories and royal receptions of the Safavid shahs — giving the most vivid surviving image of the Safavid court at its height. Abbas II was known for his relative religious moderation: he protected the Armenian Christian community of New Julfa and showed less hostility toward Sufism than his father's court had. He died in Damghan in October 1666, aged about 33."
   ],
   "refs": [
    { "label": "Wikipedia — Abbas II of Iran", "url": "https://en.wikipedia.org/wiki/Abbas_II_of_Iran" }
@@ -3675,8 +3675,8 @@ window.ENRICH = {
  "e289": {
   "body": [
    "Shah Suleiman I was born around 1647–1648 in Isfahan, the son of Shah Abbas II. He was initially crowned as Shah Safi II in October 1666, but after an inauspicious beginning — drought, plague, military setbacks — court astrologers advised a second coronation under a new name. He was re-crowned as Suleiman in March 1668, and the misfortunes were attributed to 'Safi' rather than the man.",
-   "His 28-year reign (1668–1694) was peaceful externally — there were no major wars with the Ottomans or Uzbeks — but internally damaging. The Safavid state increasingly fell under the influence of harem politics: the Shah's mother and the women of the royal household had disproportionate power over appointments. The grand Shi'a clergy, led by figures like the Majlesi family, expanded their control over legal and social life. The Shah himself rarely appeared in public, devoting himself to the pleasures of the palace.",
-   "The Venetian diplomat Engelbert Kaempfer visited Isfahan in the 1680s and left vivid descriptions: a court of extraordinary beauty and luxury, an Isfahan still magnificent from Abbas I's construction — but a political vacuum at its centre. No capable generals emerged; no administrative reforms were made. The treasury was still full, but the institutions were atrophying. He died in 1694, reportedly unable to decide which of his sons to name as heir."
+   "His 28-year reign (1666–1694) was peaceful externally — there were no major wars with the Ottomans or Uzbeks — but internally damaging. The Safavid state increasingly fell under the influence of harem politics: the Shah's mother and the women of the royal household had disproportionate power over appointments. The grand Shi'a clergy, led by figures like the Majlesi family, expanded their control over legal and social life. The Shah himself rarely appeared in public, devoting himself to the pleasures of the palace.",
+   "The German physician and naturalist Engelbert Kaempfer, secretary to a Swedish embassy, visited Isfahan in the mid-1680s and left vivid descriptions: a court of extraordinary beauty and luxury, an Isfahan still magnificent from Abbas I's construction — but a political vacuum at its centre. No capable generals emerged; no administrative reforms were made. The treasury was still full, but the institutions were atrophying. He died in 1694, reportedly unable to decide which of his sons to name as heir."
   ],
   "refs": [
    { "label": "Wikipedia — Suleiman I of Iran", "url": "https://en.wikipedia.org/wiki/Suleiman_I_of_Iran" }
@@ -3686,9 +3686,9 @@ window.ENRICH = {
 
  "e290": {
   "body": [
-   "Shah Sultan Husayn was born around 1668 in Isfahan, the son of Shah Suleiman I. He was chosen for the throne in 1694 by the senior Shi'a clerics, who saw in his sincere piety a preferable candidate to his more worldly brother Abbas. His devotion expressed itself in generous patronage of the clergy, restoration of shrines, and a rigorous personal piety — combined with almost no political judgement.",
-   "He revoked the traditional protections of the Armenian Christian community of New Julfa. He allowed the Grand Mufti Mohammad Baqer Majlesi to purge Sufis and Sunnis, alienating millions of subjects on the frontiers. He dismissed capable military commanders. The Chahar Bagh theological college in Isfahan — one of the most beautiful Islamic buildings in Iran — was built during his reign, a monument to clerical power rather than military strength.",
-   "In 1709 the Ghilzai Afghans of Kandahar rose under Mir Vais Khan, having been provoked by oppressive Safavid governors. His son Mir Mahmud led 20,000 Afghans into Iran in 1722. Sultan Husayn sat behind Isfahan's walls as the city was besieged for six months; the population was reduced to eating rats and shoe leather before famine forced the gates. On 23 October 1722, dressed in his royal robes, Sultan Husayn walked out of Isfahan and personally placed his crown on Mir Mahmud's head — ending 221 years of Safavid rule. He was kept alive as a hostage and executed in 1726."
+   "Shah Sultan Husayn was born around 1668 in Isfahan, the son of Shah Suleiman I. He was raised to the throne in 1694 by his great-aunt Maryam Begum and the court eunuchs, who saw in this pious, impressionable prince a more pliable candidate than his more worldly brother Abbas; the leading cleric Mohammad Baqer Majlesi performed his enthronement. His devotion expressed itself in generous patronage of the clergy, restoration of shrines, and a rigorous personal piety — combined with almost no political judgement.",
+   "He revoked the traditional protections of the Armenian Christian community of New Julfa. He allowed Mohammad Baqer Majlesi, shaykh al-Islam of Isfahan, to purge Sufis and Sunnis, alienating millions of subjects on the frontiers. He dismissed capable military commanders. The Chahar Bagh theological college in Isfahan — one of the most beautiful Islamic buildings in Iran — was built during his reign, a monument to clerical power rather than military strength.",
+   "In 1709 the Ghilzai Afghans of Kandahar rose under Mir Vais Khan, having been provoked by oppressive Safavid governors. His son Mir Mahmud led 20,000 Afghans into Iran in 1722. Sultan Husayn sat behind Isfahan's walls as the city was besieged for some seven months; the population was reduced to eating rats and shoe leather before famine forced the gates. On 23 October 1722, dressed in his royal robes, Sultan Husayn walked out of Isfahan and surrendered his royal insignia to Mir Mahmud — ending 221 years of Safavid rule. He was kept alive as a hostage and executed in 1726."
   ],
   "refs": [
    { "label": "Wikipedia — Sultan Husayn", "url": "https://en.wikipedia.org/wiki/Sultan_Husayn" }
@@ -3699,9 +3699,9 @@ window.ENRICH = {
  "e291": {
   "img": [ { "file": "Contemporary_portrait_of_Nader_Shah._Artist_unknown,_created_in_ca._1740_in_Iran_(cropped).jpg", "alt": "Portrait of Nader Shah", "credit": "Contemporary portrait of Nader Shah, c. 1740 · Wikimedia Commons" } ],
   "body": [
-   "Nader Qoli Beg was born on 22 October 1688 in Dastgerd, a village in the Dargaz district of Khorasan, near Mashhad, into the Afshar tribe — one of the original Qizilbash clans. His father was a shepherd and fur-hat maker of modest means. According to some accounts Nader and his mother were enslaved by Uzbek raiders in his youth; whatever the truth, he spent his early manhood in poverty and local service before his military talent became undeniable.",
+   "Nader Qoli Beg was born in November 1688 or, by another reckoning, on 6 August 1698, in Dastgerd, a village in the Dargaz district of Khorasan, near Mashhad, into the Afshar tribe — one of the original Qizilbash clans. His father was a shepherd and fur-hat maker of modest means. According to some accounts Nader and his mother were enslaved by Uzbek raiders in his youth; whatever the truth, he spent his early manhood in poverty and local service before his military talent became undeniable.",
    "He rose to command in Khorasan, entered the service of the nominal Safavid Shah Tahmasp II (struggling to reclaim Iran from the Afghan occupation), and by 1729 had expelled the Ghilzai Afghans entirely. In 1730 he expelled the Ottomans from western Iran. In 1736, at a grand assembly on the Moghan plain, he persuaded (or compelled) the assembled notables to offer him the throne — deposing the Safavid dynasty he had ostensibly been serving. He demanded as conditions that Iranians adopt a modified Shi'ism closer to Sunni practice, hoping to ease relations with the Ottoman Empire and the Sunni world generally.",
-   "His invasion of Mughal India in 1738–39 was a masterpiece of operational planning: he crossed the Khyber Pass in November, annihilated the Mughal army at Karnal (February 1739), entered Delhi without a battle, then — after a popular uprising against his troops — unleashed a massacre of perhaps 20,000–30,000 Delhi residents. He departed with plunder estimated at the equivalent of Iran's entire tax revenue for the next several decades: the Peacock Throne, the Koh-i-Noor diamond, the Daria-ye Noor, and mountains of gold, silver and gems. His later years were marked by paranoid cruelty, including blinding his own son. He was assassinated in June 1747 by officers who feared he would blind them next."
+   "His invasion of Mughal India in 1738–39 was a masterpiece of operational planning: he crossed the Khyber Pass in November, annihilated the Mughal army at Karnal (February 1739), entered Delhi without a battle, then — after a popular uprising against his troops — unleashed a massacre of perhaps 20,000–30,000 Delhi residents. He departed with plunder estimated at some 700 million rupees — enough, reportedly, for him to suspend taxation in Iran for three years: the Peacock Throne, the Koh-i-Noor diamond, the Daria-ye Noor, and mountains of gold, silver and gems. His later years were marked by paranoid cruelty, including blinding his own son. He was assassinated in June 1747 by officers who feared he would blind them next."
   ],
   "refs": [
    { "label": "Wikipedia — Nader Shah", "url": "https://en.wikipedia.org/wiki/Nader_Shah" }
@@ -3724,8 +3724,8 @@ window.ENRICH = {
  "e293": {
   "body": [
    "Agha Mohammad Khan Qajar was born on 14 March 1742 in Astarabad (modern Gorgan), to Mohammad Hassan Khan, chief of the Qajar tribe. At age six he was taken hostage by Adel Shah Afshar and castrated — an act of political cruelty that was intended to neutralize a potential rival's male line. The humiliation and physical trauma shaped his psychology profoundly: he was notoriously severe, precise, and utterly pitiless toward enemies.",
-   "After years as a hostage at various courts, he escaped to Khorasan around 1758 and began building Qajar power in the north. After Karim Khan Zand's death in 1779 he launched his conquest of all Iran, defeating the Zands in the south and the Afshars in the east over a decade of relentless campaigning. When the city of Kerman resisted him, his punishment was to blind all male inhabitants; 20,000 pairs of eyes were reportedly presented to him. In 1785 he moved the capital to Tehran, then a small town, choosing it for its strategic location near the Alborz mountains.",
-   "He reconquered Georgia — part of the Safavid empire under Shah Abbas I — in 1795, sacking Tbilisi and carrying off Georgian captives. He was formally crowned Shah in 1796 in Tehran — the first Qajar coronation. The following year, preparing a second Georgian campaign, he was assassinated in his tent at Shusha by two servants who feared punishment for having accidentally allowed a prisoner to escape. He had no heirs of his body, but had named his nephew Fath-Ali Khan as successor, establishing the Qajar dynasty's hold on the throne."
+   "After his father's death in 1759 he spent many years as a hostage, from 1763 at Karim Khan Zand's court in Shiraz. On Karim Khan's death in 1779 he escaped to the north, rebuilt Qajar power there and launched his conquest of all Iran, defeating the Zands in the south and the Afshars in the east over a decade of relentless campaigning. When the city of Kerman resisted him, his punishment was to blind all male inhabitants; 20,000 pairs of eyes were reportedly presented to him. In 1786 he moved the capital to Tehran, then a small town, choosing it for its strategic location near the Alborz mountains.",
+   "He reconquered Georgia — part of the Safavid empire under Shah Abbas I — in 1795, sacking Tbilisi and carrying off Georgian captives. He was formally crowned Shah in 1796 on the Moghan plain — the first Qajar coronation. The following year, preparing a second Georgian campaign, he was assassinated in his tent at Shusha by two servants whom he had condemned to death that day after a quarrel between them. He had no heirs of his body, but had named his nephew Fath-Ali Khan as successor, establishing the Qajar dynasty's hold on the throne."
   ],
   "refs": [
    { "label": "Wikipedia — Agha Mohammad Khan Qajar", "url": "https://en.wikipedia.org/wiki/Agha_Mohammad_Khan_Qajar" }
@@ -3747,9 +3747,9 @@ window.ENRICH = {
 
  "e295": {
   "body": [
-   "Mohammad Shah Qajar was born on 5 January 1808 in Tabriz, the son of Abbas Mirza — the reforming crown prince of Iran who spent his entire adult life trying to modernize the army after the Russian defeats, but died of tuberculosis in 1833, a year before his own father Fath-Ali Shah, never having inherited. Mohammad came to the throne as a grandson bypassing his surviving great-uncles, backed by the British government which preferred a younger, more tractable candidate.",
+   "Mohammad Shah Qajar was born on 5 January 1808 in Tabriz, the son of Abbas Mirza — the reforming crown prince of Iran who spent his entire adult life trying to modernize the army after the Russian defeats, but died of tuberculosis in 1833, a year before his own father Fath-Ali Shah, never having inherited. Mohammad came to the throne as a grandson bypassing his surviving great-uncles, backed by both Britain and Russia, whose envoys supported his accession.",
    "His reign (1834–1848) was shaped by the deepening rivalry between Russia and Britain for influence over Iran. Mirza Aqasi, his Prime Minister (a Sufi teacher of modest political ability), dominated the government. The disastrous siege of Herat (1837–38) — Mohammad Shah's attempt to reclaim Khorasan's eastern capital — was abandoned under British diplomatic and military pressure: the Royal Navy occupied Kharg Island in the Persian Gulf, forcing Iran to withdraw. This incident revealed Iran's inability to pursue independent foreign policy in Central Asia.",
-   "Mohammad Shah was personally drawn to Sufism and to the Babi movement (the millenarian faith of Seyyed Ali Mohammad the Bab, who began preaching in 1844 and whose followers agitated increasingly during this reign). He spent much of his reign ill with gout and died in September 1848, aged 40. His chief legacy was the capable reformist Abbas Mirza, his father, whose work he was largely unable to continue."
+   "Mohammad Shah was personally drawn to Sufism and reluctant to persecute the Babi movement (the millenarian faith of Seyyed Ali Mohammad the Bab, who began preaching in 1844 and whose followers agitated increasingly during this reign). He spent much of his reign ill with gout and died in September 1848, aged 40. His chief legacy was the capable reformist Abbas Mirza, his father, whose work he was largely unable to continue."
   ],
   "refs": [
    { "label": "Wikipedia — Mohammad Shah Qajar", "url": "https://en.wikipedia.org/wiki/Mohammad_Shah_Qajar" }
@@ -3760,8 +3760,8 @@ window.ENRICH = {
  "e296": {
   "img": [ { "file": "Photo_portrait_of_Naser-al_Din_Shah_Qajar_in_1873.jpg", "alt": "Naser al-Din Shah Qajar", "credit": "Photograph of Naser al-Din Shah Qajar · Wikimedia Commons" } ],
   "body": [
-   "Naser al-Din Shah was born on 16 July 1831 in Tabriz, where his father Mohammad Shah was serving as governor as crown prince. He came to the throne at 17 in September 1848, at the very moment that the Babi revolt was convulsing several cities. The crisis was managed by his formidable chief minister Mirza Taqi Khan Amir Kabir, who crushed the uprising, reformed the administration, founded Iran's first modern university (Dar al-Funun), and generally shaped the young Shah's government — until Naser al-Din, influenced by court enemies and his own mother, had Amir Kabir dismissed and then murdered in 1852.",
-   "His reign of 48 years was the longest of any Qajar and one of the most vividly documented in Iranian history. He made three celebrated tours of Europe (1873, 1878, 1889) and kept extensive diaries, later published. He introduced photography to Iran and took many photographs himself; he brought the telegraph, the first Iranian newspaper (Ruznama-ye Vaqayi'-e Ettefaqiyeh), and the railway. He granted the disastrous Reuter Concession (1872) — giving a British company virtual control of Iran's economic infrastructure — then cancelled it under Russian pressure. He granted and was forced to cancel the Tobacco Regie concession (1890–91) after a nationwide boycott organized by senior Shi'a clerics, one of the first successful mass political movements in modern Iranian history.",
+   "Naser al-Din Shah was born on 16 July 1831 in Tabriz, where his father Mohammad Shah was serving as governor as crown prince. He came to the throne at 17 in September 1848, at the very moment that the Babi revolt was convulsing several cities. The crisis was managed by his formidable chief minister Mirza Taqi Khan Amir Kabir, who crushed the uprising, reformed the administration, founded the Dar al-Funun, Iran's first modern institution of higher learning, and generally shaped the young Shah's government — until Naser al-Din, influenced by court enemies and his own mother, had Amir Kabir dismissed and then murdered in 1852.",
+   "His reign of 48 years was the longest of any Qajar and one of the most vividly documented in Iranian history. He made three celebrated tours of Europe (1873, 1878, 1889) and kept extensive diaries, later published. He was an early and passionate patron of photography, which had reached Iran in the 1840s under his father, and took many photographs himself; his reign brought the telegraph, the official newspaper Ruznama-ye Vaqayi'-e Ettefaqiyeh (Iran's first newspaper, Kaghaz-e Akhbar, had appeared in 1837), and the railway. He granted the disastrous Reuter Concession (1872) — giving a British company virtual control of Iran's economic infrastructure — then cancelled it under Russian pressure. He granted and was forced to cancel the Tobacco Regie concession (1890–92) after a nationwide boycott organized by senior Shi'a clerics, one of the first successful mass political movements in modern Iranian history.",
    "He was assassinated on 1 May 1896 at the shrine of Shah Abdol-Azim near Rey, shot by Mirza Mohammad Reza Kermani — a follower of the pan-Islamic reformer Jamal al-Din al-Afghani — on the eve of the celebrations marking 50 years of his reign. His long, personally engaged reign, his extraordinary photographic archive, and his position at the hinge between the old Iran and the modern world have made him one of the most intensely studied figures in Iranian history."
   ],
   "refs": [
@@ -3772,9 +3772,9 @@ window.ENRICH = {
 
  "e297": {
   "body": [
-   "Mozaffar al-Din Shah was born on 25 March 1853 in Tehran, the son of Naser al-Din Shah and Maryam Khanom. He served as crown prince governor of Azerbaijan for 40 years — the longest tenure in Qajar history — before inheriting the throne at age 43 in 1896, following his father's assassination.",
+   "Mozaffar al-Din Shah was born on 25 March 1853 in Tehran, the son of Naser al-Din Shah and Maryam Khanom. He served as crown prince governor of Azerbaijan for some 35 years (from 1861) — the longest tenure in Qajar history — before inheriting the throne at age 43 in 1896, following his father's assassination.",
    "His reign (1896–1907) was financially disastrous. To fund his three tours of Europe and cover ordinary state expenses, he took large loans from both Russia and Britain, mortgaging Iran's customs revenues and granting economic concessions. The Russian Cossack Brigade and the British imperial system competed for influence while Iran's treasury emptied. Merchant, intellectual and clerical resentment of foreign economic control and royal extravagance intensified into the Constitutional Revolution.",
-   "Weakened by severe arteriosclerosis — he could barely walk without support — Mozaffar al-Din was nonetheless the Qajar ruler who signed the Constitutional Charter (Farman-e Mashruteh) in August 1906, establishing Iran's first Majlis (parliament) and a constitutional government. He died on 3 January 1907, five days after signing. His role is ambiguous — he signed under pressure, and might have done differently had he been healthier or longer-lived — but his signature made him the unintended father of Iranian constitutional democracy."
+   "Weakened by severe arteriosclerosis — he could barely walk without support — Mozaffar al-Din was nonetheless the Qajar ruler who issued the constitutional decree (Farman-e Mashruteh) in August 1906, establishing Iran's first Majlis (parliament) and a constitutional government, and who signed the Fundamental Law on 30 December 1906. He died in early January 1907, only days after signing it. His role is ambiguous — he signed under pressure, and might have done differently had he been healthier or longer-lived — but his signature made him the unintended father of Iranian constitutional democracy."
   ],
   "refs": [
    { "label": "Wikipedia — Mozaffar ad-Din Shah Qajar", "url": "https://en.wikipedia.org/wiki/Mozaffar_ad-Din_Shah_Qajar" }
@@ -3796,8 +3796,8 @@ window.ENRICH = {
 
  "e299": {
   "body": [
-   "Ahmad Shah Qajar was born on 21 January 1898 in Tabriz, the eldest son of Mohammad Ali Shah. He was crowned in July 1909 at age 11, immediately after his father's forced abdication. The new constitutional government was effectively in power; Ahmad Shah was a constitutional monarch in name, with a regent (Nayer al-Molk) until he came of age.",
-   "As an adult, Ahmad Shah proved amiable, personally cultured, and fond of Europe — where he spent increasing amounts of time. He was not unintelligent but was deeply disinclined to the determined political engagement that the crises of his reign required: World War I (during which both Russia and Britain formally occupied Iran); the Bolshevik revolution and the subsequent Soviet-backed Gilan Republic (1920–21); the Anglo-Persian Agreement of 1919 (which Iranians widely saw as reducing Iran to a British protectorate); and the 1921 coup by the Cossack officer Reza Khan, who gradually accumulated all executive power.",
+   "Ahmad Shah Qajar was born on 21 January 1898 in Tabriz, the eldest son of Mohammad Ali Shah. He was placed on the throne in July 1909 at age 11 (his formal coronation followed in 1914), immediately after his father's forced abdication. The new constitutional government was effectively in power; Ahmad Shah was a constitutional monarch in name, with regents (first Azod al-Molk, then Naser al-Molk) until he came of age.",
+   "As an adult, Ahmad Shah proved amiable, personally cultured, and fond of Europe — where he spent increasing amounts of time. He was not unintelligent but was deeply disinclined to the determined political engagement that the crises of his reign required: World War I (during which Russian, British and Ottoman forces occupied and fought across officially neutral Iran); the Bolshevik revolution and the subsequent Soviet-backed Gilan Republic (1920–21); the Anglo-Persian Agreement of 1919 (which Iranians widely saw as reducing Iran to a British protectorate); and the 1921 coup by the Cossack officer Reza Khan, who gradually accumulated all executive power.",
    "Ahmad Shah was in Europe when Reza Khan (now Prime Minister) persuaded the Majlis to depose him in October 1925, deposing the Qajar dynasty and founding the Pahlavi. He never returned to Iran. He died on 21 February 1930 in Neuilly-sur-Seine near Paris, aged 32 — the last of the Qajar kings. He is buried at Karbala in Iraq."
   ],
   "refs": [
@@ -3810,7 +3810,7 @@ window.ENRICH = {
   "img": [ { "file": "Reza_Shah.jpg", "alt": "Reza Shah Pahlavi", "credit": "Reza Shah Pahlavi, official photograph · Wikimedia Commons" } ],
   "body": [
    "Reza Khan was born on 16 March 1878 in Alasht, a small village in the Savadkuh district of Mazandaran, to Abbass Ali Khan, an officer in the local Mazandarani infantry regiment. His father died when Reza was an infant; he was raised in poverty in Tehran by his mother and uncle. He enlisted in the Iranian Cossack Brigade at age 15 or 16 and rose through the ranks on ability alone, becoming a colonel by 1917.",
-   "On 21 February 1921 he led a bloodless coup d'état against the weak Qajar government, marching the Cossack Brigade into Tehran overnight. He made himself Minister of War, then Commander in Chief, then Prime Minister, while the last Qajar Shah Ahmad remained nominal sovereign in increasingly distant Paris. In October 1925 the Majlis voted to depose Ahmad Shah and offered the throne to Reza Khan, who crowned himself Reza Shah Pahlavi in April 1926.",
+   "On 21 February 1921 he led a bloodless coup d'état against the weak Qajar government, marching the Cossack Brigade into Tehran overnight. He made himself commander of the army and Minister of War, then Prime Minister (1923), while the last Qajar Shah Ahmad remained nominal sovereign in increasingly distant Paris. In October 1925 the Majlis voted to depose Ahmad Shah and offered the throne to Reza Khan, who crowned himself Reza Shah Pahlavi in April 1926.",
    "His reign (1925–1941) was Iran's first sustained modernization from above: the Trans-Iranian Railway (linking the Persian Gulf to the Caspian), a national bank, modern universities, a secular legal code (replacing sharia courts for civil matters), compulsory military service, the prohibition of the veil, standardized Western dress — all imposed with force when necessary. He renamed the country 'Iran' internationally (1935), ended the capitulary privileges that had given foreigners immunity from Iranian law, and built a centralized state from the Qajar ruins. When Germany invaded the USSR in 1941, the British and Soviets — who needed Iran's supply routes — occupied the country and demanded his abdication. He abdicated on 16 September 1941 and died in exile in Johannesburg on 26 July 1944."
   ],
   "refs": [
@@ -3836,8 +3836,8 @@ window.ENRICH = {
  "e302": {
   "body": [
    "Puzur-Inshushinak ('protected by Inshushinak') was the last king of the Awan dynasty, ruling Elam from Susa around 2150 BCE. He was the first Elamite ruler to attempt something that might be called an empire: his inscriptions, found at Susa, record conquests of Mesopotamian city-states stretching from the Persian Gulf toward the Tigris. His authority extended north into the Zagros and west toward the plains of Akkad.",
-   "His inscriptions survive in two languages and two scripts: Akkadian cuneiform (the administrative language of Mesopotamia) and a unique Linear Elamite script — a writing system created specifically for the Elamite language. Linear Elamite consists of about 70–80 signs and appears on fewer than two dozen surviving objects, almost all from Susa. The script remained undeciphered for over a century; a partial decipherment was proposed in 2022 by a team using statistical methods, though the script is not yet fully readable.",
-   "Puzur-Inshushinak's ambition collapsed quickly after his death. The Third Dynasty of Ur (Ur III) under Ur-Nammu and then Shulgi reasserted Mesopotamian power over Susa and the lowland Elamite territories around 2100 BCE, reducing Elam to vassal status for the next two centuries. His reign thus marks both the first peak and the first collapse of Elamite imperial ambition — the opening act of a drama that would run for a thousand years."
+   "His inscriptions survive in two languages and two scripts: Akkadian cuneiform (the administrative language of Mesopotamia) and a unique Linear Elamite script — a writing system created specifically for the Elamite language. Linear Elamite has roughly 80–110 basic signs and survives on only a few dozen known objects, from Susa and from the Iranian highlands. The script remained undeciphered for over a century; a partial decipherment was proposed in 2022 by a team led by François Desset, working from royal names and comparison with Elamite cuneiform, though the script is not yet fully readable.",
+   "Puzur-Inshushinak's ambition collapsed quickly after his death. The Third Dynasty of Ur (Ur III) under Ur-Nammu and then Shulgi reasserted Mesopotamian power over Susa and the lowland Elamite territories around 2100 BCE, reducing Elam to vassal status for most of the following century. His reign thus marks both the first peak and the first collapse of Elamite imperial ambition — the opening act of a drama that would run for a thousand years."
   ],
   "refs": [
    { "label": "Wikipedia — Puzur-Inshushinak", "url": "https://en.wikipedia.org/wiki/Puzur-Inshushinak" },
@@ -3861,9 +3861,9 @@ window.ENRICH = {
 
  "e304": {
   "body": [
-   "Siwe-Palar-Khuppak was the most powerful ruler of the Sukkalmah dynasty, the Middle Elamite political system that governed the Iranian plateau and lowland Elam for nearly two centuries (roughly 1970–1500 BCE). The title 'Sukkalmah' (grand regent) designated the senior ruler; the system typically involved a triumvirate of senior, middle and junior rulers — an unusual form of shared governance that helped stabilize a territory spanning diverse regions.",
-   "Siwe-Palar-Khuppak corresponded with Hammurabi of Babylon as a political equal — a rare honor for any ruler of the period. Their letters, preserved in the archive of Mari (a Syrian city-state), show a diplomatic world in which Elam was treated as a great power alongside Babylon, Assyria and the Hurrian kingdoms. The Mari archive also shows that his military reach extended into Mesopotamia and northern Syria.",
-   "His reign represents the high point of Elamite diplomatic engagement with the Mesopotamian world. After this period, the Sukkalmah system gradually dissolved, and Elam underwent internal reorganization before the Shutrukid dynasty emerged — the dynasty that would produce Shutruk-Nahhunte I, the conqueror who carried the Law Code of Hammurabi to Susa."
+   "Siwe-Palar-Khuppak was the most powerful ruler of the Sukkalmah dynasty, the Old Elamite political system that governed the Iranian plateau and lowland Elam for several centuries (roughly 1970–1500 BCE). The title 'Sukkalmah' (grand regent) designated the senior ruler; the system is often described as a triumvirate of senior, middle and junior rulers — an unusual form of shared governance that helped stabilize a territory spanning diverse regions — though some scholars think the arrangement was more complex.",
+   "Siwe-Palar-Khuppak stood above Hammurabi of Babylon in the diplomatic hierarchy of the day: while the Mesopotamian and Syrian kings addressed one another as 'brother', they called the Elamite ruler 'father'. Letters preserved in the archive of Mari (a Syrian city-state) show a diplomatic world in which Elam was treated as a great power alongside Babylon, Assyria and the Hurrian kingdoms. The Mari archive also shows that his military reach extended into Mesopotamia and northern Syria.",
+   "His reign represents the high point of Elamite diplomatic engagement with the Mesopotamian world. After this period, the Sukkalmah system gradually dissolved, and Elam underwent internal reorganization before the Middle Elamite dynasties emerged — first the Kidinuids and the Igihalkids, then the Shutrukids, the dynasty that would produce Shutruk-Nahhunte I, the conqueror who carried the Law Code of Hammurabi to Susa."
   ],
   "refs": [
    { "label": "Wikipedia — Sukkalmah", "url": "https://en.wikipedia.org/wiki/Sukkalmah" }
@@ -3875,7 +3875,7 @@ window.ENRICH = {
   "body": [
    "Shilhak-Inshushinak was the son of Shutruk-Nahhunte I — the great Middle Elamite conqueror who had carried the stele of Hammurabi and the Victory Stele of Naram-Sin from Babylonia to Susa. He inherited an empire at its peak and spent his reign consolidating and expanding it. His inscriptions, numbering in the hundreds, survive across a wider geographic range than those of any other Elamite king.",
    "His military campaigns penetrated deep into the Zagros Mountains and reached into territories previously under Babylonian or Kassite influence. He systematically restored temples to Elamite deities across the highlands, using religious patronage as a tool of political integration — a pattern later Achaemenid kings would also employ. Each restored temple was marked with an inscription recording his name and titles.",
-   "His reign coincided with the general Bronze Age collapse (c. 1200–1150 BCE) that destroyed the Hittite Empire, disrupted the Egyptian New Kingdom, and extinguished many Mycenaean centres. While those civilizations fell, Elam thrived. His brother-successor Hutelutush-Inshushinak would prove less fortunate — the Babylonian counter-attack under Nebuchadnezzar I that followed ended Middle Elamite dominance."
+   "His reign coincided with the general Bronze Age collapse (c. 1200–1150 BCE) that destroyed the Hittite Empire, disrupted the Egyptian New Kingdom, and extinguished many Mycenaean centres. While those civilizations fell, Elam thrived. His son and successor Hutelutush-Inshushinak would prove less fortunate — the Babylonian counter-attack under Nebuchadnezzar I that followed ended Middle Elamite dominance."
   ],
   "refs": [
    { "label": "Wikipedia — Shilhak-Inshushinak", "url": "https://en.wikipedia.org/wiki/Shilhak-Inshushinak" }
@@ -3887,7 +3887,7 @@ window.ENRICH = {
   "body": [
    "Hutelutush-Inshushinak was the last significant king of the Shutrukid dynasty and of the Middle Elamite period as a whole. His reign was defined by the Babylonian counter-offensive under Nebuchadnezzar I (c. 1125–1104 BCE), who was determined to recover the statue of Marduk that Kutir-Nahhunte II had carried to Susa after his conquest of Babylon.",
    "After several failed campaigns, Nebuchadnezzar I crossed the Ulai river at the height of summer — a season that had previously deterred Babylonian armies — and caught the Elamite forces unprepared. He defeated them, sacked Susa, and recovered the Marduk statue. Hutelutush-Inshushinak fled to Anshan in the highlands. His flight and the Babylonian sack effectively ended the period of Elamite dominance over Mesopotamia.",
-   "After his reign, Elam largely disappears from historical records for roughly two centuries — a gap sometimes called the 'dark age' of Elamite history. When Neo-Elamite kingdoms resurface in records around the 8th century BCE, they are facing a new adversary: the Neo-Assyrian Empire at the height of its power."
+   "After his reign, Elam largely disappears from historical records for roughly three centuries — a gap sometimes called the 'dark age' of Elamite history. When Neo-Elamite kingdoms resurface in records around the 8th century BCE, they are facing a new adversary: the Neo-Assyrian Empire at the height of its power."
   ],
   "refs": [
    { "label": "Wikipedia — Hutelutush-Inshushinak", "url": "https://en.wikipedia.org/wiki/Hutelutush-Inshushinak" }
@@ -3897,8 +3897,8 @@ window.ENRICH = {
 
  "e307": {
   "body": [
-   "Humban-Nikash I (742–717 BCE) was the first Neo-Elamite king to engage prominently with the Assyrian superpower that now dominated the Near East. The Neo-Elamite period (roughly 800–539 BCE) saw Elam emerge from its two-century silence to become Assyria's most persistent and dangerous rival in the east — a rivalry conducted through a series of alliances with the Babylonians, who also chafed under Assyrian dominance.",
-   "His most significant engagement was the Battle of Der in 720 BCE. The Assyrian king Sargon II was campaigning against a Babylonian-Chaldean-Elamite coalition. Humban-Nikash's forces arrived at the battlefield, but the exact outcome is disputed: Assyrian records claim victory; Babylonian records suggest the Elamites prevented Assyrian triumph. What is clear is that the battle halted Sargon's expansion eastward and established Elam as a military check on Assyrian ambitions.",
+   "Humban-Nikash I (742–717 BCE) was the first Neo-Elamite king to engage prominently with the Assyrian superpower that now dominated the Near East. The Neo-Elamite period (roughly 800–539 BCE) saw Elam emerge from its three-century silence to become Assyria's most persistent and dangerous rival in the east — a rivalry conducted through a series of alliances with the Babylonians, who also chafed under Assyrian dominance.",
+   "His most significant engagement was the Battle of Der in 720 BCE, against the Assyrian king Sargon II. According to the Babylonian Chronicle, Humban-Nikash fought the battle on his own — his Babylonian ally Merodach-Baladan arrived too late and withdrew — and inflicted a major defeat on Assyria; Sargon's inscriptions, however, claim the victory for Assyria. Either way, the battle established Elam as a military check on Assyrian ambitions.",
    "His reign inaugurated a century-long pattern: whenever Babylon rose against Assyria, Elam provided military and political backing. This alliance would eventually provoke Ashurbanipal's campaign that culminated in the sack of Susa — the end of Elamite political independence."
   ],
   "refs": [
@@ -3909,7 +3909,7 @@ window.ENRICH = {
 
  "e308": {
   "body": [
-   "Shutruk-Nahhunte II (716–699 BCE) was a Neo-Elamite king who maintained the strategic alliance with Babylon against Assyrian power — an alliance that would define and eventually destroy the Neo-Elamite kingdom. He is notable for giving refuge to Merodach-Baladan, the Chaldean king of Babylon, when Sennacherib of Assyria drove him out of the city in 703 BCE.",
+   "Shutruk-Nahhunte II (716–699 BCE) was a Neo-Elamite king who maintained the strategic alliance with Babylon against Assyrian power — an alliance that would define and eventually destroy the Neo-Elamite kingdom. He is notable for giving refuge to Merodach-Baladan, the Chaldean king of Babylon, when Sargon II of Assyria drove him out of Babylonia in 710/709 BCE.",
    "By sheltering Merodach-Baladan, Shutruk-Nahhunte II kept the Babylonian resistance alive at the Elamite court, providing a nucleus around which future anti-Assyrian coalitions could form. His policy was strategically sound — keeping Assyria engaged on its southwestern frontier — but it also guaranteed that Assyria would eventually target Elam directly.",
    "The escalation he helped create would culminate under his successors: the great battles of Halule (691 BCE) and Til-Tuba (653 BCE) that saw Elam fight Assyria head-on. His decision to protect Merodach-Baladan can thus be seen as the choice that set in motion the chain of events leading to the final Assyrian sack of Susa under Ashurbanipal."
   ],
@@ -3936,7 +3936,7 @@ window.ENRICH = {
   "body": [
    "Deioces (Old Iranian: Dayukku) is the legendary first king of the Medes, whose story Herodotus tells in careful detail — though modern historians debate how much of it is historical. According to Herodotus, Deioces was a man of exceptional justice who served as an arbitrator in disputes among the Median villages. As his reputation grew, people came from greater distances to seek his judgment. He eventually withdrew from public life, causing disorder, then allowed himself to be 'persuaded' by the Medes to become their king.",
    "As king, he built Ecbatana (Greek name for the Median capital; the site lies under modern Hamadan) as a great fortress city with seven concentric circular walls, each higher than the last, painted in different colours — white, black, red, blue, orange, silver, and gold. He ruled for 53 years according to Herodotus, and enforced an elaborate court protocol that kept him invisible to most of his subjects — an 'oriental despotism' in the Greek imagination that contrasted with the accessible Greek tyrant.",
-   "An Assyrian record from the reign of Sargon II (c. 715 BCE) mentions a 'Daiaukku' who was a Median chief deported to Hamath in Syria — possibly the same person, though the chronology is difficult. If so, Deioces spent time as an Assyrian deportee before returning to build the Median kingdom. What is certain is that by the time of his grandson Cyaxares, the Medes were the most powerful state in western Asia."
+   "An Assyrian record from the reign of Sargon II (c. 715 BCE) mentions a 'Daiukku', a provincial governor on the Mannaean frontier near Lake Urmia, whom Sargon exiled with his family to Syria. Some have linked him with Herodotus' Deioces, but the identification remains a hypothesis: no cuneiform source confirms it, and the dates are hard to reconcile. Herodotus' account has it that by the time of Deioces' grandson Cyaxares, the Medes were the most powerful state in western Asia."
   ],
   "refs": [
    { "label": "Wikipedia — Deioces", "url": "https://en.wikipedia.org/wiki/Deioces" }
@@ -3946,9 +3946,9 @@ window.ENRICH = {
 
  "e311": {
   "body": [
-   "Phraortes (Old Iranian: Fravartish) was the son of Deioces and the second king of the Medes. According to Herodotus, he first subjugated the Persians, bringing them under Median rule — the first time the Persians appear in history as a subordinate rather than independent people. Having secured the Iranian plateau, he turned westward against the Assyrian Empire, the dominant power of the Near East.",
-   "His first campaign against Assyria failed dramatically: he attacked Nineveh, was defeated, and was killed in battle around 653 BCE. The Median kingdom survived but was then invaded by the Scythians, a nomadic people from the Pontic steppe who dominated Media for 28 years according to Herodotus — a period of disruption that delayed Median expansion until Cyaxares expelled or absorbed the Scythians and reorganized the army.",
-   "Phraortes is significant as the first Iranian ruler known to have made war against Assyria — establishing the pattern that his son Cyaxares would complete. His failure against Nineveh was also the Medes' first military encounter with the Assyrian army at its strongest. By the time Cyaxares returned to Nineveh 40 years later, the Assyrian empire had weakened enough to be destroyed."
+   "Phraortes (Old Iranian: Fravartish) was the son of Deioces and the second king of the Medes. According to Herodotus, he first subjugated the Persians, bringing them under Median rule. Having secured the Iranian plateau, he turned westward against the Assyrian Empire, the dominant power of the Near East.",
+   "According to Herodotus, his campaign against Assyria failed dramatically: he attacked Nineveh, was defeated, and was killed in battle — around 653 BCE on Herodotus' chronology. The Median kingdom survived but was then invaded by the Scythians, a nomadic people from the Pontic steppe who dominated Media for 28 years according to Herodotus — a period of disruption that delayed Median expansion until Cyaxares expelled or absorbed the Scythians and reorganized the army.",
+   "In Herodotus' account, Phraortes is the first Iranian ruler to make war against Assyria — establishing the pattern that his son Cyaxares would complete. His failure against Nineveh was also the Medes' first military encounter with the Assyrian army at its strongest. By the time Cyaxares returned to Nineveh 40 years later, the Assyrian empire had weakened enough to be destroyed."
   ],
   "refs": [
    { "label": "Wikipedia — Phraortes", "url": "https://en.wikipedia.org/wiki/Phraortes" }
@@ -3958,9 +3958,9 @@ window.ENRICH = {
 
  "e312": {
   "body": [
-   "Teispes was the son of Achaemenes — the eponymous ancestor of the Achaemenid dynasty, known only from later royal genealogies — and is the first Achaemenid king for whom there is any direct evidence. An Assyrian text from the reign of Ashurbanipal refers to 'Cyrus, king of Parsumash, son of Teispes, who came and kissed my feet' — confirming that Teispes's son Cyrus I was a historical vassal of Assyria.",
-   "Teispes ruled the kingdom of Anshan, centered on what is now Fars province in southern Iran. Anshan had been an important Elamite center — its ruins are at Tal-i Malyan, near modern Shiraz — and the Persians who took it over absorbed elements of Elamite administrative and cultural tradition that would later enrich the Achaemenid Empire. Anshan was at this time a vassal of the Median Empire.",
-   "He apparently divided his kingdom between two sons: Cyrus I received Anshan, while Ariaramnes received Persia proper (further south). This division was later reunited by Cyrus the Great. Teispes's place in history is as the man who established the Achaemenid ruling line on the Iranian plateau — the grandfather's grandfather of the founder of the world's first truly universal empire."
+   "Teispes was the son of Achaemenes — the eponymous ancestor of the Achaemenid dynasty, known only from later royal genealogies — and is the earliest member of the line attested outside Darius I's genealogy: the Cyrus Cylinder calls Cyrus the Great a 'descendant of Teispes', and a seal of his son Cyrus of Anshan names Cyrus 'son of Teispes'. An Assyrian record of Ashurbanipal's reign mentions a 'Kuraš of Parsumash' who sent his son Arukku to Nineveh with tribute; whether this was Teispes's son Cyrus I is debated.",
+   "Teispes ruled the kingdom of Anshan, centered on what is now Fars province in southern Iran. Anshan had been an important Elamite center — its ruins are at Tal-i Malyan, near modern Shiraz — and the Persians who took it over absorbed elements of Elamite administrative and cultural tradition that would later enrich the Achaemenid Empire. Whether Anshan was already subject to the Medes at this time, as later tradition implies, is uncertain.",
+   "He may have divided his kingdom between two sons — Cyrus I receiving Anshan and Ariaramnes Persia proper (further south) — a modern reconstruction based on Darius I's genealogy; if so, the two branches were later reunited under the Achaemenid kings. Teispes's place in history is as the man who established the Achaemenid ruling line on the Iranian plateau — the great-grandfather of Cyrus the Great."
   ],
   "refs": [
    { "label": "Wikipedia — Teispes", "url": "https://en.wikipedia.org/wiki/Teispes" }
@@ -3970,9 +3970,9 @@ window.ENRICH = {
 
  "e313": {
   "body": [
-   "Cyrus I was king of Anshan, a small kingdom on the Iranian plateau, approximately 640–600 BCE. He is known from a single cuneiform tablet — a text from Nineveh in which an Assyrian official records that 'Kuraš, king of Parsumash' (Parsumash being the Assyrian name for the Persian territory) sent his son Arukku to the Assyrian court with tribute to acknowledge Assyrian overlordship.",
-   "This brief appearance in the Assyrian records is historically important for two reasons: it confirms that Cyrus I was a real historical person, not a legendary figure; and it shows that the grandfather of Cyrus the Great was a loyal vassal of the Assyrian Empire — paying tribute and sending a son as hostage. The contrast with what his grandson would achieve is one of history's great reversals.",
-   "His name 'Kuraš' in Babylonian cuneiform is the earliest written attestation of the name that became Cyrus (Latin), Koresh (Hebrew), and Kurosh (Persian). The personal name — probably of Elamite origin — was passed down in the family: Cyrus I, Cyrus the Great, and the later rebel Cyrus the Younger all bore it."
+   "Cyrus I was king of Anshan, a small kingdom on the Iranian plateau, probably in the later 7th or early 6th century BCE. He is attested by his own seal ('Kurraš of Anshan, son of Teispes') and by his grandson's Cyrus Cylinder. He is also often identified — though the identification is debated — with the 'Kuraš, king of Parsumash' (Parsumash being an Assyrian name for a Persian territory) who, according to Ashurbanipal's records, sent his son Arukku to the Assyrian court with tribute to acknowledge Assyrian overlordship.",
+   "If the identification is right, this brief appearance in the Assyrian records shows that the grandfather of Cyrus the Great was a vassal of the Assyrian Empire — paying tribute and sending a son as hostage. The contrast with what his grandson would achieve would then be one of history's great reversals.",
+   "The name 'Kuraš' in Ashurbanipal's Assyrian records is one of the earliest written attestations of the name that became Cyrus (Latin), Koresh (Hebrew), and Kurosh (Persian). The personal name — probably of Elamite origin — was passed down in the family: Cyrus I, Cyrus the Great, and the later rebel Cyrus the Younger all bore it."
   ],
   "refs": [
    { "label": "Wikipedia — Cyrus I", "url": "https://en.wikipedia.org/wiki/Cyrus_I" }
@@ -3996,7 +3996,7 @@ window.ENRICH = {
   "body": [
    "Bardiya (known to the Greeks as Smerdis) was the younger son of Cyrus the Great and brother of Cambyses II. According to the account given by Darius I in the Bisotun inscription — and repeated by Herodotus and other Greek sources — Cambyses had Bardiya secretly murdered before leaving for Egypt, to eliminate a potential rival. Then, in 522 BCE, a Magian priest named Gaumata impersonated Bardiya and seized the throne while Cambyses was in Egypt.",
    "The supposed impersonator's reign lasted seven months (March–September 522 BCE) and was remarkably popular: he cancelled taxes for three years and freed people from military service. When the conspiracy of Darius and six Persian nobles killed him in September 522 BCE, there was grief among the subject peoples, according to Herodotus. Whether the man who ruled those seven months was genuinely Bardiya — who had never actually been killed by Cambyses — or a Magian impersonator, has been debated by historians since antiquity.",
-   "Modern scholars are divided. The Bisotun inscription, Darius's own propaganda document, insists on the impostor story — naturally, since if Bardiya were real, Darius was a regicide usurper. Some historians (including Olmstead and more recently Brosius) have argued that the 'impostor' story was Darius's fabrication, and that he murdered the real Bardiya. The truth is irrecoverable. The seven-month reign remains one of history's most tantalizing mysteries."
+   "Modern scholars are divided. The Bisotun inscription, Darius's own propaganda document, insists on the impostor story — naturally, since if Bardiya were real, Darius was a regicide usurper. Some historians (including Olmstead and a number of later scholars) have argued that the 'impostor' story was Darius's fabrication, and that he murdered the real Bardiya. The truth is irrecoverable. The seven-month reign remains one of history's most tantalizing mysteries."
   ],
   "refs": [
    { "label": "Wikipedia — Bardiya", "url": "https://en.wikipedia.org/wiki/Bardiya" }
@@ -4006,9 +4006,9 @@ window.ENRICH = {
 
  "e316": {
   "body": [
-   "Artaxerxes IV, known in Persian sources as Arses, was installed as king of Persia in 338 BCE by the powerful eunuch Bagoas, who had already poisoned his father Artaxerxes III and most of the royal family. Arses was young and apparently pliable — the ideal puppet ruler from Bagoas's perspective. The empire was intact and functioning, but power had effectively transferred to Bagoas.",
+   "Artaxerxes IV, known in Greek sources as Arses (apparently his personal name), was installed as king of Persia in 338 BCE by the powerful eunuch Bagoas, who had already poisoned his father Artaxerxes III and most of the royal family. Arses was young and apparently pliable — the ideal puppet ruler from Bagoas's perspective. The empire was intact and functioning, but power had effectively transferred to Bagoas.",
    "Arses ruled for about two years. According to Diodorus Siculus, when he began showing signs of independence — apparently planning to avenge his father's murder — Bagoas poisoned him too, along with his children. His brief reign left no significant mark on Persian history beyond confirming the catastrophic instability of the final decade of Achaemenid rule.",
-   "After Arses's death, Bagoas cast around for another candidate and settled on Darius III — a great-great-grandson of Darius II through a collateral line, and a man who had demonstrated personal courage as a regional official. When Bagoas tried to poison Darius too, Darius forced the eunuch to drink his own poison. He would be the last Achaemenid king — and the one who would face Alexander the Great."
+   "After Arses's death, Bagoas cast around for another candidate and settled on Darius III — a great-grandson of Darius II through a collateral line, and a man who had demonstrated personal courage as a regional official. When Bagoas tried to poison Darius too, Darius forced the eunuch to drink his own poison. He would be the last Achaemenid king — and the one who would face Alexander the Great."
   ],
   "refs": [
    { "label": "Wikipedia — Artaxerxes IV", "url": "https://en.wikipedia.org/wiki/Artaxerxes_IV_of_Persia" }
@@ -4018,9 +4018,9 @@ window.ENRICH = {
 
  "e317": {
   "body": [
-   "Arsaces I is the founding figure of the Arsacid dynasty that would rule Parthia for nearly five centuries, but he himself is almost entirely legendary. What is known is that around 247 BCE, a chieftain of the Parni — a nomadic tribe of the Dahae confederation living north of the Oxus River — seized the Seleucid satrapy of Parthia while the Seleucid king Seleucus II was distracted by a war with his brother in the west.",
-   "The Arsacid dynasty that descends from this act named its founding year as Year One of the Arsacid Era — a dating system used on Parthian royal documents and coins for the next 470 years. But Arsaces I himself is only known from later sources, all contradictory. Some call him Arsaces, son of Phriapatius; others give him different fathers. His physical appearance, his personal history, and even his exact dates are unknown.",
-   "He became a dynastic myth: the Arsacids — even those who ruled five centuries later — claimed descent from him and named royal sons Arsaces as a dynastic title alongside their personal names. When Ardashir I of the Sasanian dynasty overthrew the last Arsacid in 224 CE, one of his legitimizing acts was to claim that the Arsacids had never been true Iranians — a political erasure of a dynasty whose mythologized founder had, ironically, never been clearly Iranian to begin with."
+   "Arsaces I is the founding figure of the Arsacid dynasty that would rule Parthia for nearly five centuries, but little is known of him: scholars once even doubted that he existed, until new studies and archaeological finds confirmed it in the 1960s, and his coins survive. What is known is that a chieftain of the Parni — a nomadic tribe of the Dahae confederation living north of the Oxus River — was crowned around 247 BCE and, around 238 BCE, seized the Seleucid satrapy of Parthia while the Seleucid king Seleucus II was distracted by a war with his brother in the west.",
+   "The Arsacid dynasty that descends from this act named its founding year as Year One of the Arsacid Era — a dating system used on Parthian royal documents and coins for the next 470 years. But apart from his coins, Arsaces I is known only from later sources, which often contradict one another. One tradition names his father as Phriapites; others give him different fathers. His physical appearance, his personal history, and even his exact dates are unknown.",
+   "He became a dynastic myth: the Arsacids — even those who ruled five centuries later — claimed descent from him and named royal sons Arsaces as a dynastic title alongside their personal names. When Ardashir I of the Sasanian dynasty overthrew the last Arsacid in 224 CE, Sasanian propaganda set out to belittle the Arsacids' legitimacy and their place in Iranian history — although the Parni from whom they sprang were themselves an eastern Iranian people."
   ],
   "refs": [
    { "label": "Wikipedia — Arsaces I of Parthia", "url": "https://en.wikipedia.org/wiki/Arsaces_I_of_Parthia" }
@@ -4042,7 +4042,7 @@ window.ENRICH = {
 
  "e319": {
   "body": [
-   "Phraates II (reigned c. 138–127 BCE) was the son of Mithridates I the Great and inherited an empire that now stretched from the Euphrates to eastern Iran. His first major crisis came immediately: the Seleucid king Antiochus VII Sidetes launched a major campaign to reconquer Mesopotamia and western Iran (130–129 BCE), driving Parthian forces back and briefly recovering Ctesiphon.",
+   "Phraates II (reigned c. 138–127 BCE) was the son of Mithridates I the Great and inherited an empire that now stretched from the Euphrates to eastern Iran. His first major crisis came immediately: the Seleucid king Antiochus VII Sidetes launched a major campaign to reconquer Mesopotamia and western Iran (130–129 BCE), driving Parthian forces back and briefly recovering Babylonia.",
    "Phraates II responded with a strategy of patient attrition. He allowed Antiochus to overwinter in Media, where his army — large but scattered across the cities and villages of the region — alienated the local population with its demands for food and quarters. When Phraates launched his counter-offensive in spring 129 BCE, the local populations rose against the Seleucid troops simultaneously. Antiochus VII was killed in the resulting collapse, and the last serious Seleucid attempt to reconquer the east ended.",
    "Phraates II then released his most valuable prisoner — the former Seleucid king Demetrius II, captured by his father — hoping Demetrius would destabilize Syria by claiming the Seleucid throne. The strategy worked for a while. But Phraates II himself was killed in battle against the Tokharian (Scythian) nomads who were pressing into Parthia from the northeast — the same nomadic pressure that would trouble his successors for decades."
   ],
@@ -4067,7 +4067,7 @@ window.ENRICH = {
  "e321": {
   "body": [
    "Phraates III (reigned c. 70–57 BCE) came to the Parthian throne at a time when Rome and Pontus were fighting the Third Mithridatic War across Anatolia and the Caucasus — a conflict that made both Pompey and Lucullus eager to court Parthian alliance. Phraates III played them brilliantly, accepting flattery and diplomatic recognition from both sides without committing to either.",
-   "His key achievement was the negotiation of the Euphrates River as the formal Roman-Parthian border — the first time the two empires had established a recognized frontier. This treaty defined the geopolitical map of the Near East for three centuries. Phraates received Roman recognition of his authority over Mesopotamia, giving up any Arsacid claim to Seleucid Syria in return.",
+   "His key diplomatic dealings were with Pompey. Phraates proposed the Euphrates as the boundary between the two empires, but Pompey would say only that 'the just boundary' would be adopted, and later refused even to address him as 'King of Kings'. An accord with Pompey and Tigranes in 64 BCE confirmed Mesopotamia and Adiabene as Parthian.",
    "He was murdered by his own sons Mithridates III and Orodes II — who then fought each other for the throne. Orodes II won, but it was his general Surena who achieved the victory that made Parthia Rome's most feared adversary: the annihilation of Crassus's legions at Carrhae in 53 BCE. The dynasty Phraates III had diplomatically stabilized would soon be tested on the battlefield in the most dramatic way possible."
   ],
   "refs": [
@@ -4078,7 +4078,7 @@ window.ENRICH = {
 
  "e322": {
   "body": [
-   "Orodes II (reigned 57–38 BCE) is most famous for the victory he did not personally win. In 53 BCE, his general Surena led the Parthian army that annihilated the Roman triumvir Marcus Licinius Crassus and his army of approximately 44,000 men at the Battle of Carrhae (modern Harran, Turkey). It was Rome's worst military defeat since Cannae, more than a century and a half earlier.",
+   "Orodes II (reigned 57–38 BCE) is most famous for the victory he did not personally win. In 53 BCE, his general Surena led the Parthian army that annihilated the Roman triumvir Marcus Licinius Crassus and his army of approximately 44,000 men at the Battle of Carrhae (modern Harran, Turkey). It was one of the worst military defeats in Roman history.",
    "Surena's tactical innovation — using heavily armoured cataphracts supported by horse archers with a camel-borne supply train of arrows, allowing the archers to shoot continuously without withdrawing — effectively nullified the Roman legionary system designed for close-order infantry combat. Crassus's legions could not close with the archers and were worn down by the constant barrage. Crassus himself was killed during negotiations. The Roman standards — the Eagles — were captured and held as trophies at Ctesiphon for decades.",
    "Orodes had Surena executed afterward, reportedly from jealousy of the general's fame. He also had his co-conspirator and brother Mithridates III killed after a prolonged civil war. He was himself killed by his son Phraates IV, who then proceeded to murder his own brothers to secure the throne — a pattern of internal violence that weakened the dynasty even in its greatest period of external triumph."
   ],
@@ -4090,8 +4090,8 @@ window.ENRICH = {
 
  "e323": {
   "body": [
-   "Phraates IV (reigned 37–2 BCE) repelled two Roman invasions. Mark Antony's campaigns of 36 and 33 BCE were both failures: in 36 BCE Antony lost perhaps a third of his army — perhaps 30,000 men — in a disastrous retreat through Armenia after a failed siege of Phraaspa (whose location is disputed). The defeat contributed to Antony's political decline and his eventual clash with Octavian (Augustus).",
-   "His diplomatic achievement was negotiating the return of the captured Roman Eagles to Augustus in 20 BCE — a transaction that required Phraates to hand back the standards taken at Carrhae 33 years earlier, along with surviving Roman prisoners, in exchange for a Parthian prince (Phraataces) being educated in Rome. Augustus celebrated the return as a diplomatic triumph without bloodshed, displaying it on the famous Augustus of Prima Porta statue (where the Parthian figure hands over the eagle standard).",
+   "Phraates IV (reigned 37–2 BCE) defeated Mark Antony's great invasion of 36 BCE: after a failed siege of Phraaspa (whose location is disputed), Antony lost, according to Plutarch, some 20,000 infantry and 4,000 cavalry — more than half of them to disease — in a disastrous retreat through Armenia. (His later campaign of 34–33 BCE was aimed at Armenia, whose king he captured.) The defeat contributed to Antony's political decline and his eventual clash with Octavian (Augustus).",
+   "His diplomatic achievement was negotiating the return of the captured Roman Eagles to Augustus in 20 BCE — a transaction that required Phraates to hand back the standards taken at Carrhae 33 years earlier, along with surviving Roman prisoners, in exchange for the return of his own kidnapped son. Augustus celebrated the return as a diplomatic triumph without bloodshed, displaying it on the famous Augustus of Prima Porta statue (where the Parthian figure hands over the eagle standard).",
    "His Italian-born concubine Musa — reportedly sent to him as a gift by Augustus — rose to become his most influential consort and eventually, allegedly, his murderer: she poisoned him and placed their son Phraataces on the throne. The pattern of violence in the Arsacid court was matched only by its diplomatic sophistication on the international stage."
   ],
   "refs": [
@@ -4114,7 +4114,7 @@ window.ENRICH = {
 
  "e325": {
   "body": [
-   "Vologases IV (reigned 148–191 CE) was the longest-reigning Arsacid king after Mithridates II the Great. His reign coincided with the height of the Roman Empire under the Antonine dynasty, and he fought the most destructive Roman-Parthian war of the Common Era.",
+   "Vologases IV (reigned 148–191 CE) had one of the longest reigns of any Arsacid king — longer even than that of Mithridates II the Great. His reign coincided with the height of the Roman Empire under the Antonine dynasty, and he fought the most destructive Roman-Parthian war of the Common Era.",
    "In 161 CE, Vologases IV invaded the Roman eastern provinces — his forces captured Edessa and ravaged Syria, inflicting humiliating defeats on Roman armies that triggered a major imperial response. The co-emperors Marcus Aurelius and Lucius Verus dispatched their best generals; the Roman counter-offensive drove the Parthians back and ultimately sacked Ctesiphon itself in 166 CE. The Roman army plundered the Parthian capital and carried off enormous spoils — but also carried home a plague.",
    "The Antonine Plague (165–180 CE) killed an estimated five million people across the Roman Empire — perhaps 10% of the population. The soldiers who had sacked Ctesiphon spread a disease, possibly smallpox, that devastated Roman cities from Egypt to the Rhine. The Parthian war that Vologases IV started thus triggered a pandemic that may have contributed to the eventual decline of the western Roman Empire more than any military defeat."
   ],
@@ -4126,8 +4126,8 @@ window.ENRICH = {
 
  "e326": {
   "body": [
-   "Hormizd I was the eldest son of Shapur I and ruled the Sasanian Empire for approximately one year (270–273 CE). He had served as governor of the eastern territories (including Khorasan and possibly Bactria) during his father's reign, gaining administrative experience. His brief rule continued the Manichaean tolerance that Shapur I had extended to the prophet Mani — a policy that would be reversed by his brother Bahram I under clerical pressure.",
-   "His rock relief at Sar Mashhad (near Kazerun, Fars) shows him receiving the crown from Ahura Mazda on horseback — a classic Sasanian investiture scene that presents the king's authority as directly divine in origin. The relief is one of several early Sasanian rock monuments in Fars that collectively establish the visual language of Sasanian royal legitimacy.",
+   "Hormizd I was the third son of Shapur I and ruled the Sasanian Empire for approximately one year (c. 270–271 CE). He had served as 'Great King of Armenia' during his father's reign, gaining administrative experience. His brief rule continued the Manichaean tolerance that Shapur I had extended to the prophet Mani — a policy that would be reversed by his brother Bahram I under clerical pressure.",
+   "No rock relief can be securely attributed to him: the relief at Sar Mashhad (near Kazerun, Fars) is a lion-fight scene of his nephew Bahram II. It was the investiture reliefs of his father and grandfather in Fars that established the visual language of Sasanian royal legitimacy, presenting the king's authority as directly divine in origin.",
    "The transition from Shapur I to his sons illustrates a structural tension within the Sasanian state: the tension between the royal desire for religious pluralism (which kept diverse populations quiet and useful) and the Zoroastrian clergy's desire for a state monopoly on religion. Hormizd I died before this tension needed to be resolved; his brother Bahram I resolved it by letting the clergy win."
   ],
   "refs": [
@@ -4138,7 +4138,7 @@ window.ENRICH = {
 
  "e327": {
   "body": [
-   "Bahram I (reigned 273–276 CE) was the third son of Shapur I and came to the throne after the brief reigns of two brothers. His short reign of three years is historically significant primarily for one event: the arrest, imprisonment, and death of the prophet Mani in 274 CE.",
+   "Bahram I (reigned 273–276 CE) was the eldest son of Shapur I but ranked below his younger brothers, and came to the throne only after the brief reign of his brother Hormizd I. His short reign of three years is historically significant primarily for one event: the arrest, imprisonment, and death of the prophet Mani in 274 CE.",
    "Mani had founded a universal religion — Manichaeism — that synthesized elements of Zoroastrianism, Christianity, and Buddhism into a dualistic faith centered on the cosmic struggle between light and darkness. Shapur I had been his patron; Hormizd I had continued that patronage. But the Zoroastrian high priest Kartir — who left his own inscriptions at Naqsh-e Rajab and Ka'ba-ye Zardusht describing his religious achievements in detail — pressed Bahram I to move against the Manichaeans.",
    "Mani was arrested in chains after an audience with Bahram I in which the king reportedly upbraided him: 'What use are you? You do not go to war; you do not hunt; you are good for nothing.' Mani died in captivity shortly afterward — the accounts differ on whether he died naturally, was executed, or was martyred. His death paradoxically spread Manichaeism: his followers scattered across the Roman Empire, Central Asia, and eventually China, making it one of the most widely distributed religions in medieval history."
   ],
@@ -4162,7 +4162,7 @@ window.ENRICH = {
 
  "e329": {
   "body": [
-   "Narses was the son of Shapur I — which made him a brother or half-brother of Bahram I, II, and Hormizd I — who had been passed over for the throne in favour of his nephews. He served as governor of the eastern territories for decades before seizing the throne in 293 CE by overthrowing his great-nephew Bahram III (who had reigned for only four months).",
+   "Narses was a son of Shapur I, probably the youngest — which made him a younger brother of Hormizd I and Bahram I and an uncle of Bahram II — who had been passed over for the throne in favour of his brother Bahram I and then his nephew Bahram II. Under his father he governed the eastern lands of Hind, Sakastan and Turan, and he was later king of Armenia, before seizing the throne in 293 CE by overthrowing his great-nephew Bahram III (who had reigned for only four months).",
    "His reign produced the most humiliating Sasanian defeat in two centuries. Narses attacked Roman Armenia in 296 CE, winning initial success, but the counter-campaign by the Caesar Galerius (serving under the Emperor Diocletian) destroyed the Sasanian army in Armenia in 298 CE. Narses's wives, sisters, and children were captured, along with the entire royal court and treasury.",
    "By the Peace of Nisibis (298 CE), Narses agreed to cede five satrapies east of the Tigris to Rome, surrender suzerainty over Armenia and Iberia (Georgia), and accept Roman authority over the important city of Nisibis as the trading post between the two empires. It was the single most damaging diplomatic settlement in Sasanian history. Narses abdicated or died shortly after (302 CE); his defeat was commemorated by Galerius in a triumphal arch at Thessaloniki whose reliefs survive."
   ],
@@ -4174,8 +4174,8 @@ window.ENRICH = {
 
  "e330": {
   "body": [
-   "Hormizd II (reigned 302–309 CE) was the son of Narses and reigned for about seven years. After the humiliation of the Peace of Nisibis that ended his father's reign, Hormizd II managed a relatively peaceful period — consolidating internal control without major foreign wars. He is credited by Armenian sources with justice and moderation toward his subjects.",
-   "His sudden death in 309 CE created a succession crisis. He left no accepted adult heir; one son, Adur Narseh, was immediately killed by the nobles; another, Hormizd (later Hormizd II's exile to the Romans), was imprisoned. The Sasanian nobility then made a decision unprecedented in Iranian dynastic history: they placed the crown on the belly of Hormizd II's pregnant wife and declared the unborn child king.",
+   "Hormizd II (reigned 302–309 CE) was the son of Narses and reigned for about seven years. After the humiliation of the Peace of Nisibis that ended his father's reign, Hormizd II managed a relatively peaceful period — consolidating internal control without major foreign wars. He is credited by later Persian and Arabic tradition (al-Tabari) with justice and moderation toward his subjects.",
+   "His sudden death in 309 CE created a succession crisis. He left no accepted adult heir; one son, Adur Narseh, reigned only briefly before the nobles killed him; another, Hormizd, was imprisoned and later escaped to the Roman Empire. According to a later story, the Sasanian nobility then made a decision unprecedented in Iranian dynastic history: they placed the crown on the belly of Hormizd II's pregnant wife and declared the unborn child king.",
    "That child — Shapur II — would be born into kingship and reign for 70 years, becoming the longest-reigning Sasanian monarch. His mother's identity is uncertain; some sources suggest she was a Roman princess, which would add another layer of irony to the situation. The nobility's act of crowning an unborn king was later seen as a miraculous sign of Shapur II's exceptional destiny."
   ],
   "refs": [
@@ -4187,7 +4187,7 @@ window.ENRICH = {
  "e331": {
   "body": [
    "Ardashir II (reigned 379–383 CE) was the brother who succeeded Shapur II after the great king's death in 379 CE. He was probably elderly when he came to the throne — having spent decades as a subordinate royal — and his reign lasted only four years before the Sasanian nobility deposed him.",
-   "His most significant monument is his rock relief at Taq-e Bostan (near Kermanshah), where he is depicted in an investiture scene: he stands between Ahura Mazda (who presents the crown) and the deity Mithra (standing on a lotus). The feet of the defeated enemy — probably representing Julian the Apostate of Rome, who had died disastrously invading Persia in 363 CE — lie beneath the hooves of Ardashir's horse. This may be the earliest representation of Mithra in Sasanian royal art.",
+   "His most significant monument is his rock relief at Taq-e Bostan (near Kermanshah), where he is depicted in an investiture scene: he receives the diadem from a figure long taken for Ahura Mazda but now usually identified as Shapur II, while on his other side stands the deity Mithra (standing on a lotus). The two kings stand on the body of a defeated enemy — probably representing Julian the Apostate of Rome, who had died disastrously invading Persia in 363 CE. This may be the earliest representation of Mithra in Sasanian royal art.",
    "The relief at Taq-e Bostan would later be elaborated by Shapur III and then the magnificent hunt and court scenes of Khosrow II, making it one of the most layered royal monuments in all of Iranian art history — a palimpsest of Sasanian royal self-presentation spanning more than two centuries."
   ],
   "refs": [
@@ -4200,7 +4200,7 @@ window.ENRICH = {
   "body": [
    "Bahram IV (reigned 388–399 CE) governed a Sasanian Empire that had recently negotiated a favorable peace with Rome (363 CE, recovering Nisibis and northern Mesopotamia) and was relatively stable externally. His most important campaigns were in the east, against the Kidarites — a dynasty of nomadic origin that had established themselves in the former Kushan territories of Bactria and the Indus region.",
    "He pushed the Kidarite frontier back and reportedly governed the province of Kerman before becoming king — which led to his epithet 'Kirmansah' (king of Kerman) in some sources, and arguably gave its name to the city of Kirmanshah (modern Kermanshah), though this etymology is disputed.",
-   "His death was unusual for the period: he was apparently murdered by his own troops in a mutiny. The reasons are not recorded in surviving sources. His son Yazdegerd I, who succeeded him, would take the radical step of extending religious tolerance to non-Zoroastrians — a policy that earned him the undying hostility of the Zoroastrian clergy and the epithet 'the Sinner'."
+   "His death was unusual for the period: he was killed by an arrow, an accident according to al-Dinawari, a murder according to al-Tabari; modern scholars suspect the nobility. His brother Yazdegerd I, who succeeded him, would take the radical step of extending religious tolerance to non-Zoroastrians — a policy that earned him the undying hostility of the Zoroastrian clergy and the epithet 'the Sinner'."
   ],
   "refs": [
    { "label": "Wikipedia — Bahram IV", "url": "https://en.wikipedia.org/wiki/Bahram_IV" }
@@ -4211,7 +4211,7 @@ window.ENRICH = {
  "e333": {
   "body": [
    "Yazdegerd I (reigned 399–420 CE) is one of the most controversial figures in Sasanian history — a king celebrated by Christians and Jews as a protector, and vilified by Zoroastrian tradition as 'Yazdegerd the Sinner' (Yazdegerd Bazehkar). The contrast illustrates the tension between what the Zoroastrian clergy wanted to remember and what the historical record actually preserves.",
-   "He allowed Christians to build churches openly throughout the empire — a dramatic reversal of the persecutions under Shapur II and Yazdegerd II. He invited Christian bishops to his court, where they debated theology with Zoroastrian priests. The Synod of Seleucia-Ctesiphon (410 CE), held under his explicit patronage, organized the Church of the East (the Nestorian church) as a recognized institution within the Sasanian Empire.",
+   "He allowed Christians to build churches openly throughout the empire — a dramatic reversal of the persecutions under Shapur II. He invited Christian bishops to his court, where they debated theology with Zoroastrian priests. The Synod of Seleucia-Ctesiphon (410 CE), held under his explicit patronage, organized the Church of the East (later, misleadingly, called the 'Nestorian' church) as a recognized institution within the Sasanian Empire.",
    "The Roman Emperor Arcadius reportedly named Yazdegerd I as the guardian of his young son and heir Theodosius II in his will — an extraordinary act of cross-border trust between the two empires' rulers. The Zoroastrian clergy who wrote the later historical record called him a friend of foreigners and enemies of his own people. His murder — tradition says a miraculous divine horse appeared from a spring and kicked him to death — was welcomed by that clergy as divine punishment."
   ],
   "refs": [
@@ -4222,9 +4222,9 @@ window.ENRICH = {
 
  "e334": {
   "body": [
-   "Yazdegerd II (reigned 438–457 CE) reversed the religious tolerance of his grandfather Yazdegerd I and launched systematic persecution of Christians throughout the Sasanian Empire. Christian clergy who refused to convert to Zoroastrianism were executed; churches were destroyed; the Christian population of Iran — which had grown considerably under the previous generation's tolerance — was placed under severe restrictions.",
+   "Yazdegerd II (reigned 438–457 CE) reversed the religious tolerance of his grandfather Yazdegerd I and launched a persecution of Christians, from 446 CE, aimed above all at the Christian aristocracy. Christian clergy who refused to convert to Zoroastrianism were executed; churches were destroyed; the Christian population of Iran — which had grown considerably under the previous generation's tolerance — was placed under severe restrictions.",
    "His most ambitious religious project was the forced conversion of Armenia, whose Christian identity had been established since 301 CE and was deeply tied to the country's cultural and political independence. He launched repeated military campaigns into Armenia demanding conversion. The Armenian response culminated in the Battle of Avarayr (2 June 451 CE), where the Armenian army under Vardan Mamikonian met a Sasanian force.",
-   "The Armenians lost the battle and Vardan Mamikonian was killed. But the Armenians refused to convert, sustained a guerrilla resistance for another 34 years, and ultimately (under the Peace of Nvarsak, 484 CE) won formal recognition of the right to practice Christianity. The Armenian Apostolic Church commemorates Avarayr as a holiday equal in sanctity to Easter — the day a military defeat became a spiritual victory. Yazdegerd II's persecution thus permanently consolidated rather than destroyed Armenian Christian identity."
+   "The Armenians lost the battle and Vardan Mamikonian was killed. But the Armenians refused to convert, rose again in 481 under Vardan's nephew Vahan Mamikonian, and ultimately (under the Peace of Nvarsak, 484 CE) won formal recognition of the right to practice Christianity. The Armenian Apostolic Church commemorates Vardan and the fallen of Avarayr every year in the feast of Vardanants — the day a military defeat became a spiritual victory. Yazdegerd II's persecution thus permanently consolidated rather than destroyed Armenian Christian identity."
   ],
   "refs": [
    { "label": "Wikipedia — Yazdegerd II", "url": "https://en.wikipedia.org/wiki/Yazdegerd_II" }
@@ -4235,8 +4235,8 @@ window.ENRICH = {
  "e335": {
   "body": [
    "Peroz I (reigned 459–484 CE) inherited the Sasanian Empire at a moment of relative peace and spent his reign in catastrophic military adventures against the Hephthalites — the confederation of nomadic peoples who dominated the steppes east of Iran, often called the 'White Huns' in Greek sources (though their ethnic identity remains debated by scholars).",
-   "His first campaign against the Hephthalites ended in defeat and capture: he was ransomed for a huge sum and had to leave his son as a hostage. His second campaign was also inconclusive. The third campaign, in 484 CE, was a complete disaster that defined the word catastrophe in Sasanian history: Peroz led his entire army into a trap — a concealed trench dug by the Hephthalites across a valley — and was killed along with the majority of his forces. The dead included many senior Sasanian nobility.",
-   "The consequences were severe. Iran paid tribute to the Hephthalites for the next thirty years, a humiliation recorded in Persian and Chinese sources alike. The treasury was drained; the military aristocracy had been decimated; and the prestige of the Sasanian monarchy — so carefully built by Shapur I and Khosrow I — was severely damaged. Persian sources treat Peroz's death as a cautionary tale about royal pride and failure to heed good counsel. His enormous rock crystal globe (in the Bibliotheque nationale de France) is one of the few Sasanian royal objects that can be definitively linked to a specific king."
+   "His earlier campaigns against the Hephthalites ended in defeat: he was captured twice, ransomed for a huge sum, and had to leave his son Kavad as a hostage. The third campaign, in 484 CE, was a complete disaster that defined the word catastrophe in Sasanian history: Peroz led his entire army into a trap — according to later historians, a concealed trench dug by the Hephthalites across a valley — and was killed along with the majority of his forces. The dead included many senior Sasanian nobility.",
+   "The consequences were severe. Iran paid tribute to the Hephthalites for the next thirty years, a humiliation recorded in Persian and Chinese sources alike. The treasury was drained; the military aristocracy had been decimated; and the prestige of the Sasanian monarchy — so carefully built by Shapur I and his successors — was severely damaged. Persian sources treat Peroz's death as a cautionary tale about royal pride and failure to heed good counsel."
   ],
   "refs": [
    { "label": "Wikipedia — Peroz I", "url": "https://en.wikipedia.org/wiki/Peroz_I" }
@@ -4247,7 +4247,7 @@ window.ENRICH = {
  "e336": {
   "body": [
    "Balash (reigned 484–488 CE) was the brother who came to power after the catastrophic death of Peroz I at the hands of the Hephthalites. He inherited an empire in crisis: the treasury was empty, the military aristocracy had been decimated, and the Hephthalites were demanding tribute. He was forced to pay that tribute and make concessions to the powerful Zoroastrian clergy and the Sasanian nobility who had become kingmakers.",
-   "His brief four-year reign made concessions to the Mazdakite movement — a radical religious and social reform movement preaching the equality of resources and the abolition of private property — that was gaining strength in Iran. Whether Balash actually supported Mazdakism or merely tolerated it as a counterweight to clerical power is unclear, but the nobility eventually deposed him and replaced him with his nephew Kavad I.",
+   "His brief four-year reign was tolerant of Christians: by the Treaty of Nvarsak (484) he granted the Armenians freedom of worship. But he was unpopular with the nobility and clergy, who eventually deposed him and replaced him with his nephew Kavad I.",
    "Balash represents the nadir of Sasanian royal power — a period when the king was genuinely subordinate to the great noble families and clerical establishment. The recovery under Kavad I and especially Khosrow I required decades of careful political maneuvering to re-establish royal authority."
   ],
   "refs": [
@@ -4258,9 +4258,9 @@ window.ENRICH = {
 
  "e337": {
   "body": [
-   "Kavad I had one of the most eventful reigns in Sasanian history — he came to the throne twice, separated by a period of deposition and exile. His first reign (488–496 CE) saw him support the Mazdakite religious movement, which preached the communal sharing of property and women as a religious duty. Whether Kavad I genuinely believed in Mazdakism or was using it as a tool to break the power of the great nobility (who opposed his reforms) is a question historians have debated without resolution.",
+   "Kavad I had one of the most eventful reigns in Sasanian history — he came to the throne twice, separated by a period of deposition and exile. His first reign (488–496 CE) saw him support the Mazdakite religious movement, which, according to its hostile sources, preached the communal sharing of property and women as a religious duty. Whether Kavad I genuinely believed in Mazdakism or was using it as a tool to break the power of the great nobility (who opposed his reforms) is a question historians have debated without resolution.",
    "The nobility, outraged by the Mazdakite challenge to property rights and social hierarchy, deposed him in 496 CE and installed his brother Jamasp on the throne. Kavad I escaped from prison and fled to the Hephthalites, who provided him with an army. He returned, restored his throne, and in his second reign (499–531 CE) gradually moved away from Mazdakism while retaining enough of its reformist impetus to lay the groundwork for his son Khosrow I's administrative revolution.",
-   "He fought two wars against Byzantium (502–506 CE and 526–531 CE) and secured Dara and parts of Armenia. He had Mazdak himself executed in 528 CE — a performance of orthodoxy that helped reconcile the clergy and nobility to his reign. When Kavad I died in 531 CE he left an empire poised for its greatest age under Khosrow I 'the Immortal Soul'."
+   "He fought two wars against Byzantium (502–506 CE and 526–531 CE) and in the first captured Amida, which he later handed back in return for Byzantine payments; the second was largely indecisive. He had Mazdak himself executed in 528 CE — a performance of orthodoxy that helped reconcile the clergy and nobility to his reign. When Kavad I died in 531 CE he left an empire poised for its greatest age under Khosrow I 'the Immortal Soul'."
   ],
   "refs": [
    { "label": "Wikipedia — Kavad I", "url": "https://en.wikipedia.org/wiki/Kavad_I" }
@@ -4271,8 +4271,8 @@ window.ENRICH = {
  "e338": {
   "body": [
    "Hormizd IV (reigned 579–590 CE) was the son of Khosrow I — the greatest Sasanian king — and inherited both the empire's strengths and the jealousies of the nobility who had grown powerful under his father's patronage. His reign is characterized by an internal tension between his desire to maintain the reformist, relatively tolerant policies of Khosrow I and the pressure from the nobility and clergy for a return to more traditional Sasanian social hierarchy.",
-   "He famously replied to a petition from the Zoroastrian clergy that he persecute Christians and Jews: 'Just as our royal throne cannot stand on its two front legs alone without the back legs, our kingdom cannot stand and prosper without the support of both Christians and Zoroastrians.' This statement — preserved in Armenian and Syriac sources — is one of the most remarkable expressions of religious pragmatism from any pre-modern ruler.",
-   "His generals eventually turned against him: Bahram Chobin led a rebellion from the east. When Hormizd refused to accommodate the rebels, his own court seized him, blinded him, and placed his son Khosrow II on the throne. Hormizd IV was then murdered. The blinding and killing of his father by the court would traumatize Khosrow II and contribute to his later paranoid severity."
+   "He famously replied to a petition from the Zoroastrian clergy that he persecute Christians and Jews: 'Just as our royal throne cannot stand on its two front legs alone without the back legs, our kingdom cannot stand and prosper without the support of both Christians and Zoroastrians.' This statement — preserved by al-Tabari and the Chronicle of Seert — is one of the most remarkable expressions of religious pragmatism from any pre-modern ruler.",
+   "His generals eventually turned against him: Bahram Chobin led a rebellion from the east. When Hormizd refused to accommodate the rebels, his own court seized him, blinded him, and placed his son Khosrow II on the throne. Hormizd IV was then murdered. The sources disagree on whether Khosrow II himself had a hand in his father's death."
   ],
   "refs": [
    { "label": "Wikipedia — Hormizd IV", "url": "https://en.wikipedia.org/wiki/Hormizd_IV" }
@@ -4282,8 +4282,8 @@ window.ENRICH = {
 
  "e339": {
   "body": [
-   "Bahram VI Chobin was the most extraordinary usurper in Sasanian history — the first non-Sasanian to take the Persian throne in nearly 400 years. Born in Ray (near modern Tehran) into the ancient Parthian-origin Mihranid family, he was one of the greatest generals of the age: he had defeated the Hephthalites in the east and the Byzantines in the west under Hormizd IV before the king, jealous of his reputation, demoted him.",
-   "When Bahram rebelled in 590 CE, Hormizd IV was deposed and killed by his own court, and his son Khosrow II fled to Byzantium. Bahram entered Ctesiphon and proclaimed himself king — tracing his lineage back to the mythical Arsacid king Kay Bahram in an attempt to give his reign dynastic legitimacy. He struck coins with his portrait and ruled effectively for about a year.",
+   "Bahram VI Chobin was the most extraordinary usurper in Sasanian history — the first non-Sasanian to take the Persian throne in nearly 400 years. Born in Ray (near modern Tehran) into the ancient Parthian-origin Mihranid family, he was one of the greatest generals of the age: under Hormizd IV he had crushed the Turks and their Hephthalite subjects in the east, but after a defeat by the Byzantines on the Araxes (589) the king, jealous of his reputation, dismissed him.",
+   "When Bahram rebelled in 590 CE, Hormizd IV was deposed and killed by his own court, and his son Khosrow II fled to Byzantium. Bahram entered Ctesiphon and proclaimed himself king — presenting himself as the restorer of Arsacid (Parthian) rule, which Ardashir I had usurped, to give his reign dynastic legitimacy. He struck coins with his portrait and ruled effectively for about a year.",
    "But the Sasanian nobility ultimately preferred a Sasanian dynasty to a Parthian general, however brilliant. When Khosrow II returned with a Byzantine army in 591 CE, Bahram's support collapsed. He fled to the Turks (Western Turkic Khaganate) in Central Asia, where he was eventually assassinated — reportedly by agents of Khosrow II. His story became one of the great epic tales of the Persian tradition, retold in the Shahnameh as the story of Bahram-e Chubine, the warrior king who overthrew the legitimate order and paid with his life."
   ],
   "refs": [
@@ -4294,7 +4294,7 @@ window.ENRICH = {
 
  "e340": {
   "body": [
-   "Kavad II (personal name Shiruya, 'the falcon') was the son of Khosrow II who organized the palace conspiracy that deposed his father in February 628 CE and had him executed shortly afterward — probably by stabbing, over the course of several days according to some sources. It was the first time in Sasanian history that a son had overthrown and killed a reigning king.",
+   "Kavad II (personal name Shiruya, 'the lion') was the son of Khosrow II who organized the palace conspiracy that deposed his father in February 628 CE and had him executed shortly afterward — the sources differ on how. It was the first time in Sasanian history that a son had overthrown and killed a reigning king.",
    "He immediately made peace with the Byzantine Emperor Heraclius, returning all conquered territories (including Egypt, Syria, Palestine, and Asia Minor), releasing prisoners, and agreeing to return the True Cross — the most sacred relic of Christendom — which Khosrow II's generals had carried off from Jerusalem in 614 CE. This comprehensive peace, which undid all of Khosrow II's conquests, was the result of Iran's utter military exhaustion after 26 years of war.",
    "Then Kavad II died of plague — probably the first wave of the Plague of Sheroe — within six months of coming to the throne. His son Ardashir III was crowned as a child of seven. What followed was a decade of catastrophic instability: twelve kings (including two queens) in four years, civil war between noble factions, successive plague outbreaks, and Byzantine pressure. When the Arab Muslim armies emerged from Arabia in 634 CE, there was no effective Sasanian state capable of mounting a sustained defence."
   ],
@@ -4306,9 +4306,9 @@ window.ENRICH = {
 
  "e341": {
   "body": [
-   "Boran (Arabicized as Buran or Purandokht) was the daughter of Khosrow II who became the first woman to rule the Sasanian Empire in its 400-year history. She came to the throne in 629 CE during the catastrophic political vacuum that followed the death of Kavad II and the brief child-reigns that succeeded him. Several sources indicate she was chosen by the nobility specifically because no adult male heir commanded sufficient consensus.",
-   "Her policies were pragmatic: she released political prisoners, reduced taxes, attempted to stabilize the currency, and — most importantly — completed the peace negotiations with Byzantium that her brother Kavad II had begun, including the formal return of the True Cross to Jerusalem. This restoration of the Christian relic, which had been in Persia for 15 years, was a significant diplomatic gesture toward the Christian communities within and beyond the Sasanian Empire.",
-   "She ruled for less than two years before further coups displaced her. She may have reigned a second time briefly later. Her sister Azarmidokht also briefly occupied the throne. The two female reigns of the late Sasanian period reflect the utter collapse of male-line dynastic consensus that the post-Khosrow II civil wars had produced. Boran's coins — she struck them in her own name — are among the rarest and most prized of all Sasanian numismatic objects."
+   "Boran (her name appears as Bōrān on her Middle Persian coins; Ferdowsi's Shahnameh calls her Purandokht) was the daughter of Khosrow II who became the first woman to rule the Sasanian Empire in its 400-year history. She came to the throne in 630 CE during the catastrophic political vacuum that followed the death of Kavad II and the brief reigns of the child Ardashir III and the usurper Shahrbaraz. Several sources indicate she was chosen by the nobility specifically because no adult male heir commanded sufficient consensus.",
+   "Her policies were pragmatic: she released political prisoners, reduced taxes, attempted to stabilize the currency, and — most importantly — sought good relations with Byzantium, sending an embassy led by the catholicos Ishoyahb II that the emperor Heraclius received warmly. The True Cross, carried off from Jerusalem in 614, had been handed back to Heraclius shortly before her accession — through the general Shahrbaraz, according to most sources — under the peace her brother Kavad II had begun; its restoration was a significant diplomatic gesture toward the Christian communities within and beyond the Sasanian Empire.",
+   "She ruled from 630 to 632, with an interruption of some months: deposed in a coup, she was restored to the throne in 631. Her sister Azarmidokht also briefly occupied the throne. The two female reigns of the late Sasanian period reflect the utter collapse of male-line dynastic consensus that the post-Khosrow II civil wars had produced. Boran's coins — she struck them in her own name — are among the rarest and most prized of all Sasanian numismatic objects."
   ],
   "refs": [
    { "label": "Wikipedia — Boran", "url": "https://en.wikipedia.org/wiki/Boran" }
@@ -4318,8 +4318,8 @@ window.ENRICH = {
 
  "e342": {
   "body": [
-   "Tahir ibn Husayn was born around 776 CE in the Bushanj district of Khorasan (in the region of modern Herat, Afghanistan) into a family of mawali — non-Arab clients of the Abbasid caliphate who had adopted Islam and Persian administrative culture. He served the Abbasid caliphate as a military commander of exceptional ability, rising to prominence during the civil war between the caliph al-Ma'mun and his brother al-Amin (809–813 CE).",
-   "It was Tahir who commanded the siege of Baghdad and ultimately defeated and killed al-Amin in 813 CE, securing the caliphate for al-Ma'mun. As reward, al-Ma'mun appointed him governor of Khorasan in 821 CE — effectively the autonomous administrator of all eastern Iran. He died in 822 CE, barely a year into his governorship, reportedly in mid-sentence while dictating a letter.",
+   "Tahir ibn Husayn was born around 776 CE in the Bushanj district of Khorasan (in the region of modern Herat, Afghanistan) into a family of mawali — non-Arab clients of the Abbasid caliphate who had adopted Islam and Persian administrative culture. He served the Abbasid caliphate as a military commander of exceptional ability, rising to prominence during the civil war between the caliph al-Ma'mun and his brother al-Amin (811–813 CE).",
+   "It was Tahir who commanded the siege of Baghdad and ultimately defeated and killed al-Amin in 813 CE, securing the caliphate for al-Ma'mun. As reward, al-Ma'mun appointed him governor of Khorasan in 821 CE — effectively the autonomous administrator of all eastern Iran. He died in 822 CE, barely a year into his governorship, on the night after he had omitted the caliph's name from the Friday sermon — poisoned on al-Ma'mun's orders, according to some sources.",
    "His political letter to his son Abdullah — known as the 'Ahd Tahir' (Tahir's Covenant) — outlines the principles of just governance: collect taxes fairly, do not oppress the weak, keep roads safe, build wells and bridges, treat the non-Muslim population with justice, appoint honest officials. It was one of the most copied and discussed political texts of the early Abbasid period, cited by later writers as a model of Iranian administrative wisdom."
   ],
   "refs": [
@@ -4332,7 +4332,7 @@ window.ENRICH = {
   "body": [
    "Abdullah ibn Tahir (799–845 CE) was the greatest of the Tahirid rulers and the man who most fully realized the potential of quasi-independent Iranian governance within the Abbasid caliphate. He served as governor of Egypt briefly, then of Khorasan from 828 CE until his death in 845 CE — seventeen years of administration that gave the region a stability and prosperity it had not seen since the early caliphate.",
    "He governed from Nishapur, which he developed into one of the major cities of the Islamic world — a center of learning, trade, and culture that would remain prominent for centuries. He commissioned major works of Arabic-language scholarship (the Persian literary renaissance was still a generation away) and was the patron of the poet Abu Tammam, whose anthology of classical Arabic poetry (the Hamasa) is one of the monuments of Arabic literature.",
-   "His administrative achievement was the first systematic survey and registration of eastern Iran's irrigation infrastructure — the qanat (underground channel) system on which agriculture in the semi-arid plateau depended. This survey was both a governance tool (enabling fair taxation based on actual productivity) and a resource management effort. His rule set the template for the semi-independent Persian dynasty that the Samanids, Ghaznavids, and others would later elaborate."
+   "Among his administrative achievements, according to the historian Gardizi, was an authoritative book on the law and practice of water rights for the qanat (underground channel) system on which agriculture in the semi-arid plateau depended — a work still in use in Khorasan two centuries later. His rule set the template for the semi-independent Persian dynasty that the Samanids, Ghaznavids, and others would later elaborate."
   ],
   "refs": [
    { "label": "Wikipedia — Abdullah ibn Tahir al-Khurasani", "url": "https://en.wikipedia.org/wiki/Abdullah_ibn_Tahir_al-Khurasani" }
@@ -4343,8 +4343,8 @@ window.ENRICH = {
  "e344": {
   "body": [
    "Muhammad ibn Tahir (reigned 862–873 CE) was the last effective Tahirid governor of Khorasan and a figure whose weakness helped precipitate one of the most consequential transitions in Iranian history — the rise of the Saffarids. He had inherited the governorship of Khorasan from a succession of capable predecessors, but was unable to match their administrative and military ability.",
-   "In the east, the Saffarid leader Ya'qub ibn al-Layth al-Saffar had been expanding from Sistan through Khorasan with an army loyal personally to him — not to the Abbasid caliph. When Ya'qub marched on Nishapur in 873 CE, Muhammad ibn Tahir surrendered without mounting a serious defence. He was taken prisoner and sent to Samarra, the Abbasid capital.",
-   "His capture ended the Tahirid dynasty — 52 years during which Iran had been governed by Persian Muslim administrators who maintained the forms of Abbasid loyalty while building the institutions of a distinct Iranian administrative tradition. The Saffarids who replaced them were rougher, more militarist, and explicitly Iranian nationalist in cultural orientation — carrying the revival of Persian cultural identity a significant step further."
+   "In the east, the Saffarid leader Ya'qub ibn al-Layth al-Saffar had been expanding from Sistan through Khorasan with an army loyal personally to him — not to the Abbasid caliph. When Ya'qub marched on Nishapur in 873 CE, Muhammad ibn Tahir, refusing to flee, was captured without mounting a serious defence. He remained a Saffarid prisoner for three years, until caliphal forces freed him after Ya'qub's defeat at Dayr al-Aqul in 876.",
+   "His capture ended Tahirid rule in Khorasan — 52 years during which Iran had been governed by Persian Muslim administrators who maintained the forms of Abbasid loyalty while building the institutions of a distinct Iranian administrative tradition. The Saffarids who replaced them were rougher, more militarist, and far readier to use and patronize Persian at court — carrying the revival of Persian cultural identity a significant step further."
   ],
   "refs": [
    { "label": "Wikipedia — Muhammad ibn Tahir", "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Tahir" }
@@ -4354,8 +4354,8 @@ window.ENRICH = {
 
  "e345": {
   "body": [
-   "Ya'qub ibn al-Layth al-Saffar ('the coppersmith's son') was born around 840 CE in Karnin, a village near Zaranj in Sistan — the southeastern region of Iran (straddling modern Iran, Afghanistan, and Pakistan) that had a long tradition of resistance to outside rule. His father was a coppersmith; he himself worked the trade briefly before joining the ayyaran — vigilante fighters who protected local communities against bandits, Kharijite rebels, and abusive officials.",
-   "His military success transformed him from local fighter to regional warlord to emperor within two decades. He conquered Khorasan (873 CE), defeated the Tahirid governor Muhammad ibn Tahir, and then marched westward toward Baghdad itself. His forces reached Khuzestan and were approaching Iraq when he died in 879 CE near Jundishapur — possibly of intestinal illness. His brother Amr led the army back to Khorasan.",
+   "Ya'qub ibn al-Layth al-Saffar ('the coppersmith') was born around 840 CE in Karnin, a village near Zaranj in Sistan — the southeastern region of Iran (straddling modern Iran, Afghanistan, and Pakistan) that had a long tradition of resistance to outside rule. He worked as a coppersmith before joining the ayyaran — vigilante fighters who protected local communities against bandits, Kharijite rebels, and abusive officials.",
+   "His military success transformed him from local fighter to regional warlord to emperor within two decades. He conquered Khorasan (873 CE), defeated the Tahirid governor Muhammad ibn Tahir, and then marched westward toward Baghdad itself, until a caliphal army under al-Muwaffaq defeated him at Dayr al-Aqul in 876. He fell back to Khuzestan and died in 879 CE at Jundishapur, of colic. His brother Amr led the army back to Khorasan.",
    "His cultural significance is as important as his political achievements. In a court audience with poets, he allegedly refused to accept a panegyric in Arabic and demanded Persian instead — 'why should I listen to something I do not understand?' This demand for Persian in official and poetic contexts is one of the earliest documented acts of asserting Persian cultural identity in the post-Islamic period. It made Ya'qub ibn al-Layth a symbolic ancestor of the Persian literary revival, even though he himself was illiterate."
   ],
   "refs": [
@@ -4367,7 +4367,7 @@ window.ENRICH = {
  "e346": {
   "body": [
    "Amr ibn al-Layth (reigned 879–901 CE) was Ya'qub's younger brother who inherited the Saffarid domain and pursued a fundamentally different strategy — legitimism rather than his brother's defiant autonomy. He sought and received formal investiture from the Abbasid caliph as the legitimate governor of Khorasan and other eastern provinces, paying tribute and acknowledging caliphal authority in a way Ya'qub had refused.",
-   "This approach brought him some international recognition but also created a dependency. When the Samanid ruler Ismail ibn Ahmad challenged his authority in Transoxiana and eastern Khorasan, Amr went to battle — and was defeated and captured at the Battle of Balkh in 900 CE. He was sent to Samarra and then Baghdad in chains, where the Abbasid caliph had him executed in 902 CE.",
+   "This approach brought him some international recognition but also created a dependency. When the Samanid ruler Ismail ibn Ahmad challenged his authority in Transoxiana and eastern Khorasan, Amr went to battle — and was defeated and captured at the Battle of Balkh in 900 CE. He was sent in chains to Baghdad, where the Abbasid caliph had him executed in 902 CE.",
    "The Samanids who defeated him would take Khorasan and build the most culturally productive Iranian dynasty of the 9th–10th century — the dynasty under whose patronage the Persian literary renaissance fully flowered. The Saffarids survived in Sistan as a minor local dynasty for centuries, but their period of major historical impact ended with Amr's capture."
   ],
   "refs": [
@@ -4378,7 +4378,7 @@ window.ENRICH = {
 
  "e347": {
   "body": [
-   "Tahir ibn Muhammad (reigned 901–908 CE) was a grandson of Ya'qub ibn al-Layth and the last Saffarid amir to hold significant territory in Khorasan. By the time of his brief reign, the Saffarid state had been fundamentally weakened by Amr ibn al-Layth's defeat and capture. The Samanids had taken most of Khorasan; the Saffarids retained only Sistan and some adjacent territories.",
+   "Tahir ibn Muhammad (reigned 901–908 CE) was a grandson of Amr ibn al-Layth, Ya'qub's brother and successor, and came to power after Amr's defeat and capture by the Samanids in 900. By the time of his brief reign, the Saffarid state had been fundamentally weakened: the Samanids had taken Khorasan, and the Saffarids retained only Sistan and a contested hold on Fars and Kerman.",
    "His reign saw further deterioration as the Samanids pressed their advantage. He was unable to mount an effective resistance and the Saffarid domain contracted to Sistan proper — the territory that had been the Saffarid original base. The dynasty survived there for another century as Samanid and then Ghaznavid vassals, occasionally reasserting local autonomy, before being finally absorbed.",
    "The Saffarid period (867–908 CE in its major phase) represents a crucial transitional moment: the first explicitly Iranian Muslim dynasty to assert cultural independence from the Arab caliphate, the first to sponsor Persian-language poetry and governance, and the first to demonstrate that Iranian military force could challenge the caliphal system. Their legacy was taken up and developed by the Samanids."
   ],
@@ -4391,8 +4391,8 @@ window.ENRICH = {
  "e348": {
   "body": [
    "Ismail ibn Ahmad, known as Ismail Samani, was born in 849 CE in the Ferghana Valley (in modern Uzbekistan) into the Samanid family — provincial lords who had served the Abbasid caliphate loyally and received governorships of Transoxiana and Khorasan in return. The Samanid family traced its ancestry to a Zoroastrian nobleman named Saman Khuda who had converted to Islam; they thus embodied the continuity between pre-Islamic Iranian nobility and post-Islamic Persian Muslim culture.",
-   "Ismail consolidated Samanid power by first defeating a rival brother's challenge, then turning to external expansion: he conquered the Saffarid Amr ibn al-Layth at Balkh (900 CE), taking Khorasan. He also led successful campaigns against the Qarakhanid Turks in Transoxiana, advancing the frontier of Islam into the steppe. Under him, Bukhara became one of the most magnificent cities of the Islamic world — a cultural and commercial center whose markets, mosques, and libraries attracted scholars from across the eastern caliphate.",
-   "His mausoleum in Bukhara — a small, cube-shaped building of baked brick with carved geometric decoration and a dome, built around 905 CE — is one of the earliest surviving examples of Islamic Iranian brick architecture and one of the most beautiful small buildings in the world. It has survived the centuries almost unaltered, its brick surface still showing the intricate pattern that gives it the appearance of woven textiles translated into fired clay."
+   "Ismail consolidated Samanid power by first defeating a rival brother's challenge, then turning to external expansion: he conquered the Saffarid Amr ibn al-Layth at Balkh (900 CE), taking Khorasan. He also campaigned successfully against the Karluk Turks, taking their capital Taraz (Talas) in 893 and advancing the frontier of Islam into the steppe. Under him, Bukhara became one of the most magnificent cities of the Islamic world — a cultural and commercial center whose markets, mosques, and libraries attracted scholars from across the eastern caliphate.",
+   "His mausoleum in Bukhara — a small, cube-shaped building of baked brick with carved geometric decoration and a dome, built in the 10th century, under Ismail or, as some argue, under his grandson Nasr II — is one of the earliest surviving examples of Islamic Iranian brick architecture and one of the most beautiful small buildings in the world. Buried in silt for centuries and restored in the 20th century, it survives almost intact, its brick surface still showing the intricate pattern that gives it the appearance of woven textiles translated into fired clay."
   ],
   "refs": [
    { "label": "Wikipedia — Ismail Samani", "url": "https://en.wikipedia.org/wiki/Ismail_Samani" }
@@ -4403,8 +4403,8 @@ window.ENRICH = {
  "e349": {
   "body": [
    "Nasr II ibn Ahmad (reigned 914–943 CE) presided over the Samanid golden age — a period when Bukhara was arguably the most intellectually vibrant city in the world east of Baghdad. He came to the throne aged about 8, with regents governing in his name until he took personal power around 920 CE. His long personal reign (roughly 920–943 CE) was the heart of the Persian cultural renaissance.",
-   "The poet Rudaki, who lived at his court, is considered the father of classical Persian poetry. Rudaki composed the first major Persian epic poems, perfected the qasida (formal ode) and ghazal (lyric poem) in Persian, and reportedly composed in excess of 100,000 couplets (of which only a few hundred survive). The story of how Rudaki persuaded the nostalgic Nasr II to return to Bukhara — by composing a ghazal about the scent of the Oxus River that made the king weep for home and immediately mount his horse — is one of the most charming anecdotes in Persian literary history.",
-   "The young Ibn Sina visited Bukhara during or after Nasr II's reign and used the famous Samanid royal library — a collection organized in rooms by subject, which Ibn Sina described in his autobiography as containing 'books I had never seen before or since.' Nasr II's reported interest in Ismaili Shi'ism — a heterodox and politically dangerous affiliation — led to a clash with the Sunni clergy in his last years."
+   "The poet Rudaki, who lived at his court, is considered the father of classical Persian poetry. Rudaki versified the fables of Kalila wa Dimna in Persian, perfected the qasida (formal ode) and ghazal (lyric poem) in Persian, and reportedly composed more than 100,000 couplets (of which only a small fraction survives). The story of how Rudaki persuaded Nasr II, who had lingered for years at Herat, to return to Bukhara — by singing a poem on the scent of the Muliyan stream that made the king mount his horse at once — first appears in Nizami Aruzi's Chahar Maqala, written long afterwards; partly fictional, it remains one of the most charming anecdotes in Persian literary history.",
+   "The young Ibn Sina, born around 980, long after Nasr II's death, later used the famous Samanid royal library at Bukhara under Nuh II — a collection organized in rooms by subject, which Ibn Sina described in his autobiography as containing 'books I had never seen before or since.' Nasr II's reported interest in Ismaili Shi'ism — a heterodox and politically dangerous affiliation — led to a clash with the Sunni clergy in his last years."
   ],
   "refs": [
    { "label": "Wikipedia — Nasr II", "url": "https://en.wikipedia.org/wiki/Nasr_II" }
@@ -4428,7 +4428,7 @@ window.ENRICH = {
   "body": [
    "Mansur I ibn Nuh (reigned 961–976 CE) is best remembered for commissioning one of the foundational acts of Persian prose literature: he ordered the translation of al-Tabari's massive Arabic history of the world (Tarikh al-Rusul wa'l-Muluk — History of Prophets and Kings) into Persian. The team of scholars he gathered produced a Persian version that was, in the words of its preface, simplified and clarified from the Arabic original, specifically to make it accessible to those who could not read Arabic.",
    "This commission was more than a translation project. It was a statement that Persian could be the language of serious historical and intellectual discourse — not just poetry (which the Samanid court had patronized since Rudaki) but also the kind of encyclopaedic scholarship that Arabic had dominated since the early Abbasid period. The Persian Tarikh-e Tabari became the model for a tradition of Persian historical writing that produced Ferdowsi's Shahnameh (which drew on some of the same sources) and the great Persian chronicles of the Mongol period.",
-   "Mansur I also faced the growing power of the Ghaznavid military commanders in Khorasan — particularly Sabuktigin, who was formally Samanid-appointed but building an effectively autonomous military state at Ghazni. He died in 976 CE, possibly assassinated, leaving his son Nuh II to manage the empire's accelerating fragmentation."
+   "Mansur I also faced the growing power of the Turkic military commanders in Khorasan — particularly Alptegin, the Samanid commander-in-chief, who opposed Mansur's accession and then seized Ghazni, founding there the effectively autonomous military state that his former slave Sabuktigin would turn into the Ghaznavid dynasty from 977. He died in 976 CE, possibly assassinated, leaving his son Nuh II to manage the empire's accelerating fragmentation."
   ],
   "refs": [
    { "label": "Wikipedia — Mansur I (Samanid)", "url": "https://en.wikipedia.org/wiki/Mansur_I_(Samanid)" }
@@ -4451,7 +4451,7 @@ window.ENRICH = {
  "e353": {
   "body": [
    "Mansur II ibn Nuh (reigned 997–999 CE) was the last effective Samanid amir. He came to power at a moment when the Samanid state was structurally failing: the great Turkish slave-commanders who had served as military muscle for the Samanid court for decades were now more powerful than the dynasty that nominally employed them, and the Qarakhanid confederation was pressing from the north.",
-   "He was blinded by his own generals — apparently for showing favour to officials they disapproved of — and deposed. His brother Ismail al-Muntasir attempted to continue Samanid resistance for a few more years, but without a territorial base. In 999 CE, the Qarakhanids took Bukhara and the Ghaznavids consolidated Khorasan. The Samanid dynasty — whose four generations of rule from 892 to 999 CE had produced the Persian literary renaissance — ended without military battle, dissolved by the defection of its own commanders.",
+   "He was blinded by his own generals — reportedly fearing that he would hand them over to Mahmud of Ghazni — and deposed. His brother Ismail al-Muntasir attempted to continue Samanid resistance for a few more years, but without a territorial base. In 999 CE, the Qarakhanids took Bukhara and the Ghaznavids consolidated Khorasan. The Samanid dynasty — whose seven generations of rule from 892 to 999 CE had produced the Persian literary renaissance — ended without military battle, dissolved by the defection of its own commanders.",
    "The Samanids' cultural legacy proved more durable than their dynasty. The Persian literary tradition they had nurtured — Rudaki, the prose Tarikh-e Tabari, the early Shahnameh — passed to their successors. Mahmud of Ghazni would patron Ferdowsi; the Seljuks would sustain Persian as the language of administration; the Mongols would adopt it as the language of their Iranian courts. The Samanid contribution to Persian identity outlasted the Samanid state by a thousand years."
   ],
   "refs": [
@@ -4462,9 +4462,9 @@ window.ENRICH = {
 
  "e354": {
   "body": [
-   "Ali ibn Buya — who took the throne-name Imad al-Dawla ('Pillar of the Dynasty') — was born around 891 CE into the Daylamite (Caspian highland) people of Gilan in northern Iran. The Daylamites were famous as tough mountain soldiers who served as mercenaries throughout the Islamic world; Ali's father was a minor figure who made his living hunting, according to later accounts. Ali and his brothers Ahmad and Hasan began their careers as mercenary soldiers, working for various commanders in the chaos of early 10th-century Iran.",
+   "Ali ibn Buya — who took the throne-name Imad al-Dawla ('Pillar of the Dynasty') — was born around 891 CE into the Daylamite (Caspian highland) people of Gilan in northern Iran. The Daylamites were famous as tough mountain soldiers who served as mercenaries throughout the Islamic world; Ali's father Buya was a minor figure who made his living as a fisherman, according to later accounts. Ali and his brothers Ahmad and Hasan began their careers as mercenary soldiers, working for various commanders in the chaos of early 10th-century Iran.",
    "Ali's conquest of Shiraz and Fars (934 CE) — achieved by a combination of military success and political maneuver — established the first Buyid territorial base. Within a decade, his brothers had taken Iraq, Jibal (central Iran) and the rest of western Iran. The Buyids as a family then controlled an empire stretching from the Caspian to the Persian Gulf and the Euphrates.",
-   "Their political innovation was audacious: they were Shi'a Muslims who took control of the Abbasid Sunni caliphate, keeping the caliph as a spiritual figurehead while exercising real political and military power themselves. Ali died in 949 CE, leaving his territories to his son and continuing the Buyid family dominance that would persist until the Seljuks expelled them from Iraq in 1055 CE."
+   "Their political innovation was audacious: they were Shi'a Muslims who took control of the Abbasid Sunni caliphate, keeping the caliph as a spiritual figurehead while exercising real political and military power themselves. Ali died in 949 CE without a son of his own, having named his nephew Fanna-Khusrau (the future Adud al-Dawla), son of his brother Hasan, as his heir in Fars. Buyid family dominance would persist until the Seljuks expelled them from Iraq in 1055 CE."
   ],
   "refs": [
    { "label": "Wikipedia — Imad al-Dawla", "url": "https://en.wikipedia.org/wiki/Imad_al-Dawla" }
@@ -4476,7 +4476,7 @@ window.ENRICH = {
   "body": [
    "Hasan ibn Buya — throne-name Rukn al-Dawla ('Pillar of the Realm') — was the middle of the three Buyid brothers who conquered Iran and Iraq. He governed the central Iranian territories from Ray (near modern Tehran), making it the administrative and cultural capital of northern Iran during the Buyid period.",
    "His Ray court was a centre of Islamic learning: he patronized scholars and kept correspondence with intellectuals across the Islamic world. Most importantly, he was the father of Adud al-Dawla — the greatest Buyid ruler — whom he supported and encouraged as the unifying force of the Buyid confederation. Rukn al-Dawla's willingness to accept his son's growing dominance over the whole Buyid family domain showed unusual political wisdom.",
-   "He died in 977 CE after a 30-year reign that saw the Buyid confederation hold together through the inevitable tensions between three powerful brothers and then their sons. His longevity and consistent governance of the central Iranian plateau provided the stable base from which Adud al-Dawla could project the Buyid golden age."
+   "He died in 976 CE after a reign of some four decades that saw the Buyid confederation hold together through the inevitable tensions between three powerful brothers and then their sons. His longevity and consistent governance of the central Iranian plateau provided the stable base from which Adud al-Dawla could project the Buyid golden age."
   ],
   "refs": [
    { "label": "Wikipedia — Rukn al-Dawla", "url": "https://en.wikipedia.org/wiki/Rukn_al-Dawla" }
@@ -4487,7 +4487,7 @@ window.ENRICH = {
  "e356": {
   "body": [
    "Ahmad ibn Buya — throne-name Mu'izz al-Dawla ('Strengthener of the Dynasty') — was the youngest of the three Buyid brothers and the one who made the boldest political move: the capture of Baghdad (945 CE) and the subordination of the Abbasid caliphate to Buyid power. The Abbasid caliph al-Mustakfi, isolated and powerless, accepted Mu'izz al-Dawla's entry into Baghdad and was then blinded and deposed when he showed resistance — replaced by a more pliable caliph.",
-   "For over a century after this event (945–1055 CE), the Abbasid caliphs were kept as religious figureheads while the Buyids wielded real power. Friday prayers were still said in the caliph's name; his face appeared on coins; the fiction of caliphal authority was maintained for its legitimizing value. But decisions were made in the Buyid court. This 'puppet caliph' arrangement influenced political theory across the Islamic world — particularly the concept of the sultan (effective ruler) vs. the caliph (spiritual authority).",
+   "For over a century after this event (945–1055 CE), the Abbasid caliphs were kept as religious figureheads while the Buyids wielded real power. Friday prayers were still said in the caliph's name; his name appeared on coins; the fiction of caliphal authority was maintained for its legitimizing value. But decisions were made in the Buyid court. This 'puppet caliph' arrangement influenced political theory across the Islamic world — particularly the concept of the sultan (effective ruler) vs. the caliph (spiritual authority).",
    "Mu'izz al-Dawla also instituted the first public commemoration of Ashura — the Shi'a mourning for the martyrdom of Husayn ibn Ali at Karbala (680 CE) — in Baghdad, the Sunni caliphal capital. Shi'a processions in the streets of Baghdad in 963 CE caused riots between Sunni and Shi'a communities, a pattern that would recur throughout the Buyid period."
   ],
   "refs": [
@@ -4498,7 +4498,7 @@ window.ENRICH = {
 
  "e357": {
   "body": [
-   "Adud al-Dawla (Fanna-Khusrau, 'the glory of the dynasty') was born in 936 CE in Shiraz, the son of Rukn al-Dawla. He united the three Buyid kingdoms (Fars, Iraq, and Jibal) under his personal control — the first and only time the Buyid confederation was genuinely unified — and took the title Shahanshah (King of Kings), claiming the Sasanian imperial mantle explicitly. The Abbasid caliph formally recognized him with this title.",
+   "Adud al-Dawla (personal name Fanna-Khusrau) was born in 936 CE in Isfahan, the son of Rukn al-Dawla. He united the three Buyid kingdoms (Fars, Iraq, and Jibal) under his personal control — the first and only time the Buyid confederation was genuinely unified — and took the title Shahanshah (King of Kings), claiming the Sasanian imperial mantle explicitly. The Abbasid caliph formally recognized him with this title.",
    "His administrative and cultural achievements were remarkable. He built the Band-e Amir dam on the Kor River in Fars — a stone dam about 9 metres high that created a reservoir irrigating the agricultural heartland of Fars province, and which survived in use for nearly a thousand years. He built the Adudi Hospital in Baghdad, the most advanced medical institution in the 10th-century world, staffed with the leading physicians of the age. He patronised the philosopher Miskawayh, the geographer al-Muqaddasi, and numerous other scholars.",
    "The geographer al-Muqaddasi wrote that Adud al-Dawla's Baghdad was 'a city without equal in the East or West' — a hyperbole, but one that reflects the genuine intellectual vitality of his court. He died in 983 CE in Baghdad. After his death, the Buyid confederation fragmented into competing branches, and the dynasty never recovered its coherence. The Seljuk Turks expelled the last Buyids from Iraq in 1055 CE."
   ],
@@ -4510,8 +4510,8 @@ window.ENRICH = {
 
  "e358": {
   "body": [
-   "Sabuktigin was born around 942 CE — probably in Barskhan, on the shores of Lake Issyk-Kul in modern Kyrgyzstan — into a Turkic family. As a child or young man he was captured in a raid and sold into slavery; he was eventually purchased by the Samanid military commander Alptigin, rising through the military ranks to become Alptigin's son-in-law and heir. When Alptigin's successor died in 977 CE, Sabuktigin took control of the Ghazni fortress and its garrison.",
-   "He conducted repeated raids into northwestern India — into the Punjab and Sindh — attacking local Hindu rulers and carrying off plunder and slaves. His campaigns were described as jihad (holy war) by his court, but their economic motivation was as important as their religious framing: the wealth of India was a resource the Iranian world had eyed since Cyrus the Great's campaigns near the Indus.",
+   "Sabuktigin was born around 942 CE — probably in Barskhan, on the shores of Lake Issyk-Kul in modern Kyrgyzstan — into a Turkic family. As a child or young man he was captured in a raid and sold into slavery; he was eventually purchased by the Samanid military commander Alptigin, rising through the military ranks to become Alptigin's son-in-law and heir. In 977 CE, with the army's backing, Sabuktigin replaced the unpopular governor Böritigin and took control of the Ghazni fortress and its garrison.",
+   "He conducted repeated raids into northwestern India — against the Hindu Shahi king Jayapala, from whom he took the lands between Lamghan and Peshawar — attacking local Hindu rulers and carrying off plunder and slaves. His campaigns were described as jihad (holy war) by his court, but their economic motivation was as important as their religious framing: the wealth of India was a resource the Iranian world had eyed since Cyrus the Great's campaigns near the Indus.",
    "When the Samanid state began to collapse in the 990s CE, Sabuktigin was well-positioned to inherit Khorasan. He died in 997 CE, leaving his state to his son Mahmud — who would transform the Ghaznavid domain from a regional military base into the most brilliant Islamic court of the early 11th century. Sabuktigin's story — from captive slave to founder of a dynasty — became one of the canonical rags-to-power narratives of Persian literature."
   ],
   "refs": [
@@ -4524,7 +4524,7 @@ window.ENRICH = {
   "body": [
    "Mahmud of Ghazni (971–1030 CE) was the son of Sabuktigin and the Sultan who most fully exploited the resources of the post-Samanid eastern Islamic world. He was the first Muslim ruler to use the title 'Sultan' (literally: authority) — a word that would thereafter designate the effective ruler as distinct from the caliph's ceremonial authority. He received formal caliphal recognition and used it to legitimize his rule as defender of Sunni Islam.",
    "His 17 raids into India (between 1001 and 1027 CE) followed a consistent pattern: strike a wealthy temple or city in late autumn, plunder its treasury, and return before the monsoon season and the Indian princes could organize a counter-attack. The sack of the Somnath temple in Gujarat (1025 CE) was the most famous: he carried off the temple's enormous idol and its treasury, and according to Muslim accounts broke the idol personally. The event was symbolically traumatic for Hindu India and religiously triumphant for the Muslim world.",
-   "His court at Ghazni was the most brilliant of the age. Ferdowsi dedicated the Shahnameh to him — but Mahmud famously underpaid the reward, giving Ferdowsi 20,000 dirhams when 60,000 gold dinars had been promised. The ageing poet's bitter satire of Mahmud survives. Al-Biruni, by contrast, received Mahmud's full support: his years of work on the Kitab al-Hind (Book about India) produced the most objective and detailed account of Indian civilization written in the medieval Islamic world. Mahmud's reign established Khorasan and eastern Iran as the center of Islamic political and cultural power for the next two centuries."
+   "His court at Ghazni was the most brilliant of the age. Ferdowsi dedicated the Shahnameh to him — but according to a later tradition, first written down by Nizami Aruzi more than a century after the poet's death, Mahmud underpaid the reward, giving Ferdowsi 20,000 dirhams when 60,000 gold dinars had been promised (the sums differ between versions). A bitter satire of Mahmud is attributed to the ageing poet, though scholars disagree on how much of it is genuine. Al-Biruni, brought to Ghazni from Khwarazm in 1017, possibly as a captive, accompanied Mahmud's campaigns in India: his years of work on the Kitab al-Hind (Book about India) produced the most objective and detailed account of Indian civilization written in the medieval Islamic world. Mahmud's reign established Khorasan and eastern Iran as the center of Islamic political and cultural power for the next two centuries."
   ],
   "refs": [
    { "label": "Wikipedia — Mahmud of Ghazni", "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni" }
@@ -4536,7 +4536,7 @@ window.ENRICH = {
   "body": [
    "Mas'ud I of Ghazni (reigned 1030–1040 CE) inherited the most powerful kingdom in the eastern Islamic world and lost half of it within a decade. He came to power by deposing his brother Mohammad — himself the designated heir of Mahmud — and establishing his rule by force. Al-Biruni dedicated his great astronomical canon (the Mas'udic Canon or Qanun al-Mas'udi, completed c. 1030) to him, one of the most sophisticated astronomical works of the medieval period.",
    "The catastrophe came at the Battle of Dandanaqan (23 May 1040 CE), fought near Merv against the Seljuk Turks under the brothers Tughril and Chaghri. Mas'ud's army, large but poorly organized and demoralized by the Seljuks' mobile warfare strategy, was defeated decisively. Khorasan — the heartland of Ghaznavid power — was lost. The Ghaznavid state retreated eastward to Ghazni and then eventually to Lahore in the Punjab.",
-   "Mas'ud was killed in a mutiny by his own troops while retreating, in 1040 CE. His successors maintained the Ghaznavid state in Afghanistan and northern India until 1186 CE, when the Ghurids extinguished it. The Battle of Dandanaqan was one of the most consequential battles in Iranian history: it transferred the center of Iranian political and cultural life from Khorasan to a new Seljuk-patronized world centered on Isfahan."
+   "Mas'ud, overthrown by his own mutinous troops while retreating towards India, was imprisoned and killed in early 1041 CE. His successors maintained the Ghaznavid state in Afghanistan and northern India until 1186 CE, when the Ghurids extinguished it. The Battle of Dandanaqan was one of the most consequential battles in Iranian history: it transferred the center of Iranian political and cultural life from Khorasan to a new Seljuk-patronized world centered on Isfahan."
   ],
   "refs": [
    { "label": "Wikipedia — Mas'ud I of Ghazni", "url": "https://en.wikipedia.org/wiki/Mas%27ud_I_of_Ghazni" }
@@ -4547,7 +4547,7 @@ window.ENRICH = {
  "e361": {
   "body": [
    "Tughril (born c. 993 CE) was the grandson of Seljuk, the chieftain who gave the dynasty its name, and the man who transformed the Seljuk clan from a minor Oghuz Turkic confederation on the Jaxartes River into rulers of the largest empire in the Islamic world. After the decisive victory at Dandanaqan (1040 CE) against the Ghaznavids, Tughril swept through Khorasan, then turned westward through Iran.",
-   "His entry into Baghdad in December 1055 CE was the culmination of his political career. The Buyid Shi'a dynasty that had held the Abbasid caliphs captive for over a century was expelled; the Sunni caliph al-Qa'im was 'liberated' and received Tughril with formal ceremony. The caliph invested him with the title 'Sultan of East and West' — a recognition that made the Seljuks the formal protectors of Sunni Islam. This political formula — Sunni sultan protecting the caliph — would define Islamic political theory for centuries.",
+   "His entry into Baghdad in December 1055 CE was the culmination of his political career. The Buyid Shi'a dynasty that had held the Abbasid caliphs captive for over a century was expelled; the Sunni caliph al-Qa'im was 'liberated' and received Tughril with formal ceremony. The caliph confirmed him with honorifics and in 1058 granted him the title 'King of the East and the West' — a recognition that made the Seljuks the formal protectors of Sunni Islam. This political formula — Sunni sultan protecting the caliph — would define Islamic political theory for centuries.",
    "Tughril died in 1063 CE without children, leaving the throne to his nephew Alp Arslan. He had spent his entire adult life on campaign; he was probably past 70 when he died. His achievement was the creation of the Seljuk Empire from nothing — beginning with tribal raids and ending as the dominant power from Anatolia to Afghanistan."
   ],
   "refs": [
@@ -4559,8 +4559,8 @@ window.ENRICH = {
  "e362": {
   "body": [
    "Alp Arslan ('the heroic lion' in Turkic) was born around 1029 CE and became the second Seljuk Sultan in 1063 CE. His defining moment came on 26 August 1071 CE at the Battle of Manzikert (near Lake Van in eastern Anatolia), where his army met the Byzantine Emperor Romanos IV Diogenes with a large imperial force.",
-   "The battle was not supposed to be decisive — the Seljuks had been raiding Anatolia for decades but had never threatened Byzantine power fundamentally. Alp Arslan's horse archers drew the Byzantine force out of formation, then his heavy cavalry struck the flanks. Romanos IV was captured personally — the first time a Byzantine emperor had been taken prisoner in battle since Valerian fell to Shapur I 800 years earlier. Alp Arslan famously asked the captured emperor: 'What would you do if I was brought before you as prisoner?' Romanos replied: 'I would kill you, or parade you in the streets of Constantinople.' Alp Arslan said: 'My punishment is harder: I forgive you and set you free.'",
-   "The ransom and release of Romanos had paradoxical consequences: Romanos returned to Byzantium only to be deposed and blinded by political enemies while Alp Arslan's cavalry swept Anatolia essentially unopposed. Turkish nomadic clans occupied the Anatolian plateau over the following decades, permanently transforming the demographic and religious character of what would become Turkey. Alp Arslan was killed in 1072 CE — stabbed by a captured enemy commander during a public humiliation ceremony."
+   "The battle was not supposed to be decisive — the Seljuks had been raiding Anatolia for decades but had never threatened Byzantine power fundamentally. Alp Arslan's horse archers drew the Byzantine force out of formation, then the wings of his army closed around it. Romanos IV was captured personally — the first time a Roman emperor had been taken alive by an enemy since Valerian fell to Shapur I 800 years earlier. In a famous story told by medieval chroniclers, Alp Arslan asked the captured emperor: 'What would you do if I was brought before you as prisoner?' Romanos replied: 'I would kill you, or parade you in the streets of Constantinople.' Alp Arslan said: 'My punishment is harder: I forgive you and set you free.'",
+   "The ransom and release of Romanos had paradoxical consequences: Romanos returned to Byzantium only to be deposed and blinded by political enemies while Alp Arslan's cavalry swept Anatolia essentially unopposed. Turkish nomadic clans occupied the Anatolian plateau over the following decades, permanently transforming the demographic and religious character of what would become Turkey. Alp Arslan was killed in 1072 CE — stabbed by a captured enemy commander who had been brought before him to be sentenced."
   ],
   "refs": [
    { "label": "Wikipedia — Alp Arslan", "url": "https://en.wikipedia.org/wiki/Alp_Arslan" }
@@ -4572,7 +4572,7 @@ window.ENRICH = {
   "body": [
    "Malik-Shah I (born c. 1055 CE, reigned 1072–1092 CE) was the third Seljuk Sultan and the ruler under whom the empire reached its maximum territorial extent and cultural achievement. He governed from Isfahan, which he and his great vizier Nizam al-Mulk transformed into one of the finest cities of the Islamic world — the Masjid-e Jomeh (Friday Mosque) received its major Seljuk additions during this reign.",
    "His vizier Nizam al-Mulk (served 1064–1092 CE) was one of the most capable administrators in Islamic history. His Siyasatnama (Book of Government) synthesized Persian administrative tradition, drawing on the Sasanian and Samanid legacy, into a manual of governance that was read and debated for centuries. Nizam al-Mulk also founded the Nizamiyya colleges — the first system of government-funded higher education in the Islamic world — in Baghdad, Nishapur, Isfahan, and other cities. The philosopher al-Ghazali taught at the Baghdad Nizamiyya.",
-   "The mathematician and poet Omar Khayyam was commissioned by Malik-Shah to reform the Persian calendar. The resulting Jalali calendar (introduced 1079 CE) was based on 8 leap years in every 33-year cycle and had a solar year measurement more accurate than the Gregorian calendar introduced 500 years later. Both Malik-Shah and Nizam al-Mulk were assassinated in 1092 CE — Nizam al-Mulk by an Ismaili Assassin in October, Malik-Shah by unknown agents in November. The coincidence may not have been coincidental."
+   "The mathematician and poet Omar Khayyam was among the astronomers commissioned by Malik-Shah to reform the Persian calendar. The resulting Jalali calendar (introduced 1079 CE) is often described as having 8 leap years in every 33-year cycle — though that rule may be a later simplification — and as measuring the solar year more accurately than the Gregorian calendar introduced 500 years later. Both Malik-Shah and Nizam al-Mulk died in 1092 CE — Nizam al-Mulk murdered in October, by most accounts by an Ismaili Assassin, Malik-Shah suddenly in November, probably poisoned. The coincidence may not have been coincidental."
   ],
   "refs": [
    { "label": "Wikipedia — Malik-Shah I", "url": "https://en.wikipedia.org/wiki/Malik-Shah_I" }
@@ -4584,7 +4584,7 @@ window.ENRICH = {
   "body": [
    "Berk-Yaruq (born c. 1079 CE) was the eldest son of Malik-Shah I who came to the Seljuk throne at age 13 after a succession struggle with his stepmother Terken Khatun (who promoted her own infant son). His reign (1094–1105 CE) was dominated by civil wars against his brothers — Mohammed Tapar and Sanjar — that fragmented the empire into regional sultanates.",
    "During his reign the Ismaili Nizari order (the Assassins) under Hasan-i Sabbah consolidated their hold on a network of mountain fortresses, beginning with Alamut in the Alborz mountains north of Qazvin (seized 1090 CE). The Assassins used targeted political murder — the killing of specific commanders, viziers, and governors — to create political uncertainty in the Seljuk state. Berk-Yaruq himself survived multiple assassination attempts.",
-   "The political fragmentation of the Seljuk world during his reign created the conditions for the regional successor states — the Sultanate of Rum in Anatolia, the Atabegs of Azerbaijan, and others — that would each develop distinctive Iranian-influenced court cultures. The Seljuk decentralization also paradoxically preserved Iranian cultural identity by creating multiple courts that each patronized Persian poetry, architecture, and learning."
+   "The political fragmentation of the Seljuk world during his reign favoured the regional successor states — the Sultanate of Rum in Anatolia (in fact founded in 1077, before his reign), the later Atabegs of Azerbaijan, and others — that would each develop distinctive Iranian-influenced court cultures. The Seljuk decentralization also paradoxically preserved Iranian cultural identity by creating multiple courts that each patronized Persian poetry, architecture, and learning."
   ],
   "refs": [
    { "label": "Wikipedia — Berk-Yaruq", "url": "https://en.wikipedia.org/wiki/Berk-Yaruq" }
@@ -4607,7 +4607,7 @@ window.ENRICH = {
  "e366": {
   "body": [
    "Atsiz (reigned 1127–1156 CE) was the Khwarazmshah who began the transformation of Khwarazm from a Seljuk dependency into an independent power. Khwarazm — the fertile delta region where the Oxus (Amu Darya) flows into the Aral Sea, centered on the city of Gurganj (modern Urgench in Uzbekistan) — had been governed by Khwarazmshahs (governors of Khwarazm) since the early Islamic period.",
-   "Atsiz fought Ahmad Sanjar of the Seljuks twice and was defeated twice — yet he kept his throne and kept expanding Khwarazmian power. After Sanjar's defeat at Qatwan (1141 CE) weakened Seljuk authority, Atsiz moved decisively to assert independence. He raided as far as Khorasan and tried to take Nishapur. His defiance of the most powerful ruler in western Asia was audacious enough to become the subject of a satire by the poet Anvari.",
+   "Atsiz fought Ahmad Sanjar of the Seljuks three times and was beaten back each time — yet he kept his throne and kept expanding Khwarazmian power. After Sanjar's defeat at Qatwan (1141 CE) weakened Seljuk authority, Atsiz moved decisively to assert independence. He invaded Khorasan and briefly occupied Merv and Nishapur. His defiance of the most powerful ruler in western Asia was audacious enough to become the subject of a satire by the poet Anvari.",
    "His success lay in his control of one of the most strategically important regions in Eurasia: Khwarazm sat at the junction of the Silk Road routes connecting China to Europe, and of the fur trade routes from the Eurasian steppe to the Islamic world. The revenues from controlling this transit trade gave Khwarazm the economic resources to sustain military independence even against larger powers."
   ],
   "refs": [
@@ -4630,9 +4630,9 @@ window.ENRICH = {
 
  "e368": {
   "body": [
-   "Ala ad-Din Muhammad II (reigned 1200–1220 CE) ruled the largest empire in the Islamic world at his peak — stretching from the Indus to the Caucasus and from the Indian Ocean to the Aral Sea. He had driven out the last Ghurids, defeated the Qara Khitai, and reduced the Abbasid caliphate to political impotence. He seemed poised to become the universal Muslim emperor his father had dreamed of becoming.",
+   "Ala ad-Din Muhammad II (reigned 1200–1220 CE) ruled the largest empire in the Islamic world at his peak — stretching from the Indus to the Caucasus and from the Indian Ocean to the Aral Sea. He had driven out the last Ghurids, defeated the Qara Khitai, and marched on the Abbasid caliph al-Nasir in Baghdad, though a snowstorm at the Asadabad pass forced him to turn back. He seemed poised to become the universal Muslim emperor his father had dreamed of becoming.",
    "In 1218 CE, Genghis Khan sent a caravan of 450 merchants and an envoy to Khwarazm to establish trade relations. Muhammad II's governor of Otrar, Inalchuq, accused the merchants of being spies and executed them — probably to seize the caravan's wealth. Genghis Khan sent ambassadors demanding explanation; Muhammad II had the senior ambassador killed and the others returned with their beards shaved — the gravest possible insult. The response he triggered was the most destructive military campaign in Iranian history.",
-   "Between 1219 and 1221 CE, the Mongol armies under Genghis Khan and his sons swept through Khwarazm, Transoxiana, and Khorasan. Samarkand fell after a brief siege; Bukhara was burned; Merv — once a city of perhaps half a million people — was sacked and its population massacred; Nishapur was razed. Muhammad II fled westward and died on a Caspian island in 1220 CE, destitute and abandoned. The Mongol campaigns killed an estimated 10–15 million people in the region — the single greatest demographic catastrophe in Iranian history."
+   "Between 1219 and 1221 CE, the Mongol armies under Genghis Khan and his sons swept through Khwarazm, Transoxiana, and Khorasan. Samarkand fell after a brief siege; Bukhara was burned; Merv was sacked and its population massacred (chroniclers put the dead in the hundreds of thousands or more, figures modern historians consider exaggerated); Nishapur was razed. Muhammad II fled westward and died on a Caspian island in 1220 CE, destitute and abandoned. Modern estimates of the dead in the region vary widely, the highest reaching ten to fifteen million — the single greatest demographic catastrophe in Iranian history."
   ],
   "refs": [
    { "label": "Wikipedia — Muhammad II of Khwarazm", "url": "https://en.wikipedia.org/wiki/Muhammad_II_of_Khwarazm" }
@@ -4642,9 +4642,9 @@ window.ENRICH = {
 
  "e369": {
   "body": [
-   "Jalal ad-Din Mengburnu (Manguberdi, 'god-given' in Turkic) was born around 1198 CE, the son of Muhammad II of Khwarazm, and came to history's attention as the last Khwarazmshah who fought the Mongols. When his father's empire collapsed under the Mongol onslaught in 1220 CE, Jalal ad-Din fled with a small following and became a fugitive military leader — building a resistance that, while ultimately doomed, was the most sustained challenge to Mongol power in the Islamic world in that period.",
+   "Jalal ad-Din Mengburnu (Manguberdi; the meaning of the name is disputed) was born around 1198 CE, the son of Muhammad II of Khwarazm, and came to history's attention as the last Khwarazmshah who fought the Mongols. When his father's empire collapsed under the Mongol onslaught in 1220 CE, Jalal ad-Din fled with a small following and became a fugitive military leader — building a resistance that, while ultimately doomed, was the most sustained challenge to Mongol power in the Islamic world in that period.",
    "He won a significant victory at the Battle of Parwan (1221 CE) in Afghanistan — one of the very few defeats the Mongols suffered during the entire Central Asian campaign. Genghis Khan personally led the force that avenged it: Jalal ad-Din was driven to the Indus, where his army was destroyed. He reportedly escaped by riding his horse off the riverbank and swimming across — an escape Genghis Khan watched from the bank and reportedly admired.",
-   "He then spent a decade in India, returned to Iran, tried to build new coalitions in Azerbaijan and Georgia, won more battles, lost more battles, and was finally hunted down and killed by a Kurdish tribesman in 1231 CE. He is one of the great tragic figures of medieval Iranian history — a man whose courage and military talent were never in doubt, whose political circumstances were simply impossible. Persian poets compared him to Rustam. His story was told by his secretary Nasawi in the most vivid political biography of the 13th-century Islamic world."
+   "He then spent some three years in India, returned to Iran, tried to build new coalitions in Azerbaijan and Georgia, won more battles, lost more battles, and was finally hunted down and killed by a Kurdish tribesman in 1231 CE. He is one of the great tragic figures of medieval Iranian history — a man whose courage and military talent were never in doubt, whose political circumstances were simply impossible. Persian poets compared him to Rustam. His story was told by his secretary Nasawi in the most vivid political biography of the 13th-century Islamic world."
   ],
   "refs": [
    { "label": "Wikipedia — Jalal ad-Din Mengburnu", "url": "https://en.wikipedia.org/wiki/Jalal_ad-Din_Mengburnu" }
@@ -4656,7 +4656,7 @@ window.ENRICH = {
   "body": [
    "Hulagu Khan was born in 1218 CE in Mongolia, the grandson of Genghis Khan and brother of Kublai Khan (who would become Emperor of China) and Möngke Khan (who sent him on the campaign that defined his career). Hulagu commanded the western expansion of the Mongol Empire, sent by Möngke in 1253 CE to subjugate the remaining Muslim states of western Asia.",
    "His campaign's most momentous act was the destruction of Baghdad (13 February 1258 CE) and the killing of the last Abbasid caliph, al-Musta'sim. The Abbasid Caliphate had existed since 750 CE — five centuries as the symbolic center of Sunni Islam. Hulagu's forces killed al-Musta'sim (reportedly by wrapping him in felt and trampling him with horses, to avoid spilling royal blood on the ground), massacred a large portion of Baghdad's population, and burned the famous library of the House of Wisdom. The Tigris, according to Arabic sources, ran black with ink from the books thrown into it.",
-   "He was stopped by the Mamluk Sultanate of Egypt at the Battle of Ain Jalut (3 September 1260 CE) — the first major Mongol defeat. He then established the Ilkhanate, and with his Persian-educated wife Dokuz Khatun (a Nestorian Christian), created a court that was remarkably tolerant of religious diversity. His successors gradually absorbed Persian culture, converted to Islam, and became patrons of the Persian artistic and scholarly tradition they had initially sought to destroy."
+   "His advance was halted when the Mamluk Sultanate of Egypt destroyed the force he had left in Syria under his general Kitbuqa at the Battle of Ain Jalut (3 September 1260 CE), Hulagu himself having withdrawn with most of his army — the first major check to the Mongol advance. He ruled the Ilkhanate he had founded in Iran and, with his wife Dokuz Khatun (a Nestorian Christian), created a court that was remarkably tolerant of religious diversity. His successors gradually absorbed Persian culture, converted to Islam, and became patrons of the Persian artistic and scholarly tradition they had initially sought to destroy."
   ],
   "refs": [
    { "label": "Wikipedia — Hulagu Khan", "url": "https://en.wikipedia.org/wiki/Hulagu_Khan" }
@@ -4667,8 +4667,8 @@ window.ENRICH = {
  "e371": {
   "body": [
    "Abaqa Khan (born 1234 CE in Mongolia) was the son and successor of Hulagu Khan and the second Ilkhan of Persia (reigned 1265–1282 CE). His reign saw the Ilkhanate consolidate its control over Iran and Iraq while pursuing a foreign policy that remains one of the most intriguing diplomatic initiatives of the medieval world: the attempted Mongol-Christian alliance against the Mamluk Sultanate of Egypt.",
-   "Abaqa himself was a Nestorian Christian; his mother was a Nestorian Christian; his wife Maria Palaiologina was a Byzantine Greek princess (legitimizing the Ilkhanate in the eyes of the Byzantine Empire). He sent multiple embassies to Pope Gregory X and to the French King Philip III, proposing a joint Crusader-Mongol campaign that would retake Jerusalem and destroy the Mamluks. He participated in raids into Syria with Crusader forces.",
-   "The grand alliance never materialized: the Crusaders in the Levant were too divided and too suspicious of Mongol intentions; the logistics of coordinating armies across the full width of the Mediterranean were beyond medieval diplomatic capabilities. Abaqa died in 1282 CE — possibly of alcoholism, possibly poisoned — without having achieved the grand design. His death opened a conversion debate in the Ilkhanate: his successor Tekuder Ahmad converted to Islam, was overthrown, and Abaqa's son Arghun restored Nestorian Christianity for a decade before the final conversion of the dynasty under Ghazan Khan."
+   "Abaqa himself was a Buddhist, though favourable to Christians; his wife Maria Palaiologina was a Byzantine Greek princess (legitimizing the Ilkhanate in the eyes of the Byzantine Empire). He sent multiple embassies to the popes (including Gregory X at the Council of Lyon in 1274) and to King Edward I of England, proposing a joint Crusader-Mongol campaign that would retake Jerusalem and destroy the Mamluks. His armies raided Syria in coordination with Crusader forces.",
+   "The grand alliance never materialized: the Crusaders in the Levant were too divided and too suspicious of Mongol intentions; the logistics of coordinating armies across the full width of the Mediterranean were beyond medieval diplomatic capabilities. Abaqa died in 1282 CE — possibly of alcoholism, possibly poisoned — without having achieved the grand design. His death opened a conversion debate in the Ilkhanate: his successor Tekuder Ahmad converted to Islam, was overthrown, and Abaqa's son Arghun, a Buddhist tolerant of all faiths, reigned until 1291 before the final conversion of the dynasty under Ghazan Khan."
   ],
   "refs": [
    { "label": "Wikipedia — Abaqa Khan", "url": "https://en.wikipedia.org/wiki/Abaqa_Khan" }
@@ -4678,9 +4678,9 @@ window.ENRICH = {
 
  "e372": {
   "body": [
-   "Ghazan Khan (born 1271 CE in Abhar, near Qazvin in Iran — the first Ilkhan born on Iranian soil) was the seventh Ilkhan and the one who most completely transformed the dynasty from a foreign Mongol conquest regime into an Iranian Muslim state. He converted to Islam in 1295 CE as he marched to claim the throne, along with his entire army — an act that marked the definitive Islamicization of the Mongol ruling class in Iran.",
+   "Ghazan Khan (born 1271 CE at Abaskun, on the south-eastern Caspian coast of Iran) was the seventh Ilkhan and the one who most completely transformed the dynasty from a foreign Mongol conquest regime into an Iranian Muslim state. He converted to Islam in 1295 CE as he marched to claim the throne, along with his entire army — an act that marked the definitive Islamicization of the Mongol ruling class in Iran.",
    "His administrative reforms were the most systematic attempted in Iran since the Sasanian period: he standardised weights and measures, reformed the postal relay system (yam) from a military tool into a civilian communication network, reduced and regularised taxation, prohibited the arbitrary requisitioning of horses and supplies from the rural population, ordered the planting of trees along roads, and built bridges and caravanserais. His Code (yasa) was written in Persian and Mongolian. He also built an extraordinary mausoleum complex at Tabriz — the Ghazaniyya — including a library, medical school, and astronomical observatory.",
-   "He commissioned his vizier Rashid al-Din Fadl Allah to write the Jami al-Tawarikh (Compendium of Chronicles) — the most comprehensive world history attempted in the medieval period, covering the Mongol dynasties of China, India, Iran, and the steppe, as well as the history of Islam, the Franks, and the Chinese in illustrated manuscripts that are among the treasures of Iranian art history. Ghazan died in 1304 CE, aged 33, having transformed the Ilkhanate more profoundly than any of his predecessors."
+   "He commissioned his vizier Rashid al-Din Fadl Allah to write the Jami al-Tawarikh (Compendium of Chronicles) — the most comprehensive world history attempted in the medieval period, covering the Mongol dynasties of China, India, Iran, and the steppe, as well as the history of Islam, the Franks, and the Chinese in illustrated manuscripts that are among the treasures of Iranian art history. Ghazan died in 1304 CE, aged 32, having transformed the Ilkhanate more profoundly than any of his predecessors."
   ],
   "refs": [
    { "label": "Wikipedia — Ghazan", "url": "https://en.wikipedia.org/wiki/Ghazan" }
@@ -4690,9 +4690,9 @@ window.ENRICH = {
 
  "e373": {
   "body": [
-   "Öljaitü (reigned 1304–1316 CE), whose Islamic name was Mohammad Khodabanda ('servant of God'), was the brother and successor of Ghazan Khan and the Ilkhan who built one of the greatest architectural monuments in Iranian history. His mausoleum at Soltaniyeh (near Zanjan in northwestern Iran) has a dome approximately 50 metres in diameter — when completed in 1312 CE it was the largest brick dome in the world, and it remained so until the dome of the Florence Cathedral was built 120 years later.",
+   "Öljaitü (reigned 1304–1316 CE), whose Islamic name was Mohammad Khodabanda ('servant of God'), was the brother and successor of Ghazan Khan and the Ilkhan who built one of the greatest architectural monuments in Iranian history. His mausoleum at Soltaniyeh (near Zanjan in northwestern Iran) has a dome about 25 metres in diameter and some 50 metres high — completed in 1312 CE, it is one of the largest brick domes in the world.",
    "Öljaitü's religious history was a remarkable progress through virtually every faith available to an educated 14th-century ruler: he was baptized as a Christian child (named Nicholas, after Pope Nicholas IV), converted to Buddhism, adopted Sunni Islam (following the Hanafi, then the Shafi'i school), and finally converted to Twelver Shi'ism in 1309–1310 CE. This final conversion — which he attempted to make the state religion — provoked Sunni resistance and diplomatic difficulties with other Muslim rulers. His vizier eventually persuaded him to reverse the public imposition of Shi'ism, though he remained personally committed to it.",
-   "His Shi'a conversion is historically significant: it is one of the earliest state-level adoptions of Twelver Shi'ism in Iranian history, anticipating the Safavid establishment of Shi'ism as Iran's national religion by nearly two centuries. The Soltaniyeh dome — originally intended as a shrine that would attract the bodies of Ali and Husayn from Najaf and Karbala — stands as the physical monument to this ambition."
+   "His Shi'a conversion is historically significant: it is one of the earliest state-level adoptions of Twelver Shi'ism in Iranian history, anticipating the Safavid establishment of Shi'ism as Iran's national religion by nearly two centuries. The Soltaniyeh dome — which, it is generally thought, was first planned as a shrine to receive the remains of Ali and Husayn from Najaf and Karbala, a scheme later abandoned — stands as the physical monument to this ambition."
   ],
   "refs": [
    { "label": "Wikipedia — Öljaitü", "url": "https://en.wikipedia.org/wiki/%C3%96ljait%C3%BC" }
@@ -4702,9 +4702,9 @@ window.ENRICH = {
 
  "e374": {
   "body": [
-   "Abu Said (born 1305 CE) was the ninth and last effective Ilkhan, reigning from 1316 to 1335 CE. He was the son of Öljaitü and came to the throne as a child of about 11, with the powerful emir Chupan acting as regent. The struggle between Abu Said and the Chupanid family that had dominated his minority defined his early personal reign: he eventually had Chupan's son and successor executed and asserted personal authority.",
+   "Abu Said (born 1305 CE) was the ninth and last effective Ilkhan, reigning from 1316 to 1335 CE. He was the son of Öljaitü and came to the throne as a child of about 11, with the powerful emir Chupan acting as regent. The struggle between Abu Said and the Chupanid family that had dominated his minority defined his early personal reign: in 1327 he had Chupan's son Dimashq Khwaja killed, and Chupan himself was put to death on his orders, after which he asserted personal authority.",
    "His reign produced some of the finest cultural achievements of the Ilkhanid period: the magnificent illustrated manuscripts of the Jami al-Tawarikh and other texts, the development of the Ilkhanid painting style that would evolve into the Jalayirid and Timurid schools of the 15th century, and the architectural legacy of Öljaitü's Soltaniyeh which his court maintained.",
-   "He died in 1335 CE without a direct heir, having lost his sons to plague or violence. The absence of a legitimate successor triggered immediate fragmentation: within a decade the Ilkhanate had dissolved into the Jalayirid Sultanate (Iraq and Azerbaijan), the Muzaffarid dynasty (Fars and Isfahan), the Sarbedars (Khorasan), and other successor states. The Ilkhanid unification of Iran under a single authority — the first since the Sasanian Empire — had lasted 80 years."
+   "He died in 1335 CE without a son or a designated heir. The absence of a legitimate successor triggered immediate fragmentation: within a decade the Ilkhanate had dissolved into the Jalayirid Sultanate (Iraq and Azerbaijan), the Muzaffarid dynasty (Fars and Isfahan), the Sarbedars (Khorasan), and other successor states. The Ilkhanid unification of Iran under a single authority had lasted 80 years."
   ],
   "refs": [
    { "label": "Wikipedia — Abu Said (Ilkhanate)", "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_(Ilkhanate)" }
@@ -4727,7 +4727,7 @@ window.ENRICH = {
  "e376": {
   "body": [
    "Shah Mahmud Muzaffarid (born c. 1321 CE) was the son of Mubariz al-Din Muhammad and a co-ruler of the Muzaffarid state alongside his more capable brother Shah Shuja. He controlled Isfahan while Shah Shuja controlled Shiraz — a division that reflected both geographic pragmatism and brotherly rivalry. Their relationship oscillated between cooperation and conflict.",
-   "In 1375 CE, after years of tension, Shah Shuja captured and blinded Shah Mahmud — a drastic act that ended his effective political career. He lived on in blindness, probably in honorable captivity, for several more years. His blindness at his brother's hands mirrors the pattern of intra-dynastic violence that afflicted the Muzaffarids throughout their existence.",
+   "Their rivalry turned to open war: in 1364 CE Shah Mahmud, backed by the Jalayirids, even took Shiraz from his brother, who recovered it only in 1366–67. After the death of the Jalayirid Sultan Uvays in 1374, Shah Mahmud occupied Tabriz but had to give it up when he fell ill, and he died in 1375 CE, allowing Shah Shuja to take Isfahan. Their struggle mirrors the pattern of intra-dynastic violence that afflicted the Muzaffarids throughout their existence.",
    "His reign at Isfahan, despite its brevity and turbulent end, maintained that city as a major cultural center in the transition between Ilkhanid and Timurid cultural patronage. Isfahan would later become the Safavid capital — its importance in Iranian urban history running continuously from the Buyid period through Muzaffarid and into the Safavid golden age."
   ],
   "refs": [
@@ -4738,7 +4738,7 @@ window.ENRICH = {
 
  "e377": {
   "body": [
-   "Sultan Uvays (born c. 1312 CE) was the greatest ruler of the Jalayirid Sultanate — the dynasty that emerged in Iraq and Azerbaijan after the collapse of the Ilkhanate and lasted until the Kara Koyunlu Turkmens extinguished it in 1432 CE. He reigned from 1356 to 1374 CE from Tabriz and Baghdad, and his court produced some of the most important Islamic manuscript art of the 14th century.",
+   "Sultan Uvays (born 1342/43 CE) was the greatest ruler of the Jalayirid Sultanate — the dynasty that emerged in Iraq and Azerbaijan after the collapse of the Ilkhanate and lasted until the Kara Koyunlu Turkmens extinguished it in 1432 CE. He reigned from 1356 to 1374 CE from Tabriz and Baghdad, and his court produced some of the most important Islamic manuscript art of the 14th century.",
    "The Jalayirid school of painting — developed under his patronage and that of his successor Ahmad — was a crucial bridge between the Ilkhanid manuscript tradition and the Timurid golden age. The albums assembled at the Jalayirid court combined calligraphy, poetry, and painting in ways that would be elaborated over the next century at Herat and Samarkand. Sultan Uvays's support for Persian poetry and Persian cultural forms helped sustain the Iranian cultural tradition through the disruption of the Mongol conquest.",
    "He also maintained the Jalayirid state's territorial integrity against both the Muzaffarids to the south and the Kara Koyunlu Turkmens to the north — a considerable feat of military and diplomatic management. His death in 1374 CE without a clear succession led to the internecine conflicts that gradually weakened the Jalayirid Sultanate before Timur's invasions in the 1380s effectively destroyed it."
   ],
@@ -4752,7 +4752,7 @@ window.ENRICH = {
   "body": [
    "Sultan Ahmad Jalayir (born c. 1374 CE) was the son of Sultan Uvays and the last significant Jalayirid ruler (reigned 1382–1410 CE). His reign was dominated by the Timurid invasions — Timur captured Baghdad in 1393 CE and again in 1401 CE — forcing Ahmad into repeated exile in Egypt or the Mamluk Sultanate before returning to reclaim his territories when Timur withdrew.",
    "Ahmad was himself a notable artist and intellectual: he is credited with poems and calligraphy, and is identified in some sources as having contributed paintings to the great Jalayirid albums — making him one of the very few medieval Islamic rulers known to have personally practiced the visual arts at a professional level. His court maintained the sophisticated artistic tradition his father had patronized.",
-   "He was killed in 1410 CE in a battle against the Kara Koyunlu Turkmen leader Qara Yusuf — the same power that would ultimately end the Jalayirid dynasty. His death closed the Jalayirid chapter and transferred the cultural tradition his dynasty had nurtured to the Timurid courts of Herat and Samarkand, where it would reach its highest expression."
+   "He was defeated in 1410 CE, captured and put to death by the Kara Koyunlu Turkmen leader Qara Yusuf — the same power that would ultimately end the Jalayirid dynasty. His death effectively closed the Jalayirid chapter and transferred the cultural tradition his dynasty had nurtured to the Timurid courts of Herat and Samarkand, where it would reach its highest expression."
   ],
   "refs": [
    { "label": "Wikipedia — Ahmad Jalayir", "url": "https://en.wikipedia.org/wiki/Ahmad_Jalayir" }
@@ -4762,9 +4762,9 @@ window.ENRICH = {
 
  "e379": {
   "body": [
-   "Timur (born 9 April 1336 CE in Shahrisabz, south of Samarkand) was born into the Barlas clan — a Turkicized Mongol tribe that claimed Chingisid descent while speaking Chaghatai Turkic and living within the Persian cultural sphere of Transoxiana. As a young man he received a wound that left him lame in his right leg and arm — hence 'Timur-e-Lang' (Timur the Lame), corrupted in European languages to Tamerlane. He built his political base in Transoxiana through tribal alliances and military skill, formally claiming power in 1370 CE.",
-   "His campaigns over 35 years constitute one of the most extraordinary military achievements in history — and one of its greatest human catastrophes. He conquered Iran multiple times, sacked Delhi in 1398 CE (killing perhaps 100,000 people), devastated Syria and sacked Damascus in 1400 CE, and defeated the Ottoman Sultan Bayezid I at the Battle of Ankara (1402 CE) — capturing the emperor alive, disrupting the Ottoman state, and arguably delaying the fall of Constantinople by 50 years. His campaigns killed an estimated 17 million people — perhaps 5% of the world's population at the time.",
-   "Yet Timur was also one of the great patrons of Islamic architecture. He directed his captive craftsmen — architects, tile-makers, metalworkers seized from every city he sacked — to beautify Samarkand. The Bibi Khanym mosque (the largest mosque in the Islamic world when completed), the Gur-e-Amir (his mausoleum, where he was buried under a slab of dark green jade), and the Shah-i-Zinda necropolis are extraordinary monuments. He died in February 1405 CE at Otrar, while planning an invasion of China. His body was embalmed with musk and rosewater, transported back to Samarkand, and buried beneath the jade tombstone that bears his name."
+   "Timur (born 9 April 1336 CE in Shahrisabz, south of Samarkand) was born into the Barlas clan — a Turkicized Mongol tribe that claimed a common ancestor with Genghis Khan while speaking Chaghatai Turkic and living within the Persian cultural sphere of Transoxiana. As a young man he received a wound that left him lame in his right leg and arm — hence 'Timur-e-Lang' (Timur the Lame), corrupted in European languages to Tamerlane. He built his political base in Transoxiana through tribal alliances and military skill, formally claiming power in 1370 CE.",
+   "His campaigns over 35 years constitute one of the most extraordinary military achievements in history — and one of its greatest human catastrophes. He conquered Iran multiple times, sacked Delhi in 1398 CE (before the battle, according to the chronicles, some 100,000 captives were massacred), devastated Syria and sacked Damascus in 1401 CE, and defeated the Ottoman Sultan Bayezid I at the Battle of Ankara (1402 CE) — capturing the emperor alive, disrupting the Ottoman state, and arguably delaying the fall of Constantinople by 50 years. His campaigns are thought to have cost millions of lives; the often-repeated figure of 17 million (some 5% of the world's population) has no firm basis.",
+   "Yet Timur was also one of the great patrons of Islamic architecture. He directed his captive craftsmen — architects, tile-makers, metalworkers seized from every city he sacked — to beautify Samarkand. The Bibi Khanym mosque (one of the largest mosques in the Islamic world of its day), the Gur-e-Amir (his mausoleum, where he was buried under a slab of dark green jade), and the Shah-i-Zinda necropolis are extraordinary monuments. He died in February 1405 CE at Otrar, while planning an invasion of China. His body was embalmed with musk and rosewater, transported back to Samarkand, and buried beneath the jade tombstone that bears his name."
   ],
   "refs": [
    { "label": "Wikipedia — Timur", "url": "https://en.wikipedia.org/wiki/Timur" },
@@ -4775,9 +4775,9 @@ window.ENRICH = {
 
  "e380": {
   "body": [
-   "Shah Rukh (born 24 August 1377 CE, probably in Samarkand or Khorasan) was the fourth son of Timur and the ruler who turned the Timurid dynasty from a conquering military machine into one of history's great cultural patronages. After Timur's death in 1405 CE, the succession was violently contested among his sons and grandsons. Shah Rukh eventually prevailed, ruling from Herat (Afghanistan) from 1409 until his death in 1447 CE — 38 years during which Herat became arguably the most brilliant cultural capital in the 15th-century world.",
-   "The Timurid Renaissance at Herat produced work in Persian poetry, manuscript painting, architecture, and music that defined Central Asian and Iranian aesthetic taste for two centuries. Shah Rukh's wife Gawharshad was herself one of the great architectural patrons of the Islamic world: she built the Friday Mosque complex at Herat (its Musalla minarets, now largely destroyed by a 19th-century British army, were among the finest in the world) and the great mosque and mausoleum complex at Mashhad.",
-   "Shah Rukh also governed Samarkand through his son Ulugh Beg — the astronomer-king who built the Ulugh Beg Observatory and compiled the most accurate star catalogue of the pre-telescope era. This combination of cultural patronage (Herat) and scientific achievement (Samarkand) made the Timurid domains the intellectual center of the Islamic world. Shah Rukh died of illness in 1447 CE during a military campaign."
+   "Shah Rukh (born 20 August 1377 CE, probably in Samarkand or Khorasan) was the fourth son of Timur and the ruler who turned the Timurid dynasty from a conquering military machine into one of history's great cultural patronages. After Timur's death in 1405 CE, the succession was violently contested among his sons and grandsons. Shah Rukh eventually prevailed, ruling from Herat (Afghanistan) from 1405 until his death in 1447 CE (master of Samarkand too from 1409) — some four decades during which Herat became arguably the most brilliant cultural capital in the 15th-century world.",
+   "The Timurid Renaissance at Herat produced work in Persian poetry, manuscript painting, architecture, and music that defined Central Asian and Iranian aesthetic taste for two centuries. Shah Rukh's wife Gawharshad was herself one of the great architectural patrons of the Islamic world: she built the Musalla complex at Herat, with its mosque, madrasa and mausoleum (its minarets, mostly demolished by Anglo-Afghan forces in 1885 to deny cover to a feared Russian advance, were among the finest in the world) and the great mosque that bears her name at Mashhad.",
+   "Shah Rukh also governed Samarkand through his son Ulugh Beg — the astronomer-king who built the Ulugh Beg Observatory and compiled the finest star catalogue between Ptolemy and Tycho Brahe. This combination of cultural patronage (Herat) and scientific achievement (Samarkand) made the Timurid domains the intellectual center of the Islamic world. Shah Rukh died of illness in 1447 CE during a military campaign."
   ],
   "refs": [
    { "label": "Wikipedia — Shah Rukh (Timurid)", "url": "https://en.wikipedia.org/wiki/Shah_Rukh_(Timurid_dynasty)" }
@@ -4788,8 +4788,8 @@ window.ENRICH = {
  "e381": {
   "body": [
    "Ulugh Beg (born 22 March 1394 CE in Sultaniyeh, northwestern Iran — during a military campaign) was the grandson of Timur and son of Shah Rukh, who governed Samarkand and Transoxiana from 1409 to 1449 CE. His title was 'Mirza Ulugh Beg' (Mirza meaning prince; Ulugh Beg meaning 'great ruler' in Turkic). He is one of history's most remarkable rulers — a man whose intellectual achievements far outshone his political ones.",
-   "He built the Ulugh Beg Observatory at Samarkand (completed c. 1420 CE) — a massive instrument designed to make the most precise astronomical measurements possible before the telescope. Its central instrument was a 40-metre-high arc (the Fakhri sextant) built into a trench in the hillside, allowing the measurement of the sun's altitude to a precision of a few seconds of arc. Using this and other instruments, Ulugh Beg and his team of 70 astronomers compiled the Zij-i Sultani (1437 CE) — a catalogue of 994 stars that was the most accurate since Hipparchus and Ptolemy. His measurement of the sidereal year (365 days, 6 hours, 10 minutes, 8 seconds) differs from the modern value by only 58 seconds.",
-   "As a political ruler, he was less successful. His son Abd al-Latif, pressured by conservative religious authorities who objected to Ulugh Beg's astronomical and philosophical interests, rebelled and had him executed in October 1449 CE. He was beheaded at 55. When Soviet archaeologists excavated the Gur-e-Amir mausoleum in Samarkand in 1941, they found Ulugh Beg's skeleton — confirming the decapitation and identifying the bones as those of a man who had spent his life studying the stars."
+   "He built the Ulugh Beg Observatory at Samarkand (built in the 1420s and completed c. 1428–29 CE) — a massive instrument designed to make the most precise astronomical measurements possible before the telescope. Its central instrument was an arc with a radius of about 40 metres (the Fakhri sextant) built partly into a trench in the hillside, for measuring the sun's altitude with great precision. Using this and other instruments, Ulugh Beg and his large team of astronomers compiled the Zij-i Sultani (1437 CE) — a catalogue of 994 stars that was the most accurate since Hipparchus and Ptolemy. His measurement of the sidereal year (365 days, 6 hours, 10 minutes, 8 seconds) differs from the modern value by only 58 seconds.",
+   "As a political ruler, he was less successful. His son Abd al-Latif, angry at being passed over in the succession and later backed by religious circles hostile to his father, rebelled and had him executed in October 1449 CE. He was beheaded at 55. When Soviet archaeologists excavated the Gur-e-Amir mausoleum in Samarkand in 1941, they found Ulugh Beg's skeleton, its third cervical vertebra severed by a blade — confirming the decapitation."
   ],
   "refs": [
    { "label": "Wikipedia — Ulugh Beg", "url": "https://en.wikipedia.org/wiki/Ulugh_Beg" }
@@ -4799,7 +4799,7 @@ window.ENRICH = {
 
  "e382": {
   "body": [
-   "Sultan Husayn Bayqarah (born 4 April 1438 CE in Herat) was the last great Timurid ruler and the patron of what historians consider the peak of the Timurid Renaissance. His court at Herat from 1469 to 1506 CE was a gathering of the finest minds and artists in the Persian world — a period so celebrated that it lived in literary memory long after the political conditions that produced it had vanished.",
+   "Sultan Husayn Bayqarah (born in June or July 1438 CE in Herat) was the last great Timurid ruler and the patron of what historians consider the peak of the Timurid Renaissance. His court at Herat from 1469 to 1506 CE was a gathering of the finest minds and artists in the Persian world — a period so celebrated that it lived in literary memory long after the political conditions that produced it had vanished.",
    "His closest friend and vizier was Mir Ali Shir Nava'i (1441–1501 CE) — the man considered the greatest poet in the Chagatai Turkic language (the literary vehicle of Central Asian Turkic culture) and a major patron in his own right. Nava'i essentially ran the administration of Herat while Sultan Husayn pursued his cultural interests. The poet Jami — the last great classical Persian poet, author of the Seven Thrones (Haft Awrang) — spent most of his productive life at Sultan Husayn's court.",
    "The painter Kamal ud-Din Bihzad worked at Herat during this period and is considered the greatest Islamic miniaturist — his work defined the Herat school of painting that influenced Safavid manuscript illustration for the next century. The libraries of Herat contained the finest manuscript collections in the world. After Sultan Husayn died in 1506 CE, his sons quarrelled and could not resist the Uzbek Shaybani Khan, who took Herat in 1507 CE. The Timurid cultural tradition passed to the Safavid courts of Tabriz and Isfahan, and to the Mughal courts of India (where the Timurid prince Babur — a cousin of Sultan Husayn — founded a dynasty)."
   ],
@@ -4811,9 +4811,9 @@ window.ENRICH = {
 
  "e383": {
   "body": [
-   "Mardavij ibn Ziyar (born c. 890 CE in Gilan) was a Daylamite military commander who had served the Samanids and then the rebel general Asfar ibn Shiruya before establishing his own domain in Gilan, Tabaristan (Mazandaran), and Jibal (central Iran) between 930 and 935 CE. His brief political project was arguably the most explicitly Iranian nationalist of the entire early Islamic period.",
-   "He planned to restore the pre-Islamic Persian empire: he staged elaborate Nowruz (Persian New Year) celebrations with Zoroastrian fire rituals, ordered his courtiers to wear Persian royal dress rather than Arab-style robes, reportedly planned to march on Baghdad and expel the Arab caliphate, and spoke of recreating the rule of the ancient Khosrows (Sasanian kings). His court attracted Iranian soldiers, officials, and intellectuals who responded to this revival of pre-Islamic Iranian royal symbolism.",
-   "His Turkish slave-soldiers — men with no emotional investment in Iranian nationalist projects — assassinated him in January 935 CE, reportedly while he was bathing. His domain immediately fragmented; his brother Vushmgir held part of it under Samanid suzerainty. But the Buyid brothers — who had been serving under Mardavij — took what they had learned about organizing a political coalition and used it to conquer Iraq and Iran on their own behalf. Mardavij's vision of an Iranian empire was thus indirectly realized by men who had been his servants."
+   "Mardavij ibn Ziyar (born c. 890 CE in Gilan) was a Daylamite military commander who had served the Samanids and then the rebel general Asfar ibn Shiruya before establishing his own domain in Gilan, Tabaristan (Mazandaran), and Jibal (central Iran) between 930 and 935 CE. His brief political project was arguably the most explicit attempt to revive Iranian kingship in the entire early Islamic period.",
+   "He planned to restore the pre-Islamic Persian empire: he staged elaborate celebrations of Sadeh, the Persian midwinter fire festival, with bonfires along both banks of the river at Isfahan, ordered his courtiers to wear Persian royal dress rather than Arab-style robes, reportedly planned to march on Baghdad and expel the Arab caliphate, and spoke of recreating the rule of the ancient Khosrows (Sasanian kings). His court attracted Iranian soldiers, officials, and intellectuals who responded to this revival of pre-Islamic Iranian royal symbolism.",
+   "His Turkish slave-soldiers, whom he had treated harshly while favouring his Daylamite and Gilaki troops, assassinated him in January 935 CE, reportedly while he was bathing. His domain immediately fragmented; his brother Vushmgir held part of it under Samanid suzerainty. But the Buyid brothers — who had been serving under Mardavij — took what they had learned about organizing a political coalition and used it to conquer Iraq and Iran on their own behalf. Mardavij's vision of an Iranian empire was thus indirectly realized by men who had been his servants."
   ],
   "refs": [
    { "label": "Wikipedia — Mardavij", "url": "https://en.wikipedia.org/wiki/Mardavij" }
@@ -4823,9 +4823,9 @@ window.ENRICH = {
 
  "e384": {
   "body": [
-   "Qabus ibn Vushmgir (born c. 949 CE in Gorgan/Jurjan) was the son of the Ziyarid Vushmgir and a ruler of exceptional intellectual cultivation. He governed the Caspian region of Gorgan and Tabaristan (modern Gilan and Mazandaran) — a relatively small domain but one that attracted disproportionate cultural attention because of his personal interests.",
-   "His court was a refuge for some of the greatest minds of the early 11th century. Ibn Sina (Avicenna), during one of his periods of wandering, stayed at Qabus's court and dedicated his first major philosophical work to him (the Kitab al-Mabda' wa'l-Ma'ad). Al-Biruni — the greatest scholar of the Ghaznavid period, mathematician, geographer, and historian — also spent time at his court early in his career. Qabus himself composed Arabic poetry that was considered fine enough to quote by later anthologists.",
-   "He commissioned from his grandson Kai Ka'us ibn Iskandar the Qabus Nama (completed 1082 CE, after his death) — a book of practical wisdom addressed to his grandson that covers everything from horsemanship and hunting to medicine, music, astrology, and the proper conduct of a prince. It is one of the finest examples of the 'mirrors for princes' genre in Persian literature. His tomb tower at Gorgan — the Gonbad-e Qabus, built 1006 CE — is a 52-metre fluted cylinder of brick that stands without mortar reinforcement and has survived earthquakes and centuries intact. It was inscribed as a UNESCO World Heritage Site in 2012."
+   "Qabus ibn Vushmgir (born c. 949 CE in Gorgan/Jurjan) was the son of the Ziyarid Vushmgir and a ruler of exceptional intellectual cultivation. He governed the Caspian region of Gorgan and Tabaristan (roughly modern Golestan and Mazandaran) — a relatively small domain but one that attracted disproportionate cultural attention because of his personal interests.",
+   "His court was a refuge for some of the greatest minds of the early 11th century. Ibn Sina (Avicenna), during one of his periods of wandering, travelled to Gorgan hoping to join Qabus's court, but arrived only after Qabus's death (1012/13). Al-Biruni — the greatest scholar of the Ghaznavid period, mathematician, geographer, and historian — also spent time at his court early in his career. Qabus himself composed Arabic poetry that was considered fine enough to quote by later anthologists.",
+   "His grandson Kai Ka'us ibn Iskandar named after him the Qabus Nama (completed 1082 CE, some seventy years after Qabus's death) — a book of practical wisdom addressed to Kai Ka'us's own son Gilanshah that covers everything from horsemanship and hunting to medicine, music, astrology, and the proper conduct of a prince. It is one of the finest examples of the 'mirrors for princes' genre in Persian literature. His tomb tower at Gorgan — the Gonbad-e Qabus, built 1006 CE — is a 52-metre fluted cylinder of brick that stands without mortar reinforcement and has survived earthquakes and centuries intact. It was inscribed as a UNESCO World Heritage Site in 2012."
   ],
   "refs": [
    { "label": "Wikipedia — Qabus ibn Vushmgir", "url": "https://en.wikipedia.org/wiki/Qabus_ibn_Vushmgir" }
@@ -4835,9 +4835,9 @@ window.ENRICH = {
 
  "e385": {
   "body": [
-   "Shah Ismail II (born c. 1537 CE, exact date uncertain) was the second son of Shah Tahmasp I and spent most of his adult life — about 20 years — imprisoned in the fortress of Qahqaha in northwestern Iran, where his father had confined him after becoming alarmed by his violent and erratic behavior. Ismail was kept alive because he was a senior prince; he was kept imprisoned because he was dangerous.",
+   "Shah Ismail II (born c. 1537 CE, exact date uncertain) was the second son of Shah Tahmasp I and spent most of his adult life — about 20 years — imprisoned in the fortress of Qahqaha in northwestern Iran, where his father had confined him in 1557 — whether out of fear of his popularity, anger at his raids on Ottoman borderlands or disapproval of his conduct, sources differ. Ismail was kept alive because he was a senior prince; he was kept imprisoned because he was dangerous.",
    "When Shah Tahmasp I died in 1576 CE, a court faction — perhaps calculating that an imprisoned prince with no political experience would be easier to manage than the capable princes who had been active at court — secured Ismail's release and enthronement. The calculation was catastrophically wrong. Ismail II moved with extraordinary speed to eliminate threats: within months of his coronation he had ordered the execution of nearly all surviving Safavid princes, including brothers, nephews, and cousins, reducing the royal family to a handful of survivors.",
-   "He also made a dramatic religious reversal: he attempted to abandon Twelver Shi'ism — the state religion his great-grandfather Ismail I had established — and impose a form of Islam closer to Sunnism, dropping the cursing of the first three Sunni caliphs from the Friday sermon. This reversal, which his dynasty's entire identity depended on, caused profound shock. He died in November 1577 after just 18 months on the throne, almost certainly poisoned by members of his own court. His brief, violent reign established how fragile the Safavid system remained without capable leadership."
+   "He also made a dramatic religious reversal: he attempted to abandon Twelver Shi'ism — the state religion his grandfather Ismail I had established — and impose a form of Islam closer to Sunnism, dropping the cursing of the first three Sunni caliphs from the Friday sermon. This reversal, which his dynasty's entire identity depended on, caused profound shock. He died in November 1577 after only some fifteen months on the throne, after eating opium that had probably been poisoned; historians have blamed Qizilbash chiefs or his sister Pari Khan Khanum, but the question remains unresolved. His brief, violent reign established how fragile the Safavid system remained without capable leadership."
   ],
   "refs": [
    { "label": "Wikipedia — Ismail II", "url": "https://en.wikipedia.org/wiki/Ismail_II" }
@@ -4860,8 +4860,8 @@ window.ENRICH = {
  "e387": {
   "body": [
    "Shah Tahmasp II (born c. 1704 CE in Isfahan) was the son of Shah Sultan Husayn — the last effective Safavid Shah before the Afghan Ghilzai occupation of 1722 CE. When Mir Mahmud's Afghans captured Isfahan and Sultan Husayn surrendered his crown, Tahmasp II escaped and maintained a resistance government in northern Iran, recognized by some provincial governors as the legitimate Safavid Shah.",
-   "His restoration became possible when Nader Afshar — a brilliant Khorasan military commander who had entered Tahmasp II's service — defeated the Ghilzai Afghans and expelled them from Iran (1729–1730 CE). Nader also drove the Ottomans from western Iran. For a few years, Tahmasp II was nominally the restored Shah while Nader commanded the armies. The arrangement collapsed when Tahmasp II, without Nader's approval, signed treaties with Russia (returning the Caspian provinces taken under Peter the Great's 1722 campaign) and with the Ottomans — giving back territories Nader had spent years reconquering.",
-   "Nader declared these treaties shameful and used them as a pretext to depose Tahmasp II in 1732 CE, installing his infant son Abbas III on the throne as a more pliable figurehead. In 1736 CE Nader called a grand assembly and persuaded — or compelled — the Iranian notables to proclaim him Shah, formally ending the Safavid dynasty. Tahmasp II was kept alive in Khorasan until 1740 CE, when Nader had him executed, apparently fearing he might serve as a rallying point for opposition."
+   "His restoration became possible when Nader Afshar — a brilliant Khorasan military commander who had entered Tahmasp II's service — defeated the Ghilzai Afghans and expelled them from Iran (1729–1730 CE). Nader also drove the Ottomans from western Iran. For a few years, Tahmasp II was nominally the restored Shah while Nader commanded the armies. The arrangement collapsed when Tahmasp II, after a failed campaign of his own against the Ottomans in 1731, signed a treaty with them in January 1732 that ceded Georgia and Armenia — lands Nader meant to reconquer.",
+   "Nader declared the treaty shameful and used it as a pretext to depose Tahmasp II in 1732 CE, installing his infant son Abbas III on the throne as a more pliable figurehead. In 1736 CE Nader called a grand assembly and persuaded — or compelled — the Iranian notables to proclaim him Shah, formally ending the Safavid dynasty. Tahmasp II was kept in confinement in Khorasan until he was killed at Sabzevar around 1740 CE — according to the most authoritative account, on the orders of Nader's son Reza Qoli Mirza."
   ],
   "refs": [
    { "label": "Wikipedia — Tahmasp II", "url": "https://en.wikipedia.org/wiki/Tahmasp_II" }
@@ -4873,7 +4873,7 @@ window.ENRICH = {
   "body": [
    "Adil Shah (personal name Ali Qoli Khan) was the nephew of Nader Shah who seized the throne immediately after his uncle's assassination in June 1747 CE. The assassination itself was carried out by a group of Nader's own officers and bodyguards — men who feared the increasingly paranoid king was planning to execute them.",
    "Adil Shah's reign lasted barely a year. He executed or blinded rival claimants and tried to consolidate power, but the Afsharid empire that Nader had held together by sheer personal force began fracturing immediately. Regional governors asserted independence; tribal confederations that Nader had suppressed by force reasserted themselves; the Zand leader Karim Khan and the Qajar chieftain Mohammad Hassan Khan both moved to build their own power bases.",
-   "His brother Ibrahim Khan rose against him, captured him, and had him blinded in 1748 CE — the same fate Adil Shah had inflicted on others. Ibrahim Khan then seized the throne but lasted only a few months before the Afsharid prince Shahrokh (grandson of Nader Shah) took control in Khorasan. The imperial Afsharid state — which had stretched from India to the Ottoman border — dissolved within months of Nader's death."
+   "His brother Ibrahim Khan rose against him and defeated him in 1748 CE; Adil Shah fled to Tehran, where its governor captured and blinded him — the same fate Adil Shah had inflicted on others. Ibrahim Khan then seized the throne but lasted only a few months before the Afsharid prince Shahrokh (grandson of Nader Shah) took control in Khorasan. The imperial Afsharid state — which had stretched from India to the Ottoman border — dissolved within months of Nader's death."
   ],
   "refs": [
    { "label": "Wikipedia — Adil Shah (Afsharid)", "url": "https://en.wikipedia.org/wiki/Adil_Shah_(Afsharid)" }
@@ -4883,7 +4883,7 @@ window.ENRICH = {
 
  "e389": {
   "body": [
-   "Shah Rukh (1750–1796 CE) was the grandson of Nader Shah — his mother was Nader's daughter — and the only Afsharid ruler with any longevity after Nader's assassination in 1747 CE. He governed only Khorasan, based at Mashhad, while the rest of Nader's empire fragmented. His reign of nearly 50 years was remarkable primarily for its physical suffering: he was blinded, then his sight was partially restored, then he was tortured and blinded again by multiple rivals seeking information about Nader Shah's legendary hidden treasures.",
+   "Shah Rukh (1734–1796 CE; ruled from 1748) was the grandson of Nader Shah — son of Nader's son Reza Qoli Mirza and of a Safavid princess, a sister of Tahmasp II — and the only Afsharid ruler with any longevity after Nader's assassination in 1747 CE. He governed only Khorasan, based at Mashhad, while the rest of Nader's empire fragmented. His reign of nearly 50 years was remarkable primarily for its physical suffering: he was blinded, then his sight was partially restored, then he was tortured and blinded again by multiple rivals seeking information about Nader Shah's legendary hidden treasures.",
    "Agha Mohammad Khan Qajar came to Mashhad in 1796 CE during his campaign to unify Iran under Qajar rule. He captured Shah Rukh and subjected him to the 'crown of fire' — molten lead poured on his shaved head — demanding that he reveal where Nader Shah's remaining treasures were hidden. The great jewel extracted under torture was the Taj-e-Mah (Moon Crown) and reportedly the Darya-ye Noor diamond, although the diamond's provenance remains debated.",
    "Shah Rukh died shortly after this torture — an ending appropriate to the bleakness of the post-Nader Afsharid legacy. His long nominal reign at Mashhad, sustained by the holy city's religious prestige (home of the shrine of Imam Reza) and by the practical irrelevance of distant Khorasan to the main contestants for power, preserved a thin thread of Afsharid legitimacy that ultimately meant nothing when the Qajars moved to consolidate their control."
   ],
@@ -4895,7 +4895,7 @@ window.ENRICH = {
 
  "e390": {
   "body": [
-   "Ali Murad Khan Zand (reigned c. 1779–1785 CE) was one of several Zand princes and tribal leaders who fought over the succession after the death of Karim Khan Zand in 1779 CE. Karim Khan, in his relative wisdom, had not formally designated a successor — a failure that unleashed a civil war among the Zand family and between the Zands and the rising Qajar power.",
+   "Ali Murad Khan Zand (reigned 1781–1785 CE) was one of several Zand princes and tribal leaders who fought over the succession after the death of Karim Khan Zand in 1779 CE. Karim Khan, in his relative wisdom, had not formally designated a successor — a failure that unleashed a civil war among the Zand family and between the Zands and the rising Qajar power.",
    "Ali Murad Khan emerged from this civil war as the strongest contender in central and southern Iran for several years. He was a capable military leader but lacked the political skill and popular appeal of Karim Khan. His methods were harsher than his predecessor's; he struggled to build the broad coalition that had sustained the Zand state through Karim Khan's 28-year reign.",
    "His reign was consumed by the growing threat of Agha Mohammad Khan Qajar from the north, who was systematically building Qajar power in northern Iran. Ali Murad Khan was unable to prevent this expansion. He died in 1785 CE — probably of natural causes, though the historical record is unclear — leaving the Zand succession to further contestants before Lotf Ali Khan emerged as the dynasty's last, heroic figurehead."
   ],
@@ -4908,7 +4908,7 @@ window.ENRICH = {
  "e391": {
   "body": [
    "Lotf Ali Khan Zand (born 1769 CE in Shiraz) was the last ruler of the Zand dynasty and one of the most romantically tragic figures in Iranian history. He came to power in 1789 CE, aged about 20, at a moment when the Zand state was already severely weakened by a decade of civil wars. His adversary was Agha Mohammad Khan Qajar — ruthless, militarily brilliant, and implacably determined to unify Iran under Qajar rule.",
-   "Lotf Ali Khan fought for five years with brilliant courage and diminishing resources. He won significant battles — briefly retaking Shiraz from Qajar hands in 1792 CE after a daring cavalry assault — but could not hold territory against the Qajars' superior numbers and strategic depth. Each battle depleted his following; each city taken by the Qajars reduced his base. By 1794 CE he was cornered in Kerman.",
+   "Lotf Ali Khan fought for five years with brilliant courage and diminishing resources. He won significant battles — above all a daring night attack on Agha Mohammad Khan's camp near Persepolis that nearly routed the Qajar army — but he never recovered Shiraz, which had been betrayed to the Qajars, and could not hold territory against the Qajars' superior numbers and strategic depth. Each battle depleted his following; each city taken by the Qajars reduced his base. By 1794 CE he was cornered in Kerman.",
    "The fall of Kerman was one of the most savage acts of Agha Mohammad Khan's brutal campaign: the city was taken by treachery (some accounts say a disloyal gate-keeper opened the gates), and Agha Mohammad Khan's vengeance was terrible — 20,000 men were reportedly blinded, and the women and children enslaved. Lotf Ali Khan was captured after the city fell, taken to the Qajar court, and executed — according to tradition, after enduring torture that he bore with great fortitude. His youth, courage, and the injustice of his fate made him an immediate romantic legend; Persian poets celebrated him as the embodiment of noble defeat, and his story was told and retold in 19th-century Iran as a parable of the cost of disunity."
   ],
   "refs": [
@@ -5004,7 +5004,7 @@ window.ENRICH = {
  "e399": {
   "body": [
    "Artabanus IV (reigned c. 213–224 CE) was the last effective king of the Parthian Empire — the Arsacid against whom Ardashir I founded the Sasanian dynasty. He came to power by rebelling against his brother Vologases VI, and controlled the eastern and central territories (Media and the Iranian plateau) while his brother held Babylonia. Despite this division, Artabanus IV was recognized by most of the Parthian nobility as the senior king.",
-   "His reign saw a dramatic episode with Rome. The Emperor Caracalla proposed a marriage alliance — asking for the hand of Artabanus's daughter — and then, when the Parthians gathered unarmed for the wedding celebration, massacred them in an act of spectacular treachery (216 CE). Caracalla was assassinated soon after, and Artabanus IV took his revenge on Caracalla's successor Macrinus: at the Battle of Nisibis (217 CE), the Parthians fought the Romans to a standstill, and Macrinus was forced to pay an enormous indemnity — reportedly 200 million sesterces — to secure peace.",
+   "His reign saw a dramatic episode with Rome. The Emperor Caracalla proposed a marriage alliance — asking for the hand of Artabanus's daughter — and then, according to the historian Herodian, when the Parthians gathered unarmed for the wedding celebration, massacred them in an act of spectacular treachery (216 CE); Cassius Dio says instead that Artabanus refused the marriage and Caracalla simply invaded. Caracalla was assassinated soon after, and Artabanus IV took his revenge on Caracalla's successor Macrinus: at the Battle of Nisibis (217 CE), the Parthians fought the Romans to a standstill, and Macrinus was forced to pay an enormous indemnity — reportedly 200 million sesterces — to secure peace.",
    "But while Artabanus IV warred with Rome and with his brother, the real threat came from within. Ardashir, a sub-king in Fars, had been expanding his territory for years. When Artabanus IV finally moved to suppress him, it was too late. At the Battle of Hormozdgan (28 April 224 CE), Ardashir's forces defeated and killed Artabanus IV — according to the Sasanian tradition, Ardashir slew him in single combat. With his death ended the Arsacid dynasty and the Parthian Empire, and began the four centuries of Sasanian rule that would make Zoroastrianism the state religion and build the last great Iranian empire before Islam."
   ],
   "refs": [
@@ -5029,7 +5029,7 @@ window.ENRICH = {
   "body": [
    "Shapur III (reigned 383–388 CE) was a son of Shapur II, the great 70-year king, and came to the throne after the brief reign of his uncle Ardashir II. His most important achievement was a durable peace with Rome that resolved the long-contested question of Armenia.",
    "The Peace of Acilisene (387 CE), negotiated with the Emperor Theodosius I, formally partitioned the Kingdom of Armenia between the Sasanian and Roman empires. The larger eastern portion (Persarmenia, roughly four-fifths of the kingdom) came under Sasanian suzerainty; the smaller western portion came under Rome. This partition fundamentally shaped Armenian history for centuries and ended generations of warfare over the strategic buffer kingdom.",
-   "Shapur III added his own rock relief to the grotto at Taq-e Bostan (near Kermanshah), where he is depicted alongside his father Shapur II in a double investiture scene with a Middle Persian inscription. He died in 388 CE in a manner typical of the Sasanian nobility's power over weak kings: a group of disaffected nobles cut the ropes of his royal tent while he was inside, collapsing it upon him. His death illustrates the perennial tension between the Sasanian monarchy and the great aristocratic families."
+   "Shapur III added his own rock relief to the grotto at Taq-e Bostan (near Kermanshah), where he is depicted alongside his father Shapur II, the two kings standing face to face, each named in a Middle Persian inscription. He died in 388 CE in a manner typical of the Sasanian nobility's power over weak kings: a group of disaffected nobles cut the ropes of his royal tent while he was inside, collapsing it upon him. His death illustrates the perennial tension between the Sasanian monarchy and the great aristocratic families."
   ],
   "refs": [
    { "label": "Wikipedia — Shapur III", "url": "https://en.wikipedia.org/wiki/Shapur_III" }
@@ -5088,7 +5088,7 @@ window.ENRICH = {
  "e406": {
   "body": [
    "Ala al-Din Husayn (reigned 1149–1161 CE) raised the obscure mountain principality of Ghor — a rugged, previously backward region of central Afghanistan between the Ghaznavid and Seljuk spheres — into a major imperial power. He is remembered above all for the epithet he earned in 1151 CE: 'Jahansuz', the World Burner.",
-   "The Ghurids had a bitter feud with the Ghaznavids. When the Ghaznavid Sultan Bahram-Shah treacherously poisoned two Ghurid princes — Ala al-Din's brothers Qutb al-Din and Sayf al-Din — Ala al-Din Husayn swore revenge. He invaded the Ghaznavid domain, defeated Bahram-Shah, and captured Ghazni. For seven days he gave the magnificent Ghaznavid capital over to fire and sack, destroying the palaces, libraries, and monuments that Mahmud and his successors had built over 150 years. He reportedly exhumed and burned the bodies of the Ghaznavid sultans (sparing only Mahmud, Mas'ud, and Ibrahim). It was one of the most deliberate acts of cultural destruction in medieval Iranian history.",
+   "The Ghurids had a bitter feud with the Ghaznavids. When the Ghaznavid Sultan Bahram-Shah treacherously poisoned Ala al-Din's brother Qutb al-Din, then captured and crucified another brother, Sayf al-Din, who had marched on Ghazni to avenge him, Ala al-Din Husayn swore revenge. He invaded the Ghaznavid domain, defeated Bahram-Shah, and captured Ghazni. For seven days he gave the magnificent Ghaznavid capital over to fire and sack, destroying the palaces, libraries, and monuments that Mahmud and his successors had built over 150 years. He reportedly exhumed and burned the bodies of the Ghaznavid sultans (sparing only Mahmud, Mas'ud, and Ibrahim). It was one of the most deliberate acts of cultural destruction in medieval Iranian history.",
    "Ala al-Din Husayn's violence made Ghor a power to be reckoned with, though he himself was later captured by the Seljuk Sultan Sanjar and briefly held prisoner. After his death, his nephews Ghiyath al-Din Muhammad and Mu'izz al-Din Muhammad would complete the Ghurid rise — building an empire that stretched from eastern Iran across Afghanistan and into the Gangetic plain of India, and that produced the architectural marvels of the Minaret of Jam and the Qutb Minar of Delhi."
   ],
   "refs": [
@@ -5101,7 +5101,7 @@ window.ENRICH = {
   "body": [
    "Mu'izz al-Din Muhammad of Ghor (also known as Muhammad of Ghor or Shihab al-Din, reigned 1173–1206 CE) was the Ghurid sultan who conquered northern India and founded the political order that would become the Delhi Sultanate — the beginning of more than six centuries of Muslim rule in the Indian subcontinent. He governed the eastern Ghurid territories (Ghazni and the Indian frontier) while his brother Ghiyath al-Din ruled the Iranian heartland from Firuzkuh and Herat.",
    "His first major Indian campaign ended in defeat: at the First Battle of Tarain (1191 CE), the Rajput confederation under Prithviraj Chauhan defeated and wounded him. He returned the following year with a reorganized army and reversed the outcome at the Second Battle of Tarain (1192 CE), decisively defeating and killing Prithviraj. This victory opened the Gangetic plain to conquest. His generals swept east, taking Delhi, Ajmer, and eventually Bengal.",
-   "Crucially, Mu'izz al-Din relied on Turkish slave-generals (ghulams) to govern his Indian conquests. The foremost of these, Qutb al-Din Aibak, administered the Indian territories from Delhi. When Mu'izz al-Din was assassinated in 1206 CE near the Jhelum River — probably by Ismaili assassins or Khokhar rebels — Qutb al-Din Aibak declared independence and founded the Delhi Sultanate (the 'Slave' or Mamluk dynasty). The Qutb Minar in Delhi, begun under Aibak and named for him, commemorates this founding. Mu'izz al-Din thus stands at the origin of Indo-Islamic civilization, even though his own base was the Iranian-world principality of Ghor."
+   "Crucially, Mu'izz al-Din relied on Turkish slave-generals (ghulams) to govern his Indian conquests. The foremost of these, Qutb al-Din Aibak, administered the Indian territories from Delhi. When Mu'izz al-Din was assassinated in 1206 CE near the Jhelum River — probably by Ismaili assassins or Khokhar rebels — Qutb al-Din Aibak declared independence and founded the Delhi Sultanate (the 'Slave' or Mamluk dynasty). The Qutb Minar in Delhi, begun under Aibak — some sources link its name to him, others to the Sufi saint Qutb al-Din Bakhtiyar Kaki — commemorates this founding. Mu'izz al-Din thus stands at the origin of Indo-Islamic civilization, even though his own base was the Iranian-world principality of Ghor."
   ],
   "refs": [
    { "label": "Wikipedia — Muhammad of Ghor", "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor" }
@@ -5149,7 +5149,7 @@ window.ENRICH = {
   "body": [
    "Arghun (reigned 1284–1291 CE) was the son of Abaqa Khan and the grandson of Hulagu, and the father of the two greatest later Ilkhans — Ghazan and Öljaitü. He came to the throne by overthrowing his uncle Tekuder (Ahmad), who had converted to Islam; Arghun reversed this, favoring Buddhism and Christianity and showing hostility to Islam during his reign.",
    "His foreign policy pursued the Mongol-Christian alliance against the Mamluk Sultanate of Egypt more vigorously than any other Ilkhan. In 1287–1288 CE he sent the Nestorian Christian monk Rabban Bar Sauma — a Turkic-Chinese cleric from near Beijing — as his ambassador to Europe. Bar Sauma met the Byzantine Emperor, the kings of France and England, and the Pope, proposing a joint crusade to retake Jerusalem. The embassy was received with interest but produced no concrete alliance; the logistical and political obstacles proved insurmountable. Bar Sauma's account of his journey is one of the most remarkable travel narratives of the medieval period — a mirror image of Marco Polo, an easterner visiting the courts of the West.",
-   "Domestically, Arghun appointed the Jewish physician Sa'd al-Dawla as his chief minister — an administration notable for its competence but deeply resented by the Muslim majority. When Arghun fell ill (possibly poisoned by an elixir of immortality prescribed by Indian yogis, or by political enemies) and died in 1291 CE, Sa'd al-Dawla was immediately executed. Arghun built the city of Sultaniyeh, which his son Öljaitü would later make a capital and adorn with the greatest brick dome in the world."
+   "Domestically, Arghun appointed the Jewish physician Sa'd al-Dawla as his chief minister — an administration notable for its competence but deeply resented by the Muslim majority. When Arghun fell ill (possibly poisoned by an elixir of immortality prescribed by Indian yogis, or by political enemies) and died in 1291 CE, Sa'd al-Dawla was immediately executed. Arghun built the city of Sultaniyeh, which his son Öljaitü would later make a capital and adorn with one of the largest brick domes in the world."
   ],
   "refs": [
    { "label": "Wikipedia — Arghun", "url": "https://en.wikipedia.org/wiki/Arghun" }
@@ -5172,8 +5172,8 @@ window.ENRICH = {
  "e412": {
   "body": [
    "Ala al-Dawla Muhammad (reigned c. 1008–1041 CE) was the founder of the Kakuyid dynasty, a Daylamite line related to the Buyids (his family descended from a brother of the great Buyid queen-regent Sayyida Shirin). He ruled Isfahan, Hamadan, and the central Iranian region of Jibal during the twilight of Buyid power, maintaining a precarious independence between the declining Buyids, the expanding Ghaznavids, and the rising Seljuk Turks.",
-   "His court holds a permanent place in the history of philosophy and science because of a single appointment: Ibn Sina (Avicenna) — the greatest philosopher and physician of the medieval Islamic world — served Ala al-Dawla as his vizier and personal physician during the ruler's reign at Isfahan. Ibn Sina had wandered from court to court across Iran; at Isfahan under Ala al-Dawla's patronage he found his most stable and productive period. He accompanied the amir on military campaigns, conducted astronomical observations, and completed major works.",
-   "For Ala al-Dawla, Ibn Sina composed the Danishnama-yi Ala'i (The Book of Knowledge for Ala al-Dawla) — a comprehensive summary of logic, metaphysics, and natural science written not in the usual scholarly Arabic but in Persian. It was the first systematic philosophical encyclopaedia in the Persian language, and it played a foundational role in establishing Persian as a vehicle for abstract philosophical discourse. Ala al-Dawla's patronage thus helped make Persian a language of science and philosophy, not only of poetry. He died in 1041 CE; his dynasty continued briefly as Seljuk vassals."
+   "His court holds a permanent place in the history of philosophy and science because of a single appointment: Ibn Sina (Avicenna) — the greatest philosopher and physician of the medieval Islamic world — served Ala al-Dawla as his personal physician and close adviser (some sources say vizier) during the ruler's reign at Isfahan. Ibn Sina had wandered from court to court across Iran; at Isfahan under Ala al-Dawla's patronage he found his most stable and productive period. He accompanied the amir on military campaigns, conducted astronomical observations, and completed major works.",
+   "For Ala al-Dawla, Ibn Sina composed the Danishnama-yi Ala'i (The Book of Knowledge for Ala al-Dawla) — a comprehensive summary of logic, metaphysics, and natural science written not in the usual scholarly Arabic but in Persian. It was the first systematic philosophical encyclopaedia in the Persian language, and it played a foundational role in establishing Persian as a vehicle for abstract philosophical discourse. Ala al-Dawla's patronage thus helped make Persian a language of science and philosophy, not only of poetry. He died in 1041 CE; his descendants continued as Seljuk vassals, at Yazd until the mid-12th century."
   ],
   "refs": [
    { "label": "Wikipedia — Ala al-Dawla Muhammad (Kakuyid)", "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Rustam_Dushmanziyar" }
@@ -5197,7 +5197,7 @@ window.ENRICH = {
   "body": [
    "Marzuban ibn Muhammad (reigned c. 941–957 CE) was the most prominent ruler of the Sallarid dynasty (also called the Musafirids) — a Daylamite line from the Caspian highlands that seized control of Azerbaijan and parts of Armenia in the mid-10th century, supplanting the earlier Sajid emirate. Like the Buyids and other Daylamite dynasties of the period, the Sallarids rode the wave of Daylamite military expansion out of the Caspian mountains that reshaped the politics of western Iran.",
    "Marzuban's most celebrated achievement was his defence of the Caucasus against a great Rus (Viking-Slav) raid. In 943–944 CE, a Rus fleet sailed down the Caspian and up the Kura River to capture Bardha'a (Barda), then one of the richest cities of the Caucasus and the regional capital of Arran. The Rus occupied the city and plundered its wealth. Marzuban mobilized his forces and besieged the raiders; though dysentery among the Rus did much of the work, Marzuban's pressure eventually drove the survivors to abandon Bardha'a and withdraw northward.",
-   "The Rus raid on Bardha'a — vividly described by the Arab historian Ibn Miskawayh — was part of the same Viking-Age expansion that brought Scandinavian traders and raiders down the Russian rivers toward the Islamic world, the eastern counterpart of the Viking raids on western Europe. Marzuban's successful defence preserved Sallarid control of the Caucasus. He was later captured and imprisoned by the Buyid ruler Rukn al-Dawla, and the Sallarid domain fragmented after his death, though the dynasty survived in reduced form into the 11th century."
+   "The Rus raid on Bardha'a — vividly described by the Persian historian Ibn Miskawayh, who wrote in Arabic — was part of the same Viking-Age expansion that brought Scandinavian traders and raiders down the Russian rivers toward the Islamic world, the eastern counterpart of the Viking raids on western Europe. Marzuban's successful defence preserved Sallarid control of the Caucasus. He was later captured and imprisoned by the Buyid ruler Rukn al-Dawla, and the Sallarid domain fragmented after his death, though the dynasty survived in reduced form into the 11th century."
   ],
   "refs": [
    { "label": "Wikipedia — Marzuban ibn Muhammad", "url": "https://en.wikipedia.org/wiki/Marzuban_ibn_Muhammad" }
@@ -5243,9 +5243,9 @@ window.ENRICH = {
 
  "e418": {
   "body": [
-   "Qara Yusuf (reigned c. 1388–1420 CE, with interruption) was the chief of the Kara Koyunlu — the 'Black Sheep' Turkmen, a confederation of Oghuz Turkic pastoral tribes centered on eastern Anatolia and Azerbaijan, named for the black sheep emblem on their standards. He led the confederation during the turbulent decades of Timur's conquests and the fragmentation that followed.",
+   "Qara Yusuf (reigned c. 1388–1420 CE, with interruption) was the chief of the Kara Koyunlu — the 'Black Sheep' Turkmen, a confederation of Oghuz Turkic pastoral tribes centered on eastern Anatolia and Azerbaijan, probably named for a black sheep emblem on their standards (though some link the name to the colour of their flocks). He led the confederation during the turbulent decades of Timur's conquests and the fragmentation that followed.",
    "His early career was defined by his struggle against Timur. The Kara Koyunlu resisted Timurid expansion, and Qara Yusuf was eventually driven out of his territories. He fled westward and took refuge with the Mamluk Sultanate of Egypt, together with the exiled Jalayirid Sultan Ahmad — two displaced rulers waiting out the storm of Timur's power. He was even briefly imprisoned by the Mamluks.",
-   "After Timur's death in 1405 CE, Qara Yusuf returned to reclaim his homeland. In a remarkable comeback, he defeated the Timurid governors, broke with and then defeated his former ally the Jalayirid Ahmad (whom he killed in 1410 CE, ending the Jalayirid dynasty), and seized Azerbaijan, Iraq, and much of western Iran. He made Tabriz his capital. He died in 1420 CE while preparing to face a major invasion by Timur's son and successor Shah Rukh — leaving the Kara Koyunlu confederation as one of the two dominant Turkmen powers (alongside their rivals the Aq Qoyunlu) that would control western Iran until the rise of the Safavids."
+   "After Timur's death in 1405 CE, Qara Yusuf returned to reclaim his homeland. In a remarkable comeback, he defeated the Timurid governors, broke with and then defeated his former ally the Jalayirid Ahmad (whom he put to death in 1410 CE, ending Jalayirid power in Azerbaijan and Baghdad, though a remnant held out in lower Iraq until 1432), and seized Azerbaijan, Iraq, and much of western Iran. He made Tabriz his capital. He died in 1420 CE while preparing to face a major invasion by Timur's son and successor Shah Rukh — leaving the Kara Koyunlu confederation as one of the two dominant Turkmen powers (alongside their rivals the Aq Qoyunlu) that would control western Iran until the rise of the Safavids."
   ],
   "refs": [
    { "label": "Wikipedia — Qara Yusuf", "url": "https://en.wikipedia.org/wiki/Qara_Yusuf" }
@@ -5256,7 +5256,7 @@ window.ENRICH = {
  "e419": {
   "body": [
    "Jahan Shah (reigned 1438–1467 CE) was the greatest ruler of the Kara Koyunlu confederation — a son of Qara Yusuf who built the Black Sheep Turkmen domain into a genuine empire spanning Azerbaijan, Iraq, central and western Iran, Fars, and Kerman. From his capital at Tabriz he ruled much of the Iranian plateau for nearly three decades, holding the balance of power against the Timurids to the east and the rival Aq Qoyunlu to the west.",
-   "Jahan Shah was a cultivated ruler who wrote poetry in both Turkic and Persian under the pen-name 'Haqiqi' (the Truthful). His verses, with their mystical and Sufi themes, are among the earliest substantial examples of literary Azerbaijani Turkic poetry. His greatest monument is the Blue Mosque (Masjid-e Kabud, or Göy Məscid) of Tabriz, completed in 1465 CE — a building famous for its extraordinary tilework in deep cobalt blue, one of the masterpieces of Timurid-era Iranian architecture, though much damaged by later earthquakes.",
+   "Jahan Shah was a cultivated ruler who wrote poetry in both Turkic and Persian under the pen-name 'Haqiqi' (the Truthful). His verses, with their mystical and Sufi themes, are among the earliest substantial examples of literary Azerbaijani Turkic poetry. The greatest monument of his reign is the Blue Mosque (Masjid-e Kabud, or Göy Məscid) of Tabriz, founded by his wife Jan Begum Khatun and completed in 1465 CE — a building famous for its extraordinary tilework in deep cobalt blue, one of the masterpieces of Timurid-era Iranian architecture, though much damaged by later earthquakes.",
    "His reign ended in disaster. He came into conflict with the rising Aq Qoyunlu ('White Sheep') Turkmen leader Uzun Hasan. In 1467 CE, campaigning against Uzun Hasan in a winter expedition, Jahan Shah was caught off guard, defeated, and killed. His death led to the rapid collapse of the Kara Koyunlu confederation; within two years Uzun Hasan had absorbed its territories, making the Aq Qoyunlu the dominant power of western Iran until the Safavid conquest."
   ],
   "refs": [
@@ -5268,7 +5268,7 @@ window.ENRICH = {
  "e420": {
   "body": [
    "Uzun Hasan ('Hasan the Tall', born c. 1425 CE in Amid/Diyarbakir, reigned 1452–1478 CE) was the greatest ruler of the Aq Qoyunlu — the 'White Sheep' Turkmen confederation that dominated eastern Anatolia and, under Uzun Hasan, conquered much of Iran. He transformed the Aq Qoyunlu from one of several competing Turkmen tribal confederations into the paramount power of the region.",
-   "His two decisive victories built his empire. In 1467 CE he defeated and killed Jahan Shah of the rival Kara Koyunlu, absorbing their territories. In 1469 CE he defeated and captured the Timurid Sultan Abu Sa'id, who had invaded Azerbaijan — and had him executed. These two triumphs left Uzun Hasan master of Iran from the eastern Anatolian highlands to Khorasan, ruling from his capital at Tabriz. He promulgated a law code (the Qanunname) that influenced later Safavid and even Ottoman fiscal administration.",
+   "His two decisive victories built his empire. In 1467 CE he defeated and killed Jahan Shah of the rival Kara Koyunlu, absorbing their territories. In 1469 CE he defeated and captured the Timurid Sultan Abu Sa'id, who had invaded Azerbaijan — and had him executed. These two triumphs left Uzun Hasan master of the lands from the eastern Anatolian highlands across western and central Iran to Fars and Kerman, ruling from his capital at Tabriz. He promulgated a law code (the Qanunname) that influenced later Safavid and even Ottoman fiscal administration.",
    "His one great failure was against the Ottomans. Allied with Venice — which supplied him with promises of firearms and artillery to counter Ottoman gunpowder superiority — Uzun Hasan challenged Sultan Mehmed II, the conqueror of Constantinople. But the promised Venetian weapons never arrived in sufficient quantity, and at the Battle of Otlukbeli (Bashkent) in 1473 CE, the Ottoman artillery and janissaries decisively defeated the Aq Qoyunlu cavalry. Uzun Hasan survived but never again challenged the Ottomans. His enduring historical significance, however, lies in his family connections: his wife was a Byzantine Greek princess of Trebizond, and his daughter married Shaykh Haydar, the militant leader of the Safavid Sufi order. Their son was Ismail — who would found the Safavid Empire. Uzun Hasan was thus the maternal grandfather of the dynasty that would reunify Iran and make it Shi'a."
   ],
   "refs": [
@@ -5280,7 +5280,7 @@ window.ENRICH = {
  "e421": {
   "body": [
    "Ya'qub Beg (reigned 1478–1490 CE) was a son of Uzun Hasan who, after a succession struggle, took the Aq Qoyunlu throne and presided over the confederation's cultural golden age at Tabriz. His twelve-year reign was relatively peaceful and prosperous, allowing the arts to flourish in a way that the constant warfare of his father's reign had not.",
-   "His court at Tabriz was a major centre of Persian manuscript painting — the so-called 'Turkman' or 'Commercial Turkman' style developed under his patronage, producing illustrated manuscripts of the Shahnameh, Khamsa of Nizami, and other classics. He built the Hasht Behesht ('Eight Paradises') palace at Tabriz, an octagonal pleasure-pavilion set in gardens that European visitors described with admiration. The artistic traditions nurtured at Ya'qub's Tabriz would be directly inherited by the Safavid royal workshops after Shah Ismail conquered the city.",
+   "His court at Tabriz was a major centre of Persian manuscript painting — the refined court 'Turkman' style flourished under his patronage (distinct from the 'Commercial Turkman' manuscripts made for the market, above all at Shiraz), producing illustrated manuscripts of the Shahnameh, Khamsa of Nizami, and other classics. He completed the Hasht Behesht ('Eight Paradises') palace at Tabriz, begun by his father, an octagonal pleasure-pavilion set in gardens that European visitors described with admiration. The artistic traditions nurtured at Ya'qub's Tabriz would be directly inherited by the Safavid royal workshops after Shah Ismail conquered the city.",
    "Ya'qub Beg also confronted the growing power of the militant Safavid Sufi order. The Safavids, under Shaykh Haydar (Ya'qub's own brother-in-law, married to Uzun Hasan's daughter), had transformed from a quietist Sufi brotherhood into a militarized messianic movement whose Qizilbash followers were a threat to Aq Qoyunlu authority. In 1488 CE, Ya'qub's forces defeated and killed Shaykh Haydar — the father of the future Shah Ismail. But after Ya'qub's own death in 1490 CE (possibly by poisoning), the Aq Qoyunlu collapsed into civil war among rival claimants. That fratricidal chaos gave the young Ismail — Haydar's surviving son — the opening to raise his Qizilbash army, destroy the Aq Qoyunlu, and found the Safavid Empire in 1501 CE. The dynasty that killed his father was undone by its own disunity, and he inherited its capital and its artists."
   ],
   "refs": [
@@ -5303,9 +5303,9 @@ window.ENRICH = {
 
  "e423": {
   "body": [
-   "Abbas III (reigned 1732–1736 CE) was the last Safavid Shah — an infant who 'ruled' as a pure figurehead while Nader Afshar held all actual power. He was the son of Shah Tahmasp II, the Safavid pretender whom Nader had restored to the throne after expelling the Afghan occupiers. When Tahmasp II signed treaties with Russia and the Ottomans that Nader considered shameful, Nader used them as a pretext to depose him in 1732 CE.",
+   "Abbas III (reigned 1732–1736 CE) was the last Safavid Shah — an infant who 'ruled' as a pure figurehead while Nader Afshar held all actual power. He was the son of Shah Tahmasp II, the Safavid pretender whom Nader had restored to the throne after expelling the Afghan occupiers. When Tahmasp II signed a treaty with the Ottomans that Nader considered shameful, Nader used it as a pretext to depose him in 1732 CE.",
    "In place of the deposed Tahmasp II, Nader proclaimed Tahmasp's infant son — just a few months old — as Shah Abbas III, appointing himself regent (vakil al-dawla). The arrangement was transparently a holding action: Nader ruled Iran absolutely while maintaining the fiction of Safavid legitimacy, which still commanded the loyalty of many Iranians who revered the dynasty that had made Iran Shi'a and reunified the country.",
-   "Nader dispensed with the fiction in 1736 CE. At a grand assembly (qurultai) on the Moghan plain, he had himself proclaimed Shah, formally ending the Safavid dynasty after 235 years. The baby Abbas III was deposed and sent, with his father, into confinement in Khorasan. In 1740 CE, Nader — increasingly paranoid — had both the former child-shah and his father Tahmasp II executed, eliminating the last direct Safavid claimants to the throne. Abbas III thus holds the melancholy distinction of being the last of a great dynasty, a baby who never knew he had been a king."
+   "Nader dispensed with the fiction in 1736 CE. At a grand assembly (qurultai) on the Moghan plain, he had himself proclaimed Shah, formally ending the Safavid dynasty after 235 years. The baby Abbas III was deposed and sent, with his father, into confinement in Khorasan. Around 1740 CE both the former child-shah and his father Tahmasp II were killed at Sabzevar — on the orders, by the most authoritative account, of Nader's son Reza Qoli Mirza — eliminating the last direct Safavid claimants to the throne. Abbas III thus holds the melancholy distinction of being the last of a great dynasty, a baby who never knew he had been a king."
   ],
   "refs": [
    { "label": "Wikipedia — Abbas III", "url": "https://en.wikipedia.org/wiki/Abbas_III" }
@@ -5317,7 +5317,7 @@ window.ENRICH = {
   "body": [
    "Ismail III (reigned nominally 1750–1773 CE) was a Safavid descendant through the female line who was used as a figurehead to legitimize the rule of others during the chaotic interregnum that followed Nader Shah's assassination in 1747 CE. After Nader's death, Iran fractured among competing warlords, and several of them found it useful to prop up a Safavid claimant — since the Safavid name still carried enormous prestige among the Iranian population, who associated it with the last period of national unity and Shi'a legitimacy.",
    "Ismail III was first raised up by the Bakhtiari chief Ali Mardan Khan, and then — more significantly — by Karim Khan Zand, who used him as the nominal sovereign while building his own power. Karim Khan, with characteristic political modesty, never claimed the title of Shah for himself; he styled himself merely 'Vakil' (regent or deputy), ostensibly acting on behalf of the Safavid Ismail III. This allowed Karim Khan to govern without the religious and political controversy that a non-Safavid claiming the throne would have provoked.",
-   "Once Karim Khan was securely in power, Ismail III served no further purpose. He was set aside and placed under comfortable house arrest at Abarquh (in Yazd province), where he lived out his days in obscurity until his death around 1773 CE. He was the last person to bear the Safavid royal title — the final, powerless echo of a dynasty that had shaped Iranian identity for two and a half centuries. His entire 'reign' was a political fiction, but it testifies to the enduring hold the Safavid name retained over the Iranian imagination long after the dynasty's actual power had vanished."
+   "Once Karim Khan was securely in power, Ismail III served no further purpose. He was set aside and placed under comfortable house arrest in the fortress of Abadeh, where he lived out his days in obscurity until his death around 1773 CE. He was the last person to bear the Safavid royal title — the final, powerless echo of a dynasty that had shaped Iranian identity for two and a half centuries. His entire 'reign' was a political fiction, but it testifies to the enduring hold the Safavid name retained over the Iranian imagination long after the dynasty's actual power had vanished."
   ],
   "refs": [
    { "label": "Wikipedia — Ismail III", "url": "https://en.wikipedia.org/wiki/Ismail_III" }
@@ -5351,7 +5351,7 @@ window.ENRICH = {
 
  "e428": {
   "body": [
-   "Ariaramnes was a king of the junior Achaemenid line that ruled Persia proper (Parsa, the heartland of Fars) while the senior line, descended from his brother Cyrus I, ruled the kingdom of Anshan. He was a son of Teispes and thus a great-great-grandfather of Darius I. The division of the Achaemenid patrimony between two branches — Anshan and Persia — would last until Cyrus the Great reunited them.",
+   "Ariaramnes is often thought to have been king of a junior Achaemenid line that ruled Persia proper (Parsa, the heartland of Fars) while the senior line, descended from Cyrus I (probably his brother), ruled the kingdom of Anshan, though whether he was a king at all is uncertain. He was a son of Teispes and a great-grandfather of Darius I. In this reconstruction, the division of the Achaemenid patrimony between two branches — Anshan and Persia — lasted until Cyrus the Great reunited them.",
    "Darius I listed Ariaramnes among his royal ancestors in the great Bisotun inscription, tracing his legitimacy back through this junior line: 'Eight of my family were kings before me; I am the ninth.' This genealogy was politically crucial for Darius, who was not of Cyrus the Great's direct line and needed to establish his Achaemenid credentials through the Persia-proper branch.",
    "A gold tablet inscribed in Old Persian cuneiform and bearing Ariaramnes's name and royal titles was found at Hamadan, but most scholars regard it as a later composition — probably made under Darius I or his successors to bolster the junior line's prestige, since Old Persian cuneiform almost certainly did not exist as a writing system in Ariaramnes's lifetime. Whether an anachronistic forgery or a genuine memory, the tablet reflects how the Achaemenids constructed their dynastic past."
   ],
@@ -5389,7 +5389,7 @@ window.ENRICH = {
   "body": [
    "Darayan II (the name is the Middle Persian form of Darius) was one of the kings of Persis — the dynasty that succeeded the earlier Fratarakas in ruling Fars, by then as vassals of the Parthian Arsacid empire rather than the vanished Seleucids. The kings of Persis struck their own coinage, maintained their own court at Istakhr, and preserved Persian and Zoroastrian traditions through the long Parthian centuries.",
    "The coins of the kings of Persis show a gradual evolution: the fire-temple imagery of the early Fratarakas gives way to royal portraits with distinctive tiaras and, increasingly, a bust of the king on the obverse — a style that directly anticipates Sasanian coinage. The legends are in Aramaic script rendering Persian names and titles. This numismatic continuity is one of the main sources for reconstructing a dynasty otherwise almost absent from literary records.",
-   "The importance of the kings of Persis lies in their role as the direct political and cultural ancestors of the Sasanians. Ardashir I, who founded the Sasanian Empire in 224 CE, was himself a ruler of this lineage — his father Papak and grandfather (or patron) Sasan belonged to the world of the Persis kings. When Ardashir overthrew the Parthians, he was in a real sense the Persis dynasty finally reclaiming the imperial throne that the Achaemenids had lost to Alexander five and a half centuries earlier."
+   "The importance of the kings of Persis lies in their role as the direct political and cultural ancestors of the Sasanians. Ardashir I, who founded the Sasanian Empire in 224 CE, rose from this world: Papak, usually named as his father (Sasan is variously called Ardashir's grandfather or ancestor), was a minor local ruler at Kheir, a vassal of Gochihr, the Bazrangid king of Persis at Istakhr, whom he overthrew in 205/6 CE. When Ardashir overthrew the Parthians, Persis was in a real sense finally reclaiming the imperial throne that the Achaemenids had lost to Alexander five and a half centuries earlier."
   ],
   "refs": [
    { "label": "Wikipedia — Kingdom of Persis", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Pars" }
@@ -5413,7 +5413,7 @@ window.ENRICH = {
   "body": [
    "Phraates V, usually called by the diminutive Phraataces, was the son of Phraates IV of Parthia and the Italian slave-girl Musa, whom Augustus had sent as a gift and who rose to become Phraates IV's dominant queen. After Musa poisoned Phraates IV around 2 BCE, she placed the young Phraataces on the throne and ruled jointly with him — and some ancient sources, with evident scandal, report that mother and son married.",
    "His short reign (2 BCE–4 CE) coincided with renewed tension with Rome over Armenia. In 1 CE, Phraataces negotiated personally with Augustus's grandson and heir Gaius Caesar on an island in the middle of the Euphrates — a carefully staged diplomatic summit between the two superpowers, each party crossing to dine in the other's camp. The meeting produced a temporary settlement of the Armenian question, with Parthia withdrawing its claims.",
-   "The accommodation with Rome, combined with the taint of his mother's regicide and the unnatural rumours surrounding their relationship, undermined Phraataces's standing with the Parthian nobility. They deposed him around 4 CE; he fled to Roman Syria and died soon after. The throne passed through a series of short-lived kings before Vonones I — another of Phraates IV's Rome-raised sons — was invited back to rule, with equally unhappy results."
+   "The accommodation with Rome, combined with the taint of his mother's regicide and the unnatural rumours surrounding their relationship, undermined Phraataces's standing with the Parthian nobility. They deposed him around 4 CE; he fled into Roman exile. The nobles then crowned Orodes III, who was soon murdered, before Vonones I — another of Phraates IV's Rome-raised sons — was invited back to rule, with equally unhappy results."
   ],
   "refs": [
    { "label": "Wikipedia — Phraates V", "url": "https://en.wikipedia.org/wiki/Phraates_V" }
@@ -5449,7 +5449,7 @@ window.ENRICH = {
   "body": [
    "Pacorus II (reigned c. 78–110 CE) held the Parthian throne for over three decades — one of the longer and more stable Arsacid reigns — spanning the Roman emperors from Vespasian through Trajan's early years. For much of this period, relations between Parthia and Rome were relatively peaceful, with the two empires maintaining their uneasy frontier along the Euphrates without major war.",
    "His reign was not without rivals: like most Arsacid kings he faced competing claimants, and for periods he shared or contested the throne with figures such as Vologases II and Artabanus III. The Parthian 'empire' was always as much a loose confederation of noble houses and vassal kingdoms under an Arsacid overlord as it was a centralized state, and multiple kings striking coins simultaneously was a recurring feature.",
-   "Pacorus II was the father of two sons who would both become king and whose rivalry would divide the empire: Osroes I, who faced Trajan's great invasion, and Vologases III, who reigned for nearly four decades. Pacorus II also had dealings with the far east — it was during his reign that the Chinese general Ban Chao's envoy Gan Ying reportedly reached the Parthian domains (97 CE) while seeking a route to Rome, only to be discouraged from continuing by Parthian merchants keen to protect their monopoly on the silk trade."
+   "Pacorus II was the father of Vologases III, who reigned for nearly four decades. Osroes I, who faced Trajan's great invasion, rose against Pacorus in 109 CE; some accounts make him Pacorus's brother and successor, others a rival claimant of uncertain parentage. The rivalry between Osroes and Vologases would divide the empire. Pacorus II also had dealings with the far east — it was during his reign that the Chinese general Ban Chao's envoy Gan Ying reportedly reached the Parthian domains (97 CE) while seeking a route to Rome, only to turn back when Parthian sailors warned him of a long and dangerous sea voyage. The Chinese annals elsewhere say that Parthia wished to control the silk trade, and some historians suspect the warning served that interest."
   ],
   "refs": [
    { "label": "Wikipedia — Pacorus II", "url": "https://en.wikipedia.org/wiki/Pacorus_II" }
@@ -5471,9 +5471,9 @@ window.ENRICH = {
 
  "e438": {
   "body": [
-   "Jamasp (reigned 496–498/499 CE) was a brother of Kavad I, elevated to the Sasanian throne by the great nobles and the Zoroastrian clergy when they deposed Kavad for his dangerous support of the Mazdakite movement. Mazdak preached a radical doctrine of social equality — the communal sharing of wealth and even of wives — that threatened the entire foundation of Sasanian aristocratic and property order. The nobility's solution was to remove the king who tolerated it.",
+   "Jamasp (reigned 496–498/499 CE) was a brother of Kavad I, elevated to the Sasanian throne by the great nobles and the Zoroastrian clergy when they deposed Kavad for his dangerous support of the Mazdakite movement. Mazdak preached a radical doctrine of social equality — the communal sharing of wealth and, his enemies claimed, even of wives — that threatened the entire foundation of Sasanian aristocratic and property order. The nobility's solution was to remove the king who tolerated it.",
    "Jamasp was installed as a more orthodox and compliant alternative. He appears to have been a moderate and inoffensive ruler, acceptable to the establishment that had raised him. But his position depended entirely on his brother's continued captivity, and that proved temporary.",
-   "Kavad I escaped from the fortress where he had been imprisoned, fled to the Hephthalites, and returned with a nomad army to reclaim his throne (498/499 CE). In an unusually humane resolution of a Sasanian succession struggle, Jamasp stepped aside without a bloodbath and was spared by his brother — a rare instance of a deposed Sasanian king living out his life in peace rather than being blinded or killed. Kavad's restored reign would lay the groundwork for the golden age of his son Khosrow I."
+   "Kavad I escaped from the fortress where he had been imprisoned, fled to the Hephthalites, and returned with a nomad army to reclaim his throne (498/499 CE). In an unusually humane resolution of a Sasanian succession struggle, Jamasp stepped aside without a bloodbath and was spared by his brother, though probably blinded — a rare instance of a deposed Sasanian king being left alive. Kavad's restored reign would lay the groundwork for the golden age of his son Khosrow I."
   ],
   "refs": [
    { "label": "Wikipedia — Jamasp", "url": "https://en.wikipedia.org/wiki/Jamasp" }
@@ -5485,7 +5485,7 @@ window.ENRICH = {
   "body": [
    "Shahrbaraz ('Boar of the Empire', a title; his personal name was Farrukhan) was one of the two greatest generals of Khosrow II, alongside Shahin. It was Shahrbaraz who commanded the Sasanian armies that conquered Jerusalem in 614 CE — carrying off the True Cross — and who overran Egypt between 618 and 621 CE, bringing the Sasanian Empire to its greatest territorial extent since the Achaemenids.",
    "His relationship with Khosrow II soured in the war's final years, as the tide turned under the Byzantine Emperor Heraclius's brilliant counter-offensive. According to the sources, Heraclius intercepted and showed Shahrbaraz a letter in which Khosrow II ordered the general's execution — turning Shahrbaraz against his king. Shahrbaraz held his army aloof from the final defence of the empire, contributing to Khosrow II's fall.",
-   "In 629 CE, amid the catastrophic succession crisis that followed Khosrow II's overthrow, Shahrbaraz marched on Ctesiphon with Byzantine backing, murdered the child-king Ardashir III, and seized the throne himself — the only non-Sasanian besides Bahram Chobin to claim it. But he had no dynastic legitimacy and little support among the nobility, who assassinated him after only about forty days. His brief usurpation was one more convulsion in the chaos of twelve rulers in four years that left the Sasanian Empire fatally weakened on the eve of the Arab conquest."
+   "In 629 CE, amid the catastrophic succession crisis that followed Khosrow II's overthrow, Shahrbaraz marched on Ctesiphon with Byzantine backing, murdered the child-king Ardashir III, and seized the throne himself — one of the very few non-Sasanians, with Bahram Chobin and Vistahm, to claim it. But he had no dynastic legitimacy and little support among the nobility, who assassinated him after only about forty days. His brief usurpation was one more convulsion in the chaos of twelve rulers in four years that left the Sasanian Empire fatally weakened on the eve of the Arab conquest."
   ],
   "refs": [
    { "label": "Wikipedia — Shahrbaraz", "url": "https://en.wikipedia.org/wiki/Shahrbaraz" }
@@ -5593,7 +5593,7 @@ window.ENRICH = {
   "body": [
    "Majd al-Dawla (reigned 997–1029 CE) was the last Buyid ruler of Ray, and his reign marks the end of Buyid power in northern Iran. He came to the throne as a child, and real authority was held for most of his life by his mother, the remarkable queen-regent Sayyida Shirin, who governed the state with such skill and firmness that even Mahmud of Ghazni is said to have hesitated to attack while she lived.",
    "Sayyida Shirin's death removed the one force holding the kingdom together. Mahmud of Ghazni invaded Ray in 1029 CE on the pretext of suppressing heresy — the Buyids were Shi'a, and Mahmud styled himself the champion of Sunni orthodoxy. He deposed Majd al-Dawla, who had reportedly asked Mahmud for help against his own rebellious soldiers and found himself conquered instead. Mahmud hanged scholars he accused of Shi'ism, Mu'tazilism, and philosophy, and carried off the celebrated library of Ray — one of the great book collections of the age — some of it to be burned as heretical.",
-   "The fall of Majd al-Dawla ended more than a century of Buyid rule and brought Ghaznavid power to the edge of the Caspian. But the Ghaznavid triumph was short-lived: within a decade the Seljuk Turks would shatter Ghaznavid power at Dandanaqan (1040 CE) and sweep across Iran, inheriting the lands that both the Buyids and Ghaznavids had held. Majd al-Dawla himself lived out his days in Ghaznavid custody."
+   "The fall of Majd al-Dawla ended more than eighty years of Buyid rule at Ray and brought Ghaznavid power to the edge of the Caspian. But the Ghaznavid triumph was short-lived: within a decade the Seljuk Turks would shatter Ghaznavid power at Dandanaqan (1040 CE) and sweep across Iran, inheriting the lands that both the Buyids and Ghaznavids had held. Majd al-Dawla himself lived out his days in Ghaznavid custody."
   ],
   "refs": [
    { "label": "Wikipedia — Majd al-Dawla", "url": "https://en.wikipedia.org/wiki/Majd_al-Dawla" }
@@ -5652,7 +5652,7 @@ window.ENRICH = {
 
  "e453": {
   "body": [
-   "Mawdud of Ghazni (reigned 1041–1048 CE) was a son of Mas'ud I who came to the throne in the immediate aftermath of the Ghaznavid catastrophe at Dandanaqan (1040 CE), where the Seljuks had destroyed the Ghaznavid army and seized Khorasan. His father Mas'ud, fleeing the disaster, had been overthrown and killed by his own troops; Mawdud's first act as king was to avenge his father and secure the throne against rival claimants.",
+   "Mawdud of Ghazni (reigned 1041–1049/50 CE) was a son of Mas'ud I who came to the throne in the immediate aftermath of the Ghaznavid catastrophe at Dandanaqan (1040 CE), where the Seljuks had destroyed the Ghaznavid army and seized Khorasan. His father Mas'ud, fleeing the disaster, had been overthrown and killed by his own troops; Mawdud's first act as king was to avenge his father and secure the throne against rival claimants.",
    "His reign was dominated by the futile effort to recover Khorasan from the Seljuks. The Iranian heartland of the Ghaznavid empire — the rich province that Mahmud had ruled from Nishapur — was lost, and Mawdud's campaigns to reclaim it failed against the mobile, ascendant Seljuk Turks. He was forced to accept the new reality: the Ghaznavid empire would henceforth be an Afghan and Indian power, its centre of gravity shifted eastward away from Iran.",
    "Mawdud consolidated Ghaznavid control over Afghanistan and the Indian territories, maintaining the dynasty's wealth through its hold on northern India. The Ghaznavids would survive in this diminished but still substantial form for nearly a century and a half more, ruling from Ghazni and later Lahore, until the Ghurids extinguished them in 1186 CE. Mawdud's reign marks the definitive transition of the Ghaznavids from an Iranian imperial power to an Indo-Afghan sultanate."
   ],
@@ -5751,7 +5751,7 @@ window.ENRICH = {
   "body": [
    "Shah Mansur (reigned 1387–1393 CE) was the last ruler of the Muzaffarid dynasty, and he is remembered above all for the heroic manner of his death. By his reign, the Muzaffarid state — weakened by the endless fratricidal wars among the descendants of Shah Shuja — faced the overwhelming power of Timur, who was sweeping through Iran on his campaigns of conquest.",
    "Shah Mansur refused to submit quietly. When Timur advanced on Shiraz in 1393 CE, Shah Mansur gave battle against impossible odds. In the climactic engagement, according to the chroniclers, Shah Mansur personally led a desperate charge directly at Timur's position, cutting through the conqueror's bodyguard with reckless courage and coming within a sword's length of Timur himself before he was overwhelmed and killed. Even Timur's own court historians recorded his valour with grudging admiration.",
-   "His death ended the Muzaffarid dynasty and the independence of Fars. Timur, as was his practice with dynasties that had resisted him, exterminated the entire Muzaffarid family — rounding up and executing the surviving princes to eliminate any future focus of rebellion. The brilliant literary court that had patronized Hafez (who had died a few years earlier, in 1390) was extinguished. Shah Mansur's doomed, headlong charge became one of the celebrated images of noble defiance in the face of Timur's irresistible power."
+   "His death ended the Muzaffarid dynasty and the independence of Fars. Timur, as was his practice with dynasties that had resisted him, all but wiped out the Muzaffarid family, rounding up and executing the surviving princes (only two, both sons of Shah Shuja, were spared) to eliminate any future focus of rebellion. The brilliant literary court that had patronized Hafez (who had died a few years earlier, in 1390) was extinguished. Shah Mansur's doomed, headlong charge became one of the celebrated images of noble defiance in the face of Timur's irresistible power."
   ],
   "refs": [
    { "label": "Wikipedia — Shah Mansur (Muzaffarid)", "url": "https://en.wikipedia.org/wiki/Shah_Mansur_(Muzaffarid)" }
@@ -5761,7 +5761,7 @@ window.ENRICH = {
 
  "e462": {
   "body": [
-   "Qara Iskandar (reigned 1420–1438 CE) was a son of Qara Yusuf and a ruler of the Kara Koyunlu ('Black Sheep') Turkmen confederation during one of its most embattled periods. He inherited the leadership amid the struggle to preserve his father's conquests in Azerbaijan and western Iran against the relentless pressure of the Timurid empire.",
+   "Qara Iskandar (reigned 1420–1436 CE) was a son of Qara Yusuf and a ruler of the Kara Koyunlu ('Black Sheep') Turkmen confederation during one of its most embattled periods. He inherited the leadership amid the struggle to preserve his father's conquests in Azerbaijan and western Iran against the relentless pressure of the Timurid empire.",
    "His reign was a near-continuous war against Shah Rukh — the Timurid ruler of Herat and son of Timur — who repeatedly invaded Azerbaijan to avenge his father's enemies and to assert Timurid dominance over western Iran. Qara Iskandar was a determined and ferocious warrior who refused to submit, fighting Shah Rukh's far larger armies in a series of campaigns across Azerbaijan. He was defeated several times but always returned to resistance, embodying the fierce independence of the Turkmen confederations.",
    "His intransigence ultimately cost him the support of his own family. Shah Rukh, unable to subdue Qara Iskandar permanently, backed his more pliable brother Jahan Shah as a rival. Qara Iskandar was eventually killed — according to the sources, by his own son — and Jahan Shah succeeded him as Kara Koyunlu ruler. Under Jahan Shah the confederation would reach its zenith, but it was Qara Iskandar's dogged resistance that had preserved Kara Koyunlu independence through the dangerous decades of Timurid pressure."
   ],
@@ -5775,7 +5775,7 @@ window.ENRICH = {
   "body": [
    "Qara Osman (Qara Yuluk Uthman Beg, died 1435) was the founder of the Aq Qoyunlu ('White Sheep') Turkmen dynasty as a significant power. He united the White Sheep Turkmen tribes of eastern Anatolia around the city of Amid (modern Diyarbakir), establishing the political base from which his descendants would one day rule much of Iran.",
    "His crucial political decision was to ally with Timur against the rival Kara Koyunlu confederation. When Timur swept through Anatolia and defeated the Ottoman Sultan Bayezid I at the Battle of Ankara (1402 CE), Qara Osman fought on Timur's side. In reward, Timur granted him the city of Diyarbakir and confirmed his authority over the White Sheep Turkmen — a grant that gave the Aq Qoyunlu a firm territorial foundation in the strategically vital region of upper Mesopotamia and eastern Anatolia.",
-   "Qara Osman spent his long career fighting the Kara Koyunlu, the Mamluks, and various Anatolian powers, consolidating Aq Qoyunlu power in the borderlands between the Ottoman, Mamluk, and Timurid worlds. He died in battle in 1435 CE, aged (by some accounts) around ninety. He was the grandfather of Uzun Hasan, who would transform the regional Aq Qoyunlu principality into an empire ruling most of Iran — and whose own grandson, through the female line, would be Shah Ismail, founder of the Safavids. Qara Osman thus stands at the root of the dynastic tree that led to the reunification of Iran under the Safavids."
+   "Qara Osman spent his long career fighting the Kara Koyunlu, the Mamluks, and various Anatolian powers, consolidating Aq Qoyunlu power in the borderlands between the Ottoman, Mamluk, and Timurid worlds. He died in 1435 CE, soon after a defeat by the Kara Koyunlu ruler Qara Iskandar near Erzurum, aged (by some accounts) around ninety. He was the grandfather of Uzun Hasan, who would transform the regional Aq Qoyunlu principality into an empire ruling most of Iran — and whose own grandson, through the female line, would be Shah Ismail, founder of the Safavids. Qara Osman thus stands at the root of the dynastic tree that led to the reunification of Iran under the Safavids."
   ],
   "refs": [
    { "label": "Wikipedia — Qara Yuluk Uthman Beg", "url": "https://en.wikipedia.org/wiki/Qara_Yuluk_Uthman_Beg" }
@@ -5785,9 +5785,9 @@ window.ENRICH = {
 
  "e464": {
   "body": [
-   "Ibrahim Afshar (reigned 1748 CE) was a brother of Adil Shah and a grandnephew of Nader Shah, who seized the Afsharid throne for a few months during the violent disintegration of Nader's empire. After Nader Shah's assassination in 1747 CE, his nephew Adil Shah had taken power; Ibrahim, serving as governor of Azerbaijan, rose against his brother.",
-   "Ibrahim defeated Adil Shah, blinded him (and later had him executed), and declared himself Shah in 1748 CE. But his grip on power was no firmer than his brother's had been. The Afsharid empire that Nader had held together by sheer force of personality was dissolving into competing factions, with regional governors, tribal confederations, and rival claimants all asserting independence across Iran.",
-   "Within months, Ibrahim's own forces turned against him. He was defeated in battle, captured, and killed in 1748 CE — the same year he had seized power. His rapid rise and fall, mirroring that of his brother Adil Shah, epitomized the chaos of the post-Nader interregnum. Real power in Khorasan passed to Nader's grandson Shah Rukh, while in the rest of Iran the stage was set for the long contest between the Zand and Qajar dynasties that would dominate the second half of the 18th century."
+   "Ibrahim Afshar (reigned 1748–1749 CE) was a brother of Adil Shah and a nephew of Nader Shah, who seized the Afsharid throne for a few months during the violent disintegration of Nader's empire. After Nader Shah's assassination in 1747 CE, his nephew Adil Shah had taken power; Ibrahim, serving as governor of Azerbaijan, rose against his brother.",
+   "Ibrahim defeated Adil Shah — who was then blinded by the governor of Tehran and later executed at Shahrokh's request — and declared himself Shah in December 1748 CE. But his grip on power was no firmer than his brother's had been. The Afsharid empire that Nader had held together by sheer force of personality was dissolving into competing factions, with regional governors, tribal confederations, and rival claimants all asserting independence across Iran.",
+   "Within months, Ibrahim's own forces turned against him. He was defeated in battle by Shahrokh's forces in 1749 CE, captured and blinded, and died soon afterwards — within a year of seizing power. His rapid rise and fall, mirroring that of his brother Adil Shah, epitomized the chaos of the post-Nader interregnum. Real power in Khorasan passed to Nader's grandson Shah Rukh, while in the rest of Iran the stage was set for the long contest between the Zand and Qajar dynasties that would dominate the second half of the 18th century."
   ],
   "refs": [
    { "label": "Wikipedia — Ibrahim Afshar", "url": "https://en.wikipedia.org/wiki/Ibrahim_Afshar" }
@@ -5809,7 +5809,7 @@ window.ENRICH = {
 
  "e466": {
   "body": [
-   "Ja'far Khan Zand (reigned 1785–1789 CE) was a son of Sadeq Khan and a grandnephew of Karim Khan Zand, who held the Zand throne during the dynasty's final, failing years. He came to power amid the ongoing civil war that had consumed the Zand family since Karim Khan's death, and he inherited a dynasty whose strength was ebbing while the Qajar power of Agha Mohammad Khan grew steadily in the north.",
+   "Ja'far Khan Zand (reigned 1785–1789 CE) was a son of Sadeq Khan and a nephew of Karim Khan Zand, who held the Zand throne during the dynasty's final, failing years. He came to power amid the ongoing civil war that had consumed the Zand family since Karim Khan's death, and he inherited a dynasty whose strength was ebbing while the Qajar power of Agha Mohammad Khan grew steadily in the north.",
    "Ja'far Khan struggled to hold the Zand territories of southern and central Iran against the relentless Qajar advance. The strategic initiative had passed decisively to Agha Mohammad Khan, who was methodically extending Qajar control and closing in on the Zand heartland of Fars. Ja'far Khan's reign was a continuous defensive struggle against this rising tide.",
    "He was assassinated by a conspiracy of his own officers in 1789 CE — another instance of the internal treachery that plagued the Zand dynasty in its decline. He was succeeded by his son Lotf Ali Khan, the young, brave, and ultimately tragic last ruler of the Zand dynasty, who would fight Agha Mohammad Khan Qajar with brilliant courage for five more years before the dynasty's final extinction in 1794 CE. Ja'far Khan thus stands as the penultimate ruler of a dynasty remembered, through its founder Karim Khan, as one of the more humane chapters of Iranian history, but whose end was a long tragedy of fratricide and defeat."
   ],
@@ -5821,9 +5821,9 @@ window.ENRICH = {
 
  "e467": {
   "body": [
-   "Khita is the name traditionally given to the king of Awan who concluded a treaty with Naram-Sin of Akkad around 2250 BCE — a document that holds a unique place in world history as the oldest surviving international treaty and the earliest substantial text written in the Elamite language. The treaty tablet, found at Susa and now in the Louvre, is written in Elamite cuneiform; the king's name is partly damaged, and 'Khita' (or Hita) is a scholarly reconstruction.",
+   "Khita is the name traditionally given to the king of Awan who concluded a treaty with Naram-Sin of Akkad around 2250 BCE — a document that holds a special place in world history as one of the oldest surviving international treaties and the earliest substantial text written in the Elamite language. The treaty tablet, found at Susa and now in the Louvre, is written in Elamite cuneiform; the king's name is partly damaged, and 'Khita' (or Hita) is a scholarly reconstruction.",
    "The treaty's most famous clause — 'The enemy of Naram-Sin is my enemy; the friend of Naram-Sin is my friend' — establishes a bond of alliance between the Elamite kingdom of Awan and the Akkadian Empire, then the dominant power of Mesopotamia under Naram-Sin, grandson of Sargon of Akkad. It invokes dozens of Elamite gods as witnesses, giving us one of our earliest glimpses of the Elamite pantheon.",
-   "The document reflects a moment when Elam was both a rival and a partner of the Mesopotamian empires. Awan — one of the earliest Elamite dynastic centres — would later produce Puzur-Inshushinak, who built the first Elamite empire. The treaty of Khita stands at the very beginning of recorded diplomacy, a reminder that the Iranian plateau was party to the international politics of the ancient Near East from its earliest written history."
+   "The document reflects a moment when Elam was both a rival and a partner of the Mesopotamian empires. Awan — one of the earliest Elamite dynastic centres — would later produce Puzur-Inshushinak, who built the first Elamite empire. The treaty of Khita stands near the beginning of recorded diplomacy (only a few older treaties are known, such as that between Ebla and Abarsal of about 2350 BCE), a reminder that the Iranian plateau was party to the international politics of the ancient Near East from its earliest written history."
   ],
   "refs": [
    { "label": "Wikipedia — Elam (Awan dynasty)", "url": "https://en.wikipedia.org/wiki/Awan_dynasty" }
@@ -5835,7 +5835,7 @@ window.ENRICH = {
   "body": [
    "Igi-halki founded the Igihalkid dynasty around 1400 BCE, inaugurating the Middle Elamite period's first great phase of recovery. He came to power after a period in which Elam had been weakened and subject to the influence of the Kassite kings who then ruled Babylonia. Igi-halki reasserted Elamite independence and established a dynasty that would raise Elam to one of its historical peaks.",
    "His line reunited the two halves of the Elamite world — the highland realm centred on Anshan (in modern Fars) and the lowland realm centred on Susa (in Khuzestan). This integration of mountain and plain, of the Iranian plateau and the Mesopotamian borderland, was the characteristic political achievement of the strongest Elamite dynasties, and it gave the Igihalkids the resources to project power in all directions.",
-   "The Igihalkid dynasty would culminate two generations later in Untash-Napirisha, who built the great ziggurat city of Chogha Zanbil — the best-preserved ziggurat in the world and Iran's first UNESCO World Heritage Site. Igi-halki's restoration of Elamite power was thus the foundation on which that golden age was built. His descendants carefully recorded their descent from him in their royal inscriptions, marking him as the founder of their legitimacy."
+   "The Igihalkid dynasty would culminate two generations later in Untash-Napirisha, who built the great ziggurat city of Chogha Zanbil — the best-preserved ziggurat in the world and one of Iran's first three UNESCO World Heritage Sites. Igi-halki's restoration of Elamite power was thus the foundation on which that golden age was built. His descendants carefully recorded their descent from him in their royal inscriptions, marking him as the founder of their legitimacy."
   ],
   "refs": [
    { "label": "Wikipedia — Igi-halki", "url": "https://en.wikipedia.org/wiki/Igi-halki" }
@@ -5907,7 +5907,7 @@ window.ENRICH = {
   "body": [
    "Hyspaosines was the founder of the kingdom of Characene (also called Mesene) around 127 BCE — a small but wealthy state at the head of the Persian Gulf, in the marshy lowlands where the Tigris and Euphrates meet the sea, on the border of Mesopotamia and Khuzestan. Originally a satrap serving the Seleucid king Antiochus IV, Hyspaosines carved out an independent kingdom amid the collapse of Seleucid power in the region, becoming a vassal of the rising Parthian empire.",
    "His kingdom's prosperity rested on trade. Characene controlled the maritime commerce of the Persian Gulf — the sea route connecting Mesopotamia and the Mediterranean world with Arabia, India, and ultimately the spice and incense lands of the east. Its great port, which Hyspaosines refounded and which took his name as Charax Spasinou ('the palisade of Hyspaosines'), was one of the major emporia of the ancient maritime world, where goods from India were transshipped for the overland routes to the west.",
-   "Characene endured as a semi-independent kingdom under Parthian and then Sasanian suzerainty for over three centuries, striking its own distinctive coinage. The city of Charax was the home of Isidore of Charax, the geographer whose 'Parthian Stations' describes the caravan route across the Parthian empire. The kingdom that Hyspaosines founded was one of several Iranian-world vassal states — alongside Elymais, Persis, and Adiabene — through which the Parthians governed their diverse empire, and through which the commerce of the ancient world flowed."
+   "Characene endured as a semi-independent kingdom under Parthian suzerainty for over three centuries, striking its own distinctive coinage, until Ardashir I conquered it around 222 CE. The city of Charax was the home of Isidore of Charax, the geographer whose 'Parthian Stations' describes the caravan route across the Parthian empire. The kingdom that Hyspaosines founded was one of several Iranian-world vassal states — alongside Elymais, Persis, and Adiabene — through which the Parthians governed their diverse empire, and through which the commerce of the ancient world flowed."
   ],
   "refs": [
    { "label": "Wikipedia — Hyspaosines", "url": "https://en.wikipedia.org/wiki/Hyspaosines" }
@@ -5929,7 +5929,7 @@ window.ENRICH = {
 
  "e476": {
   "body": [
-   "Khosrow III was one of the numerous rival claimants to the Sasanian throne during the catastrophic interregnum of 628–632 CE — the four years in which, following the overthrow and execution of Khosrow II, the Sasanian crown changed hands at least a dozen times amid civil war, plague, and the disintegration of central authority. A grandson of Khosrow II, he was proclaimed king in the eastern provinces (Khorasan) by a regional faction around 630 CE.",
+   "Khosrow III was one of the numerous rival claimants to the Sasanian throne during the catastrophic interregnum of 628–632 CE — the four years in which, following the overthrow and execution of Khosrow II, the Sasanian crown changed hands at least a dozen times amid civil war, plague, and the disintegration of central authority. Described in some sources as a grandson of Khosrow II (a son of Kavad II) and in others as his son, he was proclaimed king in the eastern provinces (Khorasan) by a regional faction around 630 CE.",
    "His brief and contested reign is barely documented — like several of the ephemeral rulers of this period, he is known mainly from coins and passing references. The eastern proclamation of Khosrow III reflects the fragmentation of the empire in these years, when different noble factions in different regions raised their own candidates, and no single ruler could command the loyalty of the whole realm.",
    "The chaos of the interregnum was the decisive backdrop for the Arab conquest. While Sasanian factions fought over the throne, the armies of the nascent Islamic caliphate were gathering strength in Arabia. By the time the nobility finally united behind the young Yazdegerd III in 632 CE, the empire had been fatally weakened by the very succession struggles in which figures like Khosrow III played their small, obscure parts. Within two decades the Sasanian Empire would cease to exist."
   ],
@@ -5955,7 +5955,7 @@ window.ENRICH = {
   "body": [
    "Farrukhan the Great (Farrukhan Gilanshah) was the Dabuyid ispahbad (military governor-prince) of Tabaristan in the early 8th century CE, and one of the great defenders of Iranian independence in the century after the Arab conquest. The Dabuyid dynasty ruled the dense forests and steep mountains of Tabaristan — the Caspian lowlands and highlands of modern Mazandaran — a region whose difficult terrain had allowed it to resist the Arab armies that had swept away the Sasanian Empire elsewhere.",
    "His greatest achievement was the defence of Tabaristan against the major Umayyad invasion led by Yazid ibn al-Muhallab around 716 CE. The Umayyad governor of Khorasan assembled a large army to subjugate the independent Caspian principalities. Farrukhan, using the forests and mountains to his advantage and mobilizing the fierce Daylamite and Gilani warriors of the region, fought the invaders to a standstill. Though a temporary accommodation was reached, Tabaristan retained its effective independence and its Zoroastrian, Iranian character.",
-   "Under Farrukhan, the Dabuyids preserved Sasanian administrative traditions, the Zoroastrian religion, and the Pahlavi language and script in the Caspian north, even as the rest of Iran was gradually Islamized and Arabized. He developed the city of Sari as his capital. The Dabuyids' resistance made the Caspian region the last major stronghold of pre-Islamic Iranian political and religious tradition — a continuity that his successor Khurshid would maintain for another generation before the Abbasids finally conquered the region."
+   "Under Farrukhan, the Dabuyids preserved Sasanian administrative traditions, the Zoroastrian religion, and the Pahlavi language and script in the Caspian north, even as the rest of Iran was gradually Islamized and Arabized. He developed the city of Sari as his capital. The Dabuyids' resistance made the Caspian region the last major stronghold of pre-Islamic Iranian political and religious tradition — a continuity that his grandson Khurshid would maintain for another generation before the Abbasids finally conquered the region."
   ],
   "refs": [
    { "label": "Wikipedia — Farrukhan the Great", "url": "https://en.wikipedia.org/wiki/Farrukhan_the_Great" }
@@ -6015,7 +6015,7 @@ window.ENRICH = {
   "body": [
    "Shams al-Din Eldiguz (reigned c. 1136–1175 CE) was the founder of the Eldiguzid (Ildegizid) atabegate of Azerbaijan, and one of the most powerful men in 12th-century Iran. He began his career as a military slave (ghulam) in the service of the Seljuk sultans, and rose through ability to the highest ranks — a classic trajectory of the Turkic slave-soldier in the medieval Islamic world.",
    "His great opportunity came through marriage: he married the widow of the Seljuk Sultan Toghrul II, which gave him guardianship (atabeg-ship) over her son Arslan-Shah. When Arslan-Shah became sultan, Eldiguz ruled in his name as 'Atabeg-e Azam' (the Grand Atabeg), holding the real power of the Seljuk sultanate of Iraq and western Iran while the sultans reigned as figureheads. From his base in Azerbaijan, Eldiguz dominated northwestern Iran, Arran, and much of Jibal.",
-   "The Eldiguzid dynasty he founded ruled Azerbaijan for nearly a century and was a notable patron of Persian culture. The great poet Nizami Ganjavi — author of the Khamsa (the Quintet), including the romances of Khosrow and Shirin and Layla and Majnun — lived under Eldiguzid rule in Ganja and dedicated works to members of the dynasty and their circle. Eldiguz and his successors, particularly his son Muhammad Jahan Pahlavan and grandson Qizil Arslan, represent the atabeg phenomenon at its most powerful: slave-soldiers who became the true rulers of Iran behind the façade of Seljuk legitimacy, and who sustained the brilliant Persianate court culture of the age."
+   "The Eldiguzid dynasty he founded ruled Azerbaijan for nearly a century and was a notable patron of Persian culture. The great poet Nizami Ganjavi — author of the Khamsa (the Quintet), including the romances of Khosrow and Shirin and Layla and Majnun — lived under Eldiguzid rule in Ganja and dedicated works to members of the dynasty and their circle. Eldiguz and his successors, particularly his sons Muhammad Jahan Pahlavan and Qizil Arslan, represent the atabeg phenomenon at its most powerful: slave-soldiers who became the true rulers of Iran behind the façade of Seljuk legitimacy, and who sustained the brilliant Persianate court culture of the age."
   ],
   "refs": [
    { "label": "Wikipedia — Shams al-Din Eldiguz", "url": "https://en.wikipedia.org/wiki/Shams_al-Din_Eldiguz" }
@@ -6049,7 +6049,7 @@ window.ENRICH = {
 
  "e486": {
   "body": [
-   "Qavurt (Qara Arslan Beg Qavurt) was the founder of the Seljuk dynasty of Kerman — a branch of the great Seljuk family that ruled the province of Kerman in southeastern Iran for nearly 150 years (1041–1187 CE), largely independently of the main Seljuk sultanate. He was a son of Chaghri Beg and thus a nephew of the first great Seljuk sultan Tughril Beg, and a cousin of Alp Arslan and uncle of Malik-Shah I.",
+   "Qavurt (Qara Arslan Beg Qavurt) was the founder of the Seljuk dynasty of Kerman — a branch of the great Seljuk family that ruled the province of Kerman in southeastern Iran for nearly 150 years (1041–1187 CE), largely independently of the main Seljuk sultanate. He was a son of Chaghri Beg and thus a nephew of the first great Seljuk sultan Tughril Beg, and a brother of Alp Arslan and uncle of Malik-Shah I.",
    "Qavurt established his rule in Kerman in the 1040s, around the time the Seljuks were conquering Iran, and governed the province for over three decades. Under his long and generally prosperous reign, Kerman — a strategically important region controlling routes toward the Persian Gulf, Sistan, and the Indian Ocean trade — enjoyed stability and development. He extended his authority toward Oman and the Gulf coast, giving the Kerman Seljuks an interest in maritime commerce.",
    "His ambitions ultimately exceeded his province. When his nephew Malik-Shah I succeeded to the Seljuk sultanate in 1072, Qavurt — as a senior member of the dynasty — claimed the throne for himself and rose in rebellion. He was defeated in battle by Malik-Shah and his great vizier Nizam al-Mulk, captured, and strangled with a bowstring in 1073. But the Kerman branch he had founded survived his death and continued to rule the province for another century, maintaining one of the more stable and enduring of the Seljuk successor states until it finally fell to the Oghuz Turks in 1187."
   ],
@@ -6086,8 +6086,8 @@ window.ENRICH = {
  "e489": {
   "body": [
    "Sultan Murad (reigned c. 1497–1508 CE) was among the last rulers of the Aq Qoyunlu — the White Sheep Turkmen confederation that, under his grandfather Uzun Hasan, had ruled an empire over much of Iran, but which had since dissolved into fratricidal civil war among Uzun Hasan's descendants. A son of Ya'qub Beg, Murad struggled to hold together the fragments of the once-great Aq Qoyunlu domain against both his own warring kinsmen and a new and deadly threat rising in the northwest.",
-   "That threat was Shah Ismail, the young leader of the militant Safavid order, who was raising his fanatically devoted Qizilbash followers in a messianic war to conquer Iran. The Aq Qoyunlu, exhausted and divided by their internal struggles, were the first great obstacle in Ismail's path — and, in a historical irony, Ismail was himself the great-grandson of Uzun Hasan through the female line, so that the Safavid conquest of the Aq Qoyunlu was in part a struggle within a single extended family.",
-   "At the Battle of Almabulagh (near Hamadan) in 1503, Shah Ismail decisively defeated Sultan Murad, shattering Aq Qoyunlu power in central and western Iran. Murad fled westward to Diyarbakir and the Mamluk and Ottoman borderlands, holding out in the far west for a few more years, but the heart of the Aq Qoyunlu empire — Azerbaijan, Fars, Iraq-e Ajam — passed to the new Safavid state. With Murad's final defeat the Aq Qoyunlu dynasty came to its end, and the long era of Turkmen confederate rule over Iran gave way to the Safavid empire that would define Iran as a Shi'a nation-state."
+   "That threat was Shah Ismail, the young leader of the militant Safavid order, who was raising his fanatically devoted Qizilbash followers in a messianic war to conquer Iran. The Aq Qoyunlu, exhausted and divided by their internal struggles, were the first great obstacle in Ismail's path — and, in a historical irony, Ismail was himself the grandson of Uzun Hasan through the female line, so that the Safavid conquest of the Aq Qoyunlu was in part a struggle within a single extended family.",
+   "At the Battle of Almabulagh (near Hamadan) in 1503, Shah Ismail decisively defeated Sultan Murad, shattering Aq Qoyunlu power in central and western Iran. Murad fled westward to Diyarbakir and the Mamluk and Ottoman borderlands, holding out in the far west for a few more years, but the heart of the Aq Qoyunlu empire — Azerbaijan, Fars, Iraq-e Ajam — passed to the new Safavid state. With Murad's final defeat the Aq Qoyunlu dynasty came to its end, and the long era of Turkmen confederate rule over Iran gave way to the Safavid empire that would make Iran a Shi'a state."
   ],
   "refs": [
    { "label": "Wikipedia — Aq Qoyunlu", "url": "https://en.wikipedia.org/wiki/Aq_Qoyunlu" }
@@ -6099,7 +6099,7 @@ window.ENRICH = {
   "body": [
    "Abol-Fath Khan Zand (reigned briefly in 1779 CE) was the eldest son of Karim Khan Zand, the beloved founder of the Zand dynasty, and he was proclaimed nominal ruler on his father's death — but his 'reign' was a political fiction from the start, and it marked the beginning of the civil war that would destroy the dynasty within fifteen years.",
    "When Karim Khan died in Shiraz in 1779, he left no strong, designated successor, and power was immediately seized by the ruthless Zaki Khan Zand, who acted as regent. Zaki Khan arranged for Abol-Fath Khan to be proclaimed Shah jointly with his half-brother Mohammad Ali Khan — two weak young princes under the thumb of a brutal regent. Abol-Fath Khan was, by all accounts, a gentle and pleasure-loving young man with no aptitude or appetite for the savage politics of the Zand succession.",
-   "He was swiftly swept aside. The ensuing power struggle among the Zand princes and generals — Zaki Khan, Sadeq Khan, Ali Murad Khan, and others — consumed the dynasty in a decade of fratricidal violence, even as the Qajar leader Agha Mohammad Khan built his strength in the north. Abol-Fath Khan was among the first casualties of this self-destruction, soon killed in the factional bloodletting. His brief, powerless reign stands as the tragic hinge between the humane rule of Karim Khan — remembered as one of the gentler chapters of Iranian history — and the long, ruinous collapse of the Zand dynasty that ended with the heroic, doomed resistance of Lotf Ali Khan."
+   "He was swiftly swept aside. The ensuing power struggle among the Zand princes and generals — Zaki Khan, Sadeq Khan, Ali Murad Khan, and others — consumed the dynasty in a decade of fratricidal violence, even as the Qajar leader Agha Mohammad Khan built his strength in the north. Abol-Fath Khan was among the first casualties of this self-destruction: his uncle Sadeq Khan deposed him in August 1779, and he was blinded, either then or when Ali-Morad Khan took Shiraz in 1781; he died in 1787. His brief, powerless reign stands as the tragic hinge between the humane rule of Karim Khan — remembered as one of the gentler chapters of Iranian history — and the long, ruinous collapse of the Zand dynasty that ended with the heroic, doomed resistance of Lotf Ali Khan."
   ],
   "refs": [
    { "label": "Wikipedia — Abol-Fath Khan Zand", "url": "https://en.wikipedia.org/wiki/Abol-Fath_Khan_Zand" }
@@ -6117,8 +6117,8 @@ window.ENRICH = {
  },
  "e492": {
   "body": [
-   "Kutir-Nahhunte I was a king of the Sukkalmah (Epartid) dynasty of Elam. During his reign the Elamites raided deep into Babylonia and plundered the ancient city of Isin, carrying off the statue of its goddess Nanaya to Elam.",
-   "The memory of this outrage endured for more than a thousand years. When the Assyrian king Ashurbanipal finally destroyed Susa around 646 BCE, he claimed in his inscriptions to be avenging the sacrilege of Kutir-Nahhunte, recovering the goddess Nanaya after 'one thousand six hundred and thirty-five years' of captivity — one of the longest historical memories recorded in the ancient world."
+   "Kutir-Nahhunte I was a king of the Sukkalmah (Epartid) dynasty of Elam. Some scholars, notably van Koppen and De Graef, identify him with the Kutir-Nahhunte mentioned by the Assyrian king Ashurbanipal in connection with the statue of Nanaya, goddess of Uruk, which had been carried off to Elam; others think Ashurbanipal meant the 12th-century BCE king of the same name.",
+   "If he was the culprit, the memory of this loss endured for more than a thousand years. When the Assyrian king Ashurbanipal finally destroyed Susa around 646 BCE, he claimed in his inscriptions to have brought the goddess Nanaya home to her temple in Uruk after 'one thousand six hundred and thirty-five years' in Elam. Some scholars think the figure exaggerated, and whether the Kutir-Nahhunte Ashurbanipal mentions is this sukkalmah or the 12th-century BCE king of the same name is debated."
   ],
   "refs": [ { "label": "Wikipedia — Kutir-Nahhunte I", "url": "https://en.wikipedia.org/wiki/Kutir-Nahhunte_I" } ],
   "related": [ "e304", "e491" ]
@@ -6174,7 +6174,7 @@ window.ENRICH = {
  "e499": {
   "body": [
    "Seleucus II Callinicus (reigned 246–225 BCE) presided over the beginning of the Seleucid loss of the Iranian east. Weakened by a dynastic war with his brother (the 'War of the Brothers') and by the Third Syrian War against Ptolemaic Egypt, he was unable to hold the distant eastern provinces.",
-   "During his reign the Parni nomad chief Arsaces seized the satrapy of Parthia (c. 247 BCE), founding the Arsacid dynasty, while the governor Diodotus declared Bactria independent. Seleucus II led an eastern campaign to recover Parthia but was defeated and forced to recognize Arsacid rule — the moment the Iranian plateau began to slip permanently from Greek control."
+   "During his reign the Parni nomad chief Arsaces seized the satrapy of Parthia (c. 238 BCE), founding the Arsacid dynasty, while the governor Diodotus declared Bactria independent. Seleucus II led an eastern campaign to recover Parthia, but it failed — ancient tradition speaks of a disastrous defeat, while some modern accounts hold that troubles in the west forced him to break it off — and Arsacid rule survived: the moment the Iranian plateau began to slip permanently from Greek control."
   ],
   "refs": [ { "label": "Wikipedia — Seleucus II Callinicus", "url": "https://en.wikipedia.org/wiki/Seleucus_II_Callinicus" } ],
   "related": [ "e498", "e317", "e500" ]
@@ -6206,7 +6206,7 @@ window.ENRICH = {
  "e503": {
   "body": [
    "Gotarzes I was a Parthian king of the troubled period following the death of Mithridates II the Great, around 91–87 BCE, when the Arsacid empire fragmented among rival claimants. He is attested in Babylonian astronomical diaries and cuneiform documents that record his rule over Babylonia.",
-   "He is associated with the famous rock relief at Bisotun — the same cliff where Darius I had proclaimed his victory six centuries earlier — where a Parthian carving names a 'Gotarzes, satrap of satraps'. His reign illustrates the instability that beset Parthia between its two greatest kings, Mithridates II and the later restoration under Sinatruces and Orodes II."
+   "He is associated with the famous rock relief at Bisotun — the same cliff where Darius I had proclaimed his victory more than four centuries earlier — where a Parthian carving names a 'Gotarzes, satrap of satraps'. His reign illustrates the instability that beset Parthia between its two greatest kings, Mithridates II and the later restoration under Sinatruces and Orodes II."
   ],
   "refs": [ { "label": "Wikipedia — Gotarzes I", "url": "https://en.wikipedia.org/wiki/Gotarzes_I" } ],
   "related": [ "e276", "e504", "e320" ]
@@ -6221,8 +6221,8 @@ window.ENRICH = {
  },
  "e505": {
   "body": [
-   "Orodes III was briefly king of Parthia in 6 CE, raised to the throne by the Parthian nobility after they had deposed Phraates V (Phraataces) and his scandalous mother-wife Musa. The aristocracy had sought a king untainted by the previous regime.",
-   "But Orodes III proved cruel, and the same nobility that had crowned him murdered him within months. His rapid rise and fall is characteristic of the instability of the early-1st-century CE Parthian monarchy, when the great noble houses made and unmade kings and repeatedly turned to Rome for Arsacid princes to place on the throne."
+   "Orodes III was briefly king of Parthia, c. 4–6 CE, raised to the throne by the Parthian nobility after they had deposed Phraates V (Phraataces) and his scandalous mother-wife Musa. The aristocracy had sought a king untainted by the previous regime.",
+   "But Orodes III proved cruel, and the same nobility that had crowned him murdered him after a reign of about two years. His rapid rise and fall is characteristic of the instability of the early-1st-century CE Parthian monarchy, when the great noble houses made and unmade kings and repeatedly turned to Rome for Arsacid princes to place on the throne."
   ],
   "refs": [ { "label": "Wikipedia — Orodes III of Parthia", "url": "https://en.wikipedia.org/wiki/Orodes_III_of_Parthia" } ],
   "related": [ "e433", "e434" ]
@@ -6237,7 +6237,7 @@ window.ENRICH = {
  },
  "e507": {
   "body": [
-   "Vologases II was a Parthian king who contested the throne during the long dynastic division of the first half of the 2nd century CE, overlapping and competing with Vologases III. The Parthian 'empire' of this era was often less a centralized state than a set of rival Arsacid kings striking coins simultaneously in different regions.",
+   "Vologases II was a Parthian prince who contested the throne with his brother Pacorus II from 78 CE until his defeat in 80 CE. The Parthian 'empire' of this era was often less a centralized state than a set of rival Arsacid kings striking coins simultaneously in different regions.",
    "These chronic internal divisions — two or more kings reigning at once — were a structural weakness of the Arsacid system that Rome repeatedly exploited, and that would eventually open the way for Ardashir of Fars to overthrow the dynasty altogether in 224 CE."
   ],
   "refs": [ { "label": "Wikipedia — Vologases II", "url": "https://en.wikipedia.org/wiki/Vologases_II_of_Parthia" } ],
@@ -6246,7 +6246,7 @@ window.ENRICH = {
  "e508": {
   "body": [
    "Adur Narseh was a son of Hormizd II who briefly took the Sasanian throne in 309 CE on his father's death. His reign lasted only a short time before the powerful Zoroastrian priesthood and the great nobles deposed and killed him.",
-   "The nobility's rejection of Adur Narseh led directly to one of the most extraordinary events in Sasanian history: rather than accept another of Hormizd II's sons, they placed the crown on the belly of the king's pregnant widow and proclaimed the unborn child king. That child, Shapur II, would reign for seventy years."
+   "The nobility's rejection of Adur Narseh led directly to one of the most extraordinary episodes in Sasanian history: rather than accept another of Hormizd II's sons, they gave the throne to his infant son — a later story, which modern historians consider fictional, has the crown placed on the belly of the king's pregnant widow before the child was born. That child, Shapur II, would reign for seventy years."
   ],
   "refs": [ { "label": "Wikipedia — Adur Narseh", "url": "https://en.wikipedia.org/wiki/Adur_Narseh" } ],
   "related": [ "e330", "e279" ]
@@ -6261,7 +6261,7 @@ window.ENRICH = {
  },
  "e510": {
   "body": [
-   "Khosrow IV was a short-lived Sasanian claimant proclaimed in southern Iran during the final interregnum before the accession of Yazdegerd III. Like the other fleeting rulers of 628–632 CE, he is a shadowy figure attested by little more than coins and brief notices.",
+   "Khosrow IV was a Sasanian claimant of the empire's last years. Islamic-era texts give him a reign of a month or a year, but his coins, struck mostly at mints in Pars, Kerman and the south-west, show that he held parts of southern Iran, and his claim is now dated c. 632–642, overlapping the first decade of Yazdegerd III's reign. Like the other fleeting rulers of these years, he is a shadowy figure attested by little more than coins and brief notices.",
    "His brief reign is one more symptom of the terminal disintegration of the Sasanian state, when regional factions each raised their own candidate and no king could command the loyalty of the whole realm — the fatal weakness that the Arab conquest would exploit within a few years."
   ],
   "refs": [ { "label": "Wikipedia — Sasanian interregnum (628–632)", "url": "https://en.wikipedia.org/wiki/Sasanian_Civil_War_of_628%E2%80%93632" } ],
@@ -6269,7 +6269,7 @@ window.ENRICH = {
  },
  "e511": {
   "body": [
-   "Abd al-Malik II ibn Nuh was the last amir of the Samanid dynasty, a youth when the Qarakhanid Turks captured Bukhara in 999 CE and extinguished Samanid rule in Transoxiana. He was taken prisoner by the conquerors.",
+   "Abd al-Malik II ibn Nuh was the last Samanid amir to reign in Bukhara, a youth when the Qarakhanid Turks captured Bukhara in 999 CE and extinguished Samanid rule in Transoxiana. He was taken prisoner by the conquerors.",
    "With his fall ended the dynasty that, more than any other, had cradled the renaissance of the New Persian language — the court of Rudaki and the library of the young Avicenna. The Samanid cultural legacy would be carried on by their successors, the Ghaznavids and the Seljuks, but the dynasty itself was gone."
   ],
   "refs": [ { "label": "Wikipedia — Abd al-Malik II", "url": "https://en.wikipedia.org/wiki/Abd_al-Malik_II" } ],
@@ -6293,7 +6293,7 @@ window.ENRICH = {
  },
  "e514": {
   "body": [
-   "Bisutun was a Ziyarid ruler of the Caspian region (reigned 967–978 CE), a son of the long-lived Vushmgir. He held the mountain principality of Gorgan and Tabaristan as a Buyid ally, navigating the perilous politics between the great powers that surrounded his small kingdom.",
+   "Bisutun was a Ziyarid ruler of the Caspian region (reigned 967–977 CE), a son of the long-lived Vushmgir. He held the mountain principality of Gorgan and Tabaristan as a Buyid ally, navigating the perilous politics between the great powers that surrounded his small kingdom.",
    "His reign falls between those of the dynasty's two most memorable figures — his father Vushmgir and his successor Qabus, the learned prince who would build the soaring Gonbad-e Qabus tomb-tower and patronize al-Biruni."
   ],
   "refs": [ { "label": "Wikipedia — Bisutun (Ziyarid)", "url": "https://en.wikipedia.org/wiki/Bisutun_(Ziyarid_ruler)" } ],
@@ -6301,8 +6301,8 @@ window.ENRICH = {
  },
  "e515": {
   "body": [
-   "Manuchihr ibn Qabus was a Ziyarid ruler of the Caspian (reigned 1012–1031 CE), son of the celebrated Qabus ibn Vushmgir. He preserved his dynasty through the dangerous rise of Mahmud of Ghazni by submitting to the great conqueror and marrying his daughter to him.",
-   "His policy of accommodation kept the Ziyarid principality intact through an age when far larger powers were being swallowed by the Ghaznavid empire. He was the father of Kai Kavus, the author of the Qabus Nama — so the dynasty's most famous literary monument descends through his line."
+   "Manuchihr ibn Qabus was a Ziyarid ruler of the Caspian (reigned 1012–1031 CE), son of the celebrated Qabus ibn Vushmgir. He preserved his dynasty through the dangerous rise of Mahmud of Ghazni by submitting to the great conqueror and marrying one of Mahmud's daughters.",
+   "His policy of accommodation kept the Ziyarid principality intact through an age when far larger powers were being swallowed by the Ghaznavid empire. His nephew Kai Kavus, son of his brother Iskandar, later wrote the Qabus Nama — the dynasty's most famous literary monument."
   ],
   "refs": [ { "label": "Wikipedia — Manuchihr (Ziyarid)", "url": "https://en.wikipedia.org/wiki/Manuchihr_(Ziyarid_ruler)" } ],
   "related": [ "e384", "e452" ]
@@ -6326,15 +6326,15 @@ window.ENRICH = {
  "e518": {
   "body": [
    "Izz al-Dawla Bakhtiyar was the Buyid amir of Iraq (reigned 967–978 CE), son of the conqueror of Baghdad Mu'izz al-Dawla. He inherited control of the Abbasid caliphate and the rich lands of Iraq, but proved an ineffective ruler, more fond of pleasure than of government.",
-   "His weakness drew the intervention of his far abler cousin Adud al-Dawla, the greatest Buyid ruler, who defeated and killed Bakhtiyar in battle and united the fragmented Buyid confederation under his own rule — the high point of Buyid power."
+   "His weakness drew the intervention of his far abler cousin Adud al-Dawla, the greatest Buyid ruler, who defeated and captured Bakhtiyar in battle in 978 and soon had him put to death, and united the fragmented Buyid confederation under his own rule — the high point of Buyid power."
   ],
   "refs": [ { "label": "Wikipedia — Izz al-Dawla", "url": "https://en.wikipedia.org/wiki/Izz_al-Dawla" } ],
   "related": [ "e356", "e357" ]
  },
  "e519": {
   "body": [
-   "Mu'ayyad al-Dawla was a Buyid amir of Ray and Jibal (reigned 977–984 CE), a son of Rukn al-Dawla and brother of the great Adud al-Dawla. His court was one of the most brilliant of the age.",
-   "Its glory was above all the work of his vizier, the scholar and statesman Sahib ibn Abbad, who made Ray a dazzling centre of Arabic and Persian learning and assembled one of the most famous libraries of the Islamic world. The young Ibn Sina (Avicenna) and other scholars were drawn to the intellectual life of the Buyid court under his patronage."
+   "Mu'ayyad al-Dawla was a Buyid amir of Ray and Jibal (reigned 976/977–983 CE), a son of Rukn al-Dawla and brother of the great Adud al-Dawla. His court was one of the most brilliant of the age.",
+   "Its glory was above all the work of his vizier, the scholar and statesman Sahib ibn Abbad, who made Ray a dazzling centre of Arabic and Persian learning and assembled one of the most famous libraries of the Islamic world. Scholars and poets were drawn to the intellectual life of the Buyid court under his patronage."
   ],
   "refs": [ { "label": "Wikipedia — Mu'ayyad al-Dawla", "url": "https://en.wikipedia.org/wiki/Mu%27ayyad_al-Dawla" } ],
   "related": [ "e355", "e447", "e357" ]
@@ -6389,7 +6389,7 @@ window.ENRICH = {
  },
  "e526": {
   "body": [
-   "Farrukhzad was a Ghaznavid sultan (reigned 1053–1059 CE) who restored order after the usurper Toghrul had murdered his brother Abd al-Rashid. He stabilized the dynasty's Afghan and northern Indian domains and maintained an uneasy peace with the Seljuks who now ruled Iran.",
+   "Farrukhzad was a Ghaznavid sultan (reigned 1053–1059 CE) who restored order after the usurper Toghrul had murdered his uncle Abd al-Rashid. He stabilized the dynasty's Afghan and northern Indian domains and maintained an uneasy peace with the Seljuks who now ruled Iran.",
    "His steady reign helped the Ghaznavid state settle into its long second life as an Indo-Afghan power, no longer an Iranian empire but still a wealthy and durable sultanate that would endure for another century and a quarter."
   ],
   "refs": [ { "label": "Wikipedia — Farrukhzad (Ghaznavid)", "url": "https://en.wikipedia.org/wiki/Farrukhzad_(Ghaznavid_sultan)" } ],
@@ -6398,7 +6398,7 @@ window.ENRICH = {
  "e527": {
   "body": [
    "Mas'ud III of Ghazni (reigned 1099–1115 CE) presided over a late flowering of the Ghaznavid state in its Afghan-Indian phase, a long and relatively peaceful reign that brought prosperity to the dynasty's second home at Ghazni.",
-   "He was a great builder. The royal palace he raised at Ghazni, with its courtyard faced in carved marble and inscribed in Persian verse, and the soaring victory tower (minaret) that still stands, are among the finest surviving monuments of Ghaznavid art — the material legacy of the dynasty's golden evening."
+   "He was a great builder. The royal palace he raised at Ghazni, with its courtyard faced in carved marble and inscribed in Persian verse, and the victory tower (minaret) whose star-shaped lower half still stands (its upper shaft fell in an earthquake in 1902), are among the finest surviving monuments of Ghaznavid art — the material legacy of the dynasty's golden evening."
   ],
   "refs": [ { "label": "Wikipedia — Mas'ud III of Ghazni", "url": "https://en.wikipedia.org/wiki/Mas%27ud_III_of_Ghazni" } ],
   "related": [ "e360", "e454" ]
@@ -6429,7 +6429,7 @@ window.ENRICH = {
  },
  "e531": {
   "body": [
-   "Anushtegin Gharchai was a Turkic slave-soldier of the Seljuks who was appointed governor of the province of Khwarazm — the fertile delta where the Oxus meets the Aral Sea — around 1077 CE. He himself was a royal cupbearer who rose through the Seljuk military-slave system.",
+   "Anushtegin Gharchai was a Turkic slave-soldier of the Seljuks who was appointed governor of the province of Khwarazm — the fertile delta where the Oxus meets the Aral Sea — around 1077 CE. He himself had been the royal basin-keeper (tashtdar) who rose through the Seljuk military-slave system.",
    "His importance is entirely dynastic: his descendants, taking the hereditary title Khwarazmshah, would transform the province he governed into the mighty Khwarazmian Empire that dominated eastern Islam on the eve of the Mongol conquest. The dynasty is named 'Anushteginid' after him."
   ],
   "refs": [ { "label": "Wikipedia — Anush Tigin Gharchai", "url": "https://en.wikipedia.org/wiki/Anush_Tigin_Gharchai" } ],
@@ -6502,7 +6502,7 @@ window.ENRICH = {
  "e540": {
   "body": [
    "Rustam was a grandson of Uzun Hasan who held the Aq Qoyunlu throne (reigned 1493–1497 CE) during the dynasty's terminal civil wars, when the White Sheep confederation was tearing itself apart among rival claimants of Uzun Hasan's line.",
-   "The incessant fratricidal conflict of these years fatally weakened the Aq Qoyunlu, clearing the way for the young Shah Ismail — himself a great-grandson of Uzun Hasan through the female line — to raise his Qizilbash army and conquer the exhausted dynasty, founding the Safavid empire on its ruins."
+   "The incessant fratricidal conflict of these years fatally weakened the Aq Qoyunlu, clearing the way for the young Shah Ismail — himself a grandson of Uzun Hasan through the female line — to raise his Qizilbash army and conquer the exhausted dynasty, founding the Safavid empire on its ruins."
   ],
   "refs": [ { "label": "Wikipedia — Rustam Beg (Aq Qoyunlu)", "url": "https://en.wikipedia.org/wiki/Rustam_Beg_(Aq_Qoyunlu)" } ],
   "related": [ "e421", "e541" ]
@@ -6542,7 +6542,7 @@ window.ENRICH = {
  "e545": {
   "body": [
    "Mohammad Ali Khan Zand was a young son of Karim Khan proclaimed joint ruler, alongside his half-brother Abol-Fath Khan, on their father's death in 1779, under the regency of the ruthless Zaki Khan.",
-   "He died of illness within a few months, one more early casualty of the Zand collapse. The rapid deaths and depositions of Karim Khan's heirs in 1779 plunged the dynasty into the fratricidal wars from which only the brave, doomed Lotf Ali Khan would briefly emerge before the Qajars extinguished the Zand line."
+   "He was soon set aside, one more early casualty of the Zand collapse: when Ali-Morad Khan took Shiraz in 1782 he had him blinded (accounts of his end differ). The rapid deaths and depositions of Karim Khan's heirs in 1779 plunged the dynasty into the fratricidal wars from which only the brave, doomed Lotf Ali Khan would briefly emerge before the Qajars extinguished the Zand line."
   ],
   "refs": [ { "label": "Wikipedia — Mohammad Ali Khan Zand", "url": "https://en.wikipedia.org/wiki/Mohammad_Ali_Khan_Zand" } ],
   "related": [ "e544", "e490", "e391" ]
@@ -6551,7 +6551,7 @@ window.ENRICH = {
  "e546": {
   "body": [
    "Achaemenes (Old Persian: Hakhamanish) is the eponymous ancestor of the Achaemenid dynasty — the figure from whom the whole line of Persian Great Kings, from Cyrus to Darius III, took its name. He belongs to the late 8th or early 7th century BCE, at the very edge of history and legend, and little can be said of him with certainty.",
-   "According to the royal tradition recorded by Darius I in the Bisotun inscription, Achaemenes stood at the head of the family: 'My father is Hystaspes; the father of Hystaspes was Arsames; the father of Arsames was Ariaramnes; the father of Ariaramnes was Teispes; the father of Teispes was Achaemenes. For this reason we are called Achaemenids.' He was remembered as the forefather of the kings of Anshan and Persia.",
+   "According to the royal tradition recorded by Darius I in the Bisotun inscription, Achaemenes stood at the head of the family: 'My father is Hystaspes; the father of Hystaspes was Arsames; the father of Arsames was Ariaramnes; the father of Ariaramnes was Teispes; the father of Teispes was Achaemenes. For this reason we are called Achaemenids.' Cyrus the Great's own Cylinder, however, traces his line back only to Teispes and does not name Achaemenes.",
    "Later Greek legend, preserved by Aelian, made Achaemenes a child raised by an eagle — a mythic birth-story of the kind often attached to the founders of great dynasties. Whether he was a real chieftain or a genealogical ancestor invented to unite the two branches of the royal house, Achaemenes gave his name to the first world empire and to one of the most consequential dynasties in human history."
   ],
   "refs": [
@@ -6635,7 +6635,7 @@ window.ENRICH = {
  },
  "e556": {
   "body": [
-   "Khaqani Shirvani (1121–1190) served at the court of the Shirvanshahs in the Caucasus and is counted among the greatest masters of the qasida (ode) in Persian. His poetry is famous — and famously difficult — for its dense texture of learned allusion, scientific imagery and intricate wordplay.",
+   "Khaqani Shirvani (c. 1120 – c. 1199; both dates are disputed) served at the court of the Shirvanshahs in the Caucasus and is counted among the greatest masters of the qasida (ode) in Persian. His poetry is famous — and famously difficult — for its dense texture of learned allusion, scientific imagery and intricate wordplay.",
    "His most celebrated poem, the 'Aywan-e Madā'in', is a meditation written at the ruined arch of Ctesiphon, the fallen Sasanian palace — a profound reflection on the transience of worldly glory that ranks among the summits of Persian literature."
   ],
   "refs": [ { "label": "Ganjoor — Khaqani", "url": "https://ganjoor.net/khaghani" }, { "label": "Wikipedia — Khaqani", "url": "https://en.wikipedia.org/wiki/Khaqani" } ],
@@ -6659,7 +6659,7 @@ window.ENRICH = {
  },
  "e559": {
   "body": [
-   "Jalal al-Din Rumi (1207–1273), called in Iran 'Mowlana' (Our Master), was born in Balkh and migrated west ahead of the Mongols, settling at Konya in Anatolia. His encounter with the wandering mystic Shams-e Tabrizi transformed him from a sober scholar into an ecstatic poet of divine love, pouring out tens of thousands of lyric verses.",
+   "Jalal al-Din Rumi (1207–1273), called in Iran 'Mowlana' (Our Master), was probably born at Wakhsh in the Balkh region (tradition says Balkh itself) and migrated west ahead of the Mongols, settling at Konya in Anatolia. His encounter with the wandering mystic Shams-e Tabrizi transformed him from a sober scholar into an ecstatic poet of divine love, pouring out tens of thousands of lyric verses.",
    "His six-volume Masnavi, an ocean of stories and spiritual teaching, is so revered that it has been called 'the Qur'an in the Persian tongue'. The whirling-dervish order (the Mevlevi) that grew from his circle carried his message across the Islamic world, and translated into every major language, Rumi has become one of the most widely read poets on earth."
   ],
   "refs": [ { "label": "Ganjoor — Rumi", "url": "https://ganjoor.net/moulavi" }, { "label": "Wikipedia — Rumi", "url": "https://en.wikipedia.org/wiki/Rumi" }, { "label": "Britannica — Rumi", "url": "https://www.britannica.com/biography/Rumi" } ],
@@ -6699,8 +6699,8 @@ window.ENRICH = {
  },
  "e564": {
   "body": [
-   "Jabir ibn Hayyan (c. 721–815), known in Latin Europe as Geber, is the most celebrated alchemist of the Islamic world. Associated with the city of Tus and the circle of the Imam Ja'far al-Sadiq, he is credited — through a vast body of works written in his name — with introducing systematic experiment and laboratory method into the study of matter.",
-   "The Jabirian corpus describes the preparation of acids, distillation, crystallization and the classification of substances, and transmitted a chemical tradition that, centuries later, fed into the birth of modern chemistry. (The English word 'gibberish' is sometimes traced to the deliberate obscurity of his mystical-chemical prose.)"
+   "Jabir ibn Hayyan (said by late reports to have died c. 806–816, though whether he existed as a historical person is debated), known in Latin Europe as Geber, is the most celebrated alchemist of the Islamic world. Associated with the city of Tus and the circle of the Imam Ja'far al-Sadiq, he is credited — through a vast body of works written in his name, mostly dated to the later 9th and 10th centuries — with introducing systematic experiment and laboratory method into the study of matter.",
+   "The Jabirian corpus describes distillation, crystallization and the classification of substances (whether it already knew the mineral acids is disputed; most historians think not), and transmitted a chemical tradition that, centuries later, fed into the birth of modern chemistry. (The English word 'gibberish' is sometimes traced to the deliberate obscurity of his mystical-chemical prose.)"
   ],
   "refs": [ { "label": "Wikipedia — Jabir ibn Hayyan", "url": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan" } ],
   "related": [ "e566" ]
@@ -6715,7 +6715,7 @@ window.ENRICH = {
  },
  "e566": {
   "body": [
-   "Abu Bakr al-Razi (854–925), Latinized as Rhazes, was born in Rayy and became the greatest clinical physician of the medieval world, heading the hospitals of Rayy and Baghdad. He insisted on careful observation and case histories, and his treatise distinguishing smallpox from measles was the first accurate clinical account of either disease.",
+   "Abu Bakr al-Razi (c. 865–925 or 935), Latinized as Rhazes, was born in Rayy and became the greatest clinical physician of the medieval world, heading the hospitals of Rayy and Baghdad. He insisted on careful observation and case histories, and his treatise on smallpox and measles was among the first accurate clinical accounts distinguishing the two diseases.",
    "His vast medical encyclopaedia, the Hawi (Latin 'Continens'), was a standard reference in Europe for centuries. A chemist and free-thinking philosopher as well, Razi embodied the confident rationalism of the Islamic golden age; his portrait hangs among the founders of medicine."
   ],
   "refs": [ { "label": "Wikipedia — Al-Razi", "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Zakariya_al-Razi" } ],
@@ -6724,7 +6724,7 @@ window.ENRICH = {
  "e567": {
   "body": [
    "Abd al-Rahman al-Sufi (903–986), known in the West as Azophi, was a Persian astronomer who worked at the Buyid court of Adud al-Dawla. His Book of Fixed Stars updated and corrected Ptolemy's catalogue through his own careful observation, giving positions, magnitudes and colours for over a thousand stars.",
-   "It contains the earliest known records of two objects outside our galaxy — the Andromeda Galaxy (which he called the 'little cloud') and the Large Magellanic Cloud. Many of the traditional star names still used by astronomers today, and the constellation drawings copied for centuries, descend from al-Sufi's work."
+   "It contains the earliest known record of an object outside our galaxy — the Andromeda Galaxy, which he called the 'little cloud'; the claim that he also recorded the Large Magellanic Cloud probably rests on a misreading. Many of the traditional star names still used by astronomers today, and the constellation drawings copied for centuries, descend from al-Sufi's work."
   ],
   "refs": [ { "label": "Wikipedia — Abd al-Rahman al-Sufi", "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi" } ],
   "related": [ "e357", "e572" ]
@@ -6740,7 +6740,7 @@ window.ENRICH = {
  "e569": {
   "body": [
    "Abu Rayhan al-Biruni (973–1048), born in Khwarazm, was one of the most versatile scholars in human history, equally at home in astronomy, mathematics, geology, mineralogy, pharmacology, history and comparative religion. Taken to the Ghaznavid court, he accompanied Mahmud's campaigns into India and learned Sanskrit.",
-   "He calculated the Earth's radius with remarkable accuracy from a single mountain observation, discussed the possibility that the Earth rotates on its axis, and wrote the Kitab al-Hind — a sympathetic, meticulous study of Indian science, religion and society unmatched in the medieval world for its objectivity. His range and rigour have led many to rank him among the greatest scientists of any age."
+   "He calculated the Earth's radius with what is often judged remarkable accuracy (the length of his cubit is uncertain) from a single mountain observation, discussed the possibility that the Earth rotates on its axis, and wrote the Kitab al-Hind — a sympathetic, meticulous study of Indian science, religion and society unmatched in the medieval world for its objectivity. His range and rigour have led many to rank him among the greatest scientists of any age."
   ],
   "refs": [ { "label": "Wikipedia — Al-Biruni", "url": "https://en.wikipedia.org/wiki/Al-Biruni" } ],
   "related": [ "e359", "e384", "e570" ]
@@ -6764,14 +6764,14 @@ window.ENRICH = {
  "e572": {
   "body": [
    "Nasir al-Din Tusi (1201–1274) was the leading scientist of the 13th century — astronomer, mathematician, philosopher and statesman. Having survived the fall of the Ismaili fortresses, he entered Mongol service and persuaded Hulagu to build the great observatory at Maragheh, the most advanced research institution of its day, with a vast library and a team of astronomers.",
-   "There he produced the Ilkhanid astronomical tables and developed the 'Tusi couple', a geometric construction for generating straight-line motion from circles that reappears, three centuries later, in the planetary models of Copernicus — a direct thread from Maragheh to the Scientific Revolution. He also wrote the standard Persian works on ethics and reformed trigonometry into an independent science."
+   "There he produced the Ilkhanid astronomical tables and developed the 'Tusi couple', a geometric construction for generating straight-line motion from circles that reappears, three centuries later, in the planetary models of Copernicus — a probable link from Maragheh to the Scientific Revolution, though how the device reached Copernicus has never been established. He also wrote the standard Persian works on ethics and reformed trigonometry into an independent science."
   ],
   "refs": [ { "label": "Ganjoor — Nasir al-Din Tusi", "url": "https://ganjoor.net/khajenasir" }, { "label": "Wikipedia — Nasir al-Din al-Tusi", "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi" } ],
   "related": [ "e370", "e573", "e574" ]
  },
  "e573": {
   "body": [
-   "Qutb al-Din Shirazi (1236–1311) was a Persian polymath, a pupil of Nasir al-Din Tusi at the Maragheh observatory, who contributed to astronomy, optics, medicine, philosophy and music. He is best known for giving — together with his colleague Kamal al-Din al-Farisi — the first broadly correct explanation of the rainbow as the result of refraction and internal reflection within raindrops.",
+   "Qutb al-Din Shirazi (1236–1311) was a Persian polymath, a pupil of Nasir al-Din Tusi at the Maragheh observatory, who contributed to astronomy, optics, medicine, philosophy and music. He is best known for giving — together with his pupil Kamal al-Din al-Farisi — one of the first broadly correct explanations of the rainbow as the result of refraction and internal reflection within raindrops, reached independently at about the same time by Theodoric of Freiberg in Europe.",
    "He wrote vast encyclopaedic works in Persian and Arabic and a celebrated commentary on Avicenna's Canon, embodying the wide and confident learning of the Ilkhanid scientific revival that followed the Mongol conquest."
   ],
   "refs": [ { "label": "Wikipedia — Qutb al-Din al-Shirazi", "url": "https://en.wikipedia.org/wiki/Qutb_al-Din_al-Shirazi" } ],
@@ -6812,7 +6812,7 @@ window.ENRICH = {
  "e578": {
   "body": [
    "Shihab al-Din Suhrawardi (1154–1191), born near Zanjan, founded the Philosophy of Illumination (hikmat al-ishraq), one of the most original currents of Islamic thought. Breaking with the Aristotelian framework, he built a metaphysics of light in which reality is graded by degrees of luminosity, consciously drawing on Platonic, Hermetic and ancient Iranian (Zoroastrian) sources.",
-   "His bold synthesis — reviving the 'wisdom of the ancient Persians' within Islamic philosophy — made powerful enemies, and he was executed at Aleppo at the age of thirty-seven, earning the name al-Maqtul, 'the martyred'. His school profoundly shaped later Iranian philosophy down to Mulla Sadra."
+   "His bold synthesis — reviving the 'wisdom of the ancient Persians' within Islamic philosophy — made powerful enemies, and he was executed at Aleppo at the age of thirty-seven, earning the name al-Maqtul, 'the slain'. His school profoundly shaped later Iranian philosophy down to Mulla Sadra."
   ],
   "refs": [ { "label": "Wikipedia — Shahab al-Din Suhrawardi", "url": "https://en.wikipedia.org/wiki/Shahab_al-Din_Suhrawardi" } ],
   "related": [ "e579", "e577" ]
@@ -6835,7 +6835,7 @@ window.ENRICH = {
  },
  "e581": {
   "body": [
-   "Ata-Malik Juvayni (1226–1283) came from a distinguished family of Persian administrators and served the Mongol Ilkhans, rising to be governor of Baghdad. He accompanied Hulagu on campaign, visited the Mongol capital of Karakorum, and witnessed the fall of the Ismaili fortress of Alamut, whose famous library he examined before it was destroyed.",
+   "Ata-Malik Juvayni (1226–1283) came from a distinguished family of Persian administrators and served the Mongol Ilkhans, rising to be governor of Baghdad. He accompanied Hulagu on campaign, visited the Mongol capital of Karakorum, and witnessed the fall of the Ismaili fortress of Alamut, whose famous library he examined, keeping some books and burning the rest as heretical.",
    "Out of this experience he wrote the Tarikh-i Jahangushay ('History of the World Conqueror'), the essential contemporary account of Genghis Khan and the Mongol devastation of Iran — a work of mingled horror, elegance and moral reflection that is both a primary source and a masterpiece of Persian literature."
   ],
   "refs": [ { "label": "Wikipedia — Ata-Malik Juvayni", "url": "https://en.wikipedia.org/wiki/Ata-Malik_Juvayni" } ],
@@ -6844,7 +6844,7 @@ window.ENRICH = {
  "e582": {
   "body": [
    "Rashid al-Din Hamadani (1247–1318) was a physician, statesman and historian who served as vizier to the Ilkhans Ghazan and Öljaitü, reforming the empire's finances and founding a great scholarly suburb at Tabriz. Of Jewish origin and a convert to Islam, he commanded an extraordinary range of learning.",
-   "At Ghazan's command he composed the Jami al-Tawarikh ('Compendium of Chronicles'), the first genuine world history — embracing the Mongols, the Turks, China, India, the Jews, the Franks and the whole Islamic world. Illustrated in his own atelier, it is a landmark of both historiography and Persian manuscript painting. Despite his services, court intrigue led to his execution in 1318."
+   "At Ghazan's command he composed the Jami al-Tawarikh ('Compendium of Chronicles'), often called the first true world history — embracing the Mongols, the Turks, China, India, the Jews, the Franks and the whole Islamic world. Illustrated in his own atelier, it is a landmark of both historiography and Persian manuscript painting. Despite his services, court intrigue led to his execution in 1318."
   ],
   "refs": [ { "label": "Wikipedia — Rashid al-Din Hamadani", "url": "https://en.wikipedia.org/wiki/Rashid_al-Din_Hamadani" } ],
   "related": [ "e372", "e373", "e581" ]
@@ -6852,8 +6852,8 @@ window.ENRICH = {
 
  "e583": {
   "body": [
-   "The Academy of Gundeshapur, in Khuzestan, was the great intellectual centre of the Sasanian Empire. Founded and expanded by kings including Shapur I and Khosrow I, it drew together Greek, Syriac, Persian and Indian learning — reinforced by Greek scholars who fled west when Justinian closed the Academy of Athens in 529 CE, and by Nestorian Christian translators.",
-   "Its teaching hospital and medical school became the most advanced in the world and the direct model for the Islamic bimaristan. When the Abbasids built Baghdad and its House of Wisdom, they drew on Gundeshapur's physicians and its tradition of translation — so that the Sasanian academy was one of the great bridges by which ancient science passed into the Islamic golden age."
+   "The Academy of Gundeshapur, in Khuzestan, was the great intellectual centre of the Sasanian Empire. Founded and expanded by kings including Shapur I and Khosrow I, it drew together Greek, Syriac, Persian and Indian learning — reinforced, according to tradition, by Greek scholars who fled east to the Persian court when Justinian closed the Academy of Athens in 529 CE, and by Nestorian Christian translators.",
+   "Its teaching hospital and medical school are often described as the most advanced in the world and the direct model for the Islamic bimaristan, though historians dispute both the existence of a formal school and its role as a model. When the Abbasids built Baghdad and its House of Wisdom, they drew on Gundeshapur's physicians and its tradition of translation — so that the Sasanian academy was one of the great bridges by which ancient science passed into the Islamic golden age."
   ],
   "refs": [ { "label": "Wikipedia — Academy of Gondishapur", "url": "https://en.wikipedia.org/wiki/Academy_of_Gondishapur" } ],
   "related": [ "e281", "e566" ]
@@ -6868,7 +6868,7 @@ window.ENRICH = {
  },
  "e585": {
   "body": [
-   "The shrine of Fatima Masumeh, sister of the eighth Shia Imam Ali al-Reza, who died at Qom in 816 CE, became the nucleus around which the holy city of Qom grew. Adorned over the centuries with a golden dome, mirror-work and tilework by successive dynasties, it is one of the most important Shia shrines in Iran.",
+   "The shrine of Fatima Masumeh, sister of the eighth Shia Imam Ali al-Reza, who died at Qom in 816 CE, became the heart of Qom — already a Shia town before her death — and made it a holy city. Adorned over the centuries with a golden dome, mirror-work and tilework by successive dynasties, it is one of the most important Shia shrines in Iran.",
    "Around it Qom developed into the foremost centre of Shia religious scholarship in the country — a city of seminaries (hawza) whose jurists have shaped Iranian religious and, in the modern era, political life more than any other place."
   ],
   "refs": [ { "label": "Wikipedia — Fatima Masumeh Shrine", "url": "https://en.wikipedia.org/wiki/Fatima_Masumeh_Shrine" } ],
@@ -6876,7 +6876,7 @@ window.ENRICH = {
  },
  "e586": {
   "body": [
-   "The shrine of Imam Reza at Mashhad grew up around the tomb of Ali al-Reza, the eighth Imam of Twelver Shi'ism, who died there in 818 CE. Over twelve centuries it expanded into the largest religious complex in the world — a vast ensemble of golden domes, courtyards, mosques, museums and seminaries covering hundreds of thousands of square metres.",
+   "The shrine of Imam Reza at Mashhad grew up around the tomb of Ali al-Reza, the eighth Imam of Twelver Shi'ism, who died there in 818 CE. Over twelve centuries it expanded into one of the largest religious complexes in the world — a vast ensemble of golden domes, courtyards, mosques, museums and seminaries covering more than a million square metres.",
    "It is the holiest site in Iran and the spiritual heart of the country, drawing more than twenty million pilgrims a year. The city of Mashhad ('place of martyrdom') takes its name and its whole existence from the shrine, which has been enriched by every dynasty from the Samanids and Timurids to the Safavids and after."
   ],
   "refs": [ { "label": "Wikipedia — Imam Reza shrine", "url": "https://en.wikipedia.org/wiki/Imam_Reza_shrine" } ],
@@ -6885,7 +6885,7 @@ window.ENRICH = {
  "e587": {
   "body": [
    "Hasan-i Sabbah (died 1124) seized the mountain fortress of Alamut in the Alborz in 1090 and founded the Nizari Ismaili state, an independent religious-political order that survived for 166 years in a scattered network of near-impregnable castles across Iran and Syria. Lacking armies to match the Seljuks, the Nizaris perfected the targeted assassination of enemy leaders by devoted agents (fida'i) — from which European legend derived the word 'Assassin'.",
-   "Alamut became famous for its library and its scholars; the great Nasir al-Din Tusi spent years there. The state's independence ended when the Mongols under Hulagu systematically reduced its fortresses in 1256, burning the library of Alamut — a blow to learning lamented even by the Mongols' own historian, Juvayni."
+   "Alamut became famous for its library and its scholars; the great Nasir al-Din Tusi spent years there. The state's independence ended when the Mongols under Hulagu systematically reduced its fortresses in 1256, burning the library of Alamut: the Mongols' own historian, Juvayni, who was with Hulagu, picked out Qur'ans, choice books and astronomical instruments and burned the rest himself as heretical works."
   ],
   "refs": [ { "label": "Wikipedia — Hassan-i Sabbah", "url": "https://en.wikipedia.org/wiki/Hassan-i_Sabbah" } ],
   "related": [ "e364", "e370", "e581" ]
@@ -6956,7 +6956,7 @@ window.ENRICH = {
  },
  "e596": {
   "body": [
-   "The Dome of Soltaniyeh is the mausoleum of the Ilkhan Öljaitü, built between 1302 and 1312 at his capital of Soltaniyeh. Its double-shell, turquoise-tiled dome rises some 50 metres — when built, the largest brick dome in the world — supported by a ring of slender minarets.",
+   "The Dome of Soltaniyeh is the mausoleum of the Ilkhan Öljaitü, built between 1302 and 1312 at his capital of Soltaniyeh. Its double-shell, turquoise-tiled dome rises some 50 metres — when built, one of the largest brick domes in the world — and is ringed by eight slender minarets.",
    "A daring feat of structural engineering, it marks a key moment in the evolution of the great dome and is regarded as a direct ancestor of later domes from the Taj Mahal to, some argue, Brunelleschi's dome in Florence. It is a UNESCO World Heritage Site and the supreme monument of Mongol-era Iran."
   ],
   "refs": [ { "label": "Wikipedia — Soltaniyeh", "url": "https://en.wikipedia.org/wiki/Soltaniyeh" } ],
@@ -6965,15 +6965,15 @@ window.ENRICH = {
  "e597": {
   "body": [
    "The shrine of Shaykh Safi al-Din at Ardabil is the ensemble of buildings raised over two centuries around the tomb of the founder of the Safavid order, and later of Shah Ismail I himself. It is a jewel-box of Safavid art — a sequence of courts, a soaring domed tomb-tower, the exquisite 'Chini-khana' (porcelain house), and some of the finest tilework, gilding and calligraphy in Iran.",
-   "The shrine was once home to the celebrated Ardabil carpets. As the spiritual cradle of the dynasty that unified Iran and made it Shia, it is both a sacred site and a masterpiece of architecture, inscribed by UNESCO as a World Heritage Site."
+   "Tradition holds that the celebrated Ardabil carpets were made for the shrine, though historians now doubt it. As the spiritual cradle of the dynasty that unified Iran and made it Shia, it is both a sacred site and a masterpiece of architecture, inscribed by UNESCO as a World Heritage Site."
   ],
   "refs": [ { "label": "Wikipedia — Ardabil Shrine", "url": "https://en.wikipedia.org/wiki/Ardabil_Shrine" } ],
   "related": [ "e588", "e606" ]
  },
  "e598": {
   "body": [
-   "The Historic Bazaar of Tabriz is one of the oldest and largest roofed commercial complexes in the world — a vast, interconnected labyrinth of brick-vaulted halls, caravanserais, mosques and schools covering a square kilometre at the heart of the city. Standing at a great crossroads of the Silk Road, Tabriz grew rich on the trade between Asia and Europe.",
-   "For centuries the bazaar was the commercial, social and political heart of northwestern Iran, and the place where Marco Polo and generations of merchants passed. Still a working marketplace, it was inscribed by UNESCO as a World Heritage Site as an outstanding example of the traditional Iranian bazaar."
+   "The Historic Bazaar of Tabriz is one of the oldest and most complete roofed commercial complexes of the Middle East — a vast, interconnected labyrinth of brick-vaulted halls, caravanserais, mosques and schools covering some 29 hectares at the heart of the city. Standing at a great crossroads of the Silk Road, Tabriz grew rich on the trade between Asia and Europe.",
+   "For centuries the bazaar was the commercial, social and political heart of northwestern Iran, the haunt of generations of merchants, and a market Marco Polo described and claimed to have passed through. Still a working marketplace, it was inscribed by UNESCO as a World Heritage Site as an outstanding example of the traditional Iranian bazaar."
   ],
   "refs": [ { "label": "Wikipedia — Bazaar of Tabriz", "url": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz" } ],
   "related": [ "e420" ]
@@ -6997,7 +6997,7 @@ window.ENRICH = {
  "e601": {
   "body": [
    "The Persian garden — the chahar bagh, or 'four gardens' divided by water channels into quarters — is one of Iran's most far-reaching contributions to world culture. Its earliest known example is the royal garden of Cyrus the Great at Pasargadae in the 6th century BCE, whose stone watercourses still trace the fourfold plan.",
-   "The ideal of the walled garden of water, shade, fruit and symmetry — the Old Persian pairi-daeza that gave Greek, and then every European language, the word 'paradise' — spread with Iranian influence across the Islamic world and beyond, shaping the gardens of the Alhambra, the Taj Mahal and Mughal India. Nine historic Persian gardens are jointly inscribed by UNESCO as a World Heritage Site."
+   "The ideal of the walled garden of water, shade, fruit and symmetry — the Avestan pairi-daeza (Old Persian paridaida-) that gave Greek, and then every European language, the word 'paradise' — spread with Iranian influence across the Islamic world and beyond, shaping the gardens of the Alhambra, the Taj Mahal and Mughal India. Nine historic Persian gardens are jointly inscribed by UNESCO as a World Heritage Site."
   ],
   "refs": [ { "label": "Wikipedia — Persian garden", "url": "https://en.wikipedia.org/wiki/Persian_garden" } ],
   "related": [ "e070" ]
@@ -7028,7 +7028,7 @@ window.ENRICH = {
  },
  "e605": {
   "body": [
-   "Persian miniature painting reached its height in the royal manuscript workshops of the Timurid and early Safavid courts, above all at Herat and Tabriz in the 15th and 16th centuries. Its supreme master was Kamal al-Din Bihzad (c. 1450–1535), whose luminous, finely composed illustrations of the Shahnameh, Nizami and the chronicles set the standard for all who followed.",
+   "Persian miniature painting reached its height in the royal manuscript workshops of the Timurid and early Safavid courts, above all at Herat and Tabriz in the 15th and 16th centuries. Its supreme master was Kamal al-Din Bihzad (c. 1455/60–1535), whose luminous, finely composed illustrations of Sa'di, Nizami and the chronicles set the standard for all who followed.",
    "In jewel-like colour and exquisite detail, these paintings — bound within books of poetry and history — are among the glories of world art. The tradition spread from Iran to Mughal India and Ottoman Turkey, and the Persian miniature is recognized by UNESCO as part of the intangible cultural heritage of humanity."
   ],
   "refs": [ { "label": "Wikipedia — Persian miniature", "url": "https://en.wikipedia.org/wiki/Persian_miniature" } ],
@@ -7037,7 +7037,7 @@ window.ENRICH = {
  "e606": {
   "body": [
    "The Ardabil Carpet, woven in 1539–1540, is the most famous carpet in the world — a vast masterpiece (originally a pair) made for the shrine of Shaykh Safi al-Din at Ardabil. Its central medallion radiating mosque-lamps and intricate arabesques across a deep indigo field, and its inscription with a couplet of Hafez and the weaver's name, make it the supreme example of the Persian court carpet.",
-   "It crowns an art in which Iran has led the world for over two and a half millennia — from the ancient Pazyryk carpet frozen in a Siberian tomb to the great Safavid workshops. The main Ardabil carpet is a treasured centrepiece of the Victoria and Albert Museum in London."
+   "It crowns a tradition of pile weaving more than two millennia old — from the ancient Pazyryk carpet frozen in a Siberian tomb (whether it was woven in Iran, Armenia or Central Asia is debated) to the great Safavid workshops. The main Ardabil carpet is a treasured centrepiece of the Victoria and Albert Museum in London."
   ],
   "refs": [ { "label": "Wikipedia — Ardabil Carpet", "url": "https://en.wikipedia.org/wiki/Ardabil_Carpet" } ],
   "related": [ "e597", "e624" ]
@@ -7125,7 +7125,7 @@ window.ENRICH = {
  "e617": {
   "body": [
    "The Asiatic lion once roamed across the Iranian plateau and became the supreme royal emblem of Persia. Lions appear fighting the king in the great reliefs of Persepolis, guard thrones and gateways, and stride across Sasanian silver and Persian carpets as a symbol of sovereignty and courage.",
-   "In later centuries the lion was joined to a rising sun to form the Shir-o-Khorshid ('Lion and Sun'), the national emblem of Iran for some five hundred years, on flags, coins and orders of merit. The lion itself was hunted to extinction in Iran by the early 20th century, but as a symbol it remains inseparable from Iranian identity."
+   "In later centuries the lion was joined to a rising sun to form the Shir-o-Khorshid ('Lion and Sun'), an emblem in use from the 13th century and the official emblem of the Iranian state from the Qajar period until 1979, on flags, coins and orders of merit. The lion itself was hunted to extinction in Iran by the mid-20th century (the last records date from the 1940s), but as a symbol it remains inseparable from Iranian identity."
   ],
   "refs": [ { "label": "Wikipedia — Lion and Sun", "url": "https://en.wikipedia.org/wiki/Lion_and_Sun" } ],
   "related": [ "e076", "e618" ]
@@ -7148,7 +7148,7 @@ window.ENRICH = {
  },
  "e620": {
   "body": [
-   "When the Sasanian Empire fell to the Arab conquest, communities of Zoroastrians who would not abandon their faith eventually sailed east and settled on the coast of Gujarat in India, where they became known as the Parsis ('Persians'). There they preserved the religion, calendar and sacred fires of Sasanian Iran down the centuries.",
+   "When the Sasanian Empire fell to the Arab conquest, communities of Zoroastrians who would not abandon their faith eventually sailed east and settled on the coast of Gujarat in India — when is uncertain: dates of 716, 785 and 936 have all been derived from the Qissa-i Sanjan, a traditional account written down only in 1599 — where they became known as the Parsis ('Persians'). There they preserved the religion, calendar and sacred fires of Sasanian Iran down the centuries.",
    "Small in number but extraordinarily influential, the Parsis rose to prominence in commerce, industry and the professions in India — the Tata family among them — while keeping alive, in exile, one of the world's oldest living religions. They are a living link to the Zoroastrian Iran that the conquest swept away at home."
   ],
   "refs": [ { "label": "Wikipedia — Parsis", "url": "https://en.wikipedia.org/wiki/Parsis" } ],
@@ -7164,7 +7164,7 @@ window.ENRICH = {
  },
  "e622": {
   "body": [
-   "For nearly a thousand years, from roughly the 10th to the 19th century, Persian was a world language — the language of high culture, poetry, administration and diplomacy across an immense swathe of Asia far beyond Iran's borders. It was the court language of the Ottoman Empire's chancery, the official language of Mughal India down to the 1830s, and the cultured tongue of the Central Asian khanates.",
+   "For nearly a thousand years, from roughly the 10th to the 19th century, Persian was a world language — the language of high culture, poetry, administration and diplomacy across an immense swathe of Asia far beyond Iran's borders. It was a language of court culture and literature in the Ottoman Empire, the official language of Mughal India down to the 1830s, and the cultured tongue of the Central Asian khanates.",
    "From Bosnia to Bengal, poets, scholars and statesmen wrote in Persian and modelled their work on Ferdowsi, Sa'di, Hafez and Jami. This 'Persianate world' carried Iranian literature, aesthetics and ideas of kingship and refinement across continents — one of the most remarkable examples of cultural influence in world history."
   ],
   "refs": [ { "label": "Wikipedia — Persianate society", "url": "https://en.wikipedia.org/wiki/Persianate_society" } ],
@@ -7172,7 +7172,7 @@ window.ENRICH = {
  },
  "e623": {
   "body": [
-   "When Ibn Sina's Canon of Medicine was translated into Latin in the 12th century, it became the single most important medical textbook in Europe. For some five hundred years it was a required text in the universities of Salerno, Montpellier, Bologna and Padua, printed in dozens of editions after the invention of printing.",
+   "When Ibn Sina's Canon of Medicine was translated into Latin in the 12th century, it became the single most important medical textbook in Europe. From the 14th century it was taught in universities such as Montpellier, Bologna and Padua (where it was still read in the early 18th century), and it was printed in dozens of editions after the invention of printing.",
    "Thus the physicians of the European Renaissance learned the foundations of their art from a scholar born near Bukhara — one of the clearest examples of the debt that European science owed to the Islamic and Iranian golden age. Avicenna's name was honoured in the West alongside Galen and Hippocrates."
   ],
   "refs": [ { "label": "Wikipedia — The Canon of Medicine", "url": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine" } ],
@@ -7180,8 +7180,8 @@ window.ENRICH = {
  },
  "e624": {
   "body": [
-   "So prized were Persian and other Oriental carpets in Renaissance and early-modern Europe that they became a symbol of wealth and refinement, too precious to walk on and instead draped over tables and balconies. They appear so often in European paintings that art historians name whole types of carpet after the painters who depicted them — 'Holbein', 'Lotto' and 'Bellini' carpets.",
-   "In the works of Holbein, Lotto, Memling and Vermeer, a Persian carpet signals status, luxury and the long reach of trade with the East. Their silent, repeated presence is a measure of the artistic prestige that Iran held in the imagination of Europe long before most Europeans had ever seen the country."
+   "So prized were Persian and other Oriental carpets in Renaissance and early-modern Europe that they became a symbol of wealth and refinement, too precious to walk on and instead draped over tables and balconies. They appear so often in European paintings that art historians name whole types of carpet after the painters who depicted them — 'Holbein', 'Lotto' and 'Bellini' carpets, all of them Anatolian types; Persian carpets join them in paintings from the late 16th century.",
+   "In the works of Holbein, Lotto and Memling an Anatolian carpet (Memling's possibly Armenian), and in those of 17th-century painters such as Terborch and Vermeer often a Persian one, signals status, luxury and the long reach of trade with the East. Their silent, repeated presence is a measure of the artistic prestige that the East, Iran among it, held in the imagination of Europe long before most Europeans had ever seen the country."
   ],
   "refs": [ { "label": "Wikipedia — Oriental carpets in Renaissance painting", "url": "https://en.wikipedia.org/wiki/Oriental_carpets_in_Renaissance_painting" } ],
   "related": [ "e606", "e622" ]
@@ -7362,7 +7362,7 @@ window.ENRICH = {
  "e643": {
   "body": [
    "Abu Omar Baha al-Din Osman ibn Omar Mokhtari Ghaznavi was born around 1074, most likely at Ghazna, capital of the Ghaznavid empire. He served a succession of patrons, including the Qarakhanids, the Seljuqs of Kerman, and an Ismaili ruler of Tabas.",
-   "His poetry is noted for its detailed, extended descriptions and its fondness for literary riddles (loghaz). Besides his divan of qasidas he composed the epic romance Shahryar-nama and the Hunar-nama, the latter written at Tabas between about 1105 and 1113.",
+   "His poetry is noted for its detailed, extended descriptions and its fondness for literary riddles (loghaz). Besides his divan of qasidas he composed the Hunar-nama, written at Tabas between about 1105 and 1113, and is thought to have composed the epic romance Shahryar-nama.",
    "A great admirer of Mas'ud Sa'd Salman, he carried the ornate Ghaznavid panegyric manner into the early twelfth century. He died around 1118."
   ],
   "refs": [ { "label": "Ganjoor — Osman Mokhtari", "url": "https://ganjoor.net/mokhtari" }, { "label": "Wikipedia — Osman Mokhtari", "url": "https://en.wikipedia.org/wiki/Uthman_Mukhtari" } ],
@@ -7691,7 +7691,7 @@ window.ENRICH = {
  },
  "e678": {
   "body": [
-   "Kamal al-Din Ali Mohtasham Kashani (c. 1528–1588) spent his entire life in Kashan, a contemporary of Shah Tahmasp I. Trained in his family's textile trade, he became a polished court panegyrist who also composed accomplished love poetry.",
+   "Kamal al-Din Ali Mohtasham Kashani (born c. 1500 or c. 1528 — sources differ — died 1588) spent his entire life in Kashan, a contemporary of Shah Tahmasp I. Trained in his family's textile trade, he became a polished court panegyrist who also composed accomplished love poetry.",
    "His enduring fame rests almost entirely on a single poem: the twelve-strophe elegy (davazdah-band) mourning the martyrdom of Imam Husayn and his companions at Karbala. Composed as Safavid Iran consolidated Twelver Shi'ism, it became the archetype of the Persian marsiya and remains the most recited mourning poem of Ashura, its verses printed on banners that drape whole cities.",
    "He left a large divan, but it is as the founder of a whole tradition of religious elegy that Mohtasham is remembered. He died in Kashan around 1588 and is buried there."
   ],
@@ -7751,7 +7751,7 @@ window.ENRICH = {
   "body": [
    "Mirza Habibollah Shirazi, known as Qa'ani (1808–1854), was born in Shiraz and lost his father young, coming under the patronage of the city's Qajar governor, who bestowed his pen name. He studied Arabic, Persian letters and philosophy, acquired some French and English, and rose to be the foremost poet of the Qajar court.",
    "A central figure of the Bazgasht-e adabi, Qa'ani was above all a master of the qasida and tarkib-band, admired for dazzling verbal music, inventive imagery and sheer fluency; his divan runs to more than twenty thousand verses. His strophic elegy beginning 'Barkhez o bia' is a landmark of Persian lament.",
-   "He eventually earned the title Malik al-shu'ara (king of poets) under Nasir al-Din Shah. He died in Rey, near Tehran, in 1854."
+   "He received the titles Mojtahed al-sho'ara from Fath-Ali Shah and Hassan al-Ajam ('the Hassan of the Persians') from Mohammad Shah. He died in Rey, near Tehran, in 1854."
   ],
   "refs": [ { "label": "Ganjoor — Qa'ani Shirazi", "url": "https://ganjoor.net/ghaani" }, { "label": "Wikipedia — Qa'ani Shirazi", "url": "https://en.wikipedia.org/wiki/Qaani" } ],
   "related": [ "e683", "e685" ],
@@ -7770,7 +7770,7 @@ window.ENRICH = {
  "e686": {
   "body": [
    "Sayyid Abd al-Wahhab Neshat Esfahani (1759–1829) was born in Isfahan into a well-placed family and became both a high official and a leading literary figure of the early Qajar era. A champion of the Bazgasht-e adabi, he hosted an influential literary circle and was admired as a stylist in both verse and chancery prose.",
-   "In 1821 Fath-Ali Shah, imitating European practice, created the Ministry of Foreign Affairs and made Neshat its first head; in his last years he acted as the shah's de facto chief minister. He thus united the roles of poet laureate and statesman.",
+   "In 1821 Fath-Ali Shah, imitating European practice, created the Ministry of Foreign Affairs and made Neshat its first head; in his last years he acted as the shah's de facto chief minister. He thus united the roles of prominent court poet and statesman.",
    "His divan and polished prose epistles exemplify the return movement's cultivation of classical elegance. He died of tuberculosis in Tehran in 1829."
   ],
   "refs": [ { "label": "Ganjoor — Neshat Esfahani", "url": "https://ganjoor.net/neshat" }, { "label": "Wikipedia — Neshat Esfahani", "url": "https://en.wikipedia.org/wiki/Neshat_Esfahani" } ],

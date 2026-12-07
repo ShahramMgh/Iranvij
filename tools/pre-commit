@@ -1,5 +1,6 @@
 #!/bin/sh
-# histoviz pre-commit: run the data-integrity checks when a commit touches the data.
+# histoviz pre-commit: when a commit touches the data, log the changed pages
+# (tools/updates.js) and run the data-integrity checks.
 # Install: cp tools/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
 # Skip once (not recommended): git commit --no-verify
 DATA='^js/((data|enrich|dynasties|peoples|topics|trees|world|tours|coins|i18n)|fa/[a-z]+)\.js$'
@@ -8,6 +9,8 @@ if git diff --cached --name-only --diff-filter=ACM | grep -Eq "$DATA"; then
   # check the staged versions, not whatever is in the working tree
   tmp=$(mktemp -d) || exit 1
   trap 'rm -rf "$tmp"' EXIT
+  # the "latest updates" log on the home page (adds and stages js/updates.js)
+  node tools/updates.js || { echo "pre-commit: tools/updates.js failed; commit stopped."; exit 1; }
   git checkout-index --prefix="$tmp/" -a || exit 1
   node "$tmp/tools/check-data.js" || { echo; echo "pre-commit: data check failed; commit stopped."; exit 1; }
 fi

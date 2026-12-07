@@ -189,6 +189,8 @@ var D = {
 "Signing in, adding events and managing your content all happen inside the interactive atlas.":"ورود، افزودن رویداد و سامان دادن به نوشته‌ها همه در اطلس میان‌کنشی انجام می‌شود.",
  "borders ©":"مرزها ©",
  "Numerical":"شمارشی","Undetermined":"ناروشن","D (hapax)":"D (تک‌کاربرد)","Search M288, cereals, vessel…":"جست‌وجو: M288، دانه‌ها، ظرف…",
+ "Living archive":"بایگانی زنده","What’s new in the atlas":"تازه‌های اطلس","News":"خبرها","Latest updates":"تازه‌ترین دگرگونی‌ها",
+"Every page that is added, corrected or translated is listed here, day by day.":"هر برگه‌ای که افزوده، درست یا به فارسی برگردانده می‌شود، روز به روز اینجا می‌آید.",
  "Page texts are in English for now.":"نوشته‌های این برگه هنوز به انگلیسی است.",
  "Entry texts are in English for now.":"نوشتارها هنوز به انگلیسی است."
 };
