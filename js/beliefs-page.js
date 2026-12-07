@@ -43,6 +43,13 @@
   }
   var yr = function (y) { return y < 0 ? num(-y) + " " + L.bce : y === NOW ? L.today : num(y) + (y < 1000 ? " " + L.ce : ""); };
 
+  /* the small box shown on hover or keyboard focus: dates and a one-line description */
+  function tip(b) {
+    var line = b.tip || b.sub;
+    return '<span class="bl-tip" dir="' + (fa ? "rtl" : "ltr") + '" role="tooltip">' +
+      '<b>' + esc(b.span) + '</b>' + (line ? '<span>' + esc(line) + '</span>' : '') + '</span>';
+  }
+
   function chart() {
     var ticks = [-10000, -5000, -3000, -1000, 1, 651, 1000, 1500, NOW];
     var h = '<div class="bl-axis" aria-hidden="true">' + ticks.map(function (y) {
@@ -53,7 +60,7 @@
       var x0 = tx(b.from), x1 = tx(b.to == null ? NOW : b.to);
       return '<li><a href="#' + esc(b.id) + '" class="bl-bar' + (b.fuzzy ? ' fuzzy' : '') + (b.to == null ? ' alive' : '') + '" style="--x0:' +
         (x0 * 100).toFixed(2) + '%;--w:' + (Math.max(.012, x1 - x0) * 100).toFixed(2) + '%;--c:' + esc(b.color || "#7A4E1E") + '">' +
-        '<span class="bl-bar-l">' + esc(b.name) + '</span></a></li>';
+        '<span class="bl-bar-l">' + esc(b.name) + '</span>' + tip(b) + '</a></li>';
     }).join("") + '</ol>';
     return h;
   }
@@ -94,6 +101,18 @@
     var hero = document.getElementById("blHero");
     if (hero) hero.innerHTML = '<p class="bl-note">' + L.note + '</p><h1 class="el-title">' + L.title + '<span>' + L.sub + '</span></h1><p class="el-lead">' + L.lead + '</p>' +
       '<figure class="bl-chart"><figcaption><b>' + L.chart + '</b> ' + L.chartNote + '</figcaption>' + chart() + '</figure>';
+    /* keep the hover box near the pointer along long bars, and inside the chart */
+    var bars = hero && hero.querySelector(".bl-bars");
+    if (bars) {
+      var place = function (bar, px) {
+        var t = bar.querySelector(".bl-tip"); if (!t) return;
+        var c = bars.getBoundingClientRect(), r = bar.getBoundingClientRect(), w = t.offsetWidth;
+        var x = Math.max(c.left, Math.min(c.right - w, px - w / 2));
+        t.style.left = (x - r.left) + "px";
+      };
+      bars.addEventListener("pointermove", function (e) { var a = e.target.closest(".bl-bar"); if (a) place(a, e.clientX); });
+      bars.addEventListener("focusin", function (e) { var a = e.target.closest(".bl-bar"); if (a) { var r = a.getBoundingClientRect(); place(a, r.left + r.width / 2); } });
+    }
     var list = document.getElementById("blList"); if (!list) return;
     list.innerHTML = '<aside class="bl-method"><h2>' + L.method + '</h2><p>' + L.methodP + '</p></aside>' + B.map(faith).join("");
     list.addEventListener("click", function (e) {

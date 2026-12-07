@@ -903,6 +903,15 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .bl-bar.alive.fuzzy{background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--c) 70%,#fff 12%) 22%,color-mix(in srgb,var(--c) 70%,#fff 12%) 88%,color-mix(in srgb,var(--c) 30%,transparent))}
 .bl-hero .el-title span{display:block;font-size:.42em;line-height:1.25;margin-top:.7rem}
 .bl-bar:hover,.bl-bar:focus-visible{filter:brightness(1.25)}
+/* hover box: dates + one line, above the bar; js/beliefs-page.js keeps it under the pointer */
+.bl-tip{position:absolute;bottom:calc(100% + 7px);left:0;z-index:5;width:max-content;max-width:min(21rem,80vw);
+  padding:.45rem .65rem;border-radius:var(--r-md);background:#0c1430;border:1px solid var(--glaze-line);
+  box-shadow:0 6px 18px rgba(0,0,0,.45);font:400 .76rem/1.45 var(--ui);color:var(--on-glaze-muted);
+  opacity:0;visibility:hidden;transform:translateY(3px);transition:opacity .12s ease,transform .12s ease,visibility 0s .12s;pointer-events:none}
+.bl-tip b{display:block;font-weight:600;color:var(--on-glaze);margin-bottom:.15rem}
+.bl-bar:hover .bl-tip,.bl-bar:focus-visible .bl-tip{opacity:1;visibility:visible;transform:none;transition:opacity .12s ease,transform .12s ease}
+.bl-bar:hover,.bl-bar:focus-visible{z-index:4}
+@media (prefers-reduced-motion:reduce){.bl-tip{transition:none}}
 .bl-bar-l{position:absolute;left:calc(100% + .5rem);top:50%;transform:translateY(-50%);white-space:nowrap;
   font:500 .8rem/1 var(--ui);color:var(--on-glaze)}
 .bl-bars li:nth-last-child(-n+5) .bl-bar-l,.bl-bar.alive .bl-bar-l{left:auto;right:calc(100% + .5rem)}

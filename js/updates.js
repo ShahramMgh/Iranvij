@@ -1,7 +1,7 @@
 /* histoviz — latest updates, newest first. Written by tools/updates.js at each commit;
    d date · k added|edited|verified|translated · ref atlas page · t/tf title · n/nf note · c count (summary line). */
 window.UPDATES = [
-{"d":"2026-12-07","k":"edited","ref":"topic=islam","t":"Islam","tf":"اسلام","n":"Islam entry: subtitle removed","nf":"زیرعنوان جستار اسلام برداشته شد"},
+{"d":"2026-12-07","k":"edited","ref":"topic=islam","t":"Islam","tf":"اسلام"},
 {"d":"2026-12-07","k":"edited","ref":"topic=mazdakism","t":"Mazdak and the Mazdakites","tf":"مزدک و مزدکیان","n":"Islam added to the beliefs of Iran, briefly","nf":"اسلام، کوتاه، به باورهای ایران افزوده شد"},
 {"d":"2026-12-07","k":"edited","ref":"topic=zoroastrianism","t":"Zoroastrianism","tf":"آیین زرتشتی","n":"Islam added to the beliefs of Iran, briefly","nf":"اسلام، کوتاه، به باورهای ایران افزوده شد"},
 {"d":"2026-12-07","k":"edited","ref":"full=e416","t":"Abu Ishaq Inju, Injuid Ruler of Fars","tf":"ابواسحاق اینجو، فرمانروای اینجویی فارس","n":"Duplicate entries merged; rulers dated by their reign; debated dates marked","nf":"جستارهای تکراری یکی شدند؛ فرمانروایان با سال‌های فرمانروایی؛ تاریخ‌های جای گفت‌وگو نشان داده شدند"},
