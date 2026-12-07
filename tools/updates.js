@@ -11,7 +11,7 @@
 const fs = require("fs"), vm = require("vm"), { execSync } = require("child_process");
 const OUT = "js/updates.js", MAX = 3000;
 const git = a => { try { return execSync("git " + a, { encoding: "utf8", maxBuffer: 64 << 20, stdio: ["ignore", "pipe", "ignore"] }); } catch (e) { return null; } };
-const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "topics.js", "fa/ev.js", "fa/enrich.js", "fa/dynasties.js", "fa/peoples.js", "fa/topics.js"];
+const FILES = ["data.js", "enrich.js", "dynasties.js", "peoples.js", "beliefs.js", "topics.js", "fa/ev.js", "fa/enrich.js", "fa/dynasties.js", "fa/peoples.js", "fa/topics.js", "fa/beliefs.js"];
 function load(rev) {   // rev: "HEAD" or "" (the index)
   const w = { HV: {}, HV_LANG: "en" };
   const ctx = vm.createContext({ window: w, console: { log() {}, warn() {} }, document: { documentElement: { classList: { add() {} } } }, location: { search: "", hash: "" } });
@@ -20,7 +20,8 @@ function load(rev) {   // rev: "HEAD" or "" (the index)
   const put = (ref, t, tf, en, fa) => items[ref] = { t, tf, en: JSON.stringify(en), fa: JSON.stringify(fa || null) };
   (w.EV || []).forEach(v => put("full=" + v.id, v.t, w.FA_EV && w.FA_EV[v.id] && w.FA_EV[v.id].t, [v, w.ENRICH && w.ENRICH[v.id]],
     [w.FA_EV && w.FA_EV[v.id], w.FA_ENRICH && w.FA_ENRICH[v.id]]));
-  (w.TOPICS || []).forEach(t => put("topic=" + t.id, t.name, (w.FA_TOPICS && w.FA_TOPICS[t.id] && w.FA_TOPICS[t.id].name) || t.fa, t, w.FA_TOPICS && w.FA_TOPICS[t.id]));
+  (w.TOPICS || []).forEach(t => { const F = t.kind === "belief" ? w.FA_BELIEFS : w.FA_TOPICS;   // belief pages: js/beliefs.js
+    put("topic=" + t.id, t.name, (F && F[t.id] && F[t.id].name) || t.fa, t, F && F[t.id]); });
   (w.PEOPLES || []).forEach(p => put("people=" + p.id, p.name, (w.FA_PEOPLES && w.FA_PEOPLES[p.id] && w.FA_PEOPLES[p.id].name) || p.nameFa, p, w.FA_PEOPLES && w.FA_PEOPLES[p.id]));
   (w.DYNASTIES || []).forEach(d => put("kingdom=" + d.id, d.name, w.FA_DYNASTIES && w.FA_DYNASTIES[d.id] && w.FA_DYNASTIES[d.id].name, d, w.FA_DYNASTIES && w.FA_DYNASTIES[d.id]));
   return items;

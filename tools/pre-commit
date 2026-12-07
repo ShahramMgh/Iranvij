@@ -3,7 +3,7 @@
 # (tools/updates.js) and run the data-integrity checks.
 # Install: cp tools/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
 # Skip once (not recommended): git commit --no-verify
-DATA='^js/((data|enrich|dynasties|peoples|topics|trees|world|tours|coins|i18n)|fa/[a-z]+)\.js$'
+DATA='^js/((data|enrich|dynasties|peoples|beliefs|topics|trees|world|tours|coins|i18n)|fa/[a-z]+)\.js$'
 if git diff --cached --name-only --diff-filter=ACM | grep -Eq "$DATA"; then
   if ! command -v node >/dev/null 2>&1; then echo "pre-commit: node not found, data check skipped"; exit 0; fi
   # check the staged versions, not whatever is in the working tree

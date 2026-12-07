@@ -58,7 +58,7 @@ var D = {
  "Year snapshot":"نمای یک سال","Reigned":"فرمانروایی کرد","debated or indirect link":"پیوند ناروشن یا با میانجی","reigned":"به فرمانروایی رسید",
  "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"گشودن برگه",
  "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن نوشتار","‹ Previous":"پیشین ›","Next ›":"پسین ‹","Finish":"پایان",
- "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
+ "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Beliefs":"باورها","In context":"زمان و جا","When":"کی","Where":"کجا","Kingdom":"پادشاهی","Reign":"فرمانروایی","Earlier in this kingdom":"پیش‌تر در همین پادشاهی","Later in this kingdom":"پس‌تر در همین پادشاهی","At the same time":"در همان روزگار","In Iran and its neighbours":"در ایران و همسایگانش","See this year across Iran and the world":"این سال را در ایران و جهان ببینید","less than a year":"کمتر از یک سال","faiths of Iran, from prehistory on":"باورهای ایران، از پیش از تاریخ به این سو","Belief":"باور","All the beliefs of Iran, on one page":"همهٔ باورهای ایران در یک برگه","Beliefs of Iran":"باورهای ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
  /* home and Elamite reference pages */
  "Atlas":"اطلس","About":"درباره","Reference":"بنمایه","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
  "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"رفتن به اطلس ←",
@@ -263,6 +263,9 @@ var PATTERNS = [
   [/^The Iranian Heritage — interactive atlas · (.+)$/, function (m) { return "یادگار ایران — اطلس میان‌کنشی · " + m[1]; }],
   [/^(\d+) CE[–-]now$/, function (m) { return digits(m[1]) + " م. تا امروز"; }],
   [/^((?:c\. )?[\d,]+(?: [–-] [\d,]+)? (?:BCE|CE)) · (.+)$/, function (m) { return faDate(m[1]) + " · " + m[2]; }],
+  [/^(about )?([\d,]+) years ago$/, function (m) { return (m[1] ? "حدود " : "") + digits(m[2]) + " سال پیش"; }],
+  [/^about (\d+) years?$/, function (m) { return "حدود " + digits(m[1]) + " سال"; }],
+  [/^([\d.]+)° ([NS]), ([\d.]+)° ([EW])$/, function (m) { return digits(m[1]) + "° " + (m[2] === "N" ? "شمالی" : "جنوبی") + "، " + digits(m[3]) + "° " + (m[4] === "E" ? "خاوری" : "باختری"); }],
   [/^Capital: (.+)$/, function (m) { return "پایتخت: " + m[1]; }],
   [/^The (.+) and its reach · via Wikimedia Commons$/, function (m) { return m[1] + " و گسترهٔ آن · ویکی‌انبار"; }],
   [/^Nothing recorded this close to (.+)\.$/, function (m) { return "در این نزدیکیِ " + faDate(m[1]) + " چیزی ثبت نشده است."; }],

@@ -2,7 +2,7 @@
    histoviz — Persian content overlay.
    In Persian mode (window.HV_LANG === "fa") the files in js/fa/ define
    FA_EV, FA_DYNASTIES, FA_PEOPLES, FA_PEOPLES_INTRO, FA_PEOPLE_GROUPS,
-   FA_PEOPLE_PLACES, FA_TOPICS, FA_TREES, FA_TOURS, FA_COIN_WALL and (lazily, with the enrichment) FA_ENRICH.
+   FA_PEOPLE_PLACES, FA_TOPICS, FA_BELIEFS, FA_TREES, FA_TOURS, FA_COIN_WALL and (lazily, with the enrichment) FA_ENRICH.
    Each mirrors the structure of the English data it translates: objects by
    key, arrays by position, strings replaced. Anything not translated stays
    English. The English title, place and caption of every entry are kept in
@@ -48,6 +48,8 @@
   if (W.PEOPLES_INTRO && W.FA_PEOPLES_INTRO) merge(W.PEOPLES_INTRO, W.FA_PEOPLES_INTRO);
   if (W.PEOPLE_PLACES && W.FA_PEOPLE_PLACES) merge(W.PEOPLE_PLACES, W.FA_PEOPLE_PLACES);
   if (W.COIN_WALL && W.FA_COIN_WALL) merge(W.COIN_WALL, W.FA_COIN_WALL);
-  byKey(W.TOPICS, W.FA_TOPICS);
+  /* belief pages have their own overlay (js/fa/beliefs.js); the old theme pages they replaced must not leak in */
+  byKey(W.TOPICS && W.TOPICS.filter(function (t) { return t.kind !== "belief"; }), W.FA_TOPICS);
+  byKey(W.BELIEFS, W.FA_BELIEFS);
   if (W.TREES && W.FA_TREES) Object.keys(W.FA_TREES).forEach(function (k) { if (W.TREES[k]) merge(W.TREES[k], W.FA_TREES[k]); });
 })();

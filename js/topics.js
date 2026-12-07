@@ -15,6 +15,7 @@ window.TOPIC_KINDS=[
   {key:"theme", label:"Themes",        sub:"faith, trade, land and letters"},
   {key:"inscription", label:"Inscriptions", sub:"the kings' own words in stone"},
   {key:"people", label:"People",       sub:"lives across the centuries"},
+  {key:"belief", label:"Beliefs",      sub:"faiths of Iran, from prehistory on"},
 ];
 
 window.TOPICS=[
@@ -156,25 +157,6 @@ window.TOPICS=[
        "Genghis Khan took the city in 1220, but the 12th-century Kalyan minaret survived. Bukhara recovered as the capital of later khanates and of the Emirate of Bukhara, and kept its Persian-speaking scholarly culture into modern times.[1]"],
  refs:[W("Bukhara"),U(602,"Historic Centre of Bukhara")]},
 /* ---------------- Themes ---------------- */
-{id:"zoroastrianism",kind:"theme",name:"Zoroastrianism",fa:"آیین زرتشتی",sub:"The ancient faith of Iran",
- kw:"Zoroast|Zarathust|Avesta|fire temple|Fire Temple|Kartir|Kerdir|Anahita|Mithra|Ahura|Atash|Mazdak",color:"#B5722A",
- facts:[["Founder","Zarathustra (Zoroaster)"],["Scripture","the Avesta; the Gathas are its oldest part"],["State religion","Sasanian empire"],["Today","Iran (Yazd, Kerman, Tehran), Parsis of India, diaspora"]],
- img:{file:"Faravahar_on_Fire_Temple,_Yazd.jpg",credit:"The winged Faravahar on the fire temple of Yazd"},
- gallery:[{file:"Zoroastrian_Fire_Temple,_Yazd_(2).jpg",credit:"The Atash Behram fire temple of Yazd"}],
- body:["Zoroastrianism grew from the teaching of Zarathustra, a priest-poet whose hymns, the Gathas, are composed in Old Avestan. Their language suggests a date well before the Persian empire, perhaps late in the second millennium BCE, though the question is still debated. At their heart is Ahura Mazda, the Wise Lord, and the choice every person makes between asha, truth and order, and druj, the lie.[1,2]",
-       "The Achaemenid kings invoked Ahuramazda in their inscriptions, and under the Sasanians a Zoroastrian church became a pillar of the state: high priests such as Kartir shaped its doctrine, fire temples were endowed across the empire, and the Avesta was finally written down in a script invented for the purpose.[1,2]",
-       "After the Arab conquest the faith slowly became a minority. Communities endured in Yazd and Kerman, and groups who migrated to Gujarat became the Parsis of India. Much of Iran's living culture — Nowruz, Yalda, Chaharshanbe Suri, the reverence for fire, water and light — carries its imprint.[1]"],
- refs:[W("Zoroastrianism"),W("Avesta")]},
-
-{id:"manichaeism",kind:"theme",name:"Manichaeism",fa:"آیین مانی",sub:"A world religion born in Sasanian Iran",
- kw:"\\bMani\\b|Manich",color:"#5B4B8A",
- facts:[["Founder","Mani (216 – c. 274/277 CE)"],["Born","near Seleucia-Ctesiphon, in a Parthian family"],["Spread","from the Roman west to China"],["Known for","dualism of Light and Darkness; illuminated books"]],
- img:{file:"Seal_of_Mani_(cleaned_up)._Seal_with_figure_of_Mani,_possibly_3rd_century_CE,_possibly_Irak._Cabinet_des_Médailles,_Paris.jpg",credit:"Rock-crystal seal with the figure of Mani, probably 3rd century"},
- body:["Mani was born in 216 near the Sasanian capital to a family of Parthian descent and grew up in a Judaeo-Christian baptist community. He came to see himself as the last in a line of prophets after Zoroaster, the Buddha and Jesus, and preached a religion of two principles, Light and Darkness, mixed in the world and to be separated again.[1,2]",
-       "Shapur I received him and allowed him to preach; Mani dedicated to the king a book in Middle Persian, the Shabuhragan. Under Bahram I the Zoroastrian priesthood led by Kartir turned against him, and Mani died in prison around 274–277.[1,2]",
-       "His church nevertheless spread astonishingly far. Augustine of Hippo was a Manichaean for nine years before becoming Christian, and in 762 the Uyghur khagan made it the state religion of his realm. In Persian tradition Mani is remembered above all as a peerless painter, and his illuminated book, the Arzhang, became proverbial.[1,2]"],
- refs:[W("Manichaeism"),W("Mani (prophet)")]},
-
 {id:"silkroad",kind:"theme",name:"The Silk Road",fa:"راه ابریشم",sub:"Iran at the crossroads of Eurasia",
  kw:"Silk Road|caravan|Caravan|Sogdian|Sogdiana",color:"#A2672E",
  facts:[["Opened","2nd century BCE, Han China to Parthia"],["Iranian middlemen","Parthians, Sasanians, Sogdians"],["Great cities","Merv, Nishapur, Rey, Samarkand, Bukhara"],["Carried","silk, silver, spices, paper — and religions"]],
@@ -281,4 +263,12 @@ window.TOPICS=[
        "From Rabia Balkhi and Mahsati to Parvin E'tesami and Forough Farrokhzad, women helped shape Persian poetry, and in the 19th and 20th centuries writers and teachers such as Bibi Khanum Astarabadi and Taj al-Saltaneh opened the way to schooling and civic rights. This page gathers the women who appear in the atlas; it will keep growing.[1]"],
  refs:[W("Women in Iran")]},
 ];
+/* belief pages come from js/beliefs.js (load it first): each belief is a topic of kind "belief" and
+   replaces an older theme page with the same id (zoroastrianism, manichaeism) */
+(window.BELIEFS||[]).forEach(b=>{
+  b.kind="belief"; b.color=b.color||"#7A4E1E";
+  const i=window.TOPICS.findIndex(t=>t.id===b.id);
+  if(i>=0)window.TOPICS.splice(i,1);
+  window.TOPICS.push(b);
+});
 })();

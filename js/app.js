@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=30";
+const ENRICH_SRC="js/enrich.js?v=31";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
@@ -487,7 +487,7 @@ function renderSearchPages(){
   const out=[];
   const add=(kind,label,fa,go)=>{ if(out.length<6)out.push({kind,label,fa,go}); };
   const hit=(...names)=>HS.test(HS.hay(names.filter(Boolean).join(" ")),qTerms);
-  (window.TOPICS||[]).forEach(t=>{ if(hit(t.name,t.fa,t.sub))add(({city:"City",theme:"Theme",inscription:"Inscription",people:"People"})[t.kind]||"Page",t.name,t.fa,()=>HV.openTopic&&HV.openTopic(t.id)); });
+  (window.TOPICS||[]).forEach(t=>{ if(hit(t.name,t.fa,t.sub))add(({city:"City",theme:"Theme",inscription:"Inscription",people:"People",belief:"Belief"})[t.kind]||"Page",t.name,t.fa,()=>HV.openTopic&&HV.openTopic(t.id)); });
   DYN.forEach(d=>{ if(hit(d.name))add("Kingdom",d.name,"",()=>HV.openKingdom&&HV.openKingdom(d.id)); });
   PEOPLES.forEach(p=>{ if(hit(p.name,p.endonym,p.fa))add("People",p.name,"",()=>HV.openPeople&&HV.openPeople(p.id)); });
   if(!out.length){box.hidden=true; box.innerHTML=""; return;}
