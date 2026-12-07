@@ -882,6 +882,9 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 /* ---------- beliefs.html: the beliefs of Iran (js/beliefs-page.js) ---------- */
 .bl-hero .wrap{max-width:1100px}
 .bl-hero .el-lead{max-width:44em}
+/* a short notice above the title: separate pages for each belief are coming */
+.bl-note{display:block;width:fit-content;margin:1.8rem 0 .4rem;margin-inline-end:auto;padding:.45rem .9rem;border:1px solid var(--glaze-line);border-radius:var(--r-md);
+  font:400 .88rem/1.5 var(--ui);color:var(--on-glaze);background:rgba(255,255,255,.06);max-width:44em}
 /* the time chart: one bar per belief on a scale that squeezes prehistory */
 .bl-chart{margin:2rem 0 .5rem;position:relative;padding-top:1.9rem}
 .bl-chart figcaption{font:400 .82rem/1.5 var(--ui);color:var(--on-glaze-muted);margin-bottom:1rem;max-width:60em}

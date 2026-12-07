@@ -15,6 +15,7 @@
   var num = function (n) { return fa ? n.toLocaleString("fa-IR") : n.toLocaleString("en-GB"); };
   var img = function (file, w) { return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file) + "?width=" + (w || 900); };
   var L = fa ? {
+    note: "به‌زودی هر یک از این باورها صفحه‌ای جداگانه خواهد داشت، برای بررسی ژرف ریشه‌ها و تاریخ آن.",
     title: "باورهای ایران", sub: "از آیین‌های پیش از تاریخ تا کیش‌هایی که در ایرانِ روزگار نو زاده شدند",
     lead: "آنچه مردمان این سرزمین پرستیدند و باور داشتند، تا آنجا که سنگ‌نبشته‌ها، کتاب‌ها و یافته‌های باستان‌شناسی نشان می‌دهند. برای هر باور، نخست می‌گوییم آن را از کجا می‌شناسیم، و جداگانه می‌گوییم چه چیزهایی هنوز جای گفت‌وگوست. از اسلام، دین بیشتر ایرانیان امروز، تنها کوتاه یاد شده است: این صفحه بیشتر به باورهایی می‌پردازد که تاریخ در سایه‌شان گذاشته است.",
     chart: "باورها در گذر زمان", chartNote: "هر نوار روزگاری را نشان می‌دهد که آن باور در سرچشمه‌ها دیده می‌شود؛ آغاز نوارهای کم‌رنگ ناروشن است. مقیاس زمان در پیش از تاریخ فشرده شده است.",
@@ -22,6 +23,7 @@
     method: "چگونه این صفحه را بخوانیم", methodP: "یافتهٔ باستان‌شناسی یک چیز است و برداشت از آن چیز دیگر. جایی که دانشمندان هم‌داستان نیستند، دیدگاه‌ها را با نام می‌آوریم. شمار پیروان را تنها با سرچشمه و سال آن می‌نویسیم.",
     living: "زنده", bce: "پ.م.", ce: "م."
   } : {
+    note: "Coming: each of these beliefs will get its own page, for an in-depth study of its roots and history.",
     title: "Beliefs of Iran", sub: "From prehistoric ritual to the faiths born in modern Iran",
     lead: "What the people of this land worshipped and believed, as far as inscriptions, texts and archaeology let us see. For each belief we first say what we know it from, and then, separately, what is still debated. Islam, the faith of most Iranians today, is given only briefly: the page dwells on the beliefs that history has left in the shadow.",
     chart: "Beliefs through time", chartNote: "Each bar spans the time a belief is attested in the sources; faded starts mean the beginning is unclear. The time scale is compressed in prehistory.",
@@ -90,7 +92,7 @@
   function go() {
     document.title = L.title + " — " + (fa ? "یادگار ایران" : "The Iranian Heritage");
     var hero = document.getElementById("blHero");
-    if (hero) hero.innerHTML = '<h1 class="el-title">' + L.title + '<span>' + L.sub + '</span></h1><p class="el-lead">' + L.lead + '</p>' +
+    if (hero) hero.innerHTML = '<p class="bl-note">' + L.note + '</p><h1 class="el-title">' + L.title + '<span>' + L.sub + '</span></h1><p class="el-lead">' + L.lead + '</p>' +
       '<figure class="bl-chart"><figcaption><b>' + L.chart + '</b> ' + L.chartNote + '</figcaption>' + chart() + '</figure>';
     var list = document.getElementById("blList"); if (!list) return;
     list.innerHTML = '<aside class="bl-method"><h2>' + L.method + '</h2><p>' + L.methodP + '</p></aside>' + B.map(faith).join("");
