@@ -54,6 +54,7 @@ const seen = new Set(fresh.map(o => o.d + o.k + o.ref));
 const merged = fresh.sort((x, y) => y.d.localeCompare(x.d) || (rank[y.k] || 0) - (rank[x.k] || 0) || String(x.t).localeCompare(String(y.t)))
   .concat(old.filter(o => !seen.has(o.d + o.k + o.ref) && !fresh.some(f => f.d === o.d && f.ref && f.ref === o.ref))).slice(0, MAX);
 const now = load("");   // Persian titles for lines logged before their page was translated
+for (let i = merged.length - 1; i >= 0; i--) if (merged[i].ref && !now[merged[i].ref]) merged.splice(i, 1);   // pages since removed
 merged.forEach(o => { const a = o.ref && now[o.ref]; if (a && a.tf && !o.tf) o.tf = a.tf; });
 if (process.argv.includes("--dry")) { console.log(fresh.length + " new update line(s)"); fresh.slice(0, 20).forEach(o => console.log(" ", o.k, o.ref, o.t)); process.exit(0); }
 if (!fresh.length) process.exit(0);

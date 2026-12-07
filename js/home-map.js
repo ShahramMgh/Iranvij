@@ -1,6 +1,6 @@
 /* histoviz — points of the home-page map. Written by tools/home-map.js from js/data.js; do not edit.
    P rows: [entry id, x, y, year, era index, date, title, Persian title, Persian date], oldest first. */
-window.HV_HOMEMAP = {w:486,h:400,k:20,cx:0.8387,lng0:37,lat1:43,total:909,
+window.HV_HOMEMAP = {w:486,h:400,k:20,cx:0.8387,lng0:37,lat1:43,total:904,
 E:[{"id":"pal","start":-100000,"en":"Palaeolithic","fa":"پارینه‌سنگی","c":"#ccb699"},{"id":"epi","start":-18000,"en":"Epipalaeolithic","fa":"فراپارینه‌سنگی","c":"#d2ba93"},{"id":"neo","start":-9700,"en":"Neolithic","fa":"نوسنگی","c":"#b0dc89"},{"id":"chal","start":-5000,"en":"Chalcolithic","fa":"مس‌سنگی","c":"#eaaf7b"},{"id":"bronze","start":-3200,"en":"Bronze Age & Elam","fa":"روزگار مفرغ و ایلام","c":"#82bce3"},{"id":"iron","start":-1000,"en":"Iron Age: Mannaeans, Urartu & Medes","fa":"روزگار آهن: مانناها، اورارتو و مادها","c":"#8f8ed7"},{"id":"ach","start":-550,"en":"Achaemenid Persia","fa":"پارس هخامنشی","c":"#7b99ea"},{"id":"hel","start":-330,"en":"Alexander & the Seleucids","fa":"اسکندر و سلوکیان","c":"#96aecf"},{"id":"par","start":-247,"en":"Parthian (Arsacid) Empire","fa":"شاهنشاهی اشکانی","c":"#7be4ea"},{"id":"sas","start":224,"en":"Sasanian Empire","fa":"شاهنشاهی ساسانی","c":"#eac57b"},{"id":"later","start":651,"en":"Later heritage","fa":"یادگار روزگاران پسین","c":"#a789dc"}],
 P:[
 ["e119",210.5,123,-250000,0,"Lower Palaeolithic","Darband Cave","غار دربند","پارینه‌سنگی پیشین"],
@@ -116,7 +116,6 @@ P:[
 ["e701",188.9,216.2,-2040,4,"attested c. 2040 BCE (Ur III texts)","Tazitta I, King of Simashki","تازیتا یکم، شاه سیماشکی","گواهی‌شده حدود ۲۰۴۰ پ.م. (متن‌های اور سوم)"],
 ["e703",188.9,216.2,-2033,4,"time of Shu-Sin of Ur, c. 2035 BCE? (date uncertain)","Tazitta II, King of Simashki","تازیتا دوم، شاه سیماشکی","روزگار شو-سین، شاه اور، حدود ۲۰۳۵ پ.م.؟ (تاریخ نامطمئن)"],
 ["e704",188.9,216.2,-2028,4,"late 21st century BCE (date uncertain)","Lurak-Luhhan, King of Simashki","لورک لوهان، شاه سیماشکی","پایان سدهٔ بیست‌ویکم پ.م. (تاریخ نامطمئن)"],
-["e793",345.5,268,-2020,4,"c. 2020 BCE","Mashhundahli, King of Marhashi (listed by AntikForever)","مشهوندهلی، شاه مرهشی (در فهرست AntikForever)",""],
 ["e046",152.6,240.8,-2004,4,"c. 2004 BCE","Elam sacks Ur","تاراج اور به دست ایلام",""],
 ["e138",277.1,126.4,-2000,4,"c. 2nd–1st millennium BCE","Gohar Tepe","گوهرتپه","حدود هزاره‌های دوم–نخست پ.م."],
 ["e705",188.9,216.2,-1980,4,"c. 1980–1960 BCE","Idaddu-Inshushinak I, King of Simashki","ایدادو اینشوشیناک یکم، شاه سیماشکی",""],
@@ -155,9 +154,6 @@ P:[
 ["e731",188.9,216.2,-1581,4,"c. 1580 BCE (date unknown)","Tan-Uli, Sukkalmah of Elam","تن اولی، سوکل‌مخ ایلام","حدود ۱۵۸۰ پ.م. (تاریخ نامعلوم)"],
 ["e732",188.9,216.2,-1580,4,"c. 1580 BCE (date unknown)","Temti-halki, Sukkalmah of Elam","تمتی هلکی، سوکل‌مخ ایلام","حدود ۱۵۸۰ پ.م. (تاریخ نامعلوم)"],
 ["e733",188.9,216.2,-1579,4,"c. 1580–1570 BCE","Kuk-Nashur III, Sukkalmah of Elam","کوک ناشور سوم، سوکل‌مخ ایلام",""],
-["e734",188.9,216.2,-1570,4,"c. 1570–1545 BCE","Pala-ishshan II, Sukkalmah of Elam","پلا ایششن دوم، سوکل‌مخ ایلام",""],
-["e735",188.9,216.2,-1545,4,"c. 1545–1510 BCE","Kuk-Kirwash, Sukkalmah of Elam","کوک کیرواش، سوکل‌مخ ایلام",""],
-["e736",188.9,216.2,-1510,4,"c. 1510–1505 BCE","Kuk-Nahhunte II, Sukkalmah of Elam","کوک ناخونته دوم، سوکل‌مخ ایلام",""],
 ["e737",188.9,216.2,-1505,4,"Sukkalmah period (date uncertain)","Kutir-Nahhunte (II?), Sukkalmah-period ruler of Elam","کوتیر ناخونته (دوم؟)، فرمانروای ایلام در دورهٔ سوکل‌مخ","دورهٔ سوکل‌مخ (تاریخ نامطمئن)"],
 ["e050",360.6,130,-1500,4,"2nd millennium BCE","Iranian-speaking peoples arrive","رسیدن مردمان ایرانی‌زبان","هزارهٔ دوم پ.م."],
 ["e738",188.9,216.2,-1500,4,"c. 1500 BCE","Kidinu, King of Elam (Kidinuid)","کیدینو، شاه ایلام (کیدینویی)",""],
@@ -215,7 +211,6 @@ P:[
 ["e312",272.1,259.6,-675,5,"c. 675–640 BCE","Teispes, King of Anshan","چیش‌پیش، شاه انشان",""],
 ["e494",188.9,216.2,-675,5,"c. 675–664 BCE","Urtak, Neo-Elamite King","اورتاک، شاه ایلام نو",""],
 ["e309",188.9,216.2,-664,5,"664–653 BCE","Teumman (Temti-Humban-Inshushinak), Neo-Elamite King","تئومن (تمتی هومبان اینشوشیناک)، شاه ایلام نو",""],
-["e760",188.9,216.2,-654,5,"7th century BCE (uncertain)","Atta-Humban-Inshushinak, Neo-Elamite King","آتا هومبان اینشوشیناک، شاه ایلام نو","سدهٔ هفتم پ.م. (نامطمئن)"],
 ["e264",193.1,164,-653,5,"c. 653 BCE (est. birth)","Cyaxares (Huvakhshtra), King of the Medes","هووخشتره، شاه مادها","حدود ۶۵۳ پ.م. (زادسال برآوردی)"],
 ["e495",188.9,216.2,-653,5,"653 BCE","Ummanigash (Humban-nikash II), Neo-Elamite King","اومانیگاش (هومبان نیکش دوم)، شاه ایلام نو",""],
 ["e761",221.4,248,-653,5,"653 BCE","Tammaritu I, Neo-Elamite King of Hidalu","تماریتو یکم، شاه ایلام نو در هیدالو",""],
