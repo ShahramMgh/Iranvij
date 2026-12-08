@@ -38,3 +38,9 @@ sup a{text-decoration:none;font-size:.75em;padding:0 .1em}
 .ar-refs li{margin:.3rem 0;overflow-wrap:anywhere}
 .ar-foot{text-align:center;font-family:var(--ui);font-size:.82rem;color:var(--muted);padding:1.5rem 1rem 2.5rem;border-top:1px solid var(--rule)}
 .ar-foot a{color:inherit}
+@media (max-width:520px){
+  .ar-top{padding:.7rem 1rem}
+  .ar-brand{font-size:.95rem}
+  .ar-top nav{gap:.8rem;font-size:.88rem;white-space:nowrap}
+  .ar{padding-top:1.3rem}
+}

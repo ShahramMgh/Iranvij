@@ -1009,3 +1009,14 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .fp-dynpic figcaption{font-size:.85rem;margin-top:.45rem;opacity:.9}
 .fp-dynnote{display:block;font-style:italic;opacity:.8}
 .king-pic{margin-top:1rem}
+
+/* phones: keep the header and the article bar on one line */
+@media (max-width:520px){
+  .masthead-tools a.iconbtn.ghost2[href="index.html"]{display:none}          /* the brand already links home */
+  .masthead-tools a.iconbtn[href="explore.html"]{display:none}                /* home page: the hero has the same button */
+  .viewseg button{padding-inline:.55rem;font-size:.84rem}
+  .fp-bar{gap:.5rem;padding:.5rem .7rem}
+  .fp-back{white-space:nowrap;flex:0 0 auto}
+  .fp-crumb{min-width:0;flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.92rem}
+  .fp-print{display:none}
+}

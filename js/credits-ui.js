@@ -22,7 +22,8 @@
     if (!c) return "";
     var fa = window.HV_LANG === "fa";
     var page = "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(String(file).replace(/ /g, "_"));
-    var who = c[0] ? esc(c[0]) : (fa ? "ویکی‌انبار" : "Wikimedia Commons");
+    if (!c[0]) return ' <span class="hv-cr">· <a href="' + esc(page) + '" target="_blank" rel="noopener">' + esc(c[1] || (fa ? "ویکی‌انبار" : "Wikimedia Commons")) + "</a></span>";   // no author recorded: the licence, linked to the file page
+    var who = esc(c[0]);
     var lic = c[1] ? (c[2] ? '<a href="' + esc(c[2]) + '" target="_blank" rel="license noopener">' + esc(c[1]) + "</a>" : esc(c[1])) : "";
     return ' <span class="hv-cr">· ' + (fa ? "عکس: " : "Photo: ") +
       '<a href="' + esc(page) + '" target="_blank" rel="noopener">' + who + "</a>" + (lic ? " · " + lic : "") + "</span>";

@@ -273,7 +273,7 @@ async function fetchCredits() {
     (data.query.pages || []).forEach(p => {
       const f = (norm[p.title] || p.title).replace(/^File:/, "");
       const m = p.imageinfo && p.imageinfo[0] && p.imageinfo[0].extmetadata; if (!m) return;
-      let a = clean(m.Artist && m.Artist.value); if (a.length > 70) a = a.slice(0, 67).replace(/\s+\S*$/, "") + "…";
+      let a = clean(m.Artist && m.Artist.value); if (/^(unspecified|unknown)$/i.test(a)) a = ""; if (a.length > 70) a = a.slice(0, 67).replace(/\s+\S*$/, "") + "…";
       const l = clean(m.LicenseShortName && m.LicenseShortName.value), u = (m.LicenseUrl && m.LicenseUrl.value) || "";
       res[f] = [a, l, u.replace(/^http:/, "https:")];
     });

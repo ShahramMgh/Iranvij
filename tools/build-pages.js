@@ -65,7 +65,8 @@ function merge(dst, src) {   // the same overlay rule as js/fa-apply.js
 const clone = o => JSON.parse(JSON.stringify(o));
 function credit(file, fa) {
   const c = CREDITS[file] || CREDITS[String(file).replace(/ /g, "_")] || CREDITS[String(file).replace(/_/g, " ")]; if (!c) return "";
-  const who = c[0] || (fa ? "ویکی‌انبار" : "Wikimedia Commons");
+  if (!c[0]) return ' · <a href="' + esc(filePage(file)) + '" rel="noopener">' + esc(c[1] || (fa ? "ویکی‌انبار" : "Wikimedia Commons")) + "</a>";
+  const who = c[0];
   const lic = c[1] ? (c[2] ? '<a href="' + esc(c[2]) + '" rel="license noopener">' + esc(c[1]) + "</a>" : esc(c[1])) : "";
   return " · " + (fa ? "عکس: " : "Photo: ") + '<a href="' + esc(filePage(file)) + '" rel="noopener">' + esc(who) + "</a>" + (lic ? " · " + lic : "");
 }
@@ -103,7 +104,7 @@ function shell(o) {
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
     '<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap" rel="stylesheet">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=1">\n</head>\n<body>\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=2">\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +
