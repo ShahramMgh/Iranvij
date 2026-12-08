@@ -1,6 +1,19 @@
 /* histoviz — latest updates, newest first. Written by tools/updates.js at each commit;
    d date · k added|edited|verified|translated · ref atlas page · t/tf title · n/nf note · c count (summary line). */
 window.UPDATES = [
+{"d":"2026-12-08","k":"edited","ref":"kingdom=achaemenid","t":"Achaemenid Empire","tf":"شاهنشاهی هخامنشی"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=afsharid","t":"Afsharid Empire","tf":"افشاریان"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=buyid","t":"Buyid Dynasty","tf":"بوییان"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=elamite","t":"Elam (Awan → Neo-Elamite)","tf":"ایلام (اوان تا ایلام نو)"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=ghaznavid","t":"Ghaznavid Empire","tf":"غزنویان"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=seljuk","t":"Great Seljuk Empire","tf":"سلجوقیان بزرگ"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=pahlavi","t":"Pahlavi Dynasty","tf":"پهلوی"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=parthian","t":"Parthian (Arsacid) Empire","tf":"شاهنشاهی اشکانی"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=qajar","t":"Qajar Iran","tf":"ایران قاجاری"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=safavid","t":"Safavid Empire","tf":"شاهنشاهی صفوی"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=sasanian","t":"Sasanian Empire","tf":"شاهنشاهی ساسانی"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=zand","t":"Zand Dynasty","tf":"زندیان"},
+{"d":"2026-12-08","k":"edited","ref":"kingdom=ziyarid","t":"Ziyarid Dynasty","tf":"زیاریان"},
 {"d":"2026-12-08","k":"edited","ref":"full=e371","t":"Abaqa Khan, Ilkhan","tf":"اباقاخان، ایلخان"},
 {"d":"2026-12-08","k":"edited","ref":"full=e423","t":"Abbas III, Safavid Shah","tf":"عباس سوم، شاه صفوی"},
 {"d":"2026-12-08","k":"edited","ref":"full=e350","t":"Abd al-Malik I, Samanid Amir","tf":"عبدالملک یکم، امیر سامانی"},
@@ -229,7 +242,6 @@ window.UPDATES = [
 {"d":"2026-12-08","k":"edited","ref":"kingdom=characene","t":"Characene (Mesene)","tf":"میشان (خاراکنه)"},
 {"d":"2026-12-08","k":"edited","ref":"kingdom=chobanid","t":"Chobanids","tf":"چوپانیان"},
 {"d":"2026-12-08","k":"edited","ref":"kingdom=dabuyid","t":"Dabuyids of Tabaristan","tf":"دابوییان طبرستان"},
-{"d":"2026-12-08","k":"edited","ref":"kingdom=elamite","t":"Elam (Awan → Neo-Elamite)","tf":"ایلام (اوان تا ایلام نو)"},
 {"d":"2026-12-08","k":"edited","ref":"kingdom=eldiguzid","t":"Eldiguzids (Atabegs of Azerbaijan)","tf":"ایلدگزیان (اتابکان آذربایجان)"},
 {"d":"2026-12-08","k":"edited","ref":"kingdom=ghurid","t":"Ghurid Dynasty","tf":"غوریان"},
 {"d":"2026-12-08","k":"edited","ref":"kingdom=gutian","t":"Gutian Kings (Gutium)","tf":"پادشاهان گوتی"},
