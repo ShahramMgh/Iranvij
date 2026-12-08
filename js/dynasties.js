@@ -128,28 +128,28 @@ window.DYNASTIES = [
    body:[
     "The Samanid Empire (819–999), centred on Bukhara, was the cradle of the New Persian renaissance. Under the Samanids, Rudaki sang at court and the young Avicenna studied in the great library; their silver dirhams flowed north to fuel the Viking trade."
    ] },
- { id:"ziyarid", era:"later", group:"Medieval dynasties", name:"Ziyarid Dynasty", years:"931–1090 CE", start:890, end:1090,
+ { id:"ziyarid", era:"later", group:"Medieval dynasties", name:"Ziyarid Dynasty", years:"931–1090 CE", start:931, end:1090,
    color:"#5f7a86", capital:"Gorgan · Isfahan", eraYear:980, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Ziyarid_dynasty",
    map:"", coins:["Coin_of_Qabus,_minted_in_Jurjan_(Gorgan).jpg"],
    body:[
     "The Ziyarids (c. 930–1090) were a Caspian dynasty best remembered for the learned prince Qabus ibn Wushmagir — patron of al-Biruni — his soaring tomb-tower the Gonbad-e Qabus, and the 'Mirror for Princes' known as the Qabus-nama."
    ] },
- { id:"buyid", era:"later", group:"Medieval dynasties", name:"Buyid Dynasty", years:"934–1062 CE", start:891, end:1062,
+ { id:"buyid", era:"later", group:"Medieval dynasties", name:"Buyid Dynasty", years:"934–1062 CE", start:934, end:1062,
    color:"#3f6aa0", capital:"Shiraz · Rayy · Baghdad", eraYear:980, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Buyid_dynasty",
    map:"Buyid Dynasty Flag Map.png", coins:["Adud_al-Dawla_medallion.jpg"],
    body:[
     "The Buyids (934–1062) were a Shia Iranian dynasty that dominated western Iran and Iraq, reducing the Abbasid caliphs to figureheads. Under 'Adud al-Dawla the Iranian 'Intermezzo' reached its cultural height."
    ] },
- { id:"ghaznavid", era:"later", group:"Medieval dynasties", name:"Ghaznavid Empire", years:"977–1186 CE", start:942, end:1186,
+ { id:"ghaznavid", era:"later", group:"Medieval dynasties", name:"Ghaznavid Empire", years:"977–1186 CE", start:977, end:1186,
    color:"#9c6b2e", capital:"Ghazni", eraYear:1030, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Ghaznavids",
    map:"Map of the Ghaznavid Empire (drab).png", coins:["Mahmud of Ghazni Coin.jpg","Mahmud of Ghazni bilingual dirham.jpg"],
    body:[
     "The Ghaznavids (977–1186) were a Turko-Persian dynasty based at Ghazni whose greatest ruler, Mahmud, led seventeen campaigns into India and whose brilliant court drew al-Biruni and the poet Ferdowsi."
    ] },
- { id:"seljuk", era:"later", group:"Medieval dynasties", name:"Great Seljuk Empire", years:"1037–1194 CE", start:993, end:1194,
+ { id:"seljuk", era:"later", group:"Medieval dynasties", name:"Great Seljuk Empire", years:"1037–1194 CE", start:1037, end:1194,
    color:"#b5651d", capital:"Isfahan · Nishapur", eraYear:1090, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Seljuk_Empire",
    map:"Map of the Seljuk Empire (1092).png",
@@ -267,7 +267,7 @@ window.DYNASTIES = [
    body:["A Turkmen confederation that ruled Azerbaijan and much of Iran from Tabriz; its greatest ruler Jahan Shah built the Blue Mosque of Tabriz and wrote poetry under the name Haqiqi."] },
 
  /* ---------- Early modern & modern ---------- */
- { id:"safavid", era:"later", group:"Early-modern & modern", name:"Safavid Empire", years:"1501–1736 CE", start:1480, end:1736,
+ { id:"safavid", era:"later", group:"Early-modern & modern", name:"Safavid Empire", years:"1501–1736 CE", start:1501, end:1736,
    color:"#2f6f8a", capital:"Tabriz · Qazvin · Isfahan", eraYear:1600, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Safavid_Iran",
    map:"Map of the Safavid Empire, circa 1630.png",
@@ -275,21 +275,21 @@ window.DYNASTIES = [
    body:[
     "The Safavid Empire (1501–1736), founded by Shah Ismail I, reunified Iran and made Twelver Shia Islam the state religion — shaping Iranian identity to this day. Under Shah Abbas the Great it reached its zenith, with the incomparable capital of Isfahan, 'half the world'."
    ] },
- { id:"afsharid", era:"later", group:"Early-modern & modern", name:"Afsharid Empire", years:"1736–1796 CE", start:1688, end:1796,
+ { id:"afsharid", era:"later", group:"Early-modern & modern", name:"Afsharid Empire", years:"1736–1796 CE", start:1736, end:1796,
    color:"#8a4b2e", capital:"Mashhad", eraYear:1745, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Afsharid_dynasty",
    map:"Revised Map of the Afsharid Empire.png", coins:["Coin of Nader Shah, minted in Daghestan (Dagestan).jpg"],
    body:[
     "The Afsharid dynasty (1736–1796) was the empire of Nader Shah, the military genius who expelled Iran's invaders, seized the throne and sacked Mughal Delhi in 1739 — bringing home the Peacock Throne and the Koh-i-Noor."
    ] },
- { id:"zand", era:"later", group:"Early-modern & modern", name:"Zand Dynasty", years:"1751–1794 CE", start:1705, end:1794,
+ { id:"zand", era:"later", group:"Early-modern & modern", name:"Zand Dynasty", years:"1751–1794 CE", start:1751, end:1794,
    color:"#4e7a52", capital:"Shiraz", eraYear:1770, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Zand_dynasty",
    map:"Map of the Zand dynasty-ar.png", coins:["Coin_of_Karim_Khan_Zand,_minted_in_Isfahan.jpg"],
    body:[
     "The Zand dynasty (1751–1794) of Karim Khan gave Iran a rare interval of peace. Famous for his humanity, Karim Khan refused the title of shah and adorned his capital Shiraz with the Arg citadel and the Vakil bazaar and mosque."
    ] },
- { id:"qajar", era:"later", group:"Early-modern & modern", name:"Qajar Iran", years:"1789–1925 CE", start:1742, end:1925,
+ { id:"qajar", era:"later", group:"Early-modern & modern", name:"Qajar Iran", years:"1789–1925 CE", start:1789, end:1925,
    color:"#9c3f6a", capital:"Tehran", eraYear:1850, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Qajar_dynasty",
    map:"Map of the Qajar Empire.png",
@@ -297,7 +297,7 @@ window.DYNASTIES = [
    body:[
     "The Qajar dynasty (1789–1925) reunified Iran under Agha Mohammad Khan and made Tehran the capital, but ruled through an age of European pressure — losing the Caucasus to Russia and facing the Constitutional Revolution of 1906."
    ] },
- { id:"pahlavi", era:"later", group:"Early-modern & modern", name:"Pahlavi Dynasty", years:"1925–1979 CE", start:1878, end:1979,
+ { id:"pahlavi", era:"later", group:"Early-modern & modern", name:"Pahlavi Dynasty", years:"1925–1979 CE", start:1925, end:1979,
    color:"#556070", capital:"Tehran", eraYear:1950, kingIds:[],
    url:"https://en.wikipedia.org/wiki/Pahlavi_dynasty",
    map:"Map of the Pahlavi state 1964-1980.png", coins:["Reza Shah Pahlavi 1938 silver coin.JPG"],
@@ -359,13 +359,16 @@ window.DYNASTIES = [
    {id:"afsharid",eras:["later"],s:1688,e:1796,kw:["Afshar","Nader","Adil Shah"]},
    {id:"zand",eras:["later"],s:1705,e:1794,kw:["Zand"]},
    {id:"qajar",eras:["later"],s:1742,e:1925,kw:["Qajar"]},
-   {id:"pahlavi",eras:["later"],s:1878,e:1979,kw:["Pahlavi"]},
+   {id:"pahlavi",eras:["later"],s:1925,e:1979,kw:["Pahlavi"]},
    {id:"safavid",eras:["later"],s:1480,e:1736,kw:["Safavid","Shah Ismail","Shah Tahmasp","Shah Abbas","Shah Safi","Shah Suleiman","Shah Sultan Husayn","Khodabanda"]}
   ];
   function pick(ev){
     var i,j,d;
     for(i=0;i<DT.length;i++){ d=DT[i]; if(d.eras.indexOf(ev.e)<0) continue;
       for(j=0;j<d.kw.length;j++){ if(ev.t.indexOf(d.kw[j])>=0) return d.id; } }
+    // by date only for entries that name a ruler's role ("Tata, Sukkal of …", "Okkonapses, ruler at Susa"):
+    // battles, revolutions and ministers that fall in a dynasty's years are not its rulers
+    if(!/,[^,]*\b(king|queen|shah|ruler|sukkal|regent|emperor|sultan|satrap|prince|princess)\b/i.test(ev.t)) return null;
     var best=null,bw=1e9;
     for(i=0;i<DT.length;i++){ d=DT[i]; if(d.eras.indexOf(ev.e)<0) continue;
       if(!(d.prim||ev.e==="later")) continue;
