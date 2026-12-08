@@ -6,7 +6,7 @@
 
 **یادگار ایران: اطلسی از صد هزار سال تاریخ فلات ایران، جای به جای، به فارسی و انگلیسی.**
 
-[**Open the atlas →**](https://iranvij.satrap.cloud/explore.html) &nbsp;·&nbsp; [Home](https://iranvij.satrap.cloud/) &nbsp;·&nbsp; [Beliefs of Iran](https://iranvij.satrap.cloud/beliefs.html) &nbsp;·&nbsp; [نسخهٔ فارسی](https://iranvij.satrap.cloud/?lang=fa)
+[**Open the atlas →**](https://iranvij.satrap.cloud/explore.html) &nbsp;·&nbsp; [Home](https://iranvij.satrap.cloud/) &nbsp;·&nbsp; [Beliefs of Iran](https://iranvij.satrap.cloud/beliefs.html) &nbsp;·&nbsp; [Open data API](https://iranvij.satrap.cloud/api.html) &nbsp;·&nbsp; [نسخهٔ فارسی](https://iranvij.satrap.cloud/?lang=fa)
 
 [![Live site](https://img.shields.io/badge/live-iranvij.satrap.cloud-1f3a8a)](https://iranvij.satrap.cloud)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-2a9d8f)](LICENSE)
@@ -67,6 +67,7 @@ born in modern Iran. For each it says first what we know it from, and then what 
   [tablet corpus](https://iranvij.satrap.cloud/proto-elamite-tablets.html).
 - **[The Elamite language](https://iranvij.satrap.cloud/elamite.html)**: an introduction.
 - **Print or save any article as PDF.**
+- **[Open data API](https://iranvij.satrap.cloud/api.html)**: the whole atlas as JSON, with search and filters (see below).
 
 ## به فارسی
 
