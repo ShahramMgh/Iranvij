@@ -13,7 +13,7 @@
   var NOW = 2026;
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var num = function (n) { return fa ? n.toLocaleString("fa-IR") : n.toLocaleString("en-GB"); };
-  var img = function (file, w) { return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file) + "?width=" + (w || 900); };
+  var img = function (file, w) { return window.hvImg ? hvImg(file, w || 900) : "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file) + "?width=" + (w || 900); };
   var L = fa ? {
     note: "به‌زودی هر یک از این باورها صفحه‌ای جداگانه خواهد داشت، برای بررسی ژرف ریشه‌ها و تاریخ آن.",
     title: "باورهای ایران", sub: "از آیین‌های پیش از تاریخ تا کیش‌هایی که در ایرانِ روزگار نو زاده شدند",

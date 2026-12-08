@@ -5,6 +5,18 @@
 (function () {
   "use strict";
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  /* Picture URLs. On the live site pictures come through the server's cache (/img/, deploy/site-iranvij.conf);
+     anywhere else, and whenever the cache fails, straight from Wikimedia Commons. */
+  var COMMONS = "https://commons.wikimedia.org/wiki/Special:FilePath/";
+  var cached = /(^|\.)iranvij\.satrap\.cloud$/.test(location.hostname);
+  window.hvImg = function (file, w) { return (cached ? "/img/" : COMMONS) + encodeURIComponent(file) + "?width=" + (w || 800); };
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && !t.dataset.hvFb && /\/img\//.test(t.getAttribute("src") || "")) {
+      t.dataset.hvFb = "1"; t.src = t.getAttribute("src").replace(/^.*?\/img\//, COMMONS);
+    }
+  }, true);
+
   window.hvCredit = function (file) {
     var C = window.IMG_CREDITS, c = file && C && (C[file] || C[String(file).replace(/ /g, "_")] || C[String(file).replace(/_/g, " ")]);
     if (!c) return "";

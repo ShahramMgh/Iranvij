@@ -777,7 +777,7 @@ function step(d){
   selectEvent(visibleOrder[i]);
 }
 
-function commonsImg(file,w){return "https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file)+"?width="+(w||800);}
+function commonsImg(file,w){return window.hvImg?hvImg(file,w):"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file)+"?width="+(w||800);}
 function commonsPage(file){return "https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file);}
 
 function fillPanel(v){

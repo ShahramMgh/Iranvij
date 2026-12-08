@@ -2,3 +2,8 @@
 *.log
 node_modules/
 *.bak*
+
+# built by tools/build-pages.js (on the server at deploy)
+/a/
+/sitemap.xml
+/robots.txt
