@@ -82,6 +82,21 @@ Pushing to `main` publishes the site. The server checks GitHub once a minute and
 copies the files to https://iranvij.satrap.cloud (see `deploy/deploy.sh`). Work happens on branches and reaches
 `main` through pull requests.
 
+On each deploy the server also builds a static page for every entry, in English and Persian, with a sitemap
+(`tools/build-pages.js`; `a/<id>.html`), so that search engines and link previews can find each article.
+Pictures are served through a cache on the server (`/img/`, see `deploy/site-iranvij.conf`), with Wikimedia Commons
+as the fallback. Once a week the server checks that every picture still exists on Commons
+(`deploy/check-images.sh`).
+
+## Pictures and credits
+
+Pictures come from Wikimedia Commons. Every caption names the picture's author and licence, read from Commons
+into `js/credits.js`. After adding pictures, refresh it:
+
+```sh
+node tools/check-data.js --credits
+```
+
 ## Licence
 
 - **Code** (HTML, CSS, JavaScript application and tools): [MIT](LICENSE).
