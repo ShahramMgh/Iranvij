@@ -1,0 +1,95 @@
+/* ============================================================
+   IranVij — the language series additions (lg-*): photo gallery, script table,
+   series navigation and the languages.html cards. Loaded by every language page,
+   including elamite.html and proto-elamite.html, which keep their own pe-*/el-* styles.
+   ============================================================ */
+
+/* hero buttons */
+.lg-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.1rem}
+.lg-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem 1rem;border-radius:var(--r-sm);font-family:var(--display);font-size:.88rem;text-decoration:none;
+  background:color-mix(in srgb,var(--lapis) 10%,var(--surface2));color:var(--lapis);border:1px solid color-mix(in srgb,var(--lapis) 25%,var(--rule))}
+.lg-btn.primary{background:var(--lapis);color:#fff;border-color:var(--lapis)}
+
+/* a line written in the script itself, under the title */
+.lg-native{font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.5;color:var(--gold);margin:.6rem 0 0;direction:ltr}
+.lg-native[dir=rtl]{direction:rtl}
+.lg-native small{display:block;font-family:var(--body,inherit);font-size:.8rem;color:var(--muted);letter-spacing:.02em;direction:ltr;text-align:start}
+
+/* photo gallery: real objects, each with its credit */
+.lg-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem;margin:0}
+.lg-photo{margin:0;background:var(--surface2);border:1px solid var(--rule);border-radius:var(--r-md);overflow:hidden;display:flex;flex-direction:column}
+.lg-photo a.lg-img{display:block;aspect-ratio:4/3;background:color-mix(in srgb,var(--ink) 6%,var(--surface));overflow:hidden}
+.lg-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.lg-photo a.lg-img:hover img,.lg-photo a.lg-img:focus-visible img{transform:scale(1.03)}
+.lg-photo.wide{grid-column:span 2}
+.lg-photo.wide a.lg-img{aspect-ratio:16/7}
+@media(max-width:620px){.lg-photo.wide{grid-column:auto}.lg-photo.wide a.lg-img{aspect-ratio:4/3}}
+.lg-photo figcaption{padding:.65rem .85rem .8rem;font-size:.84rem;line-height:1.5;color:var(--ink)}
+.lg-photo figcaption b{display:block;font-family:var(--display);font-weight:400;font-size:1rem;margin-bottom:.15rem}
+.lg-photo .lg-where{display:block;color:var(--muted);font-size:.78rem;margin-top:.25rem}
+.lg-photo .lg-credit{display:block;color:var(--muted);font-size:.72rem;margin-top:.4rem;border-top:1px solid var(--rule);padding-top:.35rem}
+.lg-photo .lg-credit a{color:inherit}
+@media(prefers-reduced-motion:reduce){.lg-photo img{transition:none}}
+
+/* script table: one card per letter, the letter drawn in its own font */
+.lg-script-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:.6rem}
+.lg-letter{background:var(--surface2);border:1px solid var(--rule);border-radius:var(--r-sm);text-align:center;padding:.55rem .3rem .5rem}
+.lg-letter .g{display:block;font-size:2.1rem;line-height:1.35;color:var(--ink);min-height:2.9rem}
+.lg-letter .t{display:block;font-family:var(--display);font-size:.98rem;color:var(--gold);margin-top:.15rem}
+.lg-letter .n{display:block;font-size:.7rem;color:var(--muted);line-height:1.3;margin-top:.1rem}
+.lg-script-group{grid-column:1/-1;font-family:var(--display);font-size:.95rem;color:var(--gold);padding:.6rem 0 .1rem;border-top:1px solid var(--rule);margin-top:.3rem}
+.lg-script-group:first-child{border-top:none;margin-top:0;padding-top:0}
+
+/* scripts by font (Google Noto) */
+.f-xpeo{font-family:'Noto Sans Old Persian',serif}
+.f-avst{font-family:'Noto Sans Avestan',serif}
+.f-prti{font-family:'Noto Sans Inscriptional Parthian',serif}
+.f-phli{font-family:'Noto Sans Inscriptional Pahlavi',serif}
+.f-phlp{font-family:'Noto Sans Psalter Pahlavi',serif}
+.f-mani{font-family:'Noto Sans Manichaean',serif}
+.f-sogd{font-family:'Noto Sans Sogdian',serif}
+.f-sogo{font-family:'Noto Sans Old Sogdian',serif}
+.f-chrs{font-family:'Noto Sans Chorasmian',serif}
+.f-brah{font-family:'Noto Sans Brahmi',serif}
+.f-armi{font-family:'Noto Sans Imperial Aramaic',serif}
+.f-grek{font-family:'Noto Serif',serif}
+
+/* the series: every language page, in time order */
+.lg-series{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.7rem;margin:0}
+.lg-series a{display:block;text-decoration:none;color:var(--ink);background:var(--surface2);border:1px solid var(--rule);border-left:3px solid var(--lapis);border-radius:var(--r-sm);padding:.55rem .8rem}
+.lg-series a:hover,.lg-series a:focus-visible{border-color:var(--gold);border-left-color:var(--gold)}
+.lg-series a[aria-current=page]{border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,var(--surface2))}
+.lg-series b{display:block;font-family:var(--display);font-weight:400;font-size:1.02rem}
+.lg-series span{display:block;font-size:.76rem;color:var(--muted);margin-top:.1rem}
+.lg-foot{padding:2rem 0 3rem}
+.lg-foot h2{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0 0 .9rem}
+
+/* hub page: one large card per language */
+.lg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.lg-card{display:flex;flex-direction:column;background:var(--surface2);border:1px solid var(--rule);border-radius:var(--r-md);overflow:hidden;text-decoration:none;color:var(--ink)}
+.lg-card:hover,.lg-card:focus-visible{box-shadow:var(--shadow-1);border-color:color-mix(in srgb,var(--gold) 50%,var(--rule))}
+.lg-card .lg-card-img{aspect-ratio:16/9;background:color-mix(in srgb,var(--ink) 6%,var(--surface));overflow:hidden}
+.lg-card .lg-card-img img{width:100%;height:100%;object-fit:cover;display:block}
+.lg-card .lg-card-body{padding:.85rem 1rem 1rem}
+.lg-card .lg-card-date{font-size:.78rem;color:var(--gold);font-family:var(--display);letter-spacing:.02em}
+.lg-card h3{font-family:var(--display);font-weight:400;font-size:1.35rem;margin:.15rem 0 .1rem}
+.lg-card .lg-card-native{font-size:1.25rem;color:var(--muted);line-height:1.5}
+.lg-card p{font-size:.88rem;line-height:1.55;color:var(--muted);margin:.45rem 0 0}
+.lg-card .lg-card-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}
+.lg-card .lg-card-tags span{font-size:.7rem;padding:.1em .5em;border-radius:3px;background:color-mix(in srgb,var(--lapis) 10%,transparent);color:var(--lapis)}
+
+/* family tree on the hub page */
+.lg-tree{font-size:.92rem;line-height:1.7;max-width:80ch}
+.lg-tree ul{list-style:none;margin:0;padding-inline-start:1.2rem;border-inline-start:1px solid var(--rule)}
+.lg-tree>ul{border:none;padding:0}
+.lg-tree li{position:relative}
+.lg-tree a{color:var(--lapis)}
+.lg-tree .dim{color:var(--muted)}
+
+/* Persian */
+.lang-fa .lg-native small,.lang-fa .lg-letter .n{direction:rtl;text-align:center}
+
+/* prose inside the period and timeline boxes, kept in <p> so the Persian overlay translates it whole */
+.pe-phase p,.el-wt-item p{margin:0}
+.pe-phase p+p,.el-wt-item p+p{margin-top:.5rem}
+.lg-card .lg-card-credit{display:block;font-size:.68rem;color:var(--muted);margin-top:.6rem;opacity:.85}

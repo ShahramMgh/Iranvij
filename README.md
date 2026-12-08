@@ -66,6 +66,9 @@ born in modern Iran. For each it says first what we know it from, and then what 
   [sign list](https://iranvij.satrap.cloud/proto-elamite-signlist.html) and
   [tablet corpus](https://iranvij.satrap.cloud/proto-elamite-tablets.html).
 - **[The Elamite language](https://iranvij.satrap.cloud/elamite.html)**: an introduction.
+- **[Languages of Iran](https://iranvij.satrap.cloud/languages.html)**: one reference page for each written language of
+  ancient Iran — Proto-Elamite, Elamite, Old Persian, Avestan, Parthian, Middle Persian, Bactrian, Sogdian, Khwarezmian
+  and Saka — with its script letter by letter, grammar, main texts and photographs of the objects that carry it.
 - **Print or save any article as PDF.**
 - **[Open data API](https://iranvij.satrap.cloud/api.html)**: the whole atlas as JSON, with search and filters (see below).
 
@@ -143,6 +146,8 @@ recent changes shown on the home page.
 ```
 index.html, explore.html, beliefs.html, …   pages
 css/                                         styles (css/tile.css is the current design)
+languages.html, old-persian.html, …          the language pages: css/lang.css, css/lang-series.css,
+                                             js/lang-series.js (the list of pages), js/fa/lang-<page>.js (Persian)
 js/data.js                                   entries, categories and eras
 js/enrich.js                                 article text, pictures, sources, related entries
 js/beliefs.js, peoples.js, dynasties.js, …   topic data
@@ -157,7 +162,7 @@ docs/                                        roadmap, fact-check notes, screensh
 ## Pictures and credits
 
 Pictures come from Wikimedia Commons. Every caption names the picture's author and licence, read from Commons
-into `js/credits.js`. After adding pictures, refresh it:
+into `js/credits.js`. The language pages write each photograph's author and licence into its caption directly. After adding pictures, refresh it:
 
 ```sh
 node tools/check-data.js --credits
