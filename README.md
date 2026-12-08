@@ -80,6 +80,23 @@ born in modern Iran. For each it says first what we know it from, and then what 
 
 </div>
 
+## Open data API
+
+Everything in the atlas is also available as JSON, free, with no key: entries with their articles, sources and
+pictures, dynasties with their rulers, beliefs and peoples, in English and Persian.
+**Documentation and a live tester: [iranvij.satrap.cloud/api.html](https://iranvij.satrap.cloud/api.html).**
+
+```sh
+curl "https://iranvij.satrap.cloud/api/v1/search?q=persepolis"        # any spelling, English or Persian
+curl "https://iranvij.satrap.cloud/api/v1/year/-330"                  # what was going on in 330 BCE
+curl "https://iranvij.satrap.cloud/api/v1/entries?near=32.19,48.25&km=40"
+curl "https://iranvij.satrap.cloud/api/v1/fa/entries.geojson"         # every entry as a map point, in Persian
+```
+
+The ready-made files are built on each deploy by `tools/build-api.js`; search and filters are answered by
+`tools/api-server.js`, a small dependency-free Node service. Both read the data through `tools/lib/atlas.js`.
+The data keeps its licence (CC BY-NC-SA 4.0, see below).
+
 ## How the content is written
 
 - **Sourced, not remembered.** Entries cite the sources they rest on: Encyclopaedia Iranica, Britannica, museum
@@ -152,7 +169,9 @@ copies the files to https://iranvij.satrap.cloud (see `deploy/deploy.sh`). Work 
 `main` through pull requests.
 
 On each deploy the server also builds a static page for every entry, in English and Persian, with a sitemap
-(`tools/build-pages.js`; `a/<id>.html`), so that search engines and link previews can find each article.
+(`tools/build-pages.js`; `a/<id>.html`), so that search engines and link previews can find each article,
+and the API's JSON files (`tools/build-api.js`; `api/v1/`). The live part of the API runs in its own container
+(`deploy/api-container.sh`) and reloads the data by itself after each deploy.
 Pictures are served through a cache on the server (`/img/`, see `deploy/site-iranvij.conf`), with Wikimedia Commons
 as the fallback. Once a week the server checks that every picture still exists on Commons
 (`deploy/check-images.sh`).

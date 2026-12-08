@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open data API — The Iranian Heritage</title>
+<meta name="description" content="A free JSON API for the IranVij atlas: 838 entries on the history of the Iranian plateau, its dynasties, beliefs and peoples, in English and Persian, with search and filters.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IranVij — The Iranian Heritage">
+<meta property="og:title" content="Open data API — IranVij">
+<meta property="og:description" content="A free JSON API for the IranVij atlas: entries, dynasties, beliefs and peoples of the Iranian plateau, in English and Persian, with search and filters.">
+<meta property="og:url" content="https://iranvij.satrap.cloud/api.html">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg?width=1200">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://iranvij.satrap.cloud/api.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<link rel="stylesheet" href="css/tile.css?v=66">
+<script src="js/i18n.js?v=25"></script>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="explore.html">Atlas</a>
+      <a href="beliefs.html">Beliefs</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<header class="el-hero ap-hero" data-fa-note="1">
+  <div class="wrap no-i18n">
+    <div class="ap-en">
+      <h1 class="el-title">Open data<span>The atlas as JSON, free to use</span></h1>
+      <p class="el-lead">Everything in the atlas can be read by programs too: 838 entries with their articles, sources and pictures, 47 dynasties with their rulers, 14 beliefs and 56 peoples, in English and Persian. No key or sign-up is needed, and any website may call it.</p>
+    </div>
+    <div class="ap-fa" lang="fa" dir="rtl">
+      <h1 class="el-title">دادهٔ باز<span>اطلس به زبان رایانه، رایگان</span></h1>
+      <p class="el-lead">همهٔ آنچه در اطلس است برای برنامه‌ها نیز خواندنی است: ۸۳۸ نوشتار با متن، سرچشمه‌ها و تصویرهایشان، ۴۷ دودمان با فرمانروایانشان، ۱۴ باور و ۵۶ مردم، به فارسی و انگلیسی. کلید یا نام‌نویسی نمی‌خواهد و هر تارنمایی می‌تواند آن را به کار گیرد.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap ap-main no-i18n">
+
+  <!-- try it -->
+  <section class="ap-try" aria-labelledby="apTryH">
+    <h2 class="section-title" id="apTryH"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></h2>
+    <p class="ap-en">Pick an example or type an address, then press <b>Send</b>. The answer appears below, as a program would receive it.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">نمونه‌ای برگزینید یا نشانی‌ای بنویسید و <b>بفرست</b> را بزنید. پاسخ همان‌گونه که برنامه‌ای آن را می‌گیرد در زیر می‌آید.</p>
+    <div class="ap-examples" id="apExamples" dir="ltr">
+      <button type="button" data-q="/api/v1/search?q=persepolis" data-fa="جست‌وجو: تخت جمشید">search: Persepolis</button>
+      <button type="button" data-q="/api/v1/search?q=%D8%AE%D8%B3%D8%B1%D9%88&amp;lang=fa" data-fa="جست‌وجو: خسرو">search: خسرو</button>
+      <button type="button" data-q="/api/v1/year/-330" data-fa="سال ۳۳۰ پ.م.">the year 330 BCE</button>
+      <button type="button" data-q="/api/v1/entries?near=32.19,48.25&amp;km=40" data-fa="پیرامون شوش">near Susa</button>
+      <button type="button" data-q="/api/v1/entries?category=sage&amp;from=900&amp;to=1100" data-fa="دانشمندان ۹۰۰ تا ۱۱۰۰">scholars 900–1100</button>
+      <button type="button" data-q="/api/v1/entries/e262.json" data-fa="یک نوشتار">one entry</button>
+      <button type="button" data-q="/api/v1/dynasties/sasanian.json" data-fa="یک دودمان">a dynasty</button>
+      <button type="button" data-q="/api/v1/random" data-fa="یکی به تصادف">at random</button>
+    </div>
+    <form class="ap-form" id="apForm" dir="ltr">
+      <label for="apUrl" class="ap-sr">Address</label>
+      <span class="ap-host">iranvij.satrap.cloud</span>
+      <input id="apUrl" type="text" value="/api/v1/search?q=persepolis" spellcheck="false" autocomplete="off">
+      <button type="submit" class="cta primary"><span class="ap-en">Send</span><span class="ap-fa" lang="fa">بفرست</span></button>
+    </form>
+    <div class="ap-out" dir="ltr"><div class="ap-status" id="apStatus" aria-live="polite"></div><pre id="apOut" tabindex="0"></pre></div>
+  </section>
+
+  <!-- endpoints -->
+  <section aria-labelledby="apEndH">
+    <h2 class="section-title" id="apEndH"><span class="ap-en">Addresses</span><span class="ap-fa" lang="fa">نشانی‌ها</span></h2>
+    <p class="ap-en">All addresses start with <code>https://iranvij.satrap.cloud/api/v1/</code>. Those ending in <code>.json</code> are ready-made files and are fastest; the others search and filter as you ask.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">همهٔ نشانی‌ها با <code>https://iranvij.satrap.cloud/api/v1/</code> آغاز می‌شوند. آن‌هایی که به <code>.json</code> می‌انجامند پرونده‌های آماده و تندترین‌اند؛ دیگران به خواست شما جست‌وجو و گزینش می‌کنند.</p>
+    <div class="ap-table" dir="ltr">
+      <table>
+        <thead><tr><th>Address</th><th>What it gives</th></tr></thead>
+        <tbody>
+          <tr class="ap-group"><th colspan="2">Entries · <span lang="fa">نوشتارها</span></th></tr>
+          <tr><td><code>entries.json</code></td><td>Every entry, short form: title, date, year, place, coordinates, period, category, dynasty, summary, picture</td></tr>
+          <tr><td><code>entries.geojson</code></td><td>The same as GeoJSON points, ready for a map</td></tr>
+          <tr><td><code>entries/{id}.json</code></td><td>One entry with its full article, sources, related entries and gallery</td></tr>
+          <tr><td><code>entries?…</code></td><td>Entries filtered: see the options below</td></tr>
+          <tr><td><code>search?q=…</code></td><td>Entries, dynasties, beliefs and peoples whose names or texts match, in any spelling (Shush, Susa, شوش)</td></tr>
+          <tr><td><code>year/{year}</code></td><td>What was going on in a year: the period, the ruling dynasties, the beliefs then attested and the entries nearest in time. BCE years are negative: <code>year/-330</code></td></tr>
+          <tr><td><code>random</code></td><td>One entry in full, at random; <code>?category=</code> narrows it</td></tr>
+          <tr class="ap-group"><th colspan="2">Topics · <span lang="fa">موضوع‌ها</span></th></tr>
+          <tr><td><code>dynasties.json</code>, <code>dynasties/{id}.json</code></td><td>Dynasties with their years, capitals, rulers, history, map, coins and picture</td></tr>
+          <tr><td><code>beliefs.json</code>, <code>beliefs/{id}.json</code></td><td>Beliefs with their span, what we know them from, what is debated, and sources</td></tr>
+          <tr><td><code>peoples.json</code>, <code>peoples/{id}.json</code></td><td>Peoples and languages, with their history and homeland outline</td></tr>
+          <tr><td><code>eras.json</code>, <code>categories.json</code></td><td>The periods and the kinds of entry, with their ids for filtering</td></tr>
+          <tr><td><code>/api/v1/</code></td><td>The list of addresses and how many records there are</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="ap-h3"><span class="ap-en">Filtering entries</span><span class="ap-fa" lang="fa">گزینش نوشتارها</span></h3>
+    <div class="ap-table" dir="ltr">
+      <table>
+        <thead><tr><th>Option</th><th>Meaning</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><code>year</code></td><td>Entries around that year (±50 years in historical times, more in prehistory), nearest first</td><td><code>year=-500</code></td></tr>
+          <tr><td><code>from</code>, <code>to</code></td><td>Between two years</td><td><code>from=224&amp;to=651</code></td></tr>
+          <tr><td><code>era</code></td><td>A period id from <code>eras.json</code></td><td><code>era=par</code></td></tr>
+          <tr><td><code>category</code></td><td>A category id from <code>categories.json</code></td><td><code>category=writing</code></td></tr>
+          <tr><td><code>dynasty</code></td><td>A dynasty id: its rulers</td><td><code>dynasty=safavid</code></td></tr>
+          <tr><td><code>near</code>, <code>km</code></td><td>Within <code>km</code> (default 100) of a point, nearest first, with the distance</td><td><code>near=29.93,52.89&amp;km=30</code></td></tr>
+          <tr><td><code>debated</code></td><td>Only entries whose date or reading is debated (<code>true</code>) or not (<code>false</code>)</td><td><code>debated=true</code></td></tr>
+          <tr><td><code>limit</code>, <code>offset</code></td><td>Page through long answers (100 at a time unless you say otherwise; 1,000 at most)</td><td><code>limit=20&amp;offset=40</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Persian -->
+  <section aria-labelledby="apFaH">
+    <h2 class="section-title" id="apFaH"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></h2>
+    <p class="ap-en">Every answer exists in Persian. For the ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for searches and filters add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written either way.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخی به فارسی نیز هست. برای پرونده‌های آماده <code>fa/</code> را پس از <code>/api/v1/</code> بگذارید، مانند <code>/api/v1/fa/entries.json</code>؛ برای جست‌وجو و گزینش <code>lang=fa</code> را بیفزایید، مانند <code>/api/v1/year/1501?lang=fa</code>. جست‌وجو نام‌ها را به هر دو خط می‌یابد.</p>
+  </section>
+
+  <!-- code -->
+  <section aria-labelledby="apCodeH">
+    <h2 class="section-title" id="apCodeH"><span class="ap-en">From your own code</span><span class="ap-fa" lang="fa">از برنامهٔ خودتان</span></h2>
+    <div class="ap-code" dir="ltr">
+<pre><code># the command line
+curl "https://iranvij.satrap.cloud/api/v1/search?q=ferdowsi"</code></pre>
+<pre><code>// JavaScript, in a browser or Node
+const r = await fetch("https://iranvij.satrap.cloud/api/v1/year/-330");
+const { data } = await r.json();
+console.log(data.era.name, data.dynasties.map(d =&gt; d.name));</code></pre>
+<pre><code># Python
+import requests
+entries = requests.get("https://iranvij.satrap.cloud/api/v1/entries.json").json()["data"]
+print(len(entries), entries[0]["title"])</code></pre>
+    </div>
+    <p class="ap-en">Every answer has the same two parts: <code>meta</code> (language, licence, counts, and the options you gave) and <code>data</code> (the records). A mistake in the address gets a plain answer in <code>error</code> saying what to change.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخ دو بخش دارد: <code>meta</code> (زبان، پروانه، شمارش‌ها و گزینه‌هایی که داده‌اید) و <code>data</code> (خود داده‌ها). اگر نشانی نادرست باشد، پاسخی ساده در <code>error</code> می‌آید که می‌گوید چه را دگرگون کنید.</p>
+  </section>
+
+  <!-- terms -->
+  <section aria-labelledby="apUseH">
+    <h2 class="section-title" id="apUseH"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></h2>
+    <ul class="ap-en ap-list">
+      <li><b>Texts and data</b> are under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>: use and adapt them for non-commercial work, name <em>IranVij — The Iranian Heritage</em> with a link, and share what you make under the same licence.</li>
+      <li><b>Pictures</b> come from Wikimedia Commons and keep their own licences. Each picture in an answer carries its author, licence and source page; show them wherever you show the picture.</li>
+      <li><b>Sources:</b> articles carry numbered citations like <code>[2]</code> that point into their <code>sources</code> list. Dates marked <code>debated</code> are not agreed among scholars; please keep that mark.</li>
+      <li><b>Fair use of the server:</b> searches and filters allow about five calls a second from one address. For bulk work, take the ready-made files (<code>entries.json</code>, <code>entries.geojson</code>) once instead of calling entry by entry.</li>
+      <li><b>Corrections</b> are welcome as an <a href="https://github.com/ShahramMgh/Iranvij/issues">issue on GitHub</a>, with the entry, the problem and a source.</li>
+    </ul>
+    <ul class="ap-fa ap-list" lang="fa" dir="rtl">
+      <li><b>نوشته‌ها و داده‌ها</b> با پروانهٔ <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fa" rel="license">CC BY-NC-SA 4.0</a> هستند: آن‌ها را در کارهای ناسوداگرانه به کار ببرید و دگرگون کنید، نام <em>یادگار ایران</em> را با پیوند بیاورید و آنچه می‌سازید را با همین پروانه پخش کنید.</li>
+      <li><b>تصویرها</b> از ویکی‌انبارند و پروانهٔ خودشان را دارند. هر تصویر در پاسخ، نام سازنده، پروانه و برگهٔ سرچشمه‌اش را دارد؛ هر جا تصویر را نشان می‌دهید این‌ها را هم بیاورید.</li>
+      <li><b>سرچشمه‌ها:</b> نوشتارها شماره‌هایی مانند <code>[2]</code> دارند که به فهرست <code>sources</code> اشاره می‌کنند. تاریخ‌هایی که نشان <code>debated</code> دارند میان دانشمندان یکسان نیستند؛ لطفاً این نشان را نگه دارید.</li>
+      <li><b>به‌اندازه به کار بردن:</b> جست‌وجو و گزینش از هر نشانی نزدیک پنج درخواست در ثانیه را می‌پذیرد. برای کار انبوه، پرونده‌های آماده (<code>entries.json</code>، <code>entries.geojson</code>) را یک بار بگیرید.</li>
+      <li><b>درست‌کردن‌ها</b> را در <a href="https://github.com/ShahramMgh/Iranvij/issues">گیت‌هاب</a> بفرستید، با نام نوشتار، نادرستی و یک سرچشمه.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap ap-foot">
+  <span class="ap-en">Part of The Iranian Heritage atlas project. The code that builds this API is in the <a href="https://github.com/ShahramMgh/Iranvij">GitHub repository</a> (<code>tools/build-api.js</code>, <code>tools/api-server.js</code>).</span>
+  <span class="ap-fa" lang="fa" dir="rtl">بخشی از طرح اطلس یادگار ایران. کد این دادهٔ باز در <a href="https://github.com/ShahramMgh/Iranvij">گیت‌هاب</a> است.</span>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("apForm"), input = document.getElementById("apUrl"),
+      out = document.getElementById("apOut"), status = document.getElementById("apStatus");
+  var fa = window.HV_LANG === "fa";
+  // Persian labels on the examples; in Persian the examples ask for Persian answers
+  if (fa) document.querySelectorAll("#apExamples button").forEach(function (b) {
+    b.textContent = b.getAttribute("data-fa"); b.dir = "rtl";
+    var q = b.getAttribute("data-q"); if (!/lang=fa/.test(q)) b.setAttribute("data-q", /\.json$/.test(q) ? q.replace("/api/v1/", "/api/v1/fa/") : q + (q.indexOf("?") < 0 ? "?" : "&") + "lang=fa");
+  });
+  if (fa) input.value = "/api/v1/search?q=%D8%AA%D8%AE%D8%AA%20%D8%AC%D9%85%D8%B4%DB%8C%D8%AF&lang=fa";
+  function send(q) {
+    q = String(q || "").trim(); if (!q) return;
+    if (q.charAt(0) !== "/") q = "/" + q;
+    if (!/^\/api\//.test(q)) q = "/api/v1/" + q.replace(/^\/+/, "");
+    input.value = q;
+    status.textContent = fa ? "در راه…" : "Asking…"; out.textContent = "";
+    var t = performance.now();
+    fetch(q).then(function (r) {
+      return r.text().then(function (s) {
+        var ms = Math.round(performance.now() - t), shown = s;
+        try { shown = JSON.stringify(JSON.parse(s), null, 2); } catch (e) {}
+        if (shown.length > 60000) shown = shown.slice(0, 60000) + "\n…";
+        status.textContent = r.status + " " + (r.ok ? "OK" : r.statusText) + " · " + ms + " ms · " + (s.length / 1024).toFixed(1) + " KB";
+        status.className = "ap-status " + (r.ok ? "ok" : "bad");
+        out.textContent = shown;
+      });
+    }).catch(function () {
+      status.textContent = fa ? "پاسخی نیامد. اینترنت خود را بنگرید و دوباره بیازمایید." : "No answer. Check your connection and try again.";
+      status.className = "ap-status bad";
+    });
+  }
+  form.addEventListener("submit", function (e) { e.preventDefault(); send(input.value); });
+  document.getElementById("apExamples").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-q]"); if (b) send(b.getAttribute("data-q"));
+  });
+  send(input.value);
+})();
+</script>
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>

@@ -7,3 +7,6 @@ node_modules/
 /a/
 /sitemap.xml
 /robots.txt
+
+# built by tools/build-api.js (on the server at deploy)
+/api/
