@@ -147,7 +147,7 @@ function renderPeople(){
   if(p.img){
     const src=HV.commonsImg(p.img.file,1200), full=HV.commonsImg(p.img.file,2000);
     h+='<figure class="ppl-hero-fig"><img loading="lazy" src="'+esc(src)+'" data-full="'+esc(full)+'" alt="'+esc(p.img.alt||p.name)+'">'+
-       (p.img.credit?'<figcaption>'+esc(p.img.credit)+'</figcaption>':'')+'</figure>';
+       '<figcaption>'+esc(p.img.credit||"")+(window.hvCredit?hvCredit(p.img.file):"")+'</figcaption>'+'</figure>';
   }
   const places=(HV.PEOPLE_PLACES&&HV.PEOPLE_PLACES[p.id])||[];
   if(places.length)h+='<div class="ppl-places"><h3 class="fp-h">Main centres</h3><div class="ppl-place-chips">'+
@@ -168,7 +168,7 @@ function renderPeople(){
   root.querySelector("#fpClose").onclick=close;
   root.querySelectorAll(".ppl-hero-fig img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"),cap=fig&&fig.querySelector("figcaption");
-    openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.textContent:"");}));
+    openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.innerHTML:"");}));
   wireRelated();
 }
 
@@ -237,14 +237,14 @@ function renderTopic(){
   const t=curTopic; if(!t){close();return;}
   const kind=TKINDS.find(k=>k.key===t.kind)||{label:"Topics"};
   const evs=topicEvents(t), SHOW=14;
-  const fig=im=>'<figure><img loading="lazy" src="'+esc(imgSrc(im,640))+'" data-full="'+esc(imgSrc(im,1800))+'" alt="'+esc(im.alt||im.credit||t.name)+'">'+(im.credit?'<figcaption>'+esc(im.credit)+' · Wikimedia Commons</figcaption>':'')+'</figure>';
+  const fig=im=>'<figure><img loading="lazy" src="'+esc(imgSrc(im,640))+'" data-full="'+esc(imgSrc(im,1800))+'" alt="'+esc(im.alt||im.credit||t.name)+'">'+'<figcaption>'+(im.credit?esc(im.credit)+' · Wikimedia Commons':'')+(window.hvCredit?hvCredit(im.file):"")+'</figcaption>'+'</figure>';
   let h='<div class="fp-bar"><button class="fp-back" id="fpBack">‹ Back</button><span class="fp-crumb">'+esc(kind.label)+'</span>'+
         '<div class="fp-actions"><button class="fp-x" id="fpClose" aria-label="Close">×</button></div></div>';
   h+='<div class="fp-scroll"><article class="fp-doc fp-topic">';
   h+='<header class="fp-hero'+(t.img?'':' nohero')+'"><div class="fp-hero-in">'+
      (t.fa?'<div class="topic-fa" lang="fa" dir="rtl">'+esc(t.fa)+'</div>':'')+
      '<h1>'+esc(t.name)+'</h1>'+(t.sub?'<div class="fp-place">'+esc(t.sub)+'</div>':'')+'</div></header>';
-  if(t.img&&t.img.credit)h+='<p class="fp-credit">'+esc(t.img.credit)+' · Wikimedia Commons</p>';
+  if(t.img&&(t.img.credit||t.img.file))h+='<p class="fp-credit">'+(t.img.credit?esc(t.img.credit)+' · Wikimedia Commons':'')+(window.hvCredit?hvCredit(t.img.file):"")+'</p>';
   if(t.facts&&t.facts.length)h+='<div class="king-facts">'+t.facts.map(f=>'<div><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>').join("")+'</div>';
   if(t.sections){   // belief pages (js/beliefs.js): a lead, then headed sections, and the way to the overview page
     h+='<div class="fp-article">'+(t.summary?'<p class="topic-lead">'+cited(t.summary,t.refs)+'</p>':'')+
@@ -275,7 +275,7 @@ function renderTopic(){
   const more=root.querySelector("#tpMore"); if(more)more.onclick=()=>{root.querySelectorAll(".topic-evs li.more").forEach(li=>li.hidden=false);more.remove();};
   const mp=root.querySelector("#tpMap"); if(mp)mp.onclick=()=>{const x=curTopic;close();HV.focusPlace&&HV.focusPlace(x.lat,x.lng,x.kind==="city"?9:6,x.name);};
   root.querySelectorAll(".fp-gallery img").forEach(img=>img.addEventListener("click",()=>{
-    const f=img.closest("figure"),cap=f&&f.querySelector("figcaption"); openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.textContent:"");}));
+    const f=img.closest("figure"),cap=f&&f.querySelector("figcaption"); openLightbox(img.getAttribute("data-full")||img.src,img.alt,cap?cap.innerHTML:"");}));
 }
 
 /* ===== Year snapshot: Iran and the world in a chosen year (#year=<y>) ===== */
@@ -388,7 +388,11 @@ function renderKingdom(){
   if(dyn.map){
     h+='<h3 class="fp-h">Historical map</h3><figure class="king-map"><img loading="lazy" src="'+
        esc(HV.commonsImg(dyn.map,1400))+'" data-full="'+esc(HV.commonsImg(dyn.map,2000))+
-       '" alt="Map of the '+esc(dyn.name)+'"><figcaption>The '+esc(dyn.name)+' and its reach · via Wikimedia Commons</figcaption></figure>';
+       '" alt="Map of the '+esc(dyn.name)+'"><figcaption>The '+esc(dyn.name)+' and its reach · via Wikimedia Commons'+(window.hvCredit?hvCredit(dyn.map):"")+'</figcaption></figure>';
+  }
+  if(dyn.pic&&dyn.pic.file){
+    h+='<figure class="king-map king-pic"><img loading="lazy" src="'+esc(HV.commonsImg(dyn.pic.file,1400))+'" data-full="'+esc(HV.commonsImg(dyn.pic.file,2000))+
+       '" alt="'+esc(dyn.pic.credit||dyn.name)+'"><figcaption>'+esc(dyn.pic.credit||"")+(window.hvCredit?hvCredit(dyn.pic.file):"")+'</figcaption></figure>';
   }
   const tree=(window.TREES||{})[dyn.id];
   if(tree){
@@ -422,11 +426,11 @@ function renderKingdom(){
   const km=root.querySelector("#fpKMap"); if(km)km.onclick=()=>{const d=curDyn;close();HV.focusDynasty&&HV.focusDynasty(d);};
   root.querySelectorAll(".coin-wall [data-ci]").forEach(c=>c.onclick=()=>{
     const x=coins[+c.dataset.ci]; if(x.v)open(x.v.id);
-    else openLightbox(imgSrc(x.im,1400),x.im.alt||dyn.name,x.im.credit||"");
+    else openLightbox(imgSrc(x.im,1400),x.im.alt||dyn.name,esc(x.im.credit||"")+(window.hvCredit?hvCredit(x.im.file):""));
   });
   root.querySelectorAll(".king-map img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"), cap=fig&&fig.querySelector("figcaption");
-    openLightbox(img.getAttribute("data-full")||img.src, img.alt, cap?cap.textContent:"");
+    openLightbox(img.getAttribute("data-full")||img.src, img.alt, cap?cap.innerHTML:"");
   }));
 }
 
@@ -454,7 +458,9 @@ function contextBox(v){
     esc(dyn.years||"")+(dyn.capital?'<br>'+esc("Capital: "+dyn.capital):""));
   if(reign&&isFinite(reign[0])&&isFinite(reign[1])){const n=ySpan(reign[0],reign[1]);
     g+=row("Reign",esc(n<1?"less than a year":"about "+n+(n===1?" year":" years")),esc(yLabel(reign[0])+" – "+yLabel(reign[1])));}
-  let h='<section class="ctx-box" aria-label="In context"><h3 class="fp-h">In context</h3><dl class="ctx-grid">'+g+'</dl>';
+  const hasLoc=isFinite(v.lat)&&isFinite(v.lng)&&window.L;
+  let h='<section class="ctx-box" aria-label="In context"><h3 class="fp-h">In context</h3>'+
+    (hasLoc?'<div class="ctx-top"><dl class="ctx-grid">'+g+'</dl><div class="ctx-map" id="ctxMap" data-lat="'+v.lat+'" data-lng="'+v.lng+'" data-c="'+esc((er&&er.color)||"#23408E")+'" role="img" aria-label="'+esc(v.p||v.t)+'"></div></div>':'<dl class="ctx-grid">'+g+'</dl>');
   if(dyn&&dyn.start!=null&&dyn.end>dyn.start&&!v.nd){   // where this entry falls in its kingdom's span
     const kin=(dyn.kingIds||[]).map(id=>HV.eventById(id)).filter(x=>x&&x.c==="state"&&isFinite(x.y)).sort((a,b)=>a.y-b.y);
     const at=Math.max(0,Math.min(1,(v.y-dyn.start)/(dyn.end-dyn.start)));
@@ -493,8 +499,9 @@ function render(){
      (er?'<span class="panel-era" style="background:'+er.color+'">'+esc(HV.eraShort(er.name))+'</span>':'')+
      '<div class="fp-date">'+esc(v.d)+'</div><h1>'+esc(v.t)+'</h1>'+
      (v.p?'<div class="fp-place">'+esc(v.p)+'</div>':'')+'<div class="tags">'+tags+'</div></div></header>';
-  if(hero&&hero.credit)h+='<p class="fp-credit">'+esc(hero.credit)+(hero.file&&!/Wikimedia Commons/.test(hero.credit)?' — via Wikimedia Commons':'')+'</p>';
+  if(hero&&(hero.credit||hero.file))h+='<p class="fp-credit">'+esc(hero.credit||"")+(hero.credit&&hero.file&&!/Wikimedia Commons|ویکی‌انبار/.test(hero.credit)?' — via Wikimedia Commons':'')+(window.hvCredit?hvCredit(hero.file):"")+'</p>';
   h+='<p class="fp-lead">'+esc(v.x)+'</p>';
+  if(!hero&&!editing){h+=dynFallback(v);}
   if(!editing)h+=contextBox(v);
   if(editing){
     h+='<div class="fp-toolbar" id="fpTools">'+
@@ -518,7 +525,7 @@ function render(){
     h+='<div class="fp-article">'+articleHTML(v)+'</div>';
     const gal=(v.gallery||[]).filter(g=>g!==hero);
     if(gal.length){h+='<h3 class="fp-h">Photo archive</h3><div class="fp-gallery">'+gal.map(g=>
-      '<figure><img loading="lazy" src="'+esc(imgSrc(g,600))+'" data-full="'+esc(imgSrc(g,1600))+'" alt="'+esc(g.alt||v.t)+'">'+(g.credit?'<figcaption>'+esc(g.credit)+'</figcaption>':'')+'</figure>').join("")+'</div>';}
+      '<figure><img loading="lazy" src="'+esc(imgSrc(g,600))+'" data-full="'+esc(imgSrc(g,1600))+'" alt="'+esc(g.alt||v.t)+'">'+'<figcaption>'+esc(g.credit||"")+(window.hvCredit?hvCredit(g.file):"")+'</figcaption>'+'</figure>').join("")+'</div>';}
     if(v.refs&&v.refs.length)h+=refList(v.refs);
     const tps=HV.topicsFor?HV.topicsFor(v):[];
     if(tps.length){h+='<h3 class="fp-h">Places &amp; themes</h3><div class="related">'+tps.map(t=>
@@ -548,16 +555,46 @@ function render(){
   if(editing) wireEditor(v); else {wireReader(); wireCites();
     root.querySelectorAll(".ctx-box [data-tev]").forEach(b=>b.onclick=()=>open(b.dataset.tev));
     root.querySelectorAll(".ctx-box [data-kd]").forEach(b=>b.onclick=()=>openKingdom(b.dataset.kd));
-    root.querySelectorAll(".ctx-box [data-year]").forEach(b=>b.onclick=()=>openYear(+b.dataset.year));}
+    root.querySelectorAll(".ctx-box [data-year]").forEach(b=>b.onclick=()=>openYear(+b.dataset.year));
+    miniMap(root.querySelector("#ctxMap"));}
+}
+
+/* No picture of the entry itself: show one for its dynasty (a monument, coin or map), clearly labelled. */
+function dynFallback(v){
+  const dyn=(HV.DYNASTIES||[]).find(d=>(d.kingIds||[]).indexOf(v.id)>=0); if(!dyn)return "";
+  const fa=window.HV_LANG==="fa";
+  let file=null,what="";
+  if(dyn.pic&&dyn.pic.file){file=dyn.pic.file;what=dyn.pic.credit||"";}
+  else if(dyn.coins&&dyn.coins.length){file=dyn.coins[0];what=fa?"سکه‌ای از "+dyn.name:"A coin of the "+dyn.name;}
+  else if(dyn.map){file=dyn.map;what=fa?"نقشهٔ "+dyn.name:"Map of the "+dyn.name;}
+  if(!file)return "";
+  const note=fa?"تصویری از خود این مدخل در دست نیست؛ این تصویر از روزگار "+dyn.name+" است.":"No picture of this entry itself is known; this one is from the "+dyn.name+".";
+  return '<figure class="fp-dynpic"><img loading="lazy" src="'+esc(HV.commonsImg(file,900))+'" data-full="'+esc(HV.commonsImg(file,1800))+'" alt="'+esc(what)+'">'+
+    '<figcaption><span class="fp-dynnote">'+esc(note)+'</span> '+esc(what)+(window.hvCredit?hvCredit(file):"")+'</figcaption></figure>';
+}
+
+/* A small locator map in the "In context" box: where the entry lies on the plateau and around it. */
+let ctxMapObj=null;
+function miniMap(el){
+  if(ctxMapObj){try{ctxMapObj.remove();}catch(e){} ctxMapObj=null;}
+  if(!el||!window.L)return;
+  const ll=[+el.dataset.lat,+el.dataset.lng];
+  const m=L.map(el,{zoomControl:true,scrollWheelZoom:false,attributionControl:true,worldCopyJump:false}).setView(ll,5);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+    {maxZoom:12,attribution:'&copy; Esri'}).addTo(m);
+  L.circleMarker(ll,{radius:11,color:el.dataset.c,weight:2,fillOpacity:.15,interactive:false}).addTo(m);
+  L.circleMarker(ll,{radius:5,color:"#fff",weight:2,fillColor:el.dataset.c,fillOpacity:1,interactive:false}).addTo(m);
+  m.attributionControl.setPrefix(false);
+  ctxMapObj=m; setTimeout(()=>m.invalidateSize(),60);
 }
 
 function wireReader(){
   root.querySelectorAll(".rel-chip[data-rel]").forEach(c=>c.onclick=()=>{const id=c.dataset.rel;close();HV.selectEvent(id);});
   root.querySelectorAll(".topic-chip").forEach(c=>c.onclick=()=>openTopic(c.dataset.topic));
   const m=root.querySelector("#fpMap"); if(m)m.onclick=()=>{const id=curId;close();HV.selectEvent(id);};
-  root.querySelectorAll(".fp-gallery img").forEach(img=>img.addEventListener("click",()=>{
+  root.querySelectorAll(".fp-gallery img,.fp-dynpic img").forEach(img=>img.addEventListener("click",()=>{
     const fig=img.closest("figure"), cap=fig&&fig.querySelector("figcaption");
-    openLightbox(img.getAttribute("data-full")||img.src, img.alt, cap?cap.textContent:"");
+    openLightbox(img.getAttribute("data-full")||img.src, img.alt, cap?cap.innerHTML:"");
   }));
 }
 
@@ -573,7 +610,7 @@ function openLightbox(src,alt,cap){
   }
   lightbox.querySelector("img").src=src;
   lightbox.querySelector("img").alt=alt||"";
-  lightbox.querySelector(".fp-lb-cap").textContent=cap||"";
+  lightbox.querySelector(".fp-lb-cap").innerHTML=cap||"";
   requestAnimationFrame(()=>lightbox.classList.add("show"));
 }
 function closeLightbox(){ if(lightbox)lightbox.classList.remove("show"); }

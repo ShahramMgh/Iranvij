@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=37";
+const ENRICH_SRC="js/enrich.js?v=39";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
@@ -777,7 +777,7 @@ function step(d){
   selectEvent(visibleOrder[i]);
 }
 
-function commonsImg(file,w){return "https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file)+"?width="+(w||800);}
+function commonsImg(file,w){return window.hvImg?hvImg(file,w):"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(file)+"?width="+(w||800);}
 function commonsPage(file){return "https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file);}
 
 function fillPanel(v){
@@ -792,7 +792,7 @@ function fillPanel(v){
     const page=im.link||(im.file?commonsPage(im.file):src);
     html+='<figure class="panel-figure"><a href="'+esc(page)+'" target="_blank" rel="noopener">'+
       '<img loading="lazy" src="'+esc(src)+'" alt="'+esc(im.alt||v.t)+'"></a>'+
-      (im.credit?'<figcaption>'+esc(im.credit)+'</figcaption>':'')+'</figure>';
+      (im.credit||im.file?'<figcaption>'+esc(im.credit||"")+(window.hvCredit?hvCredit(im.file):"")+'</figcaption>':'')+'</figure>';
   }
   html+='<div class="panel-date">'+esc(v.d)+'</div>';
   html+='<h2>'+esc(v.t)+'</h2>';
