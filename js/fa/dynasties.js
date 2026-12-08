@@ -69,3 +69,6 @@ window.FA_COIN_WALL = {
 "qajar":[[null,"آقامحمدخان، کاشان"],[null,"فتحعلی‌شاه، سکهٔ نوروزی"],[null,"محمدشاه، شیراز"],[null,"ناصرالدین‌شاه، تهران"],[null,"مظفرالدین‌شاه"],[null,"محمدعلی‌شاه"],[null,"احمدشاه، تهران"]],
 "pahlavi":[[null,"رضاشاه، تهران"],[null,"۵ ریال، ۱۹۳۱"],[null,"۱۰ ریال"],[null,"۲٬۵۰۰ سال، ۱۹۷۱"],[null,"پهلوی زر، ۱۹۷۴"]]
 };
+
+/* Persian captions for the dynasty pictures (pic), added Dec 2026. */
+(function (P) { var F = window.FA_DYNASTIES || (window.FA_DYNASTIES = {}); Object.keys(P).forEach(function (id) { var o = F[id] || (F[id] = {}); o.pic = P[id].pic; }); })({"elamite": {"pic": {"credit": "زیگورات چغازنبیل، ساختهٔ اونتاش ناپیریشا، شاه ایلام"}}, "gutian": {"pic": {"credit": "گرزسر نذری با نام لاارابوم، شاه گوتیوم، حدود ۲۱۵۰ پیش از میلاد، موزهٔ بریتانیا"}}, "marhashi": {"pic": {"credit": "ظرف سنگ صابونی فرهنگ جیرفت، در سرزمینی که اغلب مرهشی دانسته می‌شود"}}, "bavandid": {"pic": {"credit": "برج رادکان در مازندران، از روزگار باوندیان"}}, "ghurid": {"pic": {"credit": "منار جام در غور، از روزگار غوریان"}}, "eldiguzid": {"pic": {"credit": "آرامگاه مؤمنه خاتون در نخجوان، از روزگار ایلدگزیان"}}, "karakoyunlu": {"pic": {"credit": "مسجد کبود تبریز، ساخته‌شده در روزگار جهانشاه قراقویونلو"}}});

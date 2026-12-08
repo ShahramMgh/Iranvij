@@ -80,14 +80,14 @@
       '<p class="bl-span">' + esc(b.span || "") + (b.to == null ? ' <span class="bl-alive">' + L.living + '</span>' : '') + '</p>' +
       (b.sub ? '<p class="bl-sub">' + esc(b.sub) + '</p>' : '') + '</div></header>';
     if (b.img && b.img.file) h += '<figure class="bl-fig"><img loading="lazy" src="' + esc(img(b.img.file, 900)) + '" alt="' + esc(b.img.credit || b.name) + '">' +
-      '<figcaption>' + esc(b.img.credit || "") + ' · Wikimedia Commons</figcaption></figure>';
+      '<figcaption>' + esc(b.img.credit || "") + ' · Wikimedia Commons' + (window.hvCredit ? hvCredit(b.img.file) : "") + '</figcaption></figure>';
     if (b.summary) h += '<p class="bl-lead">' + cite(b.summary, refs) + '</p>';
     if (b.facts && b.facts.length) h += '<dl class="bl-facts">' + b.facts.map(function (f) { return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join("") + '</dl>';
     (b.sections || []).forEach(function (s) {
       h += '<h3 class="bl-sh">' + esc(s.h) + '</h3>' + (s.p || []).map(function (p) { return '<p>' + cite(p, refs) + '</p>'; }).join("");
     });
     if (b.gallery && b.gallery.length) h += '<div class="bl-gallery">' + b.gallery.map(function (g) {
-      return '<figure><img loading="lazy" src="' + esc(img(g.file, 600)) + '" alt="' + esc(g.credit || "") + '"><figcaption>' + esc(g.credit || "") + '</figcaption></figure>';
+      return '<figure><img loading="lazy" src="' + esc(img(g.file, 600)) + '" alt="' + esc(g.credit || "") + '"><figcaption>' + esc(g.credit || "") + (window.hvCredit ? hvCredit(g.file) : "") + '</figcaption></figure>';
     }).join("") + '</div>';
     if (refs.length) h += '<details class="bl-refs"><summary>' + L.refs + ' (' + num(refs.length) + ')</summary><ol>' + refs.map(function (r, k) {
       return '<li id="' + esc(b.id) + '-ref-' + (k + 1) + '"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.label) + '</a></li>';

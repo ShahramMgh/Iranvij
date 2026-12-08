@@ -989,3 +989,23 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .ctx-year{margin-top:.6rem}
 @media (max-width:560px){.ctx-nb{grid-template-columns:1fr}.ctx-next{justify-self:start;text-align:start!important}}
 .lang-fa .ctx-nb{direction:ltr}.lang-fa .ctx-nb .ctx-link{direction:rtl}
+
+/* picture credits (author · licence) appended to captions by js/credits-ui.js */
+.hv-cr{font-style:normal;font-size:.92em;opacity:.85;unicode-bidi:isolate}
+.hv-cr a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px}
+.hv-cr a:hover{text-decoration-style:solid}
+.fp-lb-cap .hv-cr a{color:inherit}
+
+/* locator map beside the "In context" facts (js/fullpage.js miniMap) */
+.ctx-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,38%);gap:1.2rem;align-items:stretch;margin-top:.6rem}
+.ctx-top .ctx-grid{margin:0;align-content:start}
+.ctx-map{min-height:210px;border-radius:10px;overflow:hidden;border:1px solid color-mix(in srgb,currentColor 18%,transparent);background:#cfd8dc}
+.ctx-map .leaflet-control-attribution{font-size:9px}
+@media (max-width:640px){.ctx-top{grid-template-columns:1fr}.ctx-map{min-height:190px}}
+
+/* dynasty picture shown on an entry that has none of its own (js/fullpage.js dynFallback) */
+.fp-dynpic{margin:1.2rem 0;max-width:560px}
+.fp-dynpic img{width:100%;max-height:340px;object-fit:cover;border-radius:10px;cursor:zoom-in;display:block}
+.fp-dynpic figcaption{font-size:.85rem;margin-top:.45rem;opacity:.9}
+.fp-dynnote{display:block;font-style:italic;opacity:.8}
+.king-pic{margin-top:1rem}

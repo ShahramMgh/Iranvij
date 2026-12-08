@@ -792,7 +792,7 @@ function fillPanel(v){
     const page=im.link||(im.file?commonsPage(im.file):src);
     html+='<figure class="panel-figure"><a href="'+esc(page)+'" target="_blank" rel="noopener">'+
       '<img loading="lazy" src="'+esc(src)+'" alt="'+esc(im.alt||v.t)+'"></a>'+
-      (im.credit?'<figcaption>'+esc(im.credit)+'</figcaption>':'')+'</figure>';
+      (im.credit||im.file?'<figcaption>'+esc(im.credit||"")+(window.hvCredit?hvCredit(im.file):"")+'</figcaption>':'')+'</figure>';
   }
   html+='<div class="panel-date">'+esc(v.d)+'</div>';
   html+='<h2>'+esc(v.t)+'</h2>';
