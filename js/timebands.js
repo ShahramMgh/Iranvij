@@ -90,8 +90,20 @@
     out.sort(function (a, b) { return a.start - b.start; });
     return (rulersCache[dynId] = out);
   }
+  /* The timeline spaces entries one after another, not by year, so a year's place on it is read
+     from the entries themselves: each era group keeps [year, x] anchors (its start, every entry's
+     dot, its end) and a year falls between the two entries around it. */
+  function interp(pts, v, a, b) {          // pts sorted on index a; value at v read from index b
+    if (v <= pts[0][a]) return pts[0][b];
+    for (var i = 1; i < pts.length; i++) {
+      var p = pts[i - 1], q = pts[i];
+      if (v <= q[a]) return q[a] === p[a] ? p[b] : p[b] + (v - p[a]) / (q[a] - p[a]) * (q[b] - p[b]);
+    }
+    return pts[pts.length - 1][b];
+  }
+  function pxOfYear(m, y) { return interp(m.pts, y, 0, 1); }
   function yearAtPx(px) {
-    for (var i = 0; i < gmGlobal.length; i++) { var m = gmGlobal[i]; if (px >= m.x0 && px <= m.x0 + m.span) return m.eStart + (px - m.x0) / m.span * (m.eEnd - m.eStart); }
+    for (var i = 0; i < gmGlobal.length; i++) { var m = gmGlobal[i]; if (px >= m.x0 && px <= m.x0 + m.span) return interp(m.pts, px, 1, 0); }
     if (!gmGlobal.length) return null;
     return px < gmGlobal[0].x0 ? gmGlobal[0].eStart : gmGlobal[gmGlobal.length - 1].eEnd;
   }
@@ -188,7 +200,19 @@
     groups.forEach(function (g) {
       var er = eraById((g.id || "").replace("tlera-", "")); if (!er) return;
       var tab = g.querySelector(".tl-era-tab"), tabW = tab ? tab.offsetWidth : 48;
-      gm.push({ id: er.id, eStart: er.start, eEnd: er.end, x0: g.offsetLeft + tabW, span: Math.max(g.offsetWidth - tabW, 1),
+      var x0 = g.offsetLeft + tabW, span = Math.max(g.offsetWidth - tabW, 1), idx = evById();
+      var pts = [[er.start, x0]];
+      [].forEach.call(g.querySelectorAll(".tl-item"), function (it) {
+        var v = idx[it.getAttribute("data-id")]; if (!v || !isFinite(v.y)) return;
+        var y = Math.max(er.start, Math.min(er.end, v.y)), x = g.offsetLeft + it.offsetLeft + it.offsetWidth / 2;
+        var last = pts[pts.length - 1];
+        if (y < last[0]) return;                       // keep the anchors in year order
+        if (y === last[0] && pts.length > 1) return;   // several entries in one year: the first one's place
+        pts.push([y, Math.max(x, last[1])]);
+      });
+      var end = pts[pts.length - 1];
+      if (er.end > end[0]) pts.push([er.end, Math.max(x0 + span, end[1])]);
+      gm.push({ id: er.id, eStart: er.start, eEnd: er.end, x0: x0, span: span, pts: pts,
         color: er.color, name: er.name.split(":")[0], yrs: er.span || (yr(er.start) + " – " + yr(er.end)) });
     });
     if (!gm.length) { building = false; return; }
@@ -200,8 +224,7 @@
       gm.forEach(function (m) {
         var s = Math.max(b.start, m.eStart), e = Math.min(b.end, m.eEnd);
         if (e <= s) return;
-        var L = m.x0 + (s - m.eStart) / (m.eEnd - m.eStart) * m.span;
-        var R = m.x0 + (e - m.eStart) / (m.eEnd - m.eStart) * m.span;
+        var L = pxOfYear(m, s), R = pxOfYear(m, e);
         segs.push({ name: b.name, color: b.color, page: b.page, start: b.start, end: b.end, L: L, R: Math.max(R, L + 4) });
       });
     });
@@ -286,7 +309,7 @@
       row.periods.forEach(function (p) {
         gm.forEach(function (m) {
           var s = Math.max(p[1], m.eStart), e = Math.min(p[2], m.eEnd); if (e <= s) return;
-          var L = m.x0 + (s - m.eStart) / (m.eEnd - m.eStart) * m.span, R = m.x0 + (e - m.eStart) / (m.eEnd - m.eStart) * m.span;
+          var L = pxOfYear(m, s), R = pxOfYear(m, e);
           var w = Math.max(R - L, 3);
           html += '<div class="tl-world" data-y="' + Math.round((s + e) / 2) + '" title="' + esc(row.label + ": " + p[0] + " · " + yr(p[1]) + " – " + yr(p[2])) +
             '" style="left:' + L + 'px;top:' + (3 + ri * rowH) + 'px;width:' + w + 'px;height:' + (rowH - 3) + 'px;--wc:' + row.color + '">' +
