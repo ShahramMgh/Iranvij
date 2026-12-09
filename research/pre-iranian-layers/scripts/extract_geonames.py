@@ -59,7 +59,10 @@ def main():
         if r[7] in MODERN:
             dropped["modern buildings and infrastructure"] += 1
             continue
-        fa = list(dict.fromkeys(norm_fa(x) for x in r[3].split(",") if ARABIC_SCRIPT.search(x)))
+        # Persian script only: an alternate name mixing Latin letters with one Arabic-script letter is a
+        # transliteration, not a Persian name.
+        fa = list(dict.fromkeys(norm_fa(x) for x in r[3].split(",")
+                                if ARABIC_SCRIPT.search(x) and not re.search(r"[A-Za-z]", x)))
         fa = [x for x in fa if x]
         p = prov.get(a1, "(no province)")
         per_prov[p][CLASSES[cls]] += 1

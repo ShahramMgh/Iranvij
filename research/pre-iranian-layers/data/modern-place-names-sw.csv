@@ -1,6 +1,4 @@
 geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
-115459,rwdkhaniە shyryn,رودخانه شاهپور | رودخانه شاپور | رودخانه‌ی شیرین | رود شیرین | سرگردان | شاهپور | شاپور | شیرین,Rūdkhāneh-ye Shāhpūr,water,STM,Bushehr,29.3256,51.1005,19
-114260,rwdkhaniە zaghan,باغان | رودخانه باغان | رودخانه شیرین | رودخانه‌ی زاغان | رودخانه‌ی سیرین,Rūdkhāneh-ye Shīrīn,water,STM,Bushehr,28.2354,51.8561,56
 145252,آب بوئی,,Āb Bū’ī,settlement,PPL,Bushehr,28.7769,51.3036,70
 137022,آب بونبید,آب بن بید | بن بید | ده بیرون | دو بیرون,Deh-e Bīrūn,settlement,PPL,Bushehr,28.3078,51.9983,324
 144924,آب سبز,,Āb Sabz,settlement,PPLQ,Bushehr,28.4189,51.4366,16
@@ -401,6 +399,7 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 8548770,باغ گپ,,Bāgh-e Gap,vegetation,GROVE,Bushehr,28.2682,51.7927,48
 142137,باغ گپو,,Bāgh-e Gapū,settlement,PPL,Bushehr,27.8406,51.6833,8
 6670900,باغ یدالله,,Bāgh-e Yadollāh,vegetation,OCH,Bushehr,27.9459,51.8839,16
+114260,باغان,رودخانه باغان | رودخانه شیرین | رودخانه‌ی زاغان | رودخانه‌ی سیرین,Rūdkhāneh-ye Shīrīn,water,STM,Bushehr,28.2354,51.8561,56
 142205,باغان,رودخانه‌ی باغان | رودخانه‌ی زاغان,Rūdkhāneh-ye Zāghān,water,STM,Bushehr,28.1386,51.9192,154
 142211,باغان,تل آخری | حیدر آباد | خی بی | خیوی | چرخ فلک | چرو,Bāghān,settlement,PPL,Bushehr,28.2100,51.8819,101
 8548882,باغان,بی خو | کل,Bīkhū,settlement,PPL,Bushehr,28.2281,51.8677,78
@@ -1658,6 +1657,7 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 145224,رودخانه دلوار آبداری,,Rūdkhāneh-ye Dalvār-e Ābdārī,water,STM,Bushehr,29.9394,50.1448,1
 6729251,رودخانه دلوار آبداری,,Rūdkhāneh-ye Delvār-e Ābdārī,water,STM,Bushehr,29.9579,50.2502,9
 12102850,رودخانه دهرود,,Rūdkhāneh-ye Dehrūd,water,STM,Bushehr,29.0061,51.6713,727
+115459,رودخانه شاهپور,رودخانه شاپور | رودخانه‌ی شیرین | رود شیرین | سرگردان | شاهپور | شاپور | شیرین,Rūdkhāneh-ye Shāhpūr,water,STM,Bushehr,29.3256,51.1005,19
 6651856,رودخانه شاهپور,,Rūdkhāneh-ye Shāhpūr,water,STM,Bushehr,29.5000,51.1506,57
 6651755,رودخانه شور,رودخانه شور گل شنگ,Rūdkhāneh-ye Shūr Gol Shang,water,STM,Bushehr,29.4378,51.1520,39
 6656966,رودخانه شور,,Rūdkhāneh-ye Shūr,water,STM,Bushehr,29.4021,50.7502,5
@@ -7648,9 +7648,6 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 402126,,,Ḩājjīābād-e Bon,settlement,PPL,Chaharmahal and Bakhtiari,32.5064,50.8869,1875
 33431,,,Ḩājjīābād-e Jalīl,settlement,PPL,Chaharmahal and Bakhtiari,32.2561,50.3133,2201
 418195,,,Ẕarghāmābād,"site, building",FRM,Chaharmahal and Bakhtiari,32.1414,51.1447,2216
-113090,abadہ tshk,آبادة تشک | آباده طشک | آبادہ طشک,Ābādeh Ţashk,settlement,PPL,Fars,29.8108,53.7275,1598
-44679,pwziە zard bardi shyraz,پوزه‌ی زرد برد شیراز | کوه برد شیراز,Kūh-e Bard-e Shīrāz,"mountain, hill, valley",MT,Fars,30.6251,53.6937,2269
-68304,qlʿە mla,قلعه‌ی ملا | محله قلعه ملا,Maḩalleh-ye Qal‘eh Mollā,settlement,PPL,Fars,27.3329,53.1973,421
 6920551,آب آسمانی,,Āb Āsemānī,"site, building",CMP,Fars,29.0817,53.3372,1717
 6920574,آب آسمانی,,Āb Āsemānī,settlement,PPL,Fars,29.1090,53.4366,1798
 6873821,آب اشک,آبشک,Ābashk,"site, building",FRM,Fars,30.9301,52.4473,2586
@@ -7802,6 +7799,7 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 145002,آب گنه,آبکنه | ابکنه,Ābkaneh,settlement,PPL,Fars,27.3865,53.6692,635
 145446,آباد خره,آباد خوره,Ābād Khoreh,settlement,PPL,Fars,29.7222,52.8933,1580
 145445,آباد شاهپور,آباد شاپور,Ābād Shāhpūr,settlement,PPL,Fars,28.9643,53.1834,1271
+113090,آبادة تشک,آباده طشک | آبادہ طشک,Ābādeh Ţashk,settlement,PPL,Fars,29.8108,53.7275,1598
 48918,آباده,,Ābādeh,settlement,PPL,Fars,28.8317,53.1728,1900
 145449,آباده,,Abadeh,settlement,PPLA2,Fars,31.1608,52.6506,2006
 145451,آباده,آباده مرشدی | قلعه آباده,Ābādeh,settlement,PPL,Fars,30.3339,53.8138,2028
@@ -17029,6 +17027,7 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 67112,قلعه‌ی بهمن فریدون,,Qal‘eh-ye Bahman Fereydūn,settlement,PPL,Fars,28.2833,55.2167,886
 67105,قلعه‌ی غیب,,Qal‘eh-ye Gheyb,settlement,PPL,Fars,28.5000,55.3833,1523
 112710,قلعه‌ی مرادی,,Qal‘eh-ye Morādī,settlement,PPLF,Fars,27.4282,53.2398,407
+68304,قلعه‌ی ملا,محله قلعه ملا,Maḩalleh-ye Qal‘eh Mollā,settlement,PPL,Fars,27.3329,53.1973,421
 67088,قلعه‌ی پنجم,,Qal‘eh-ye Panjom,settlement,PPL,Fars,28.1500,55.0833,883
 13165079,قلقل,,Qolqol,vegetation,CULT,Fars,31.5951,52.2286,1998
 46702,قلمدان,قلمدان وسطی,Qalamdān,settlement,PPL,Fars,30.3744,51.4825,1405
@@ -18882,6 +18881,7 @@ geonameid,name_fa,other_fa,name_latin,type,code,province,lat,lon,elevation
 6928793,پوزه گزی,,Pūzeh Gazī,area,LCTY,Fars,29.1610,54.3920,1703
 6909870,پوزه گهره,,Pūzeh Gahareh,area,LCTY,Fars,31.3345,52.7581,1863
 6910001,پوزه گوره,,Pūzeh-ye Gūreh,"mountain, hill, valley",MT,Fars,31.3607,52.6801,2066
+44679,پوزه‌ی زرد برد شیراز,کوه برد شیراز,Kūh-e Bard-e Shīrāz,"mountain, hill, valley",MT,Fars,30.6251,53.6937,2269
 120793,پوسکان,پوشکان,Pūskān,settlement,PPL,Fars,29.4828,51.6720,828
 6928783,پک بالا,,Pak-e Bālā,"site, building",CMP,Fars,29.0671,54.3758,2252
 6928782,پک پائین,,Pak-e Pā’īn,"site, building",CMP,Fars,29.0557,54.3664,2191
