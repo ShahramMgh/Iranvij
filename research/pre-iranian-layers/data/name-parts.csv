@@ -1695,7 +1695,7 @@ part,n,origin,evidence,strength,candidate,given_name,share_terrain_water,provinc
 داریوش,10,Persian,Persian Wiktionary; later form of Old Persian 𐎭𐎠𐎼𐎹𐎺𐎢𐏁,Persian dictionary entry,no,,0.00,2,Fars,مقبره داریوش اول | مقبره داریوش دوم | قسمتی از کاخ داریوش
 مهریان,10,Persian,derived: مهری + -ان (Persian Wiktionary),word + ending,no,,0.20,2,Kohgiluyeh and Boyer-Ahmad,مهریان | آب مهریان | تنگ مهریان
 نوری,10,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,yes,0.00,5,Fars,نوری | امامزاده نوری قرابی | شهرک شهید محمد نوری
-گچینه,10,not in the open dictionaries,,none,yes,,0.70,5,Kohgiluyeh and Boyer-Ahmad,کال سر گچینه | کوه سر گچینه | کوه گلاه گچینه
+گچینه,10,Persian (older loan) + other Iranian,compound: گچ + ینه,two known pieces,no,,0.70,5,Kohgiluyeh and Boyer-Ahmad,کال سر گچینه | کوه سر گچینه | کوه گلاه گچینه
 جه,10,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.10,2,Khuzestan,کوه تم کره جه ای | جه جه | قلعه جه
 مهران,10,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.10,2,Ilam,کوه زیر مهران | شرکت کشت و صنعت مهران | مهران
 کلم,10,European,Persian Wiktionary: european,Persian dictionary entry,no,,0.20,4,Ilam,کوه سه کلم | سر کلم | پشته کلم
@@ -2384,7 +2384,7 @@ part,n,origin,evidence,strength,candidate,given_name,share_terrain_water,provinc
 بویر,7,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,3,Khuzestan,هرار بویر احمد | امامزاده بویر | بویر ده سلامات
 پاقلعه,7,Persian + Arabic,compound: پا + قلعه,two known pieces,no,,0.00,3,Fars,پاقلعه
 پاکل,7,Persian,compound: پا + کل,two known pieces,no,,0.00,3,Ilam,پاکل | مرکز بهداشتی درمانی پاکل | پاکل گداب
-مکی,7,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,,0.57,3,Fars,پر چاه مکی | چاه مکی | چشمه چاه مکی
+مکی,7,other Iranian,"Gorani/Laki: makī 'salt', Karim & Gholami 2024 p. 115",Gorani or Laki word (Karim & Gholami 2024),no,,0.57,3,Fars,پر چاه مکی | چاه مکی | چشمه چاه مکی
 پک,7,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.57,2,Fars,پک بالا | پک پائین | کوه تک پک
 دولتی,7,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.14,3,Khuzestan,چاه دولتی | دز دولتی | دولتی
 کناردان,7,Persian,derived: کنارد + -ان (Lilak Persian lexicon),word + ending,no,,0.00,1,Fars,چاه کناردان | کناردان | کناردان تنگ میشان
@@ -2797,7 +2797,7 @@ part,n,origin,evidence,strength,candidate,given_name,share_terrain_water,provinc
 چنان,6,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.17,2,Ilam,چنان | کانی چنان | تنگ تال چنان
 اناران,6,Persian,derived: انار + -ان (Persian Wiktionary),word + ending,no,,0.67,2,Ilam,کوه اناران | دره اناران | دره کول اناران
 کندک,6,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.50,2,Khuzestan,کوه کندک | رودخانه کندک | کندک دو
-گلان,6,not in the open dictionaries,,none,yes,,0.67,2,Lorestan,گلان | دره گلان | رودخانه ریح گلان
+گلان,6,other Iranian,"Gorani/Laki: guɫān 'army of flowers', Karim & Gholami 2024 p. 105",Gorani or Laki word (Karim & Gholami 2024),no,,0.67,2,Lorestan,گلان | دره گلان | رودخانه ریح گلان
 گوران,6,Persian,derived: گور + -ان (Persian Wiktionary),word + ending,no,,0.17,2,Lorestan,گوران | کل گوران | کوه چال گوران
 آبجدان,6,Arabic,derived: ابجد + -ان (Persian Wiktionary: arabic),word + ending,no,,0.00,1,Khuzestan,آبجدان آبندر | آبجدان قلی آباد | سرپر آبجدان
 آبژدان,6,not in the open dictionaries,,none,yes,,0.17,1,Khuzestan,آبژدان | آبژدان مد ملیل | دره آبژدان
@@ -3576,7 +3576,7 @@ part,n,origin,evidence,strength,candidate,given_name,share_terrain_water,provinc
 مغانک,5,Persian,derived: مغان + -ک (Persian Wiktionary),word + ending,no,,0.20,1,Lorestan,دره کل گاه مغانک | مغانک سفلی | مغانک علیا
 کورابه,5,Persian + Turkic,compound: کور + ابه,two known pieces,no,,0.40,1,Lorestan,دره کورابه | چشمه کورابه | کورابه
 گاومیشان,5,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.20,2,Ilam,دره گاومیشان | دول گاومیشان | گاومیشان
-گرگلان,5,Persian + Arabic,compound: گرگ + لان,two known pieces,no,,0.40,2,Lorestan,دره گرگلان | کوه گرگلان | گرگلان
+گرگلان,5,Persian + other Iranian,compound: گر + گلان,two known pieces,no,,0.40,2,Lorestan,دره گرگلان | کوه گرگلان | گرگلان
 گرین,5,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره گرین شوله | کوه گرین
 یوسفان,5,Arabic,derived: یوسف + -ان (Persian Wiktionary: arabic),word + ending,no,,0.20,1,Lorestan,ده یوسفان علیا | رودخانه قصلی یوسفان | ده یوسفان بالا / ترکله
 ذالیاب,5,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,ذالیاب | ذالیاب اصلی | عبدولی ذالیاب
@@ -4935,7 +4935,7 @@ AM,5,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کرتگل,3,Persian,compound: کرت + گل,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,کرتگل پائین | کرتگل | کرتگل سفلی
 کلبعلی,3,Persian + Arabic,compound: کلب + علی,two known pieces,no,,0.00,2,Khuzestan,کلبعلی کشته | کلبعلی عرب | کلبعلی
 آتش,3,Persian,Persian Wiktionary; later form of Proto-Iranian *HáHtr̥š,Persian dictionary entry,no,,0.67,3,Chaharmahal and Bakhtiari,کوه آتش برقی | کوه سنگ آتش | دهانه آتش
-بادینه,3,not in the open dictionaries,,none,yes,,1.00,2,Lorestan,کوه آسیاب بادینه | دره بادینه | کوه کفت بادینه
+بادینه,3,Persian + other Iranian,compound: باد + ینه,two known pieces,no,,1.00,2,Lorestan,کوه آسیاب بادینه | دره بادینه | کوه کفت بادینه
 بای,3,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.67,3,Chaharmahal and Bakhtiari,کوه بای مستون | کوه چاه بای | بای نا
 نوشته,3,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.33,2,Khuzestan,کوه برد نوشته | پر نوشته | پر نوشته یک
 تاش,3,other Iranian,Wiktionary: Mazanderani,other-language entry,no,,1.00,2,Lorestan,کوه تاش قاره | کوه تاش ملهو | کوه فرهاد تاش
@@ -4961,7 +4961,7 @@ AM,5,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 گرهاری,3,Persian,compound: گر + هاری,two known pieces,no,,0.33,1,Chaharmahal and Bakhtiari,کوه گرهاری | گرهاری
 گلیلو,3,Persian,derived: گلی + -لو (Persian Wiktionary),word + ending,no,,1.00,1,Chaharmahal and Bakhtiari,کوه گلیلو
 یاسه,3,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.33,1,Chaharmahal and Bakhtiari,کوه یاسه چاه | یاسه چا
-کینک,3,Persian,derived: کین + -ک (Persian Wiktionary),word + ending,no,,0.33,2,Chaharmahal and Bakhtiari,کینک | دره ساری کینک
+کینک,3,other Iranian,"Gorani/Laki: keynek 'girl', Karim & Gholami 2024 p. 14",Gorani or Laki word (Karim & Gholami 2024),no,,0.33,2,Chaharmahal and Bakhtiari,کینک | دره ساری کینک
 تابه,3,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,2,Fars,گردنه تابه کمر | کوه تابه | کوه دبه چاه تابه
 نوح,3,Arabic,Persian Wiktionary: arabic,Persian dictionary entry,no,,0.33,2,Fars,گردنه چشمه نوح | اسکله تفریحی حضرت نوح | امامزاده نوح بنی
 گهرو,3,Persian,derived: گهر + -و (Persian Wiktionary),word + ending,no,,0.33,2,Chaharmahal and Bakhtiari,گهرو | تنگ گهرو
@@ -5895,7 +5895,7 @@ AM,5,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کلنی,3,Persian,derived: کلن + -ی (Persian Wiktionary),word + ending,no,,0.00,1,Khuzestan,کلنی ملک | وارگه کلنی | کلنی
 ضرب,3,Arabic,Persian Wiktionary: arabic,Persian dictionary entry,no,,0.33,1,Khuzestan,کله ضرب | کوه کله ضرب
 کنفه,3,Arabic,derived: کنف + -ه (Arabic word used in Persian (Arabic Wiktionary entry and Lilak)),word + ending,no,,0.33,1,Khuzestan,کنفه | کوه کنفه
-برفینه,3,not in the open dictionaries,,none,yes,,1.00,2,Lorestan,کوه برفینه | دره برفینه | چشمه برفینه
+برفینه,3,Persian + other Iranian,compound: برف + ینه,two known pieces,no,,1.00,2,Lorestan,کوه برفینه | دره برفینه | چشمه برفینه
 ماراب,3,Persian,compound: مار + اب,two known pieces,no,,0.67,2,Lorestan,کوه تخت ماراب | ماراب | کوه ماراب
 گجی,3,not in the open dictionaries,,none,too short to judge,,0.33,2,Lorestan,کوه دره گجی | تپه گجی
 سکده,3,not in the open dictionaries,,none,yes,,0.33,3,Khuzestan,کوه سکده | سکده
@@ -6169,7 +6169,7 @@ AM,5,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 بگم,3,other Iranian,Wiktionary: Mazanderani,other-language entry,no,,1.00,1,Lorestan,چشمه سه بگم
 خانم,3,Turkic,Persian Wiktionary: turkic,Persian dictionary entry,no,,0.33,2,Fars,چشمه عروس خانم | فاطمه خانم | گاوداری خانم کفریز
 علیمراد,3,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.33,2,Khuzestan,چشمه علیمراد | علیمراد
-مورینه,3,not in the open dictionaries,,none,yes,,0.00,2,Lorestan,چشمه مورینه | مورینه
+مورینه,3,Persian + other Iranian,compound: مور + ینه,two known pieces,no,,0.00,2,Lorestan,چشمه مورینه | مورینه
 پاکو,3,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.33,3,Lorestan,چشمه پاکو | پاکو هرا | مرغداری پاکو
 کوزان,3,Persian,derived: کوز + -ان (Persian Wiktionary),word + ending,no,,0.00,1,Lorestan,چشمه کوزان | چشمه کوزان بالا | چشمه کوزان سفلی
 چغادرمیان,3,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,چغادرمیان | چغادرمیان دوان شیر
@@ -6857,7 +6857,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 مونج,2,not in the open dictionaries,,none,yes,,0.50,2,Chaharmahal and Bakhtiari,کوه مونج | مونج
 هلن,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Chaharmahal and Bakhtiari,کوه هلن
 هوشو,2,Persian,derived: هوش + -و (Persian Wiktionary; later form of Proto-Iranian *HušíH),word + ending,no,,0.50,2,Chaharmahal and Bakhtiari,کوه هوشو سرخ | هوشو
-وته,2,not in the open dictionaries,,none,too short to judge,,1.00,2,Chaharmahal and Bakhtiari,کوه وته وندی | دره وته ولان
+وته,2,other Iranian,"Gorani/Laki: wət-a 'having gone to sleep', Karim & Gholami 2024 p. 72",Gorani or Laki word (Karim & Gholami 2024),no,,1.00,2,Chaharmahal and Bakhtiari,کوه وته وندی | دره وته ولان
 ونگ,2,Persian,Persian Wiktionary; later form of Proto-Indo-Iranian *HuHnás,Persian dictionary entry,no,,0.50,2,Chaharmahal and Bakhtiari,کوه ونگ | مله ونگ ابریگون
 ونی,2,other Iranian,Wiktionary: Talysh,other-language entry,no,,1.00,2,Chaharmahal and Bakhtiari,کوه ونی | کوه کله ونی
 پاریا,2,Persian,compound: پا + ریا,two known pieces,no,,0.50,2,Chaharmahal and Bakhtiari,کوه پاریا | پاریا تکاب
@@ -7469,7 +7469,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 فدشکویه,2,not in the open dictionaries,,none,yes,,0.00,1,Fars,فدشکویه
 فدم,2,Arabic,Arabic Wiktionary entry,Arabic look-alike only,too short to judge,,0.00,1,Fars,فدم
 فرجان,2,Persian,derived: فرج + -ان (Persian Wiktionary),word + ending,no,,0.00,1,Fars,فرجان
-فرجینه,2,not in the open dictionaries,,none,yes,,0.00,1,Fars,فرجینه | مزرعه فرجینه
+فرجینه,2,Persian + other Iranian,compound: فرج + ینه,two known pieces,no,,0.00,1,Fars,فرجینه | مزرعه فرجینه
 فرشته,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Fars,فرشته جان
 فرود,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Fars,فرود | فرود کوار
 سمپاشی,2,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,2,Fars,فرودگاه هواپیمای سمپاشی | فرودگاه سمپاشی کشاورزی
@@ -7941,7 +7941,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 گلاک,2,Persian,derived: گلا + -ک (Persian Wiktionary; later form of Proto-Indo-Iranian *garȷ́ʰ-),word + ending,no,,0.50,2,Fars,کوه گلاک | اشکفت گلاک
 تالی,2,other Iranian,Wiktionary: Central Kurdish,other-language entry,no,,0.50,2,Fars,کوه گن تالی | تالی شاهی
 گودشانه,2,Persian,compound: گود + شانه,two known pieces,no,,0.50,1,Fars,کوه گودشانه | گودشانه سفلی
-گودمکی,2,Persian + Arabic,compound: گود + مکی,two known pieces,no,,1.00,1,Fars,کوه گودمکی | گردنه گودمکی
+گودمکی,2,Persian + other Iranian,compound: گود + مکی,two known pieces,no,,1.00,1,Fars,کوه گودمکی | گردنه گودمکی
 گوهردون,2,Persian,compound: گوهر + دون,two known pieces,no,,1.00,1,Fars,کوه گوهردون بزرگو | کوه گوهردون کوچکو
 گیسه,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Fars,کوه گیسه دنبه | گردنه گیسه دنبه
 یخچال,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.50,2,Fars,کوه یخچال | کارخانه یخچال سازی بوژان
@@ -8119,7 +8119,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کلول,2,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,1.00,2,Ilam,کوه کره کلول | دره کلول جندو
 کلویز,2,not in the open dictionaries,,none,yes,,1.00,1,Ilam,کوه کلویز
 کنگو,2,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.50,2,Ilam,کوه کنگو لاشک | مله کنگو
-گلانه,2,Persian,compound: گل + انه,two known pieces,no,,1.00,2,Ilam,کوه گلانه | کوه نام گلانه
+گلانه,2,other Iranian,"derived: گلان + -ه (Gorani/Laki: guɫān 'army of flowers', Karim & Gholami 2024 p. 105)",word + ending,no,,1.00,2,Ilam,کوه گلانه | کوه نام گلانه
 گچانه,2,Persian (older loan) + Persian,compound: گچ + انه,two known pieces,no,,0.50,1,Ilam,کوه گچانه | گچانه
 کپرگاه,2,Persian,derived: کپر + -گاه (Persian Wiktionary),word + ending,no,,0.00,2,Ilam,کپرگاه
 گاومهر,2,Persian,compound: گاو + مهر,two known pieces,no,,0.00,1,Ilam,گاومهر | مزرعه گاومهر
@@ -9064,7 +9064,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 سنگون,2,Persian,derived: سنگ + -ون (Persian Wiktionary; later form of Old Persian 𐎠𐎰𐎥; Proto-Iranian *Hacangáh),word + ending,no,,0.00,1,Kohgiluyeh and Boyer-Ahmad,سنگون
 سهیلون,2,Arabic,derived: سهیل + -ون (Persian Wiktionary: arabic),word + ending,no,,0.50,1,Kohgiluyeh and Boyer-Ahmad,سهیلون | چشمه سهیلون
 اد,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,2,Kohgiluyeh and Boyer-Ahmad,سید جمال اد دین | شهید شمس اد دین امانی
-سیمکی,2,Persian + Arabic,compound: سی + مکی,two known pieces,no,,0.00,1,Kohgiluyeh and Boyer-Ahmad,سیمکی
+سیمکی,2,Persian + other Iranian,compound: سی + مکی,two known pieces,no,,0.00,1,Kohgiluyeh and Boyer-Ahmad,سیمکی
 شامبراکان,2,not in the open dictionaries,,none,yes,,0.00,1,Kohgiluyeh and Boyer-Ahmad,شامبراکان
 شتاب,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Kohgiluyeh and Boyer-Ahmad,شتاب | مله شتاب
 شال,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.50,2,Kohgiluyeh and Boyer-Ahmad,شم شال | چشمه کوله شال
@@ -9226,7 +9226,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 مهوک,2,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,بردگر مهوک | مهوک
 برزان,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Lorestan,برزان
 برهما,2,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Lorestan,برهما
-برگلان,2,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,برگلان سوخته
+برگلان,2,Persian + other Iranian,compound: بر + گلان,two known pieces,no,,0.00,1,Lorestan,برگلان سوخته
 بزداش,2,Persian,compound: بز + داش,two known pieces,no,,0.00,1,Lorestan,بزداش
 بلیلوند,2,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,بلیلوند
 جوفیضی,2,Persian + Arabic,compound: جو + فیضی,two known pieces,no,,0.00,1,Lorestan,بن جوفیضی
@@ -9556,7 +9556,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 چخا,2,not in the open dictionaries,,none,too short to judge,,0.00,1,Lorestan,چخا سبز | چخا چمن
 چروش,2,not in the open dictionaries,,none,yes,,0.00,1,Lorestan,چروش اسوند | چروش ایتیوند
 ایوتی,2,Persian + other Iranian,compound: ای + وتی,two known pieces,no,,1.00,1,Lorestan,چشمه ایوتی | کوه ایوتی
-بردینه,2,not in the open dictionaries,,none,yes,,0.50,1,Lorestan,چشمه بردینه | چغا بردینه
+بردینه,2,Persian + other Iranian,compound: برد + ینه,two known pieces,no,,0.50,1,Lorestan,چشمه بردینه | چغا بردینه
 وگلک,2,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه بهاره وگلک | چشمه بیاره وگلک
 بهروک,2,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه بهروک | کوه بهروک
 ماشاالله,2,not in the open dictionaries,,none,yes,,0.50,1,Lorestan,چشمه حاجی ماشاالله | چشمه ماشاالله
@@ -9631,7 +9631,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کولاگه,2,Persian,derived: کولا + -گه (Lilak Persian lexicon),word + ending,no,,0.00,1,Lorestan,کولاگه
 کولیدر,2,Persian + European,compound: کو + لیدر,two known pieces,no,,0.00,1,Lorestan,کولیدر | چنار کولیدر
 آبگرمه,2,not in the open dictionaries,,none,yes,,0.50,2,Lorestan,کوه آبگرمه | ابگرمه
-آبینه,2,not in the open dictionaries,,none,yes,,0.50,2,Lorestan,کوه آبینه گیر | دره ابینه
+آبینه,2,Persian + other Iranian,compound: اب + ینه,two known pieces,no,,0.50,2,Lorestan,کوه آبینه گیر | دره ابینه
 آخ,2,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.50,1,Lorestan,کوه آخ امیر | گل آخ مرده هومیان
 اشپیر,2,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه اشپیر
 بایر,2,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,,0.50,2,Lorestan,کوه بایر | ّّّبایر اباد
@@ -10460,7 +10460,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 خیوی,1,Persian,derived: خیو + -ی (Persian Wiktionary),word + ending,no,,1.00,1,Bushehr,دره دلوار خیوی
 دمیده,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Bushehr,دره دمیده
 دورابند,1,not in the open dictionaries,,none,yes,,1.00,1,Bushehr,دره دورابند
-دوهون,1,Persian + other Iranian,compound: دو + هون,two known pieces,no,,1.00,1,Bushehr,دره دوهون
+دوهون,1,other Iranian,"derived: دوه + -ون (Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116)",word + ending,no,,1.00,1,Bushehr,دره دوهون
 رجدون,1,not in the open dictionaries,,none,yes,,1.00,1,Bushehr,دره رجدون
 ردو,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Bushehr,دره ردو همل
 همل,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Bushehr,دره ردو همل
@@ -10891,7 +10891,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 اشکفتن,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Chaharmahal and Bakhtiari,تل اشکفتن
 چایلی,1,Persian,compound: چای + لی,two known pieces,no,,1.00,1,Chaharmahal and Bakhtiari,تل چایلی
 تلورد,1,Persian + Arabic,compound: تل + ورد,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,تلورد
-تلینه,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,تلینه
+تلینه,1,Persian + other Iranian,compound: تل + ینه,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,تلینه
 تنجک,1,Persian,derived: تنج + -ک (Persian Wiktionary),word + ending,no,,0.00,1,Chaharmahal and Bakhtiari,تنجک
 کاکل,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Chaharmahal and Bakhtiari,تنگ آب کاکل مورد
 آبربز,1,Persian,compound: ابر + بز,two known pieces,no,,1.00,1,Chaharmahal and Bakhtiari,تنگ آبربز
@@ -10960,7 +10960,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 درجین,1,Persian,derived: درج + -ین (Persian Wiktionary; later form of Proto-Indo-Iranian *dʰrúkš),word + ending,no,,1.00,1,Chaharmahal and Bakhtiari,دره درجین دینه
 دمزه,1,not in the open dictionaries,,none,yes,,1.00,1,Chaharmahal and Bakhtiari,دره دمزه
 دولدولی,1,not in the open dictionaries,,none,yes,,1.00,1,Chaharmahal and Bakhtiari,دره دولدولی دره
-دوه,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Chaharmahal and Bakhtiari,دره دوه یوردی
+دوه,1,other Iranian,"Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116",Gorani or Laki word (Karim & Gholami 2024),no,,1.00,1,Chaharmahal and Bakhtiari,دره دوه یوردی
 دوکره,1,Persian,compound: دو + کره,two known pieces,no,,1.00,1,Chaharmahal and Bakhtiari,دره دوکره
 دیبون,1,not in the open dictionaries,,none,yes,,1.00,1,Chaharmahal and Bakhtiari,دره دیبون
 زیرلتنگ,1,not in the open dictionaries,,none,yes,,1.00,1,Chaharmahal and Bakhtiari,دره زیرلتنگ
@@ -11596,7 +11596,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 آبحل,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,آبحل
 آبراهه,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Fars,آبراهه
 آبروبالنگو,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,آبروبالنگو
-آبزما,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,0.00,1,Fars,آبزما
+آبزما,1,Persian + other Iranian,compound: اب + زما,two known pieces,no,,0.00,1,Fars,آبزما
 آبشولی,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,آبشولی
 آبکندو,1,Persian,derived: ابکند + -و (Persian Wiktionary),word + ending,no,,0.00,1,Fars,آبکندو
 آبگذر,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,1.00,1,Fars,آبگذر
@@ -12760,7 +12760,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 جنا,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,too short to judge,,0.00,1,Fars,لای جنا
 لشخر,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,لشخر
 لشوری,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,لشوری
-لهمکی,1,Persian + Arabic,compound: له + مکی,two known pieces,no,,0.00,1,Fars,لهمکی
+لهمکی,1,Persian + other Iranian,compound: له + مکی,two known pieces,no,,0.00,1,Fars,لهمکی
 لوچا,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,لوچا
 ماسالاری,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,ماسالاری
 مافی,1,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,,0.00,1,Fars,مافی آباد
@@ -13342,7 +13342,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کوربا,1,Persian,compound: کو + ربا,two known pieces,no,,1.00,1,Fars,کوربا کوه
 کورزک,1,Persian,derived: کورز + -ک (Lilak Persian lexicon),word + ending,no,,0.00,1,Fars,کورزک
 کورونی,1,Persian,compound: کو + رونی,two known pieces,no,,0.00,1,Fars,کورونی
-کورینه,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,کورینه
+کورینه,1,Persian + other Iranian,compound: کور + ینه,two known pieces,no,,0.00,1,Fars,کورینه
 کوزرک,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,کوزرک
 کوشکل,1,Persian,compound: کو + شکل,two known pieces,no,,0.00,1,Fars,کوشکل
 کولوت,1,Persian,compound: کو + لوت,two known pieces,no,,0.00,1,Fars,کولوت
@@ -13623,7 +13623,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 دوشکار,1,Persian,compound: دو + شکار,two known pieces,no,,1.00,1,Fars,کوه دوشکار
 دوفل,1,not in the open dictionaries,,none,yes,,1.00,1,Fars,کوه دوفل
 دومه,1,Persian,derived: دوم + -ه (Persian Wiktionary),word + ending,no,,1.00,1,Fars,کوه دومه
-دوهو,1,not in the open dictionaries,,none,yes,,1.00,1,Fars,کوه دوهو
+دوهو,1,other Iranian,"derived: دوه + -و (Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116)",word + ending,no,,1.00,1,Fars,کوه دوهو
 دوول,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,1.00,1,Fars,کوه دوول
 دگنه,1,not in the open dictionaries,,none,yes,,1.00,1,Fars,کوه دگنه
 دگو,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Fars,کوه دگو محمدی
@@ -14343,7 +14343,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 پانصار,1,not in the open dictionaries,,none,yes,,1.00,1,Ilam,دره پانصار
 الویزان,1,not in the open dictionaries,,none,yes,,1.00,1,Ilam,دره پشته الویزان
 پلنگو,1,Persian,derived: پلنگ + -و (Persian Wiktionary),word + ending,no,,1.00,1,Ilam,دره پلنگو
-چراخ,1,not in the open dictionaries,,none,yes,,1.00,1,Ilam,دره چراخ
+چراخ,1,other Iranian,"Gorani/Laki: črāx 'oil lamp', Karim & Gholami 2024 p. 104",Gorani or Laki word (Karim & Gholami 2024),no,,1.00,1,Ilam,دره چراخ
 چروئین,1,not in the open dictionaries,,none,yes,,0.00,1,Ilam,دره چروئین
 چقین,1,not in the open dictionaries,,none,yes,,1.00,1,Ilam,دره چقین
 چکیر,1,not in the open dictionaries,,none,yes,,1.00,1,Ilam,دره چکیر
@@ -14707,7 +14707,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 تاسوله,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,آب تاسوله
 تهلاب,1,Persian,compound: تهل + اب,two known pieces,no,,1.00,1,Khuzestan,آب تهلاب
 حزر,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,too short to judge,,0.00,1,Khuzestan,آب حزر حله
-خرزما,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,آب خرزما
+خرزما,1,Persian + other Iranian,compound: خر + زما,two known pieces,no,,0.00,1,Khuzestan,آب خرزما
 خرمو,1,Persian,derived: خرم + -و (Persian Wiktionary),word + ending,no,,0.00,1,Khuzestan,آب خرمو
 خرمون,1,Persian,derived: خرم + -ون (Persian Wiktionary),word + ending,no,,1.00,1,Khuzestan,آب خرمون
 دیندان,1,Persian,compound: دین + دان,two known pieces,no,,0.00,1,Khuzestan,آب دیندان
@@ -15119,7 +15119,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کناسیه,1,Persian + Arabic,compound: کن + اسیه,two known pieces,no,,1.00,1,Khuzestan,خور کناسیه
 کوارین,1,not in the open dictionaries,,none,yes,,1.00,1,Khuzestan,خور کوارین
 گناسیه,1,not in the open dictionaries,,none,yes,,1.00,1,Khuzestan,خور گناسیه
-خورینه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,خورینه باقر
+خورینه,1,Persian + other Iranian,compound: خور + ینه,two known pieces,no,,0.00,1,Khuzestan,خورینه باقر
 خیضر,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,خیضر
 الرمله,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,0.00,1,Khuzestan,خیط الرمله
 العماره,1,Persian + Arabic,compound: ال + عماره,two known pieces,no,,0.00,1,Khuzestan,خیط العماره
@@ -15647,7 +15647,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 مکتوع,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,مکتوع
 مکران,1,Persian,Persian Wiktionary; later form of Old Persian 𐎶𐎣,Persian dictionary entry,no,,0.00,1,Khuzestan,مکران یک
 مگاطیف,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,مکسر مگاطیف
-مکیان,1,Arabic,derived: مکی + -ان (Arabic word used in Persian (Arabic Wiktionary entry and Lilak)),word + ending,no,,0.00,1,Khuzestan,مکیان
+مکیان,1,other Iranian,"derived: مکی + -ان (Gorani/Laki: makī 'salt', Karim & Gholami 2024 p. 115)",word + ending,no,,0.00,1,Khuzestan,مکیان
 مگاسیس,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,مگاسیس
 مگران,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Khuzestan,مگران دو
 پیلان,1,Persian,derived: پیل + -ان (Persian Wiktionary),word + ending,no,,0.00,1,Khuzestan,می پیلان
@@ -17027,7 +17027,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کوالو,1,Persian,compound: کو + الو,two known pieces,no,,1.00,1,Lorestan,دره ده کوالو
 برسه,1,other Iranian,Wiktionary: Mazanderani,other-language entry,no,,1.00,1,Lorestan,دره دو برسه
 دوراغ,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Lorestan,دره دوراغ
-دولینه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره دولینه
+دولینه,1,Persian + other Iranian,compound: دول + ینه,two known pieces,no,,1.00,1,Lorestan,دره دولینه
 دونقوز,1,Persian + other Iranian,compound: دون + قوز,two known pieces,no,,1.00,1,Lorestan,دره دونقوز بلاغی
 دیزه,1,Turkic,Persian Wiktionary: turkic,Persian dictionary entry,no,,1.00,1,Lorestan,دره دیزه سر
 دینامال,1,Persian,compound: دین + امال,two known pieces,no,,1.00,1,Lorestan,دره دینامال
@@ -17161,7 +17161,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 لف,1,other Iranian,Wiktionary: Mazanderani,other-language entry,no,,1.00,1,Lorestan,دره چاله لف
 چبی,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Lorestan,دره چبی
 چرکا,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره چرکا
-چرینه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره چرینه
+چرینه,1,Persian + other Iranian,compound: چر + ینه,two known pieces,no,,1.00,1,Lorestan,دره چرینه
 چشکوره,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره چشکوره
 چولیا,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره چل چولیا پشتی
 چلار,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره چلار
@@ -17194,7 +17194,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کولومرز,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره کولومرز
 کونیچه,1,Persian,compound: کو + نیچه,two known pieces,no,,1.00,1,Lorestan,دره کونیچه آب باریک
 کوهوم,1,Persian,compound: کو + هوم,two known pieces,no,,1.00,1,Lorestan,دره کوهوم در
-کوچکینه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره کوچکینه
+کوچکینه,1,Persian + other Iranian,compound: کوچک + ینه,two known pieces,no,,1.00,1,Lorestan,دره کوچکینه
 یو,1,Persian,Persian Wiktionary; later form of Old Persian 𐎠𐎡𐎺; Proto-Indo-Iranian *Háywas,Persian dictionary entry,no,,1.00,1,Lorestan,دره کی یو
 کینستا,1,Persian + Arabic,compound: کی + نستا,two known pieces,no,,1.00,1,Lorestan,دره کینستا
 گاشاخ,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,دره گاشاخ
@@ -17735,7 +17735,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 شیرولی,1,Persian + Arabic,compound: شیر + ولی,two known pieces,no,,1.00,1,Lorestan,چشمه سراب شیرولی
 مارمژ,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه سراب مارمژ
 بناران,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه سراب میان بناران
-هاینه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه سراب هاینه
+هاینه,1,Persian + other Iranian,compound: ها + ینه,two known pieces,no,,1.00,1,Lorestan,چشمه سراب هاینه
 وناوی,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه سراب وناوی
 کروندی,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه سراب کروندی
 سرتی,1,Persian + European,compound: سر + تی,two known pieces,no,,1.00,1,Lorestan,چشمه سرتی
@@ -17882,7 +17882,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 گرعلی,1,Persian + Arabic,compound: گر + علی,two known pieces,no,,1.00,1,Lorestan,چشمه گرعلی اکبر
 گزاف,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Lorestan,چشمه گزاف دول
 گزگزو,1,Persian,derived: گزگز + -و (Lilak Persian lexicon),word + ending,no,,1.00,1,Lorestan,چشمه گزگزو کسو
-گلالینه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه گلالینه
+گلالینه,1,other Iranian,compound: گلال + ینه,two known pieces,no,,1.00,1,Lorestan,چشمه گلالینه
 گلوکش,1,Persian,compound: گلو + کش,two known pieces,no,,1.00,1,Lorestan,چشمه گلوکش
 گلکاه,1,Persian,compound: گل + کاه,two known pieces,no,,1.00,1,Lorestan,چشمه گلکاه
 گویج,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,چشمه گویج
@@ -18294,7 +18294,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 کرشوراب,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه کرشوراب
 کرملیچون,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه کرملیچون
 کروز,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,1.00,1,Lorestan,کوه کروز
-ینه,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,too short to judge,,1.00,1,Lorestan,کوه کش پی ینه
+ینه,1,other Iranian,"Gorani/Laki: yona 'house', Karim & Gholami 2024 p. 113",Gorani or Laki word (Karim & Gholami 2024),no,,1.00,1,Lorestan,کوه کش پی ینه
 کشبی,1,Persian,compound: کش + بی,two known pieces,no,,1.00,1,Lorestan,کوه کشبی
 کشتیران,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه کشتیران شهر
 کشکلانه,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه کشکلانه
@@ -18332,7 +18332,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 هتز,1,not in the open dictionaries,,none,too short to judge,,1.00,1,Lorestan,کوه گاز هتز
 گازرونی,1,European + Persian,compound: گاز + رونی,two known pieces,no,,1.00,1,Lorestan,کوه گازرونی
 گاهف,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه گاهف
-ورسه,1,Persian,derived: ورس + -ه (Persian Wiktionary; later form of Proto-Iranian *hampr̥sā),word + ending,no,,1.00,1,Lorestan,کوه گاو ورسه
+ورسه,1,other Iranian,"Gorani/Laki: varesa 'rope', Karim & Gholami 2024 p. 115",Gorani or Laki word (Karim & Gholami 2024),no,,1.00,1,Lorestan,کوه گاو ورسه
 گاومرده,1,Persian,compound: گاو + مرده,two known pieces,no,,1.00,1,Lorestan,کوه گاومرده
 گاوچال,1,Persian,compound: گاو + چال,two known pieces,no,,1.00,1,Lorestan,کوه گاوچال
 گایار,1,not in the open dictionaries,,none,yes,,1.00,1,Lorestan,کوه گایار
@@ -18602,7 +18602,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 ورعبداله,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,ورعبداله
 ارمندسفلی,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,ارمندسفلی
 بابامنصور,1,Persian + Arabic,compound: بابا + منصور,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,بابامنصور
-دشتینه,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,دشتینه
+دشتینه,1,Persian + other Iranian,compound: دشت + ینه,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,دشتینه
 دومکان,1,Persian + Arabic,compound: دو + مکان,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,دومکان
 دینارعالی,1,European + Arabic,compound: دینار + عالی,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,سرتنگ دینارعالی
 سفیلان,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,سفیلان
@@ -18712,7 +18712,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 لبدعلیا,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,لبدعلیا
 مردخانه,1,Persian,compound: مرد + خانه,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,مردخانه
 مزان,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,مزان
-دوهان,1,Persian + Arabic,compound: دو + هان,two known pieces,no,,0.00,1,Chaharmahal and Bakhtiari,میان دوهان علیا
+دوهان,1,other Iranian,"derived: دوه + -ان (Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116)",word + ending,no,,0.00,1,Chaharmahal and Bakhtiari,میان دوهان علیا
 میاندوهان,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,میاندوهان سفلی
 وزگاگنگرستان,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,وزگاگنگرستان
 پاتاگاه,1,not in the open dictionaries,,none,yes,,0.00,1,Chaharmahal and Bakhtiari,پاتاگاه
@@ -18772,7 +18772,7 @@ AG,3,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,ایست
 خلفعلی,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,قلعه کربلایی خلفعلی
 مندعلی,1,Persian + Arabic,compound: مند + علی,two known pieces,no,,0.00,1,Fars,قنات مندعلی خان
 کلاره,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Fars,قنات کلاره
-دوهزار,1,Persian,compound: دو + هزار,two known pieces,no,,0.00,1,Fars,مرغداری دوهزار
+دوهزار,1,other Iranian,"derived: دوه + -زار (Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116)",word + ending,no,,0.00,1,Fars,مرغداری دوهزار
 اصغراکبری,1,not in the open dictionaries,,none,yes,,0.00,1,Fars,مزرعه اصغراکبری
 خشنود,1,Persian,Persian Wiktionary,Persian dictionary entry,no,,0.00,1,Fars,مزرعه ایرج خشنود
 تصدیقی,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Fars,مزرعه تصدیقی
@@ -20689,7 +20689,7 @@ AGS,1,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,منط�
 چمسارد,1,Persian + other Iranian,compound: چم + سارد,two known pieces,no,,0.00,1,Ilam,چمسارد
 چنارباشی,1,Persian + Turkic,compound: چنار + باشی,two known pieces,no,,0.00,1,Ilam,چنارباشی
 چنارگ,1,other Iranian + Persian,compound: چنا + رگ,two known pieces,no,,0.00,1,Ilam,چنارگ
-چنگینه,1,not in the open dictionaries,,none,yes,,0.00,1,Ilam,چنگینه قجر
+چنگینه,1,Persian + other Iranian,compound: چنگ + ینه,two known pieces,no,,0.00,1,Ilam,چنگینه قجر
 کبوترکنا,1,not in the open dictionaries,,none,yes,,0.00,1,Ilam,کبوترکنا
 کیلس,1,not in the open dictionaries,,none,yes,,0.00,1,Ilam,کیلس
 گلزارحداد,1,Persian + Arabic,compound: گلزار + حداد,two known pieces,no,,0.00,1,Ilam,گلزارحداد
@@ -20940,7 +20940,7 @@ AGS,1,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,منط�
 محاسب,1,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,,0.00,1,Khuzestan,شرکت تبرید محاسب
 صیداویه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,صیداویه
 نخلستانهای,1,Persian,derived: نخلستان + -های (Persian Wiktionary),word + ending,no,,0.00,1,Khuzestan,طرح تامین آب نخلستانهای آبادان
-سیهنه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,طره خضر/سیهنه /
+سیهنه,1,Persian + other Iranian,compound: سی + هنه,two known pieces,no,,0.00,1,Khuzestan,طره خضر/سیهنه /
 عراضه,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,0.00,1,Khuzestan,عراضه
 سعدونی,1,Persian,derived: سعدون + -ی (Lilak Persian lexicon),word + ending,no,,0.00,1,Khuzestan,فرخ پی/سعدونی
 فوریت,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Khuzestan,فوریت های پزشکی
@@ -21168,7 +21168,7 @@ AGS,1,not in the open dictionaries,,none,too short to judge,,0.00,1,Fars,منط�
 دوشلواران,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,دوشلواران
 دولگان,1,Persian + European,compound: دو + لگان,two known pieces,no,,0.00,1,Khuzestan,دولگان
 دولیجان,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,دولیجان
-دوینه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,دوینه سیدمنصور
+دوینه,1,Persian + other Iranian,compound: دو + ینه,two known pieces,no,,0.00,1,Khuzestan,دوینه سیدمنصور
 دیمو,1,Persian,derived: دیم + -و (Persian Wiktionary),word + ending,no,,0.00,1,Khuzestan,دیمو
 دیکدان,1,other Iranian + Persian,compound: دیک + دان,two known pieces,no,,0.00,1,Khuzestan,دیکدان
 ذوالفعلی,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,ذوالفعلی
@@ -22006,7 +22006,7 @@ CNG,1,not in the open dictionaries,,none,too short to judge,,0.00,1,Khuzestan,ج
 چاسب,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,حسینیه چاسب
 خضیریات,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,خضیریات
 خیطام,1,Arabic + Persian,compound: خیط + ام,two known pieces,no,,0.00,1,Khuzestan,خیطام الحیل
-دوهیه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,دوهیه
+دوهیه,1,other Iranian,"derived: دوه + -یه (Gorani/Laki: duwa 'two', Karim & Gholami 2024 p. 116)",word + ending,no,,0.00,1,Khuzestan,دوهیه
 تنظیمی,1,Arabic,derived: تنظیم + -ی (Persian Wiktionary: arabic),word + ending,no,,0.00,1,Khuzestan,سد تنظیمی رامشیر
 صویلات,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,سدره صویلات
 خالدی,1,Persian,Lilak Persian lexicon,Persian lexicon (Lilak),no,,0.00,1,Khuzestan,سنگ شکن جلیل خالدی
@@ -22071,7 +22071,7 @@ CNG,1,not in the open dictionaries,,none,too short to judge,,0.00,1,Khuzestan,ج
 البوسوادی,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,البوسوادی
 سیدغریب,1,Persian + Arabic,compound: سید + غریب,two known pieces,no,,0.00,1,Khuzestan,امامزاده سیدغریب
 سیدقاسم,1,Persian,compound: سید + قاسم,two known pieces,no,,0.00,1,Khuzestan,امامزاده سیدقاسم
-شنینه,1,not in the open dictionaries,,none,yes,,0.00,1,Khuzestan,امامزاده علویه شنینه
+شنینه,1,Persian + other Iranian,compound: شن + ینه,two known pieces,no,,0.00,1,Khuzestan,امامزاده علویه شنینه
 بصیر,1,Arabic,Arabic word used in Persian (Arabic Wiktionary entry and Lilak),Persian lexicon (Lilak),no,,0.00,1,Khuzestan,بصیر آباد
 حنظل,1,Arabic,Arabic Wiktionary entry,Arabic look-alike only,yes,,0.00,1,Khuzestan,بوستان حنظل
 ابوموسی,1,Arabic,compound: ابو + موسی,two known pieces,no,,0.00,1,Khuzestan,بیت ابوموسی

@@ -11,6 +11,8 @@ Input : data/modern-place-names-sw.csv   (GeoNames, south-western provinces)
         raw/kaikki-proto-iranian.jsonl, raw/kaikki-proto-indo-iranian.jsonl, raw/kaikki-old-persian.jsonl
                                          (Wiktionary entries of the old words, from kaikki.org, CC BY-SA 4.0:
                                           their descendant lists give the later forms in Luri, Laki, Kurdish ...)
+        data/gorani-laki-words.csv      (Gorani, Laki and Southern Kurdish words cited in Karim & Gholami
+                                          (eds.) 2024, from extract_gorani_words.py)
         raw/geonames-IR.zip, raw/iran-cities-v3-*.csv   (every place name of Iran, used only to
                                           remove place names from the Lilak lexicon)
 Output: data/name-parts.csv        one row per distinct part, with its counts and its origin
@@ -102,6 +104,14 @@ def load_dictionaries(path="raw/wiktextract-iran.jsonl.gz"):
                         d[key(v)].append({"word": v, "lang_code": lc if lc != "fa-ira" else "fa",
                                           "etym_langs": ["ira-pro"], "categories": [], "old_root": root})
             walk(x.get("descendants"), root)
+    # Gorani, Laki and Southern Kurdish words cited in Karim & Gholami (eds.) 2024, written in Persian
+    # letters by extract_gorani_words.py: an approximate spelling, so only words of three letters or more.
+    with open("data/gorani-laki-words.csv", encoding="utf8") as f:
+        for r in csv.DictReader(f):
+            k = key(r["persian_script"])
+            if len(k) >= 3 and "ʕ" not in r["word"] and not r["word"].startswith("al-"):   # Arabic loans left out
+                d[k].append({"word": r["word"], "lang_code": "hac", "etym_langs": [], "categories": [],
+                             "cited": "%s '%s', Karim & Gholami 2024 p. %s" % (r["word"], r["meaning"], r["page"])})
     for fn, label in OLD_ROOTS.items():
         with open(fn, encoding="utf8") as f:
             for line in f:
@@ -169,8 +179,10 @@ def origin(entries):
     ir = [e for e in entries if e["lang_code"] in IRANIAN]
     if ir:
         roots = sorted({e["old_root"] for e in ir if e.get("old_root")})
-        return "other Iranian", "Wiktionary: " + ", ".join(sorted({IRANIAN[e["lang_code"]] for e in ir})) + (
-            "; later form of " + "; ".join(roots[:2]) if roots else ""), given
+        cited = [e["cited"] for e in ir if e.get("cited")]
+        wk = [e for e in ir if not e.get("cited")]
+        src = ("Wiktionary: " + ", ".join(sorted({IRANIAN[e["lang_code"]] for e in wk}))) if wk else "Gorani/Laki: " + cited[0]
+        return "other Iranian", src + ("; later form of " + "; ".join(roots[:2]) if roots else ""), given
     if any(e["lang_code"] in ARABIC_SRC for e in entries):
         return "Arabic", "Arabic Wiktionary entry", given
     if any(e["lang_code"] in ("azb", "qxq") for e in entries):
@@ -234,13 +246,15 @@ def route(k, dic):
         return "Arabic look-alike only"
     if ev.startswith("Lilak") or ev.startswith("Arabic word used in Persian"):
         return "Persian lexicon (Lilak)"
+    if ev.startswith("Gorani/Laki:"):
+        return "Gorani or Laki word (Karim & Gholami 2024)"
     if "later form of" in ev and not ev.startswith(("derived", "compound", "Persian Wiktionary")):
         return "later form of an old Iranian word"
     if ev.startswith("Wiktionary:"):
         return "other-language entry"
     return "Persian dictionary entry"
 
-ROUTES = ["Persian dictionary entry", "Persian lexicon (Lilak)", "later form of an old Iranian word", "other-language entry", "word + ending", "two known pieces",
+ROUTES = ["Persian dictionary entry", "Persian lexicon (Lilak)", "later form of an old Iranian word", "Gorani or Laki word (Karim & Gholami 2024)", "other-language entry", "word + ending", "two known pieces",
           "Arabic look-alike only", "none"]
 # Parts explained only in these ways stay among the candidates: chance explains them almost as often.
 WEAK = {"Arabic look-alike only", "none"}
