@@ -4,12 +4,12 @@ names: GeoNames with a Persian-script name, all of Iran	231363
 expected share of the south-west	0.236
 parts tested (in >= 5 areas)	6646
 concentrated in the south-west	863
-  concentrated in the south-west: candidates	97
-  concentrated in the south-west: by origin	Persian 535; Arabic 154; not in the open dictionaries 96; other Iranian 23; European 14; Persian + Arabic 10
+  concentrated in the south-west: candidates	86
+  concentrated in the south-west: by origin	Persian 450; Arabic 206; not in the open dictionaries 86; other Iranian 24; other loan 18; European 18
 more in the south-west, not significant	2929
-  more in the south-west, not significant: candidates	192
-  more in the south-west, not significant: by origin	Persian 1903; Arabic 579; not in the open dictionaries 207; other Iranian 79; European 36; Persian + Arabic 36
+  more in the south-west, not significant: candidates	166
+  more in the south-west, not significant: by origin	Persian 1526; Arabic 849; not in the open dictionaries 181; other Iranian 89; Turkic 64; European 45
 as common elsewhere or more	2854
-  as common elsewhere or more: candidates	180
-  as common elsewhere or more: by origin	Persian 1805; Arabic 620; not in the open dictionaries 194; other Iranian 90; Turkic 60; European 35
+  as common elsewhere or more: candidates	157
+  as common elsewhere or more: by origin	Persian 1475; Arabic 828; not in the open dictionaries 173; Turkic 114; other Iranian 97; other loan 45
 check: parts 'concentrated' when areas are given a random side	0

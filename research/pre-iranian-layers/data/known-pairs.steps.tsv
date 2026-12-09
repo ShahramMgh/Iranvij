@@ -1,10 +1,10 @@
 pairs	208
 names (Old Persian entries and identified places)	53
 pairs with the same skeleton	54
-rule 'same skeleton': known pairs found / Persian parts matching a tablet name	15 of 44 (34%) / 2222 of 7897 (28%)
-rule 't~s, k~h, m~p merged': known pairs found / Persian parts matching a tablet name	20 of 44 (45%) / 5094 of 7897 (65%)
-rule 'one class of difference allowed': known pairs found / Persian parts matching a tablet name	32 of 44 (73%) / 6705 of 7897 (85%)
-rule 'both': known pairs found / Persian parts matching a tablet name	36 of 44 (82%) / 7609 of 7897 (96%)
+rule 'same skeleton': known pairs found / Persian parts matching a tablet name	15 of 44 (34%) / 1900 of 6641 (29%)
+rule 't~s, k~h, m~p merged': known pairs found / Persian parts matching a tablet name	20 of 44 (45%) / 4345 of 6641 (65%)
+rule 'one class of difference allowed': known pairs found / Persian parts matching a tablet name	32 of 44 (73%) / 5750 of 6641 (87%)
+rule 'both': known pairs found / Persian parts matching a tablet name	36 of 44 (82%) / 6453 of 6641 (97%)
 difference P>0	22
 difference 0>H	16
 difference 0>S	14

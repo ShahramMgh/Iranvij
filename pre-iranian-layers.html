@@ -382,8 +382,8 @@
     <dl>
       <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts.csv">name-parts.csv</a> · <a href="research/pre-iranian-layers/data/name-parts.steps.tsv">step counts</a></dd>
       <dt>Sources</dt><dd>The modern names above (GeoNames, official village list). Dictionaries: <a href="https://kaikki.org/">Wiktionary through Wiktextract</a> (CC BY-SA 4.0) for Persian, Arabic, Turkic, Kurdish, Luri, Laki, Bakhtiari and other languages; the <a href="https://github.com/b00f/lilak">Lilak</a> Persian lexicon (Apache 2.0), without the names of towns, rivers, mountains and districts that it lists. Old Iranian words: the Wiktionary entries of Proto-Iranian, Proto-Indo-Iranian and Old Persian words, whose lists of later forms give the word in Luri, Laki, Bakhtiari, Kurdish, Gorani, Larestani and Persian.</dd>
-      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/name_parts.py">script</a> splits names at spaces and joins, separates آباد, and looks each part up: as a word, as a word plus a common ending (-ی, -ه, -ک, -و, -ان, -گاه, -داری …), or as two known pieces, one of which must be a common place-name element (a separate word in at least 20 names). The origin is the one the dictionary gives.</dd>
-      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 10,704; Arabic 3,312; Turkic 165; European 158; other Iranian 472; older loans in Persian 31; not explained 7,205. Candidates (weak or no explanation, four letters or more): 7,373 parts, 14,511 occurrences.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/name_parts.py">script</a> splits names at spaces and joins, separates آباد, and looks each part up: as a word, as a word plus a common ending (-ی, -ه, -ک, -و, -ان, -گاه, -داری …), or as two known pieces, one of which must be a common place-name element (a separate word in at least 20 names). The origin is the one the dictionary gives. Since the revision of 9 Dec 2026 a <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/etymology.py">second script</a> reads each Wiktionary etymology: where the word came from directly and the oldest language its ancestry names (its root: Indo-European, Elamite, Arabic, Turkic …). The Persian suffixes that Wiktionary lists (ـدان, ـگان, ـستان …) are added to the endings. A word that a Persian dictionary lists without an etymology is tested for an Arabic form: a letter of an Arabic sound (ث ح ص ض ط ظ ع ء; found in 43.6% of Wiktionary's Arabic loans and 0.7% of its words of Iranian ancestry) makes it Arabic; the same spelling as an Arabic root word (38.8% against 9.2%) only marks it "possibly Semitic".</dd>
+      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 9,004; Arabic 4,572; Arabic or Turkic 26; Turkic 382; European 240; other loans 226; other Iranian 559; older Semitic loans 83; pre-Iranian words that came into Persian 12; not explained 6,730. Candidates (weak or no explanation, four letters or more): 6,869 parts, 13,463 occurrences.</dd>
     </dl>
   </div>
   <div class="rs-prose">
@@ -394,15 +394,15 @@
     <table class="el-grammar-table">
       <thead><tr><th scope="col">Kind of explanation</th><th scope="col">Real parts</th><th scope="col">Letters shuffled</th></tr></thead>
       <tbody>
-        <tr><td>Persian dictionary entry (Wiktionary)</td><td>17.0%</td><td>3.1%</td></tr>
-        <tr><td>Persian lexicon (Lilak)</td><td>10.6%</td><td>1.4%</td></tr>
+        <tr><td>Persian dictionary entry (Wiktionary)</td><td>15.9%</td><td>3.0%</td></tr>
+        <tr><td>Persian lexicon (Lilak)</td><td>6.3%</td><td>1.1%</td></tr>
         <tr><td>Later form of an old Iranian word in a language of the region</td><td>0.2%</td><td>0.1%</td></tr>
         <tr><td>Gorani or Laki word cited in Karim &amp; Gholami 2024</td><td>under 0.05%</td><td>under 0.05%</td></tr>
-        <tr><td>Word plus a common ending</td><td>13.5%</td><td>3.4%</td></tr>
-        <tr><td>Two known pieces</td><td>23.4%</td><td>7.3%</td></tr>
-        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>0.7%</td><td>0.4%</td></tr>
-        <tr><td>Only an Arabic look-alike</td><td>4.0%</td><td>5.6%</td></tr>
-        <tr><td>No explanation</td><td>30.5%</td><td>78.6%</td></tr>
+        <tr><td>Word plus a common ending</td><td>21.5%</td><td>5.8%</td></tr>
+        <tr><td>Two known pieces</td><td>22.6%</td><td>7.1%</td></tr>
+        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>1.2%</td><td>0.6%</td></tr>
+        <tr><td>Only an Arabic look-alike</td><td>3.8%</td><td>5.3%</td></tr>
+        <tr><td>No explanation</td><td>28.5%</td><td>77.0%</td></tr>
       </tbody>
     </table>
   </div>
@@ -412,8 +412,8 @@
     <p>J. H. Peterson's <a href="https://avesta.org/avdict/avdict.htm">list of the most common Avestan words</a> (1995, CC BY 4.0) is kept as a table, <a href="research/pre-iranian-layers/data/avestan-common-words.csv">avestan-common-words.csv</a> (1,477 headwords, made by <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/parse_avestan_list.py">a script</a>). Its words are in Latin letters and far older than today's names, so they cannot be compared by spelling; they wait for the step that compares sounds. The ritual words of the Yazidi and Yarsan religions are in printed glossaries that are not free online, so they are not used yet.</p>
     <p>The ritual words of the Yazidi and Yarsan religions are mainly in printed books: Kreyenbroek and Rashow 2005 for the Yazidi hymns, and the Gorani lexicons of the Yarsan villages Gawraju (2012) and Zarda (2014). The one open book found is S. Karim and S. Gholami (eds.), <a href="https://doi.org/10.1515/9783111168852"><i>Gorani in its Historical and Linguistic Context</i></a> (De Gruyter 2024, CC BY-NC-ND 4.0), which studies Gorani, the language of the Yarsan sacred poetry, and the Laki of a Yarsan community. <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_gorani_words.py">A script</a> collects the words it cites with a meaning, with their pages: 86 words, in <a href="research/pre-iranian-layers/data/gorani-laki-words.csv">gorani-laki-words.csv</a>. The book is about grammar, so most of them are common words such as rain, rope or two. Written in Persian letters and looked up, the words other than Arabic loans explain only 15 parts of names (30 occurrences), and these may be chance: مکی, for example, matches makī "salt" but is also an Arabic name.</p>
   </div>
-  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts.csv" data-filters="candidate,strength,origin,main_province" data-hide="given_name,evidence" data-long="examples" data-page-size="25"
-       data-cols='{"part":"Part","n":"Names","origin":"Origin","strength":"Explained by","candidate":"Candidate","share_terrain_water":"Share on mountains and water","provinces":"Provinces","main_province":"Main province","examples":"Examples"}'>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts.csv" data-filters="candidate,strength,origin,root_family,main_province" data-hide="given_name,evidence" data-long="examples" data-page-size="25"
+       data-cols='{"part":"Part","n":"Names","origin":"Origin","strength":"Explained by","candidate":"Candidate","share_terrain_water":"Share on mountains and water","provinces":"Provinces","main_province":"Main province","examples":"Examples","root":"Oldest ancestor named","root_family":"Root","root_basis":"Root shown by"}'>
     <p>Loading the table…</p>
   </div>
 </div>
@@ -429,14 +429,14 @@
       <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts-regional.csv">name-parts-regional.csv</a> · <a href="research/pre-iranian-layers/data/name-parts-regional.steps.tsv">step counts</a></dd>
       <dt>Sources</dt><dd>The official village list of all of Iran (<a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a>, MIT) and every GeoNames place of Iran with a Persian-script name (CC BY 4.0); the parts and their sorting from Analysis 1.</dd>
       <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/regional_concentration.py">script</a> splits the names as in Analysis 1. Neighbouring places often share a name, so a part is counted once per area: a rural district for villages, a grid square of about 25 km for GeoNames places. The south-west holds 23.6% of all (part, area) pairs. For each part found in at least five areas, a binomial test asks whether its share in the south-west is higher than that; the q-value corrects for testing thousands of parts at once, and a part with q below 0.05 is called concentrated.</dd>
-      <dt>Steps</dt><dd>98,100 villages and 231,363 GeoNames places → 6,646 parts in at least five areas. Concentrated in the south-west: 863, of which 97 are candidates from Analysis 1. More in the south-west but not significant: 2,929. As common elsewhere or more: 2,854.</dd>
+      <dt>Steps</dt><dd>98,100 villages and 231,363 GeoNames places → 6,646 parts in at least five areas. Concentrated in the south-west: 863, of which 86 are candidates from Analysis 1. More in the south-west but not significant: 2,929. As common elsewhere or more: 2,854.</dd>
       <dt>Check</dt><dd>With the areas given to the south-west or the rest at random, the same test finds no concentrated part.</dd>
       <dt>Limits</dt><dd>The test compares regions only; dialect areas are large, so a word spread over the Luri or Bakhtiari lands counts as concentrated whatever its age. The official list and GeoNames are counted together, and a place listed in both counts in two areas.</dd>
     </dl>
   </div>
   <div class="rs-prose">
     <h3>What the concentrated parts are</h3>
-    <p>Of the 863 concentrated parts, 535 are Persian words with a local use, such as تنگ ("narrow pass"), تل ("mound"), چم and اشکفت; 154 are Arabic, most of them from Khuzestan, where Arabic is spoken. The 97 candidates, parts that no dictionary explains, are found mostly in Khuzestan (48), Fars (23), Kohgiluyeh and Boyer-Ahmad (9) and Chaharmahal and Bakhtiari (7). The most marked are قلات (in 136 areas of the south-west against 54 elsewhere, most of them in Fars), اشگفت, چندار, بنار, رزگه, گناوه and مخدان. Some are town names that recur in nearby places (جهرم, اندیمشک, دهلران). These are the names to check next, against Luri and Bakhtiari word lists and against the ancient names of the Persepolis tablets.</p>
+    <p>Of the 863 concentrated parts, 450 are Persian words with a local use, such as تنگ ("narrow pass"), چم and اشکفت; 206 are Arabic, most of them from Khuzestan, where Arabic is spoken. The 86 candidates, parts that no dictionary explains, are found mostly in Khuzestan (45), Fars (19), Chaharmahal and Bakhtiari (7) and Kohgiluyeh and Boyer-Ahmad (6). The most marked are قلات (in 136 areas of the south-west against 54 elsewhere, most of them in Fars), اشگفت, رزگه, گناوه, چهارقاش and اشکنان. Some are town names that recur in nearby places (جهرم, اندیمشک, دهلران). These are the names to check next, against Luri and Bakhtiari word lists and against the ancient names of the Persepolis tablets.</p>
   </div>
   <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts-regional.csv" data-filters="verdict,candidate,origin,strength" data-hide="p" data-page-size="25"
        data-cols='{"part":"Part","origin":"Origin","strength":"Explained by","candidate":"Candidate","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","share_south_west":"Share in the south-west","ratio_to_expected":"Times the expected share","q":"q-value","verdict":"Where it is found","main_provinces":"Main provinces (places)"}'>
@@ -463,16 +463,16 @@
     <table class="el-grammar-table">
       <thead><tr><th scope="col">Group of parts</th><th scope="col">Same skeleton as an ancient name (3 classes or more)</th><th scope="col">Same (4 classes or more)</th></tr></thead>
       <tbody>
-        <tr><td>Unexplained, concentrated in the south-west</td><td>20 of 69 (29.0%)</td><td>1 of 25 (4.0%)</td></tr>
-        <tr><td>Unexplained, elsewhere or too rare to tell</td><td>1,445 of 6,126 (23.6%)</td><td>256 of 3,693 (6.9%)</td></tr>
-        <tr><td>Persian words</td><td>2,222 of 7,897 (28.1%)</td><td>434 of 4,312 (10.1%)</td></tr>
-        <tr><td>Arabic words</td><td>562 of 1,597 (35.2%)</td><td>52 of 487 (10.7%)</td></tr>
+        <tr><td>Unexplained, concentrated in the south-west</td><td>20 of 62 (32.3%)</td><td>1 of 21 (4.8%)</td></tr>
+        <tr><td>Unexplained, elsewhere or too rare to tell</td><td>1,323 of 5,764 (23.0%)</td><td>232 of 3,535 (6.6%)</td></tr>
+        <tr><td>Persian words</td><td>1,900 of 6,641 (28.6%)</td><td>390 of 3,642 (10.7%)</td></tr>
+        <tr><td>Arabic words</td><td>805 of 2,611 (30.8%)</td><td>100 of 1,037 (9.6%)</td></tr>
       </tbody>
     </table>
   </div>
   <div class="rs-prose">
     <h3>What this means</h3>
-    <p>The unexplained parts match the ancient names no more often than Persian words (one-sided Fisher test, p = 0.48 at three classes, p = 0.93 at four). The skeletons are too coarse: one modern part in four finds an ancient name with the same consonants, whatever its origin. The pairs found, such as تاراز or دریس with Tirazziš, باروس with Parša, or مادوان with Matannan in Arfaee's Persepolis area, are therefore listed as possibilities, not as findings.</p>
+    <p>The unexplained parts match the ancient names no more often than Persian words (one-sided Fisher test, p = 0.31 at three classes, p = 0.91 at four). The skeletons are too coarse: one modern part in four finds an ancient name with the same consonants, whatever its origin. The pairs found, such as تاراز or دریس with Tirazziš, باروس with Parša, or مادوان with Matannan in Arfaee's Persepolis area, are therefore listed as possibilities, not as findings.</p>
     <p>A negative result here does not mean that no ancient name survives; Kerman and Neyriz do. It means that this simple comparison cannot tell survivals from coincidences. A sharper comparison would need the sound changes from Elamite and Old Persian to today's languages (as between Tirazziš and Shiraz) and the location of each ancient place, which the open sources give for few of them.</p>
   </div>
   <div class="rs-data" data-src="research/pre-iranian-layers/data/ancient-modern-matches.csv" data-filters="group,origin,ancient_area_arfaee" data-page-size="25"
@@ -499,10 +499,10 @@
     <table class="el-grammar-table">
       <thead><tr><th scope="col">Matching rule</th><th scope="col">Known names found</th><th scope="col">Persian name parts matching some tablet name</th></tr></thead>
       <tbody>
-        <tr><td>Same skeleton</td><td>15 of 44 (34%)</td><td>2,222 of 7,897 (28%)</td></tr>
-        <tr><td>Same, with t~s, k~h and m~p counted as one</td><td>20 of 44 (45%)</td><td>5,094 of 7,897 (65%)</td></tr>
-        <tr><td>One class of difference allowed</td><td>32 of 44 (73%)</td><td>6,705 of 7,897 (85%)</td></tr>
-        <tr><td>Both</td><td>36 of 44 (82%)</td><td>7,609 of 7,897 (96%)</td></tr>
+        <tr><td>Same skeleton</td><td>15 of 44 (34%)</td><td>1,900 of 6,641 (29%)</td></tr>
+        <tr><td>Same, with t~s, k~h and m~p counted as one</td><td>20 of 44 (45%)</td><td>4,345 of 6,641 (65%)</td></tr>
+        <tr><td>One class of difference allowed</td><td>32 of 44 (73%)</td><td>5,750 of 6,641 (87%)</td></tr>
+        <tr><td>Both</td><td>36 of 44 (82%)</td><td>6,453 of 6,641 (97%)</td></tr>
       </tbody>
     </table>
   </div>
@@ -582,6 +582,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Revision of the first analysis: the origin now follows each word's whole etymology, not only the dictionary that lists it. منطقه, listed as Persian, is an Arabic loan; شوش, listed as an older loan, goes back through Old Persian to Elamite, one of 12 parts whose ancestry ends in Elamite, Akkadian or Sumerian; شادگان is شاد + -گان. Words listed in Persian without an etymology but written with letters of Arabic sounds now count as Arabic. Candidates: 6,869 parts (7,373 before); 86 are concentrated in the south-west (97 before). The later analyses keep their conclusions.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth analysis: on 53 names whose Elamite and Persian forms are both known, the comparison by consonants finds true pairs hardly more often than chance look-alikes. It cannot find surviving names one by one; other ways are proposed.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third analysis, a negative result: today's unexplained name parts match the place names of the Persepolis tablets no more often than Persian words do. A comparison by consonants alone cannot tell survivals from chance.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second analysis: the parts counted across all of Iran. 863 are concentrated in the south-west, 97 of them candidates no dictionary explains, among them قلات, اشگفت, چندار and فهلیان.</p></li>
