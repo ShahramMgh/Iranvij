@@ -1,0 +1,20 @@
+test: Kurman (KRMN) / کرمان (KRMN)	same
+test: Narezzaš (NRS) / نیریز (NRS)	same
+test: Tirazziš (TRS) / شیراز (SRS)	different
+test: Šušan (SN) / شوش (S)	different
+ancient names with a skeleton of >= 3 classes (distinct skeletons)	377
+skeleton >= 3 classes, candidate, concentrated in the south-west: same as an ancient name	20 of 69 (29.0%)
+skeleton >= 3 classes, candidate, elsewhere or too few areas: same as an ancient name	1445 of 6126 (23.6%)
+skeleton >= 3 classes, Persian word: same as an ancient name	2222 of 7897 (28.1%)
+skeleton >= 3 classes, Arabic word: same as an ancient name	562 of 1597 (35.2%)
+skeleton >= 3 classes, other: same as an ancient name	576 of 2240 (25.7%)
+skeleton >= 3 classes, candidate, concentrated in the south-west more often than Persian words: p	0.48
+skeleton >= 3 classes, candidate, elsewhere or too few areas more often than Persian words: p	1
+skeleton >= 4 classes, candidate, concentrated in the south-west: same as an ancient name	1 of 25 (4.0%)
+skeleton >= 4 classes, candidate, elsewhere or too few areas: same as an ancient name	256 of 3693 (6.9%)
+skeleton >= 4 classes, Persian word: same as an ancient name	434 of 4312 (10.1%)
+skeleton >= 4 classes, Arabic word: same as an ancient name	52 of 487 (10.7%)
+skeleton >= 4 classes, other: same as an ancient name	108 of 1342 (8.0%)
+skeleton >= 4 classes, candidate, concentrated in the south-west more often than Persian words: p	0.93
+skeleton >= 4 classes, candidate, elsewhere or too few areas more often than Persian words: p	1
+pairs listed	7932

@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=18"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=19"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -444,6 +444,44 @@
   </div>
 </div>
 </section>
+<section class="pe-section" id="data-ancient">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 3: today's names and the names of the Persepolis tablets</h2>
+    <p>Do the unexplained local parts recall the place names of the Persepolis Fortification tablets more often than ordinary Persian words do? With the open data and a simple sound comparison, they do not: the result is negative.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/ancient-modern-matches.csv">ancient-modern-matches.csv</a> · <a href="research/pre-iranian-layers/data/ancient-modern-matches.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The 491 place names of the tablets (Hallock 1969, see above), Arfaee's areas, and the parts of today's names with their sorting from Analyses 1 and 2.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/compare_ancient.py">script</a> reduces each name to its consonants, grouped in classes (p b f v w · t d · k g q · h x · s š z c j · r l · n · m), because Elamite writing does not tell voiced from voiceless consonants and Persian script leaves short vowels out. Repeated classes are merged and a final Elamite -š is left out. Two names match when their skeletons, of three classes or more, are the same.</dd>
+      <dt>Test of the method</dt><dd>Of four identifications made by Hallock and Arfaee, it finds Kurman = Kerman and Narezzaš = Neyriz, but misses Tirazziš = Shiraz (the first consonant differs, t against š) and Šušan = Susa (the ending -an).</dd>
+      <dt>Test against chance</dt><dd>Persian words are not survivals from before Persian, so they serve as the comparison: if the unexplained parts match the ancient names no more often than Persian words do, the matches are chance.</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Group of parts</th><th scope="col">Same skeleton as an ancient name (3 classes or more)</th><th scope="col">Same (4 classes or more)</th></tr></thead>
+      <tbody>
+        <tr><td>Unexplained, concentrated in the south-west</td><td>20 of 69 (29.0%)</td><td>1 of 25 (4.0%)</td></tr>
+        <tr><td>Unexplained, elsewhere or too rare to tell</td><td>1,445 of 6,126 (23.6%)</td><td>256 of 3,693 (6.9%)</td></tr>
+        <tr><td>Persian words</td><td>2,222 of 7,897 (28.1%)</td><td>434 of 4,312 (10.1%)</td></tr>
+        <tr><td>Arabic words</td><td>562 of 1,597 (35.2%)</td><td>52 of 487 (10.7%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>The unexplained parts match the ancient names no more often than Persian words (one-sided Fisher test, p = 0.48 at three classes, p = 0.93 at four). The skeletons are too coarse: one modern part in four finds an ancient name with the same consonants, whatever its origin. The pairs found, such as تاراز or دریس with Tirazziš, باروس with Parša, or مادوان with Matannan in Arfaee's Persepolis area, are therefore listed as possibilities, not as findings.</p>
+    <p>A negative result here does not mean that no ancient name survives; Kerman and Neyriz do. It means that this simple comparison cannot tell survivals from coincidences. A sharper comparison would need the sound changes from Elamite and Old Persian to today's languages (as between Tirazziš and Shiraz) and the location of each ancient place, which the open sources give for few of them.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/ancient-modern-matches.csv" data-filters="group,origin,ancient_area_arfaee" data-page-size="25"
+       data-cols='{"skeleton":"Skeleton","modern_part":"Today\u2019s part","group":"Group","origin":"Origin","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","main_provinces":"Main provinces (places)","ancient_id":"Ancient name ID","ancient_name":"Ancient name","ancient_texts":"Tablets","ancient_area_arfaee":"Area (Arfaee)","hallock_identification":"Hallock\u2019s identification"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 
 
 
@@ -507,6 +545,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third analysis, a negative result: today's unexplained name parts match the place names of the Persepolis tablets no more often than Persian words do. A comparison by consonants alone cannot tell survivals from chance.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second analysis: the parts counted across all of Iran. 863 are concentrated in the south-west, 97 of them candidates no dictionary explains, among them قلات, اشگفت, چندار and فهلیان.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Gorani and Laki words cited in the open book of Karim and Gholami (2024) added to the lookup: 86 words, which explain only 15 parts of names. The Yazidi and Yarsan glossaries remain in printed books.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Old Iranian words added to the lookup through the later forms that Wiktionary lists for them; Peterson's Avestan word list kept as a table. No open glossary of Yazidi or Yarsan ritual words was found.</p></li>
