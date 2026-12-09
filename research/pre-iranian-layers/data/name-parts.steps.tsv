@@ -2,23 +2,24 @@ names: GeoNames (Persian script)	51281
 names: official village list	23541
 part occurrences	163780
 distinct parts	23883
-dictionary spellings loaded	679752
+dictionary spellings loaded	680203
 Lilak words / removed as place names of Iran / kept	97328 / 1474 / 95854
 place-name elements (separate word in >= 20 names, in a dictionary)	769
-origin: Persian (parts / occurrences)	10446 / 113248
-origin: Persian (older loan) (parts / occurrences)	37 / 578
-origin: other Iranian (parts / occurrences)	427 / 1788
-origin: Arabic (parts / occurrences)	3379 / 26694
-origin: Turkic (parts / occurrences)	173 / 3559
-origin: European (parts / occurrences)	171 / 1751
-origin: not in the open dictionaries (parts / occurrences)	7287 / 12443
+origin: Persian (parts / occurrences)	10708 / 117602
+origin: Persian (older loan) (parts / occurrences)	31 / 490
+origin: other Iranian (parts / occurrences)	456 / 1879
+origin: Arabic (parts / occurrences)	3316 / 26102
+origin: Turkic (parts / occurrences)	165 / 1133
+origin: European (parts / occurrences)	158 / 1131
+origin: not in the open dictionaries (parts / occurrences)	7233 / 12351
 chance check: parts of >= 3 letters, real / letters shuffled	23526 / 22739
-  Persian dictionary entry (real / shuffled)	16.9% / 3.1%
-  Persian lexicon (Lilak) (real / shuffled)	10.7% / 1.4%
-  other-language entry (real / shuffled)	0.9% / 0.5%
-  word + ending (real / shuffled)	13.4% / 3.4%
-  two known pieces (real / shuffled)	23.3% / 7.2%
-  Arabic look-alike only (real / shuffled)	4.1% / 5.6%
-  none (real / shuffled)	30.9% / 78.8%
-candidates (weak or no explanation, >= 4 letters): parts / occurrences	7451 / 14661
+  Persian dictionary entry (real / shuffled)	17.0% / 3.1%
+  Persian lexicon (Lilak) (real / shuffled)	10.6% / 1.4%
+  later form of an old Iranian word (real / shuffled)	0.2% / 0.1%
+  other-language entry (real / shuffled)	0.7% / 0.4%
+  word + ending (real / shuffled)	13.5% / 3.4%
+  two known pieces (real / shuffled)	23.3% / 7.3%
+  Arabic look-alike only (real / shuffled)	4.0% / 5.6%
+  none (real / shuffled)	30.6% / 78.6%
+candidates (weak or no explanation, >= 4 letters): parts / occurrences	7400 / 14562
 parts also listed as given names	2

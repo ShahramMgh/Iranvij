@@ -14,3 +14,7 @@ gisland-Iran_Villages.rar	9290a728adf3591ff644b5a80043920ff871f6c83333f8914c525a
 lilak-lexicon	4eeb621442cf38d6d9aac2923daced2b8ae17c770773a7260a02f3c3957daff6	https://raw.githubusercontent.com/b00f/lilak/master/src/data/lexicon
 lilak-dic_users	c15bb74d22e3dc5ad056b1bbaf26f2f8f8ff408e1578d2f96903e1ce400be221	https://raw.githubusercontent.com/b00f/lilak/master/src/data/dic_users
 wiktextract-iran.jsonl.gz	-	(made by scripts/filter_wiktextract.py from https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz, 9 Dec 2026)
+kaikki-proto-iranian.jsonl	0bf9a2406db6cb12a1509c0d13da39a66f036b7e779a4102dca2b6203337cfc0	https://kaikki.org/dictionary/Proto-Iranian/kaikki.org-dictionary-ProtoIranian.jsonl
+kaikki-proto-indo-iranian.jsonl	356e13696094424ec770bc268470df6b5828020442af2f44a2906a8b2ec02589	https://kaikki.org/dictionary/Proto-Indo-Iranian/kaikki.org-dictionary-ProtoIndoIranian.jsonl
+kaikki-old-persian.jsonl	f79efbdbf59f94c7be3bfcde4f1a6d83f584b0ee381596728f991819fef3a25a	https://kaikki.org/dictionary/Old%20Persian/kaikki.org-dictionary-OldPersian.jsonl
+avesta-org-avdict.htm	9271bdafb9a151b123fb0af127d511c9bbec38d8f57f70bddc75d58b5fd0448c	https://avesta.org/avdict/avdict.htm

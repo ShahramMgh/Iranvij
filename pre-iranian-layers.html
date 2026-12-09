@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=15"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=16"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -381,9 +381,9 @@
   <div class="rs-card">
     <dl>
       <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts.csv">name-parts.csv</a> · <a href="research/pre-iranian-layers/data/name-parts.steps.tsv">step counts</a></dd>
-      <dt>Sources</dt><dd>The modern names above (GeoNames, official village list). Dictionaries: <a href="https://kaikki.org/">Wiktionary through Wiktextract</a> (CC BY-SA 4.0) for Persian, Arabic, Turkic, Kurdish, Luri, Laki, Bakhtiari and other languages; the <a href="https://github.com/b00f/lilak">Lilak</a> Persian lexicon (Apache 2.0), without the names of towns, rivers, mountains and districts that it lists.</dd>
+      <dt>Sources</dt><dd>The modern names above (GeoNames, official village list). Dictionaries: <a href="https://kaikki.org/">Wiktionary through Wiktextract</a> (CC BY-SA 4.0) for Persian, Arabic, Turkic, Kurdish, Luri, Laki, Bakhtiari and other languages; the <a href="https://github.com/b00f/lilak">Lilak</a> Persian lexicon (Apache 2.0), without the names of towns, rivers, mountains and districts that it lists. Old Iranian words: the Wiktionary entries of Proto-Iranian, Proto-Indo-Iranian and Old Persian words, whose lists of later forms give the word in Luri, Laki, Bakhtiari, Kurdish, Gorani, Larestani and Persian.</dd>
       <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/name_parts.py">script</a> splits names at spaces and joins, separates آباد, and looks each part up: as a word, as a word plus a common ending (-ی, -ه, -ک, -و, -ان, -گاه, -داری …), or as two known pieces, one of which must be a common place-name element (a separate word in at least 20 names). The origin is the one the dictionary gives.</dd>
-      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 10,446; Arabic 3,379; Turkic 173; European 171; other Iranian 427; older loans in Persian 37; not explained 7,287. Candidates (weak or no explanation, four letters or more): 7,451 parts, 14,661 occurrences.</dd>
+      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 10,708; Arabic 3,316; Turkic 165; European 158; other Iranian 456; older loans in Persian 31; not explained 7,233. Candidates (weak or no explanation, four letters or more): 7,400 parts, 14,562 occurrences.</dd>
     </dl>
   </div>
   <div class="rs-prose">
@@ -394,15 +394,21 @@
     <table class="el-grammar-table">
       <thead><tr><th scope="col">Kind of explanation</th><th scope="col">Real parts</th><th scope="col">Letters shuffled</th></tr></thead>
       <tbody>
-        <tr><td>Persian dictionary entry (Wiktionary)</td><td>16.9%</td><td>3.1%</td></tr>
-        <tr><td>Persian lexicon (Lilak)</td><td>10.7%</td><td>1.4%</td></tr>
-        <tr><td>Word plus a common ending</td><td>13.4%</td><td>3.4%</td></tr>
-        <tr><td>Two known pieces</td><td>23.3%</td><td>7.2%</td></tr>
-        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>0.9%</td><td>0.5%</td></tr>
-        <tr><td>Only an Arabic look-alike</td><td>4.1%</td><td>5.6%</td></tr>
-        <tr><td>No explanation</td><td>30.9%</td><td>78.8%</td></tr>
+        <tr><td>Persian dictionary entry (Wiktionary)</td><td>17.0%</td><td>3.1%</td></tr>
+        <tr><td>Persian lexicon (Lilak)</td><td>10.6%</td><td>1.4%</td></tr>
+        <tr><td>Later form of an old Iranian word in a language of the region</td><td>0.2%</td><td>0.1%</td></tr>
+        <tr><td>Word plus a common ending</td><td>13.5%</td><td>3.4%</td></tr>
+        <tr><td>Two known pieces</td><td>23.3%</td><td>7.3%</td></tr>
+        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>0.7%</td><td>0.4%</td></tr>
+        <tr><td>Only an Arabic look-alike</td><td>4.0%</td><td>5.6%</td></tr>
+        <tr><td>No explanation</td><td>30.6%</td><td>78.6%</td></tr>
       </tbody>
     </table>
+  </div>
+  <div class="rs-prose">
+    <h3>Old religious and old Iranian words</h3>
+    <p>Words of worship often keep old forms that everyday speech has lost. A part of a name that matches an old Iranian word is then Iranian, not older. Open word lists exist mainly for the written old Iranian languages, Avestan (the language of the Zoroastrian scriptures) and Old Persian, and for the reconstructed older stages. Wiktionary's entries for these old words list their later forms in the languages of the region, and these forms are now part of the lookup. They explain 50 more parts, among them چوار ("four", Proto-Iranian *čaθwā́rah, in Kurdish and Gorani). The same lists correct an earlier error: تنگ ("narrow"), in 2,389 names, had been sorted as Turkic because of a Turkic word with the same spelling; Wiktionary gives it as the Persian later form of Proto-Indo-Iranian *tanHúš.</p>
+    <p>J. H. Peterson's <a href="https://avesta.org/avdict/avdict.htm">list of the most common Avestan words</a> (1995, CC BY 4.0) is kept as a table, <a href="research/pre-iranian-layers/data/avestan-common-words.csv">avestan-common-words.csv</a> (1,477 headwords, made by <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/parse_avestan_list.py">a script</a>). Its words are in Latin letters and far older than today's names, so they cannot be compared by spelling; they wait for the step that compares sounds. The ritual words of the Yazidi and Yarsan religions are in printed glossaries that are not free online, so they are not used yet.</p>
   </div>
   <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts.csv" data-filters="candidate,strength,origin,main_province" data-hide="given_name,evidence" data-long="examples" data-page-size="25"
        data-cols='{"part":"Part","n":"Names","origin":"Origin","strength":"Explained by","candidate":"Candidate","share_terrain_water":"Share on mountains and water","provinces":"Provinces","main_province":"Main province","examples":"Examples"}'>
@@ -472,6 +478,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Old Iranian words added to the lookup through the later forms that Wiktionary lists for them; Peterson's Avestan word list kept as a table. No open glossary of Yazidi or Yarsan ritual words was found.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>First analysis: today's names split into 23,883 different parts and looked up in the open dictionaries, with a test against chance. A match with an Arabic word alone proves nothing, so 7,451 parts remain candidates for review.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Village coordinates completed from the GISland village layer: 14,179 of the 23,541 villages are now placed. The two sources agree closely where both place a village (median distance 0.33 km).</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth dataset: the official list of 23,541 villages, with county, district and rural district; 8,067 of them placed by a single GeoNames match.</p></li>
