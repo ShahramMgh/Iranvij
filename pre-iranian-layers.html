@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before the Iranian languages — The Iranian Heritage</title>
+<meta name="description" content="An ongoing research project: a computational search, tested against chance, for words and place names older than the Iranian languages in western and south-western Iran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<link rel="stylesheet" href="css/lang.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=1">
+<link rel="stylesheet" href="css/tile.css?v=66">
+<script src="js/i18n.js?v=25"></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=1"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+</head>
+<body>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#question">Question</a>
+      <a href="#method">Method</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#progress">Progress</a>
+      <a href="research.html">Research</a>
+      <a href="languages.html">Languages</a>
+      <a href="index.html">Home</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="el-hero">
+  <div class="el-hero-motif" aria-hidden="true"></div>
+  <div class="wrap">
+    <p><span class="rs-live">Ongoing research · started December 2026</span></p>
+    <h1 class="el-title">Before the Iranian languages
+      <span>A search for older words and place names in western and south-western Iran</span>
+    </h1>
+    <p class="el-lead">Before Iranian languages were spoken in Khuzestan, Fars and the Zagros, other peoples lived there: Elamites, and others known only from their names. Did any of their words survive, in local dialects or in the names of villages and rivers? This project looks for them with computational methods, and counts nothing as found unless it beats what chance alone would produce.</p>
+
+    <ol class="rs-track" aria-label="Phases of the project">
+      <li class="now"><b>0. Access</b><span>Sources and permissions</span><span class="rs-when">In progress</span></li>
+      <li><b>1–2. Trials</b><span>Time trials, simulation and power</span><span class="rs-when">Next</span></li>
+      <li><b>3. Preregistration</b><span>Rules frozen before results</span><span class="rs-when">Planned</span></li>
+      <li><b>4. Pilot</b><span>Persepolis place names</span><span class="rs-when">Planned</span></li>
+      <li><b>5–7. Words</b><span>Dialect vocabulary, layers, attribution</span><span class="rs-when">If the pilot passes</span></li>
+      <li><b>8. Release</b><span>Review, data and map</span><span class="rs-when">Planned</span></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap">
+  <div class="pe-callout warn" style="margin:2rem 0 0">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>No results yet</h4>
+      <p>This page describes a study in progress. Nothing on it is a finding. Results will appear here only after they have passed the tests described below, and each will carry its evidence and its grade.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════ Question ══════════════════════ -->
+<section class="pe-section" id="question">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>The question</h2>
+    <p>Ancient south-western Iran was a land of several languages. Elamite is the best known, but personal names in the ancient texts show other local languages, known from those names alone.</p>
+  </div>
+  <div class="rs-prose">
+    <p>The study asks four questions about the modern languages and place names of the region:</p>
+    <ol>
+      <li><strong>Unexplained words.</strong> Do the local varieties of the former Elamite lands keep more words of unexplained origin than comparable varieties elsewhere in Iran?</li>
+      <li><strong>Layers.</strong> Do those words form groups, by sound, place or meaning, that point to one or more lost languages?</li>
+      <li><strong>Names for the layers.</strong> Does any such group match a known ancient language (Elamite, Akkadian, Aramaic, Kassite) more closely than chance allows?</li>
+      <li><strong>Place names.</strong> Which modern place names continue names written in Elamite texts, above all in the Persepolis Fortification Archive?</li>
+    </ol>
+    <p><strong>Where.</strong> Persian, Lori (Lurestani, Bakhtiari, Southern Luri), Laki, Southern and Central Kurdish, Dezfuli, Shushtari and other varieties of Khuzestan; place names of Khuzestan, Fars, Kohgiluyeh and Boyer-Ahmad, Lorestan, Ilam and Kermanshah. Varieties from other parts of Iran serve as controls.</p>
+    <p><strong>Not part of the study:</strong> reconstructing Elamite grammar, deciphering Proto-Elamite, fieldwork, and any claim about genetics or ethnic origins.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Why it is hard ══════════════════════ -->
+<section class="pe-section" id="hard">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Why this is hard</h2>
+    <p>Claims that a Persian word is "really Elamite" or "really Sumerian" are easy to make and almost impossible to test. The study is built around three difficulties.</p>
+  </div>
+  <div class="rs-prose">
+    <p><strong>Chance look-alikes.</strong> Compare a few thousand local words with a few thousand ancient ones, allow loose matching of sounds and meanings, and hundreds of pairs will look related by accident. Adding more languages adds more accidents, not more evidence. Only patterns that chance cannot produce count: the same sound changes repeated across many words, or a concentration in one region and one field of meaning.</p>
+    <p><strong>What was never written down.</strong> The Elamite words we know come mostly from royal inscriptions and administrative tablets. The Elamite words for most plants, tools and animals are unknown, so a local word that descends from one cannot be matched to it. A negative result can therefore only mean "not detectable", never "absent".</p>
+    <p><strong>Answers hidden in the evidence.</strong> Some ancient place names were put on the map partly because they resemble a modern name. Testing those names against modern names would only find what scholars already assumed. The study records how every location was established and counts only those fixed independently.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Principles ══════════════════════ -->
+<section class="pe-section" id="principles">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Principles</h2>
+    <p>Seven rules govern every step. A result that breaks one of them is not reported as a finding.</p>
+  </div>
+  <div class="rs-prose">
+    <ol>
+      <li><strong>Find layers first, name them second.</strong> Unexplained material is isolated before it is compared with any known language, and "unknown layer" is a valid result.</li>
+      <li><strong>AI is an instrument, not a judge.</strong> Machine learning and language models extract, sort and tag. They never decide where a word comes from, and they never see the sealed test cases.</li>
+      <li><strong>Every match must beat chance,</strong> tested against shuffled and synthetic data that go through every step the real data go through.</li>
+      <li><strong>Rules are fixed before results are seen.</strong> Sound-change rules, thresholds and success criteria are written down and published before the main run.</li>
+      <li><strong>Nothing derived from the answer is used to find it.</strong> Locations, rules and test cases that already assume a match are left out of the decisive tests.</li>
+      <li><strong>Every claim keeps its source:</strong> the document, the page, the transcription, and how certain its reading is.</li>
+      <li><strong>Uncertainty is carried, not hidden.</strong> Cuneiform spellings do not fix pronunciation, and Persian script leaves out short vowels, so each form is kept as a set of possible readings, each with a weight.</li>
+    </ol>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Method ══════════════════════ -->
+<section class="pe-section" id="method">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>How it works</h2>
+    <p>Eight stages lead from the sources to published results. Stage 6, validation, also surrounds stages 3 to 5: nothing moves on until it has been tested against controls.</p>
+  </div>
+
+  <ol class="rs-pipe" aria-label="The eight stages">
+    <li><b>1</b><span>Collect the sources</span></li>
+    <li><b>2</b><span>Transcribe every form, with its possible readings</span></li>
+    <li class="loop"><b>3</b><span>Set aside every word with a known origin</span></li>
+    <li class="loop"><b>4</b><span>Group what is left by sound, place and meaning</span></li>
+    <li class="loop"><b>5</b><span>Compare each group with the ancient languages</span></li>
+    <li class="check"><b>6</b><span>Test against chance and known cases</span></li>
+    <li><b>7</b><span>Blind review by specialists</span></li>
+    <li><b>8</b><span>Publish data, map and paper</span></li>
+  </ol>
+  <div class="rs-loop-note"><p>Stages 3–5 are tested at every step by stage 6</p></div>
+
+  <div class="rs-prose">
+    <h3>Setting aside what is explained</h3>
+    <p>Words with an Iranian, Arabic, Turkic or other known origin are removed. Sound-symbolic words, nicknames and clipped forms are set aside by a rule fixed in advance. What remains is the residue, and each item in it records why it stayed. Every residue item is checked by hand against its source.</p>
+    <p>The test of whether the south-west keeps more unexplained words uses one fixed list of concepts, gathered the same way in every variety. Dialect dictionaries are not enough for that test: they tend to list the words that differ from Persian, so they would measure how each dictionary was made rather than the dialect itself.</p>
+
+    <h3>Finding groups before naming them</h3>
+    <p>The residue is grouped by its sound patterns, by where it is found, and by its field of meaning: plants, animals, terrain, water, farming, herding. A group that holds together on all three becomes a candidate layer, named L1, L2 and so on, with no language attached.</p>
+
+    <h3>Comparing with the ancient languages</h3>
+    <p>Each candidate layer is compared with Elamite, Akkadian, Aramaic and the other candidate sources. A word can be matched only through regular sound changes, and a whole layer is assigned to a language only if many of its words match with the same set of changes. Each word ends with one label: Elamite; Mesopotamian (directly, through Elamite or through Aramaic); Aramaic; Kassite; unattested Old Iranian; unknown layer; or unexplained.</p>
+
+    <h3>Place names</h3>
+    <p>Place names are the strongest evidence, because they outlast changes of language and stay in one place. Each ancient name is first sorted by language, since many names in the Persepolis archive are themselves Iranian. The known sound changes from Elamite to Old, Middle and New Persian are then applied, and the result is compared with modern names in the same region. Modern names recorded before 1900 come first, because some places were given revived ancient names in the 20th century. A chain with an intermediate form in Greek, Parthian or the 10th-century Arabic geographers counts for more than a direct jump.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Validation ══════════════════════ -->
+<section class="pe-section" id="tests">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>How results are tested</h2>
+    <p>A result counts only if it beats chance, recovers cases that are already known, and rejects known false friends.</p>
+  </div>
+  <div class="rs-prose">
+    <p><strong>Against chance.</strong> The same analysis is run thousands of times on shuffled and synthetic data: meanings swapped among words, ancient names moved between regions, and invented "Elamite-like" word lists. Every step that learns from the data is repeated in each run. A result must clearly beat all of them. Languages with no possible link to Iran serve as a further comparison.</p>
+    <p><strong>Against known answers.</strong> A list of cases already accepted in the literature, together with false friends that only look alike, is compiled by a specialist outside the project. It is kept sealed, away from the analyst and from every AI tool, until the rules are frozen. For a known word, its etymology is hidden from the method, which must then find it unaided.</p>
+    <p><strong>Against wishful thinking.</strong> All rules and thresholds are published before the main run. Specialists judge the best matches blind, mixed with decoys that score just as well.</p>
+    <p><strong>Power first.</strong> Before any real data are analysed, artificial loanwords are planted in realistic test data to measure what the method can detect at all. A language too thinly recorded to be detected is dropped, and the page will say so.</p>
+  </div>
+
+  <h3 class="rs-sub" style="font-family:var(--display);font-weight:400;font-size:1.2rem;margin:1.6rem 0 .4rem">Evidence grades</h3>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Grade</th><th>Meaning</th><th>Shown as a finding?</th></tr></thead>
+      <tbody>
+        <tr><td><span class="rs-grade">A</span>Replicated</td><td>Already proposed in the literature and recovered by the method</td><td>As confirmation, not as a discovery</td></tr>
+        <tr><td><span class="rs-grade">B</span>Strong</td><td>Beats chance after correction for many tests; regular sound changes; plausible meaning, place and date; endorsed in blind review</td><td>Yes</td></tr>
+        <tr><td><span class="rs-grade">C</span>Exploratory</td><td>Promising, but fails one test</td><td>No; listed apart</td></tr>
+        <tr><td><span class="rs-grade">D</span>Speculative</td><td>Looks good but does not beat chance</td><td>No</td></tr>
+        <tr><td><span class="rs-grade x">X</span>Rejected</td><td>Explained by a known origin, or fails the controls</td><td>No</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Pilot ══════════════════════ -->
+<section class="pe-section" id="pilot">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>First test: the place names of Persepolis</h2>
+    <p>The Persepolis Fortification Archive, clay tablets of the administration of Darius I written between 509 and 493 BCE, names hundreds of places in Fars and its neighbours. The pilot asks whether its non-Iranian names survive in the later place names of the same regions more often than chance predicts.</p>
+  </div>
+  <div class="rs-prose">
+    <p>The pilot comes first because place names are the strongest evidence and the cheapest to test. If it fails, the method is revised or dropped before the much larger work on dialect vocabulary begins.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Go / no-go criterion</th><th>Threshold</th></tr></thead>
+      <tbody>
+        <tr><td>Known cases recovered</td><td>At least 70% of the sealed known place names among the top 3 candidates of their region</td></tr>
+        <tr><td>Better than chance</td><td>The preregistered score beats the shuffled and synthetic data at p &lt; 0.01</td></tr>
+        <tr><td>Specialists can tell</td><td>Blind reviewers rate the real matches above the decoys</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <p>The number of new matches is reported but does not decide whether the work goes on, so that there is no reason to loosen the rules.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Sources ══════════════════════ -->
+<section class="pe-section" id="sources">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Sources</h2>
+    <p>The study uses only sources that can be read online. There is no fieldwork for now.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Stream</th><th>What it gives</th></tr></thead>
+      <tbody>
+        <tr><td>Elamite</td><td>Published Persepolis tablets, Elamite glossaries, studies of Iranian names in Elamite</td></tr>
+        <tr><td>Mesopotamian and Aramaic</td><td>Akkadian, Sumerian and Aramaic dictionaries and corpora</td></tr>
+        <tr><td>Modern varieties</td><td>Online dialect atlases, word lists and dialect dictionaries of western and south-western Iran and of the control regions</td></tr>
+        <tr><td>Known origins</td><td>Etymological dictionaries of Persian and the Iranian languages; Arabic and Turkic references</td></tr>
+        <tr><td>Place names</td><td>Settlement lists, open gazetteers and maps; gazetteers and maps from before 1900</td></tr>
+        <tr><td>Historical geography</td><td>The Arabic geographers of the 10th century, Greek and Parthian sources</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <p>A detailed inventory, listing each source with its link and licence, is the first task of Phase 0. It will be published here.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ AI ══════════════════════ -->
+<section class="pe-section" id="ai">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>What AI may and may not do</h2>
+    <p>Language models make it possible to read far more literature and data than one person could. They also invent etymologies with confidence, so they are used only where their output can be checked.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Task</th><th>Allowed</th><th>Safeguard</th></tr></thead>
+      <tbody>
+        <tr><td>Searching the literature and listing published claims</td><td>Yes</td><td>Every claim keeps its link, page and exact wording; a sample is checked by hand</td></tr>
+        <tr><td>Turning scanned dictionary pages into records</td><td>Yes</td><td>Fixed format; checked against the scan; every unexplained word checked by hand</td></tr>
+        <tr><td>Tagging meanings and fields of meaning</td><td>Yes</td><td>Agreement with a hand-tagged sample is measured</td></tr>
+        <tr><td>Suggesting hypotheses</td><td>Yes</td><td>Tested like every other candidate, and counted among the tests</td></tr>
+        <tr><td>Writing code</td><td>Yes</td><td>Code review and tests; the sealed cases stay out of reach</td></tr>
+        <tr><td>Transcribing or normalising forms</td><td>No</td><td>Fixed conversion rules only</td></tr>
+        <tr><td>Supplying words, meanings or citations from memory</td><td>No</td><td>Every form comes from a source document</td></tr>
+        <tr><td>Deciding where a word comes from</td><td>No</td><td>Only the statistical tests assign a layer</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Expectations ══════════════════════ -->
+<section class="pe-section" id="expect">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>What can realistically be found</h2>
+    <p>An honest forecast, written before any data were analysed.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Possible result</th><th>Likelihood</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Place names shown to continue names of the Elamite period</td><td>Good</td><td>Place names last; the Persepolis archive records hundreds of them</td></tr>
+        <tr><td>More unexplained words in the south-west than elsewhere</td><td>Possible</td><td>Hard to separate from uneven documentation and recent contact</td></tr>
+        <tr><td>Everyday local words traced to Elamite</td><td>Low</td><td>Most everyday Elamite words were never written down</td></tr>
+        <tr><td>Words traced to Kassite or Hurrian</td><td>Very low</td><td>Too little of these languages is known</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <p>Specialists disagree on how much Elamite left behind. K. T. Van Bladel (2021) argues that the "Khuzi" language the Arabic geographers heard in Khuzestan was late Elamite, and M. Abedi (2020) studies the last phase of contact between Elamite and Iranian. A careful negative result would also be worth having: it would replace speculation with a measured answer.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Progress ══════════════════════ -->
+<section class="pe-section" id="progress">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Progress</h2>
+    <p>Newest first. Each entry records what was done and what was decided.</p>
+  </div>
+  <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2 adopted. Decided to use online sources only, with no fieldwork for now. Phase 0 begins with an inventory of the sources available online.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Independent review of the first plan. It found that the known test cases would have been removed before they could be found, that some place-name locations already assume the match, that the chance tests reused what they learned from the real data, and that dialect dictionaries would bias the comparison. Plan v2 fixes all four.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First version of the methodology written.</p></li>
+  </ol>
+  <div class="rs-prose" style="margin-top:1.2rem">
+    <p>Full documents: <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/docs/research/pre-iranian-layers-methodology-v2.md">methodology v2</a> and <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/docs/research/pre-iranian-layers-methodology-v1.md">the first version</a>.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ References ══════════════════════ -->
+<section class="pe-section" id="references">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Background reading</h2>
+  </div>
+  <div class="rs-prose">
+    <ul>
+      <li>Encyclopaedia Iranica, <a href="https://www.iranicaonline.org/articles/iran-vii1-non-iranian-languages-overview-/">Iran vii. Non-Iranian languages (1) Overview</a> and <a href="https://www.iranicaonline.org/articles/iran-vii3-elamite/">(3) Elamite</a>.</li>
+      <li>D. T. Potts, <a href="https://cambridge.org/core/services/aop-cambridge-core/content/view/A60526D2ECAD64C68E96DF7EE8AB6097/9781316148501c1_p1-13_CBO.pdf/elam-what-when-where.pdf">Elam: what, when, where</a>.</li>
+      <li>G. P. Basello (2023), <a href="https://unora.unior.it/retrieve/c9aab82f-58c7-4351-8e3c-204708d88cb4/basello2023introduction-elamite.pdf">Introduction to Elamite</a>.</li>
+      <li>J. Tavernier (2007), <a href="https://archive.org/download/IranicaInTheAchaemenidPeriodca.550-330B.c..LexiconOfOldIranian/Tavernier2007_IranicaAchaemenidPeriod.pdf">Iranica in the Achaemenid Period</a>.</li>
+      <li>M. Abedi (2020), <a href="https://halshs.archives-ouvertes.fr/halshs-03890071">On the later phase of Elamite–Iranian language contact</a>.</li>
+      <li>K. T. Van Bladel (2021), <a href="https://cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/language-of-the-xuz-and-the-fate-of-elamite/C5ECAD489020B8323C6ADEA46139E09A">The Language of the Xūz and the Fate of Elamite</a>.</li>
+      <li>D. T. Potts (2017), <a href="https://www.cambridge.org/core/journals/iranian-studies/article/elamite-karintas-and-avestan-kvirinta-notes-on-the-early-history-of-kerend/0CAFA2E7475C42080E115386165E1F9B">Elamite Karintaš and Avestan Kvirinta</a>.</li>
+      <li>R. T. Nielsen (2023), <a href="https://scholarlypublications.universiteitleiden.nl/access/item%253A3656156/view">Prehistoric loanwords in Armenian</a>, a model for controlled research on lost layers.</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+</main>
+
+<footer class="wrap" style="padding:2rem 0 3rem;font-size:.88rem;color:var(--muted)">
+  An ongoing research project of The Iranian Heritage atlas. See also <a href="elamite.html">the Elamite language</a> and <a href="languages.html">the languages of Iran</a>.
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>

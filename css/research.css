@@ -26,7 +26,8 @@
 .rs-track li.now b{color:var(--ochre,var(--gold))}
 .rs-track li span{display:block}
 .rs-track li .rs-when{margin-top:.2rem;font-variant-numeric:tabular-nums}
-.lang-fa .rs-track li::before{left:0;right:0}
+.lang-fa .rs-track li.now::before{background:linear-gradient(270deg,var(--ochre,var(--gold)) 35%,var(--rule) 35%)}
+.lang-fa .rs-prose ol{list-style-type:persian}
 @media (max-width:720px){
   .rs-track{grid-template-columns:1fr 1fr}
   .rs-track li{padding-bottom:.8rem}
