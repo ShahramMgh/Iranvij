@@ -60,7 +60,7 @@ var D = {
  "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن نوشتار","‹ Previous":"پیشین ›","Next ›":"پسین ‹","Finish":"پایان",
  "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Beliefs":"باورها","In context":"زمان و جا","When":"کی","Where":"کجا","Kingdom":"پادشاهی","Reign":"فرمانروایی","Earlier in this kingdom":"پیش‌تر در همین پادشاهی","Later in this kingdom":"پس‌تر در همین پادشاهی","At the same time":"در همان روزگار","In Iran and its neighbours":"در ایران و همسایگانش","See this year across Iran and the world":"این سال را در ایران و جهان ببینید","less than a year":"کمتر از یک سال","faiths of Iran, from prehistory on":"باورهای ایران، از پیش از تاریخ به این سو","Belief":"باور","All the beliefs of Iran, on one page":"همهٔ باورهای ایران در یک برگه","Beliefs of Iran":"باورهای ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
  /* home and Elamite reference pages */
- "Atlas":"اطلس","About":"درباره","Reference":"بنمایه","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
+ "Atlas":"اطلس","Open data":"دادهٔ باز","About":"درباره","Reference":"بنمایه","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
  "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"رفتن به اطلس ←",
  "One interactive atlas of the Iranian plateau":"یک اطلس میان‌کنشی از فلات ایران","Reading the archive":"خواندن بایگانی",
  "100,000 years of human evidence — from Neanderthal caves in the Zagros to the fall of the Sasanians, and on to 1979":"صد هزار سال گواه آدمی: از اشکفت‌های نئاندرتال در زاگرس تا فروپاشی ساسانیان، و از آن پس تا ۱۹۷۹",
