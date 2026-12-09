@@ -1,0 +1,448 @@
+id,name,name_ocr,variants,writings,n_texts,texts,hallock_page,basis,hallock_identification,certainty,ocr_check
+PFA-GN-001,Abbas,Abbas,,h.Ab-ba-is,1,PF 1993,664,GN tag,,as given,check
+PFA-GN-002,Addabe,Addabe,,h.Ad-da-be,1,PF 496,665,GN tag,,as given,
+PFA-GN-003,Addaraš,AddaraB,,h.Ad-da-ras,1,PF 546,665,GN tag,,as given,check
+PFA-GN-004,Agmadana,Agmadana,,h.Ag-ma-da-na,2,DB 32; DB 57,665,Hallock identification,Ecbatana,as given,check
+PFA-GN-005,Akkuban,Akkuban,,h.Ak-ku-ba-an,3,PF 1941; PF 2075; PF 14,665,GN tag,,as given,
+PFA-GN-006,Akkurna,Akkurna,,h.Ak-kur-na,3,PF 1990; PF 2074; PF 1936,666,GN tag,,as given,
+PFA-GN-007,Aknaziš,Aknazig,,h.Ak-na-zi-il,1,PF 242,666,GN tag,,as given,check
+PFA-GN-008,Ambanuš,Ambanug,,h.Am-ba-nu-is,2,PF 1103; PF 633,666,GN tag,,as given,check
+PFA-GN-009,Ampirda,Ampirda,,h.Am-pir-da,2,PF 98; PF 99,666,GN tag,,as given,
+PFA-GN-010,Anindaziš,Anindazi§,,h.An-in-da-zi-is,1,PF 490,667,GN tag,,as given,check
+PFA-GN-011,Ankarakkan,Ankarakkan,,h.An-ka-rak-ka-an,9,PF 264; PF 647; PF 649; PF 650; PF 759; PF 863; PF 941; PF 942; PF 1966,667,GN tag,,as given,
+PFA-GN-012,Ankatizza,Ankatizza,,h.An-ka-ti-iz-za | h.An-kati-iz-za-an,2,PF 711; PF 1602,667,GN tag,,as given,
+PFA-GN-013,Antarhapiyas,Antarhapiyas,,h.An-tar-ha-pi-ya-is,1,PF 517,667,GN tag,,as given,check
+PFA-GN-014,Antarrantis,Antarrantis,Anturrantis,h.An-tar-ra-an-ti-is | h.An-tur-ra-an-t[i-is] | h.An-da-ra-an-ti | h.An-tar-nati-i | h.Ha-in-da-ra-ti-il | h.An-ti-ra-ti-is,9,PF 1023; PF 1971; PF 1945; PF 697; PF 9; PF 1; PF 1157; PF 1844; PF 547,667,GN tag,,as given,check
+PFA-GN-015,Anturma,Anturma,,h.An-tur-ma,1,PF 1603,667,GN tag,,as given,
+PFA-GN-016,Anzakurda,Anzakurda,,h.An-za-kur-da,1,PF 705,668,GN tag,,as given,
+PFA-GN-017,Anzamannakka,Anzamannakka,,h.An-za-am-na-ak-ka | h.An-zaman-na-ak-kas | h.An-za-man-naka§,6,PF 702; PF 4; PF 692; PF 1896; PF 3; PF 1976,668,GN tag,,as given,
+PFA-GN-018,Anzan,Anzan,,h.An-za-an,6,PF 1; PF 3; PF 6; PF 1112; PF 1780; DB 40,668,Hallock identification,Anshan,as given,
+PFA-GN-019,Anzar,Anzar,,h.rAnl-za-ir,2,PF 548; PF 27,668,place sign h.,,as given,
+PFA-GN-020,Apkana,Apkana,,h.Ap-ka-na,1,PF 2077,668,GN tag,,as given,
+PFA-GN-021,Appistapdan,Appistapdan,Hapisdapda,h.Ap-pi-is-tap-da-an | h.Ha-pi-is-da-ap-da,4,PF 1941; PF 1947; PF 698; PF 9,669,GN tag,,as given,
+PFA-GN-022,Agdamis,Agdamis,,h.As-da-mi-is,1,PF 2076,670,GN tag,,as given,check
+PFA-GN-023,Aptudaraš,Aptudarag,,h.Ap-tu-da-ras,1,PF 149,670,GN tag,,as given,check
+PFA-GN-024,Asdanuzzan,Asdanuzzan,,h.As-da-nu-iz-za-an,1,PF 2076,670,GN tag,,as given,
+PFA-GN-025,Askamanta,Askamanta,,h.As-ka-man-da | h.jA,4,PF 1987; PF 1897; PF 1; PF 1974,670,GN tag,,as given,
+PFA-GN-026,Assakurta,Assakurta,,h.As-Sa-kur-rdal,1,PF 1501,670,Hallock identification,Sagartia,as given,
+PFA-GN-027,AMtinukka,AMtinukka,,,1,PF 1947,671,GN tag,,uncertain,check
+PFA-GN-028,Atek,Atek,,h.A-te-ik,2,PF 369; PF 1790,671,GN tag,,as given,
+PFA-GN-029,Attam,Attam,,h.At-tam,1,PF 2071,671,GN tag,,as given,
+PFA-GN-030,Attiya,Attiya,,h.At-ti-ya | h.KI | h.At-ya | h.Ha-ti-ya,5,PF 2084; PF 10; PF 243; PF 1970; PF 23,671,GN tag,,as given,
+PFA-GN-031,Atuk,Atuk,,h.A-tu-ik | h.A-tuk-ka | h.Atuk-is,9,PF 1242; PF 1243; PF 1245; PF 1246; PF 2044; Fort 5232; PF 2081; Fort 2564; PF 1960,671,GN tag,,as given,
+PFA-GN-032,Azagkaš,Azagka§,,h.A-za-is-kas | h.E-za-ilkas,2,PF 516; PF 1908,671,GN tag,,as given,check
+PFA-GN-033,Bakezis,Bakezis,,h.Ba-ke-zi-is,1,PF 986,673,GN tag,,as given,check
+PFA-GN-034,Baklii,Baklii,,h.Ba-ak-si-is | h.Ba-ak-li | h.Ba-ak-ti-is,6,PF 1555; DB 38; DB 39; DB 6; XPh 17; PF 1287,673,Hallock identification,"Bactra, Bactria",as given,
+PFA-GN-035,Baktiš,Bakti§,,h.Ba-ak-ti-iS,18,PF 169; PF 170; PF 171; PF 172; PF 173; PF 174; PF 175; PF 176; PF 199; PF 850; PF 852; PF 1129; PF 1664; Fort 707; Fort 2562; Fort 3677; Fort 5464; Fort 7861,673,GN tag,,as given,check
+PFA-GN-036,Bakurran,Bakurran,,h.Ba-kur-ra-an,1,PF 1857,674,GN tag,,as given,
+PFA-GN-037,Bamasdumana,Bamasdumana,,h.Ba-mas-du-ma-na,1,PF 2003,674,GN tag,,as given,
+PFA-GN-038,Bapili,Bapili,,h.Ba-pi-li | h.)Ba-pi-lu | h.Ba-pi-li-ra | h.Bapi-li-ya-ip,34,PF 1512; DB 18; PF 1541; DB 49; XPh 18; DNa 21; DB 16; DB 19; DB 20; DB 21; DB 31; DB 50; DB 51; DSf 28; DSf 29; PF 783; PF 1357; DB 52; DB 1; PF 1807; PF 868; PF 1810; PF 7; PF 1811; PF 1821; PF 1828; PF 1856; PF 1947; PF 23; PT 1963-20; DB 6; DSf 26; DSf 46; A?P 16,674,Hallock identification,"""Babylon,"" but ""Babylonia"" in DB 49:37, XPh 18, DNa 21",as given,
+PFA-GN-039,Baragba,Baragba,,h.Ba-ra-a§-ba | h.Ba-ra-is-ba,2,PF 659; PF 145,675,GN tag,,as given,check
+PFA-GN-040,Bardubara,Bardubara,,h.Ba-ir-du-ba[-]ra,1,PF 2038,675,GN tag,,as given,
+PFA-GN-041,Barnis,Barnis,Barnuyah,h.Ba-ir-ni-is | h.Bair-nu-is | h.Ba-ir-nu-ya-is | h.Ba-ir-nu[!],11,PF 1822; PF 1830; PF 1811; PT 54; PT 1960; PT 99; PF 1212; PF 1821; PF 1823; PF 1824; PF 2013,675,GN tag,,as given,check
+PFA-GN-042,Barrikana,Barrikana,Barikana,h.Bar-ri-ka-na | h.Ba-ri-ka-na,3,PF 1392; PF 1393; PF 1495,675,GN tag,,as given,
+PFA-GN-043,Basiyan,Basiyan,,h.Ba-a-si-ya-an,3,PT 49; PT 3; PT 53,675,GN tag,,as given,
+PFA-GN-044,Bat..mana,Bat..mana,,h.Ba-at-rx-]ma-na,1,PF 693,676,GN tag,,as given,check
+PFA-GN-045,Battirakkan,Battirakkan,,h.Bat-ti-rak-ka-an,5,PF 1097; PF 676; PF 1942; PF 1965; PF 28,676,GN tag,,as given,
+PFA-GN-046,Bessitme,Bessitme,Bezatamme; Bezzatme; Pizatman,h.Be-is-si-ut-me | h.Be-si-ut-me | h.Be-iz-za-ut-me | h.Beza-tdm-me | h.Pi-za[-]at-ma-an,10,PF 9; PF 670; Fort 3678; PF 34; PF 714; PF 688; PF 1332; PF 104; PF 708; PF 1037,678,GN tag,,as given,
+PFA-GN-047,Dadatizan,Dadatizan,,h.Da-da-ti-za-an,1,PF 1122,678,GN tag,,as given,
+PFA-GN-048,Daha,Daha,,h.Da-ha,1,XPh 21,679,GN tag,,as given,
+PFA-GN-049,Dahutrasa,Dahutrasa,,h.Da-hu-ut-ra-sa,1,PF 158,679,GN tag,,as given,
+PFA-GN-050,Dakamana,Dakamana,,h.Da-ka-ma-na,1,PF 2003,679,GN tag,,as given,
+PFA-GN-051,Dakana,Dakana,,h.Da-ka-na,3,PF 607; PF 2004; Fort 8960,679,GN tag,,as given,
+PFA-GN-052,DaBer,DaBer,,h.Da-Se-ir | h.Da-lir | h.Da-it-le-ir,3,PF 2082; PF 2057; PF 671,680,GN tag,,as given,check
+PFA-GN-053,Dandakra,Dandakra,,h.Da-an-da-ak-ra | h.Da-anda-ak-rral-an,2,PF 700; PF 666,680,GN tag,,as given,
+PFA-GN-054,Dapdamarri,Dapdamarri,,h.Da-ip-da-mar-ri,1,PF 301,680,GN tag,,as given,
+PFA-GN-055,Dapitinakaš,Dapitinaka§,,h.Da[!]-pi-ti-na-kas | h.Da-pi-ti-na-ka,1,PF 1963,680,GN tag,,as given,check
+PFA-GN-056,Dautiyah,Dautiyah,,h.Da-u-ti-ya-il,1,PF 244,681,GN tag,,as given,
+PFA-GN-057,Daššakandan,Da§§akandan,,h.Da-is-sa-kan-da-an,1,PF 549,681,GN tag,,as given,check
+PFA-GN-058,Dazzarakka,Dazzarakka,,h.Da-iz-za-rak-ka | h.D]a-iz-za-rak-kas,7,PF 1987; PF 7; PF 12; PF 27; PF 69; PF 60; PF 1974,682,GN tag,,as given,
+PFA-GN-059,Dubbala,Dubbala,,h.Du-ib-ba-[la],1,DB 49,682,GN tag,,as given,
+PFA-GN-060,Dur,Dur,,h.Du-ur | h.Du-tas,3,PF 225; PF 945; PF 1948,684,GN tag,,as given,
+PFA-GN-061,Dutinus,Dutinus,,h.Du-ti-nu-il,1,PF 1883,684,GN tag,,as given,check
+PFA-GN-062,Etukkan,Etukkan,,h.E-tuk-ka-an,1,Fort 1711,685,GN tag,,as given,
+PFA-GN-063,Eyana,Eyana,,h.E-ya-na | h.rE-yal-na-il | h.E-ya-na-um,5,PF 1960; PF 1961; PF 25; PF 1958; PF 2078,685,GN tag,,as given,
+PFA-GN-064,Hadamakaš,HadamakaB,,h.Ha-da-ma-kas,2,PF 522; PF 634,685,GN tag,,as given,check
+PFA-GN-065,Hadarakkaš,Hadarakkag,,h.Ha-da-rak[!]-kaS,1,PF 665,686,GN tag,,as given,check
+PFA-GN-066,Hadaran,Hadaran,Hahara; Hagaran,h.Ha-da-ra-an | h.Hada-ras | h.Ha-da-ra | h.Hal-sa-ra-an | h.Ha-sa-ra,26,PF 1943; PF 1942; PF 814; PF 5; PF 8; PF 11; PF 12; PF 15; PF 16; PF 23; PF 27; PF 29; PF 30; PF 34; PF 37; PF 10; PF 13; PF 17; PF 21; PF 22; PF 31; PF 32; PF 35; PF 39; PF 41; PF 1944,686,GN tag,,as given,
+PFA-GN-067,Hakartis,Hakartis,Hakurtis,h.Ha-kar-ti-is | h.Ha-kur-rti-is,5,PF 461; PF 636; PF 1; PF 245; PF 635,687,GN tag,,as given,check
+PFA-GN-068,Halmarrasda,Halmarrasda,,h.Hal-mar-ras-da,1,PF 2018,688,GN tag,,as given,
+PFA-GN-069,Hapidanus,Hapidanus,,h.Ha-pi-da-nu-iS,2,PF 352; PF 329,690,GN tag,,as given,check
+PFA-GN-070,Hapiraduš,Hapiradug,,h.[H]a-pi-ra-du-i§DSf,1,DSf 40,690,Hallock identification,a village in Elam,as given,check
+PFA-GN-071,Hapruma,Hapruma,,h.Ha-ip-ru-ma,1,PF 155,690,GN tag,,as given,
+PFA-GN-072,Harakkatarris,Harakkatarris,,h.Ha-rak-ka-tar-ri-is,1,DB 11,691,place sign h.,,as given,check
+PFA-GN-073,Harakkurra,Harakkurra,,h.Hal-ra-ik-kur-ra,1,PF 1118,691,GN tag,,as given,
+PFA-GN-074,Haramatis,Haramatis,,h.Ha-ra-rma,1,PF 1439,691,place sign h.,,as given,check
+PFA-GN-075,Harassu,Harassu,,h.Ha-ra-is-su,1,PF 98,691,GN tag,,as given,
+PFA-GN-076,Haraumatis,Haraumatis,,h.Ha-ra-u-ma-ti-is,3,PF 1351; PF 1385; PF 1953,691,Hallock identification,"""Arachosia,""",as given,check
+PFA-GN-077,Harbaziyan,Harbaziyan,,h.Har-ba-zi-ya-an,1,PF 608,691,GN tag,,as given,
+PFA-GN-078,Harbera,Harbera,,h.Har-be-ra,1,DB 33,691,Hallock identification,Arbela,as given,
+PFA-GN-079,Harbus,Harbus,,h.Har-bu-is,4,PF 753; PF 968; PF 4; PF 1717,691,GN tag,,as given,check
+PFA-GN-080,Hardarizzan,Hardarizzan,,h.Har-da-ri-iz-za-an,2,PT 48; PT 1963-9,691,GN tag,,as given,
+PFA-GN-081,Harima,Harima,,h.Ha-ri-ma | h.Har-ri-ma | h.Har-ru-ma,6,PF 2056; PF 1438; XPh 17; DNa 17; PF 1361; PF 1540,691,Hallock identification,"""Areia,""",as given,
+PFA-GN-082,Harkuti,Harkuti,,h.Har-ku-ti,2,PF 1510; PF 1484,691,place sign h.,,as given,
+PFA-GN-083,Harkutis,Harkutis,,h.Har-ku-ti-is,1,XPh 16,691,place sign h.,,as given,check
+PFA-GN-084,Harkutti,Harkutti,,h.Har-ku-rutl-ti,8,PF 1474; DB 45; DB 22; DB 25; DB 46; DB 47; DB 31; DB 48,691,place sign h.,,as given,
+PFA-GN-085,Harkuttiš,Harkutti§,,h.Har-ku]-ut-ti-is,3,DSf 39; DSf 1959; DSf 474,691,place sign h.,,as given,check
+PFA-GN-086,Harmati,Harmati,,h.Har-ma-ti-is,1,PF 1443,691,place sign h.,,as given,
+PFA-GN-087,Harraumatis,Harraumatis,,h.Har-ra-u-ma-ti-is,2,DB 45; DB 6,691,place sign h.,,as given,check
+PFA-GN-088,Harumatis,Harumatis,,h.]Ha-ru-m[a-ti-is],0,,691,place sign h.,,as given,check
+PFA-GN-089,Hariana,Hariana,,h.Ha-ir-,1,PF 693,692,GN tag,,as given,
+PFA-GN-090,Harignu,Harignu,Hargini,h.Ha-ir-ig-nu | h.Ha-ir-sini,2,PF 704; PF 703,692,GN tag,,as given,check
+PFA-GN-091,Harima,Harima,,h.Ha-ri-ma | h.Har-ri-ma,2,PF 483; PF 1209,692,GN tag,,as given,
+PFA-GN-092,Harina,Harina,Harrina; Harrinu,h.Ha-ri-na | h.Har-ri-na | h.Har-ri-nu,2,PF 2084; PF 1562,692,GN tag,,as given,
+PFA-GN-093,Hariš,Harig,,h.Ha-ir-is,4,PF 1861; PF 1900; PF 2005; Fort 6352,692,GN tag,,as given,check
+PFA-GN-094,Harkadusus,Harkadusus,,h.Har-ka-du-su-is,3,PT 41; PT 1960; PT 99,692,GN tag,,as given,check
+PFA-GN-095,Harkupi,Harkupi,,h.Har-ku-pi,1,PF 1950,692,GN tag,,as given,
+PFA-GN-096,Harkus,Harkus,,h.Har-ku-is,1,PF 1950,692,GN tag,,as given,check
+PFA-GN-097,Harmazzip,Harmazzip,,h.Har-maz-zi-ip | h.[H]ar-maz-ip,3,PF 1540; PF 1060; Fort 7249,692,Hallock identification,"""Harmozians",as given,
+PFA-GN-098,Harminu,Harminu,,h.Har-mi-nu,1,XPh 16,692,Hallock identification,"""Armenia,""",as given,
+PFA-GN-099,Harrakran,Harrakran,,,1,PF 288,692,GN tag,,as given,
+PFA-GN-100,Harrinzis,Harrinzis,,h.Har-ri-in-zi-is,1,Fort 1680,692,GN tag,,as given,check
+PFA-GN-101,Harruinuzza,Harruinuzza,,h.Har-ru-il-nu-iz-rzal,1,PF 715,692,GN tag,,as given,
+PFA-GN-102,Harrutis,Harrutis,,h.Har-ru[!]-ut-ti-is,1,PF 1961,692,GN tag,,as given,check
+PFA-GN-103,Hasur,Hasur,,h.Ha-su-ir,1,PF 343,693,GN tag,,as given,
+PFA-GN-104,Hatarrikas,Hatarrikas,Haturrikkas,h.Ha-tar-ri-kas | h.Hatur-ri-ik-kas,2,PF 754; PF 1144,694,GN tag,,as given,check
+PFA-GN-105,Hautiyaruš,Hautiyaru§,,h.Ha-u-ti-ya-ru-is,1,DB 30,695,GN tag,,as given,check
+PFA-GN-106,Hazidda,Hazidda,Hazitaš,h.Ha-zi-ud-da | h.Hazi-tas,2,PF 2020; PF 2018,696,GN tag,,as given,
+PFA-GN-107,Hibaš,Hibag,,h.Hi-ba-iS,1,PF 239,696,GN tag,,as given,check
+PFA-GN-108,Hidali,Hidali,,h.Hi-da-li,28,PF 35; PF 200; PF 666; PF 738; PF 749; PF 842; PF 874; PF 1184; PF 1251; PF 1259; PF 1276; PF 1398; PF 1399; PF 1400; PF 1402; PF 1403; PF 1404; PF 1405; PF 1406; PF 1407; PF 1542; PF 1571; PF 1597; PF 1790; PF 1848; PF 1851; PF 1994; PF 2057,696,GN tag,,as given,
+PFA-GN-109,Hidan,Hidan,,,1,PF 387,696,GN tag,,uncertain,
+PFA-GN-110,Himpira,Himpira,,h.Hi-um-pi-ra,1,PF 1809,696,GN tag,,as given,
+PFA-GN-111,Hindus,Hindus,,h.Hi-in-du-il | h.Hi-in-du | h.Hi-du-iS,12,PF 1318; DNa 19; PF 1524; PF 1397; PF 2057; PF 1383; PF 1552; PF 1556; PF 1572; DPh 5; DSf 38; XPh 21,696,Hallock identification,"""India,""",as given,check
+PFA-GN-112,Hinturrakka,Hinturrakka,,,2,PF 1901; PF 3,697,GN tag,,as given,
+PFA-GN-113,Hiran,Hiran,,h.Hi-ra-an,16,PF 58; PF 262; PF 515; PF 644; PF 780; PF 898; PF 899; PF 900; PF 901; PF 902; PF 1159; PF 1210; PF 1966; PF 2025; PF 2070; PT 1963-15,697,GN tag,,as given,
+PFA-GN-114,Hisema,Hisema,,h.Hi-§e-ma | h.I-fema | h.Hi-ge-man-na,19,PF 434; PF 356; PF 435; PF 1266; PF 1672; PF 357; PF 433; PF 551; PF 552; PF 553; PF 554; PF 555; PF 797; PF 934; PF 1019; PF 1441; PF 1747; PF 1770; Fort 1021,697,GN tag,,as given,
+PFA-GN-115,Histiyanuš,HistiyanuS,,h.Hi-is-ti-ya-nu-iS | h.Is-ti-ya-'nul-is | h.Hi-is-ti-nu-is,5,PF 1980; PF 2074; PF 1979; PF 1990; PF 1993,697,GN tag,,as given,check
+PFA-GN-116,Hitiška,Hiti§ka,,h.Hi-ti-i--ka,1,PF 1622,697,GN tag,,as given,check
+PFA-GN-117,Hiwuddama,Hiwuddama,,h.Hi-t-ud-da-ma,1,PF 1899,697,GN tag,,as given,
+PFA-GN-118,Hulipis,Hulipis,,h.Hu-rli-pi-is,0,,698,place sign h.,,as given,check
+PFA-GN-119,Hunar,Hunar,Unar,h.Hu-na-ir,15,PF 10; PF 11; PF 1963; PF 19; PF 255; PF 406; PF 479; PF 734; PF 924; PF 970; PF 1790; PF 2019; PF 2026; PF 2082; Fort 4765,698,GN tag,,as given,
+PFA-GN-120,Huputis,Huputis,,h.A,1,PF 339,699,Hallock identification,name of a river,as given,check
+PFA-GN-121,Hutpirri,Hutpirri,Utpirri; Wutpirri,h.Hu-ut-pir-ri,9,PF 12; PF 7; PF 1036; PF 1189; PF 105; PF 1069; PF 1070; PF 1071; PF 1188,699,GN tag,,as given,
+PFA-GN-122,Hutrara,Hutrara,,h.Hu-ut-ra-tral,1,PF 1600,699,GN tag,,as given,
+PFA-GN-123,Huzikan,Huzikan,,h.Hu-zi-ka-an,1,PF 203,700,GN tag,,as given,
+PFA-GN-124,ak,.ak,,h.I-rx-]ak,1,PF 511,701,GN tag,,as given,check
+PFA-GN-125,Ibaraš,Ibarag,,h.I-ba-rag | h.Hi-ba-riig | h.Ib-ba[-]ras,10,PF 499; PF 609; PF 653; PF 500; PF 502; PF 557; PF 626; PF 974; PF 10; PF 1921,701,GN tag,,as given,check
+PFA-GN-126,Ibat,Ibat,Hibat; Hibati,h.I-ba-ad-da[?] | h.Hi-ba-at | h.Hi-ba-tin-na,8,PF 558; PF 972; PF 559; PF 1670; PF 996; PF 1707; PF 459; PF 460,701,GN tag,,as given,
+PFA-GN-127,Irdumaka,Irdumaka,,h.Ir-du-ma-ka,1,DB 46,703,GN tag,,as given,
+PFA-GN-128,IrdunuttiA,IrdunuttiA,,h.Ir-rdul-nu-ut-ti-is,1,PF 706,703,GN tag,,as given,check
+PFA-GN-129,Irisdumaka,Irisdumaka,,h.Ir-il-du-ma-ka,1,PF 241,703,GN tag,,as given,
+PFA-GN-130,Irkamaš,Irkamag,,h.Ir-ka-ma-i§,1,PF 1881,704,GN tag,,as given,check
+PFA-GN-131,Irmuzan,Irmuzan,,h.]Ir-mu-za-an,1,PF 560,704,GN tag,,as given,
+PFA-GN-132,Irmuziyap,Irmuziyap,,h.Ir-mu-zi-ya-ip,2,PF 849; PF 1923,704,place sign h.,,as given,
+PFA-GN-133,Irmuš,Irmug,,h.Ir-mu-i§,1,PF 1685,704,GN tag,,as given,check
+PFA-GN-134,Isdatizzam,Isdatizzam,,h.It-da-ti-iz-za-um,2,PF 2006; PT 1963-3,705,GN tag,,as given,
+PFA-GN-135,Isduragnu,Isduragnu,,h.Ih-du-ra§-nu,2,PF 204; PF 1910,705,GN tag,,as given,check
+PFA-GN-136,IHparda,IHparda,,h.IT-par-da,6,PF 1321; DNa 22; A?P 22; PF 1404; DPh 5; XPh 18,706,Hallock identification,"""Sardis,""",as given,check
+PFA-GN-137,Ilkutarrap,Ilkutarrap,,h.IT-ku-tar-ra-ip | h.IS-ku-ut-tar-ra-ip,4,PF 852; PF 853; Fort 2562; PF 851,706,place sign h.,,as given,
+PFA-GN-138,ISpartiyap,ISpartiyap,,h.IJ-par-ti-ya-ip,5,PF 873; PF 1409; DSf 42; DSf 45; DB 6,706,Hallock identification,"""Sardians,"" ""Sardis""",as given,check
+PFA-GN-139,Itema,Itema,,h.I-te-ma | h.I-teman-na,3,PF 1585; PF 1110; PF 561,706,GN tag,,as given,
+PFA-GN-140,Itrumu,Itrumu,,h.It-ru-mu,1,PF 293,706,GN tag,,as given,
+PFA-GN-141,Iturnazzan,Iturnazzan,,h.I-tur-na-iz-za-an,1,PF 562,706,GN tag,,as given,
+PFA-GN-142,Izzila,Izzila,,h.Iz-zi-la,1,DB 29,706,GN tag,,as given,
+PFA-GN-143,Izziranna,Izziranna,,h.Iz-zi-ra-an-na | h.KUR,1,Fort 3543,707,GN tag,,as given,
+PFA-GN-144,Kabaina,Kabaina,,h.Ka-ba-is-na,1,PF 1894,707,GN tag,,as given,
+PFA-GN-145,Kabapukas,Kabapukas,,h.Ka-ba-pu-kas,1,Fort 1016,707,GN tag,,as given,check
+PFA-GN-146,Kabas,Kabas,,h.Ka-ba-is,1,PF 157,707,GN tag,,as given,check
+PFA-GN-147,Kadana,Kadana,,h.Ka-da-na,1,PF 2077,707,GN tag,,as given,
+PFA-GN-148,Kakawisia,Kakawisia,,h.Ka-ka-uz-is-sa,1,PF 1520,707,GN tag,,as given,
+PFA-GN-149,Kamenus,Kamenus,Kamanus; Kamunus,h.Ka-me-nu-is | h.Ka-ma-a-nu-is[!] | h.Ka-mu-nu-is,10,PF 1228; PT 40; PT 64; PF 1959; PF 2003; PF 1941; PF 20; PF 1997; PF 2001; PF 8,707,GN tag,,as given,check
+PFA-GN-150,Kammisa,Kammisa,,h.Kam-mi-sa,1,PF 1952,708,GN tag,,as given,
+PFA-GN-151,Kampantas,Kampantas,,h.Ka-um-pan-tas,1,DB 25,708,GN tag,,as given,check
+PFA-GN-152,Kamzarasaš,KamzarasaS,,h.Kam-za-ra-sa-i§[!],1,PF 2070,708,GN tag,,as given,check
+PFA-GN-153,Kanaziš,Kanazig,,h.Ka-na-zi-is,1,PF 1840,708,GN tag,,as given,check
+PFA-GN-154,Kandama,Kandama,,,1,PF 740,708,GN tag,,as given,
+PFA-GN-155,Kandamib,Kandamib,,h.Ka-an-da-mi-iS,3,PF 265; PF 610; PF 4,708,GN tag,,as given,
+PFA-GN-156,Kandara,Kandara,,h.Kan-da-raDSf | h.Kan-da-ral,7,DSf 30; XPh 21; PF 1358; DNa 19; A?P 12; PF 1440; PF 1550,708,Hallock identification,Kandahar,as given,
+PFA-GN-157,Kanduma,Kanduma,,h.Kan-du-ma,1,PF 249,708,GN tag,,as given,
+PFA-GN-158,Kannarus,Kannarus,,h.Kan-na-ru-is,1,PF 611,708,GN tag,,as given,check
+PFA-GN-159,Kansakam,Kansakam,,h.Kan-sa-ka-um | h.Kan-sa-ka-ran',3,PF 1179; PF 1942; PF 25,708,GN tag,,as given,
+PFA-GN-160,Kansan,Kansan,,h.Kan-sa-an,5,PF 851; PF 1637; PF 1857; PF 12; PF 1964,708,GN tag,,as given,
+PFA-GN-161,Kapardu,Kapardu,,h.Ka-par-du,2,PF 2079; PF 6,709,GN tag,,as given,
+PFA-GN-162,Kappissakanuš,Kappissakanug,,h.Ka-ap-pi-is-Sa-ka-nu-i§DB,2,DB 45; DB 24,709,GN tag,,as given,check
+PFA-GN-163,Karakugan,Karakugan,,h.Ka-ra-ku-§a-an | h.Ka-ra-an-ku-sa-an,5,PF 1793; PF 1946; PF 65; PF 79; PF 1826,710,GN tag,,as given,check
+PFA-GN-164,Karikda,Karikda,,h.Ka-ri-ik-da,1,PF 573,710,GN tag,,as given,
+PFA-GN-165,Karikmasdan,Karikmasdan,,h.Ka-ri-ik-mas-da-an,1,PF 1123,710,GN tag,,as given,
+PFA-GN-166,Kariran,Kariran,,h.Ka-ri-ra-an,2,PF 1951; PF 29,710,GN tag,,as given,
+PFA-GN-167,Karkutiya,Karkutiya,,h.Kar-ku-ti-ya | h.Kar-ku-ti-ya-ril,3,PF 1092; PF 8; PF 1857,711,GN tag,,as given,
+PFA-GN-168,Karmaš,Karma§,,h.Kar-mas,2,PF 1942; PF 32,711,GN tag,,as given,check
+PFA-GN-169,Kassiya,Kassiya,,h.Kas-,1,PF 1961,712,GN tag,,as given,
+PFA-GN-170,Katpatuka,Katpatuka,,h.Ka-ut-ba-du-ka | h.Kat-ba-du-kas | h.Ka-at-pu-tuk-kas,6,XPh 21; DNa 22; A?P 21; PF 1156; PF 1577; PF 6,712,Hallock identification,"""Cappadocia,"" ""Cappadocian""",as given,
+PFA-GN-171,Kaupirris,Kaupirris,Kamparris,h.Ka-u-pir-ri-i' | h.Kau-par-ri-is | h.Kam-pir-ri-is | h.Kam-par-ri-is | h.Kau-pir-ri-ya-is | h.Kampir-ri-ya-is,31,PF 926; PF 782; PF 405; PF 445; PF 925; PF 928; PF 927; PF 178; PF 446; PF 563; PF 743; PF 993; PF 1007; PF 1016; PF 1092; PF 1657; PF 1720; PF 1721; PF 1802; PF 1865; PF 1869; PF 1870; PF 1871; PF 1872; PF 1873; PF 1874; PF 1875; PF 2039; Fort 3125; Fort 3673; Fort 8621,712,GN tag,,as given,check
+PFA-GN-172,Kazma,Kazma,,h.Kaz-ma,4,PF 108; PF 109; PF 504; PF 589,713,GN tag,,as given,
+PFA-GN-173,Kemarukkas,Kemarukkas,Kamarukas,h.Ke-ma-ru-uk-kas | h.Ka-a-ma-ru-kas | h.Ka-a-ma-ru-uk-kas,10,PF 1659; PF 2; PF 2068; PF 7; PF 2067; PF 1866; PF 1867; PF 1868; PF 2032; Fort 6664,713,GN tag,,as given,check
+PFA-GN-174,Kesat,Kesat,,h.Ke-sa-at | h.Ke-sa[!]-ut,8,PF 352; PF 1996; PF 35; PF 534; PF 550; PF 1849; PF 1850; PF 1851,713,GN tag,,as given,
+PFA-GN-175,Kukkannakan,Kukkannakan,,h.Ku-uk-kan-na-ka-an,1,DB 22,714,GN tag,,as given,
+PFA-GN-176,Kuknaka,Kuknaka,,h.Ku-ik-na-ka | h.Ku-ik-naik-ka | h.Ku-ik-na-ak-ka,4,PF 1837; PF 1836; PF 718; PF 5,714,GN tag,,as given,
+PFA-GN-177,Kunrus,Kunrus,,h.Ku-un-ru-is,1,PF 773,715,GN tag,,as given,check
+PFA-GN-178,Kuntarruš,Kuntarrug,,h.Ku-un-tar-ru-is | h.KI[!],4,PF 2084; PF 2004; PF 3; DB 31,715,GN tag,,as given,check
+PFA-GN-179,Kuntarturrizzan,Kuntarturrizzan,,h.Ku-un-tar-tur-ri-iz-za-an,3,PF 943; PF 944; Fort 9409,715,GN tag,,as given,
+PFA-GN-180,Kunturruš,Kunturru§,,h.Ku-un-tur-ru-i,4,PF 243; PF 1970; PF 2084; PF 9,715,GN tag,,as given,check
+PFA-GN-181,Kupirkan,Kupirkan,,h.Ku-pir-ka-an,5,PF 1949; PF 10; PF 16; PF 2002; PF 12,715,GN tag,,as given,
+PFA-GN-182,Kuppan,Kuppan,,h.Ku-ip-pan,1,PF 1177,715,GN tag,,as given,
+PFA-GN-183,Kurakka,Kurakka,,,1,PF 514,715,GN tag,,as given,
+PFA-GN-184,Kurarakka,Kurarakka,,h.Ku-ra-rak-ka,3,PF 2084; PF 1969; PF 22,715,GN tag,,as given,
+PFA-GN-185,Kurašmus,Kura~mus,,h.Kur-as[!]-mu-is,1,PF 564,715,GN tag,,as given,check
+PFA-GN-186,Kurdabakas,Kurdabakas,,h.Kur-da-ba-kas,1,PF 937,715,GN tag,,as given,check
+PFA-GN-187,Kurdugum,Kurdugum,,h.Kur-du-su-um | h.Kur-du-is-gu-um | h.Ku-ir-dur'ul-um,19,PF 37; PF 107; PF 1950; PF 36; PF 38; PF 83; PF 84; PF 85; PF 86; PF 87; PF 117; PF 390; PF 423; PF 1055; PF 1068; PF 1605; Fort 1639; Fort 2568; Fort 8626,716,GN tag,,as given,check
+PFA-GN-188,Kuristis,Kuristis,,h.Ku-ri-i§-ti-i' | h.Ku-ri-is-tas,10,PF 495; PF 1857; PF 850; PF 851; PF 852; PF 853; PF 966; PF 1663; Fort 2562; Fort 3546,716,GN tag,,as given,check
+PFA-GN-189,Kurka,Kurka,,h.Kur-ka,2,XPh 23; A?P 30,716,Hallock identification,"""Caria,"" ""Carian""",as given,
+PFA-GN-190,Kurka,Kurka,,h.Kur-ka,3,PF 1926; PF 1957; PF 1975,716,GN tag,,as given,
+PFA-GN-191,Kurkarakka,Kurkarakka,,h.Kur-ka-rak-ka | h.Kur-,3,PF 1990; PF 1968; PF 2074,716,GN tag,,as given,
+PFA-GN-192,Kurkatuš,Kurkatug,,h.Kur-ka-'tu-ii | h.Kurka-tu-i-iSa | h.Kur-ka-su-is,3,PF 1170; PF 298; PF 712,716,GN tag,,as given,check
+PFA-GN-193,Kurman,Kurman,,h.Kur-ma-an | h.Kur-ma-na | h.Kur-ma-na-an,11,PF 1348; PF 1377; PF 1436; PF 1289; PF 1330; PF 4; PF 1332; PF 1398; PF 1399; PF 1466; DSf 30,716,Hallock identification,"""Kerman,"" ""Carmania""",as given,
+PFA-GN-194,Kurga,Kurga,,h.Kur-Sa,1,Fort 6766,717,GN tag,,as given,check
+PFA-GN-195,Kurpun,Kurpun,,h.Kur-pu-un,3,PF 879; PF 1158; PF 1953,717,GN tag,,as given,
+PFA-GN-196,Kurra,Kurra,Kurran,h.Kur-ra | h.Kur-ra-an,21,PF 430; PF 179; PF 180; PF 2057; PF 693; PF 868; PF 869; PF 873; PF 875; PF 935; PF 1142; PF 1198; PF 1583; PF 1640; PF 1659; PF 1660; PF 1718; PF 1863; PF 1964; PF 2032; Fort 708,717,GN tag,,as given,
+PFA-GN-197,KurrimiSda,KurrimiSda,,h.Ku-ir-fril-mi-iS-da,2,PF 323; PF 10,717,GN tag,,as given,check
+PFA-GN-198,Kursamuš,Kursamug,,h.Kur-sa-mu-i,5,PF 1122; PF 1910; PF 317; PF 612; Fort 3670,717,GN tag,,as given,check
+PFA-GN-199,Kuhan,Kuhan,,h.Ku-sa-an,4,PF 495; PF 1593; PF 1663; PF 1876,718,GN tag,,as given,
+PFA-GN-200,Kurtimis,Kurtimis,,h.Kur-ti-mi-is,2,PF 1951; PF 14,718,GN tag,,as given,check
+PFA-GN-201,Kurtipis,Kurtipis,,h.Kur-ti-pi-is,1,PF 1995,718,GN tag,,as given,check
+PFA-GN-202,Kurunda,Kurunda,Kurandus,h.Ku-ru-un-da | h.Kura-an-du-i§,2,PF 2084; PF 2077,718,GN tag,,as given,
+PFA-GN-203,Kusiyap,Kusiyap,,h.Ku-si-ya-ip,1,PF 447,718,place sign h.,,as given,
+PFA-GN-204,Kutima,Kutima,,h.Ku-ti-ma | h.Kuti-ma-il,7,PF 1958; PF 233; PF 693; PF 1961; PF 1987; PF 1990; PF 2074,718,GN tag,,as given,
+PFA-GN-205,Kutinnaku,Kutinnaku,,h.'Ku,1,PF 1333,718,GN tag,,as given,
+PFA-GN-206,Kutkus,Kutkus,Kutukas,h.Ku-ut-ku-is | h.Kutu-kal,8,PF 520; PF 156; PF 153; PF 521; PF 637; PF 638; PF 985; Fort 6351,719,GN tag,,as given,check
+PFA-GN-207,Labanana,Labanana,,h.La-ba-na-na,1,DSf 27,719,Hallock identification,Lebanon,as given,
+PFA-GN-208,Liddu,Liddu,,h.Li-ud-du,1,PF 55,721,place sign h.,,as given,
+PFA-GN-209,Lidma,Lidma,,h.Li-ud-ma | h.Li-du-ma | h.Li-du-man-na | h.Li-ud-du-ma | h.Li-ud-du-man-na,8,PF 79; PF 10; PF 13; PF 923; PF 258; PF 78; PF 3; PF 921,721,place sign h.,,as given,
+PFA-GN-210,Liduma,Liduma,,,0,,721,GN tag,,as given,
+PFA-GN-211,Mabankurda,Mabankurda,,h.Ma-ba-un-kur-da,1,Fort 7864,722,GN tag,,as given,
+PFA-GN-212,Madana,Madana,,h.Ma-da-na,1,PF 144,722,GN tag,,as given,
+PFA-GN-213,Maharra,Maharra,,h.Ma-rhar-ral,1,PF 324,722,GN tag,,as given,
+PFA-GN-214,Makarkiš,Makarkig,,h.Ma-kar-ki-is,3,PF 250; PF 432; PF 639,722,GN tag,,as given,check
+PFA-GN-215,Makatanna,Makatanna,,h.Ma-ka-tan[!]-na,3,PT 61; PT 1960; PT 99,722,GN tag,,as given,
+PFA-GN-216,Makka,Makka,,,1,DB 6,723,GN tag,,as given,
+PFA-GN-217,Makkas,Makkas,Makas,h.Ma-ak-kas | h.Ma-akka-an | h.Ma-kal,4,PF 679; PF 680; PF 1545; PF 2050,723,GN tag,,as given,check
+PFA-GN-218,Maknan,Maknan,,h.Ma-ak-na-an | h.Ma-ak-na,5,PF 1905; PF 2084; PF 26; PF 1409; PF 2077,723,GN tag,,as given,
+PFA-GN-219,Malibban,Malibban,,h.Ma-lib-ba-an,3,PF 2021; PF 181; PF 6,723,GN tag,,as given,
+PFA-GN-220,Manda,Manda,,h.Man-da,2,PF 2005; PF 1961,723,GN tag,,as given,
+PFA-GN-221,Mandakas,Mandakas,,h.Man-da-kas,1,PF 1857,723,GN tag,,as given,check
+PFA-GN-222,Mandumattis,Mandumattis,,h.Man-du-ma-ut-ti-is | h.Man-du-ma-ti-is | h.Mandu-ma-ut-ti-iz-za,3,PF 905; PF 2069; PF 2080,723,GN tag,,as given,check
+PFA-GN-223,Mankada,Mankada,,h.Man-ka-da,2,PF 1956; PF 28,723,GN tag,,as given,
+PFA-GN-224,Mannandanuš,Mannandanu§,,,1,PF 328,724,GN tag,,as given,check
+PFA-GN-225,Mantiyamaš,Mantiyamag,,h.Man-ti-ya-maS,3,PF 1621; PF 674; PF 16,724,GN tag,,as given,check
+PFA-GN-226,Marakkutis,Marakkutis,,h.Ma-rak-ku-ti-is | h.Marak-ku-ut-ti-is,1,PF 1955,725,GN tag,,as given,check
+PFA-GN-227,Marappiyas,Marappiyas,,h.Ma-rap-pi-ya-is | h.Ma-rap-pi-ya-rip',7,PF 910; PF 911; PF 4; PF 909; PF 1797; PF 447; PF 1958,725,GN tag,,as given,check
+PFA-GN-228,Marmaš,Marmag,,h.Mar-maS,1,PF 2032,726,GN tag,,as given,check
+PFA-GN-229,Marris,Marris,,h.Mar-ri-i§,2,PF 2004; PF 2018,726,GN tag,,as given,check
+PFA-GN-230,Marsabba,Marsabba,,h.Mar-sa-ab-ba,1,Fort 8862,727,GN tag,,as given,
+PFA-GN-231,Marsaskas,Marsaskas,,h.Mar-sa-is-kas,6,PF 757; PF 1127; PF 2036; Fort 5466; PT 5; PT 81,727,GN tag,,as given,check
+PFA-GN-232,Martannakan,Martannakan,,h.Mar-tan-na-ka-an,2,PF 452; PF 991,727,GN tag,,as given,
+PFA-GN-233,Maruš,Maru§,,h.Ma-ru-is,1,DB 25,727,GN tag,,as given,check
+PFA-GN-234,Marzina,Marzina,,h.Mar-zi-na,1,PF 1952,727,GN tag,,as given,
+PFA-GN-235,MasdakuA,MasdakuA,,h.Mas-da-ku-iS,8,PF 1958; PF 1960; PF 1961; PF 1986; PF 9; PF 25; PF 42; PF 2005,727,GN tag,,as given,check
+PFA-GN-236,Maslapti,Maslapti,,h.Ma-is-la-ap-ti,3,PF 224; PF 370; PF 6,727,GN tag,,as given,
+PFA-GN-237,Massina,Massina,,h.Mas-si-na,1,PF 2084,727,GN tag,,as given,
+PFA-GN-238,Matannan,Matannan,,h.Ma-tan-na-an,7,PF 167; PF 166; PF 168; PF 1236; PF 1857; PF 1945; PF 1947,727,GN tag,,as given,
+PFA-GN-239,Mataš,Mata§,,h.Ma-tad,1,PF 1480,727,GN tag,,as given,check
+PFA-GN-240,Matezikaš,Matezikag,,h.Ma-te-zi-kaS | h.Mate-iz-zi-rkag,4,PF 1945; PF 20; PF 1; PF 54,728,GN tag,,as given,check
+PFA-GN-241,Matezziš,Matezzig,Matezi,h.Ma-te-iz-zi-i§ | h.Ma-te-zi-i§ | h.Ma-te-issi-i§ | h.Ma-te-zi | h.Ma-te-iz-za | h.Ma-ti-zi-ig | h.Ma-ti-za | h.Ma-tui-iz-za | h.Ma-§e-zi-is[!],36,PF 69; PF 731; PF 1572; PF 1481; PF 1513; Fort 9407; PF 1380; PF 2018; PF 1547; PF 1342; PF 15; PT 83; PF 70; PF 741; PF 760; PF 761; PF 762; PF 881; PF 959; PF 960; PF 961; PF 987; PF 1288; PF 1370; PF 1371; PF 1372; PF 1373; PF 1394; PF 1516; PF 1940; PF 5; PF 2017; Fort 3126; Fort 7112; Fort 9408; DB 43,728,GN tag,,as given,check
+PFA-GN-242,Maturban,Maturban,,h.Ma-tur-ba-an | h.Ma-tur-ba[!]-na,7,PF 51; PF 52; PF 41; PF 57; PF 447; PF 7; PF 966,728,GN tag,,as given,
+PFA-GN-243,Mayamiš,Mayami§,,h.Ma-a-ya-mi-iS,2,PF 1816; PF 5,728,GN tag,,as given,check
+PFA-GN-244,Mazikka,Mazikka,,h.Ma-zi-ik-ka,1,PF 252,729,GN tag,,as given,
+PFA-GN-245,Maziya,Maziya,,h.Ma-zi-ya,2,XPh 20; A?P 29,729,Hallock identification,"""Macian(s)""",as given,
+PFA-GN-246,Memas,Memas,,h.Me-mas,4,PF 854; PF 857; PF 1140; PF 5,729,GN tag,,as given,check
+PFA-GN-247,Menri,Menri,,h.'Mel-en-ri,1,PF 2035,729,GN tag,,as given,
+PFA-GN-248,Mezama,Mezama,,h.Me-za-ma | h.Me-zama-an,1,PF 1955,730,GN tag,,as given,
+PFA-GN-249,Midazanaš,Midazanag,,h.Mi-da-za-na-is,2,PF 1947; PF 72,730,GN tag,,as given,check
+PFA-GN-250,MiBbasiyatis,MiBbasiyatis,,h.Mi-is-ba-si-ya-ti-is,3,PT 49; PT 59; PT 1958,731,GN tag,,as given,check
+PFA-GN-251,Mirandu,Mirandu,,,1,PF 1835,731,GN tag,,as given,
+PFA-GN-252,Misapar,Misapar,,h.Mi-sa-par,1,Fort 6179,731,GN tag,,as given,
+PFA-GN-253,Misarakas,Misarakas,,h.Mi-sa-ra-kas,1,PF 727,731,GN tag,,as given,check
+PFA-GN-254,Misaras,Misaras,,h.Mi-sa-ras,1,PF 615,731,GN tag,,as given,check
+PFA-GN-255,Misbauzatis,Misbauzatis,,h.Mi-is-ba-u-za-ti-is,1,DB 35,731,Hallock identification,town in Parthia,as given,check
+PFA-GN-256,MiNdukba,MiNdukba,,h.Mi-ig-du-uk-ba,1,PF 158,732,GN tag,,as given,check
+PFA-GN-257,Misdubas,Misdubas,,h.M[i-i]s-du-ba,3,PF 2042; PF 971; PF 1947,732,GN tag,,as given,check
+PFA-GN-258,Mistukras,Mistukras,,h.Mi-is-tuk-ras,4,PF 1658; Fort 8621; Fort 2; PF 1864,732,GN tag,,as given,check
+PFA-GN-259,Mituk,Mituk,,h.Mi-tuk,1,PF 1892,733,GN tag,,as given,
+PFA-GN-260,Miwukkan,Miwukkan,Miukan,h.Mi-zi-uk-ka-an | h.Mi-ui-ka-an,2,PF 1144; PF 1582,733,GN tag,,as given,
+PFA-GN-261,Miyamatizzan,Miyamatizzan,,h.Mi-ya-ma-ti-iz-za-an,2,PF 912; PF 5,733,GN tag,,as given,
+PFA-GN-262,Muran,Muran,,h.Mu-ra-an,6,PF 853; PF 1635; PF 6; PF 1636; PF 1657; PF 1857,734,GN tag,,as given,
+PFA-GN-263,Murkazis,Murkazis,Harkazis,h.Mur-ka-zi-risl,1,PF 246,734,GN tag,,as given,check
+PFA-GN-264,Muglir,Muglir,,h.MuW-li-ir,3,PF 236; PF 565; PF 161,735,GN tag,,as given,check
+PFA-GN-265,Mutrizas,Mutrizas,,h.Mu-ut-ri-za-is | h.Mu-ut-ri-iz-za-Wanr,2,PF 640; PF 152,735,GN tag,,as given,check
+PFA-GN-266,Muturriman,Muturriman,,h.Mu-tur-ri-ma-an,1,PF 1330,735,GN tag,,as given,
+PFA-GN-267,Muzziš,Muzzig,,h.Muz-zi-is,1,Fort 6830,735,GN tag,,as given,check
+PFA-GN-268,Nakus,Nakus,,h.Na-ku-is,1,PF 2077,736,GN tag,,as given,check
+PFA-GN-269,Namakanus,Namakanus,,h.Na-ma-ka-nu-[i]f,1,PF 1975,736,GN tag,,as given,check
+PFA-GN-270,Namakaras,Namakaras,,h.Na-ma-ka-ra-is,1,PF 1913,736,GN tag,,as given,check
+PFA-GN-271,Napiga,Napiga,,h.Na-pi-sa,1,PF 1589,737,GN tag,,as given,check
+PFA-GN-272,Narezzas,Narezzas,Narezis,h.Na-ri-e-iz-za-is | h.Na-ri-e-iz-zi-i§ | h.Na-ri-e-zais | h.Na-ri-e-zi-ig | h.Na-ri-e-za-§i | h.Nari-e-iz-za-an,16,PF 878; PF 890; PF 1825; PF 962; Fort 2512; PF 769; PT 52; PT 1963-14; PF 302; PF 1059; PF 1202; PF 1203; PF 1852; PF 1; PF 2018; PF 26,737,GN tag,,as given,check
+PFA-GN-273,Nagirma,Nagirma,,h.Na-a§i[r-ma],2,DB 42; DB 11,738,GN tag,,as given,check
+PFA-GN-274,Nagirmannu,Nagirmannu,,h.Na-as-ir-man-nu,3,PF 683; PF 1946; PF 17,738,GN tag,,as given,check
+PFA-GN-275,NAiiM,NAiiM,,h.Na-a-Si-i-,2,PF 848; PF 1802,738,GN tag,,as given,check
+PFA-GN-276,Nakauda,Nakauda,,h.Na-Sa-u-da,2,PF 1959; PF 16,738,GN tag,,as given,
+PFA-GN-277,Natinuš,Natinug,,h.Na-ti-nu-is,3,PF 616; PF 1988; PF 31,738,GN tag,,as given,check
+PFA-GN-278,Nima,Nima,,h.Ni-ma,1,PF 294,738,GN tag,,as given,
+PFA-GN-279,Nuba,Nuba,,h.Nu-ba,1,PF 2003,738,GN tag,,as given,
+PFA-GN-280,Nuhaya,Nuhaya,,h.Nu-sa-ya,1,PF 1844,739,GN tag,,as given,
+PFA-GN-281,Nuksama,Nuksama,,h.Nu-ik-'a-ma,2,PF 1906; PF 2084,739,GN tag,,as given,
+PFA-GN-282,Nukurran,Nukurran,,h.Nu-kur-ra-an,1,PF 1857,739,GN tag,,as given,
+PFA-GN-283,Nukusantis,Nukusantis,,h.Nu-ku-sa-an-ti-is,1,PF 1002,739,GN tag,,as given,check
+PFA-GN-284,Numarba,Numarba,,h.Nu-mar-ba,1,PF 1117,739,GN tag,,as given,
+PFA-GN-285,Nupistaš,Nupistag,,h.Nu-pi-is-tas | h.Nu-ipis-ta' | h.Nu-ip-pi-is-tas,8,PF 781; PF 148; PF 146; PF 147; PF 973; PF 1009; PF 1124; PT 2,739,GN tag,,as given,check
+PFA-GN-286,Nušsaya,Nu~saya,,h.Nu-is-sa-ya,1,DB 13,739,GN tag,,as given,check
+PFA-GN-287,Palak,Palak,,,1,PF 341,740,GN tag,,as given,
+PFA-GN-288,Pandamas,Pandamas,,h.Pan-da-mas,3,PF 566; PF 492; PF 493,740,GN tag,,as given,check
+PFA-GN-289,Parmadan,Parmadan,,h.Par-ma-da-an | h.Par-ma-da-na | h.Par-ma-da-na-is | h.Par-ma-da-na-an,10,PF 617; PF 674; PF 13; PF 11; PF 1606; PF 673; PF 675; PF 1114; PF 6; PF 330,741,GN tag,,as given,
+PFA-GN-290,ParmaSba,ParmaSba,,h.Par-mas-ba | h.Ki,3,PF 1957; PF 23; PF 1977,741,GN tag,,as given,check
+PFA-GN-291,Parmizzan,Parmizzan,,h.Par-mi-iz-za-an | h.Par-mi-iz-za,9,PF 492; PF 566; PF 891; PF 892; PF 896; PF 1107; PF 1133; PF 1834; PT 5,741,GN tag,,as given,
+PFA-GN-292,Parnamatiš,Parnamatig,Parnumatiš,h.Par-na-ma-ti-if | h.Par-nu[!]-ma-ti-i~,5,PF 46; PF 47; PF 48; PF 49; Fort 3544,741,GN tag,,as given,check
+PFA-GN-293,Parnutikka,Parnutikka,,h.'Parl-nu-ti-ik-ka,1,PF 253,741,GN tag,,as given,
+PFA-GN-294,Parrakka,Parrakka,,h.]Par-rak-kaDB,1,DB 42,741,GN tag,,as given,
+PFA-GN-295,Parribana,Parribana,,,1,PF 1573,741,GN tag,,as given,
+PFA-GN-296,Parrubaraesana,Parrubaraesana,,,1,DB 6,741,GN tag,,as given,
+PFA-GN-297,Parrudazaran,Parrudazaran,,h.Par-ru-da-za-ra-an,2,PF 2027; PF 1958,741,GN tag,,as given,
+PFA-GN-298,Para'an,Para'an,,h.Ba-ra-is-Sa-an,1,PF 658,742,place sign h.,,as given,
+PFA-GN-299,Parišian,PariSian,,h.Ba-ir-is-sa-an | h.Ba-ir-ka-i,4,PT 25; PT 1963-9; PT 50; PF 6,742,place sign h.,,as given,check
+PFA-GN-300,Parlip,Parlip,,h.Bar-§ip,20,PF 1442; PF 1480; DB 1; DB 6; PT 4; PF 871; PF 1137; DB 10; DB 14; DB 21; DB 25; DB 33; DB 36; DB 40; DB 4; DB 41; DB 5; DB 44; DB 49; DB 52,742,Hallock identification,"""Persians,"" ""Persia",as given,
+PFA-GN-301,Parrusa,Parrusa,,h.Par-ru-rsal-an,3,PF 238; PF 1888; PF 1952,742,GN tag,,as given,
+PFA-GN-302,Parsa,Parsa,Parassan; Parisa; Parissan; Parza,h.Ba-ir-sa | h.Ba-ir-i§-Sa,4,XPa 13; XPh 13; XPh 10; PF 1325,742,Hallock identification,Persepolis,as given,
+PFA-GN-303,Parsam,Parsam,,h.Ba-ir-sa-um,26,PF 1352; PF 1353; PF 1354; PF 1355; PF 1356; PF 1357; PF 1414; PF 1415; PF 1416; PF 1417; PF 1418; PF 1419; PF 1420; PF 1421; PF 1422; PT 37; PT 38; PT 39; PT 40; PT 41; PT 42; PT 43; PT 44; PT 45; PT 46; PT 47,742,place sign h.,,as given,
+PFA-GN-304,Parsaraš,Parsarag,,h.Par-sa-ras | h.Par-sa-ra[!],2,PF 1815; PF 285,742,GN tag,,as given,check
+PFA-GN-305,Partukki,Partukki,,h.Pa-ir-tuk-rkil,1,PF 371,742,GN tag,,as given,
+PFA-GN-306,Partumas,Partumas,,h.Par-tu-mas | h.Par-tu-ma,8,DB 35; DB 71; DB 36; DB 37; DNa 17; A?P 4; XPh 16; A?P 0,742,Hallock identification,"""Parthia"" (in A?P ""the Parthian"")",as given,check
+PFA-GN-307,Parza,Parza,,h.Ba-ir-za[error | h.Ba-ir-sa-an,3,PF 1546; PF 75; PF 2,742,Hallock identification,p (75) ParSan (h,as given,
+PFA-GN-308,Pasatas,Pasatas,,h.Pa-is-sa-tas,3,PF 913; PF 914; Fort 6413,742,GN tag,,as given,check
+PFA-GN-309,Pattigrabbana,Pattigrabbana,,h.Bat-ti-ig-rab-ba-na,1,DB 36,743,place sign h.,,as given,check
+PFA-GN-310,Pidduman,Pidduman,,h.Pi-ud-du-ma-an | h.Pi-ud[?]-da-ma,3,PF 568; PF 569; PF 567,743,GN tag,,as given,
+PFA-GN-311,Pimaskanus,Pimaskanus,,h.Pi-mas-ka-nu-is,2,PF 1961; PF 1958,743,GN tag,,as given,check
+PFA-GN-312,Pirdatkas,Pirdatkas,,h.Pir-da-ut-kas | h.Pir-ti-ut-kas,3,PF 545; PF 1211; PF 936,743,GN tag,,as given,check
+PFA-GN-313,Pirmis,Pirmis,,h.Pir-mi-is,2,PF 1889; PF 1955,744,GN tag,,as given,check
+PFA-GN-314,Pirnaku,Pirnaku,,h.Pir-na-ku,1,PF 2018,744,GN tag,,as given,
+PFA-GN-315,Pirragšetas,PirragSetas,,h.Pir-ra-as-Se-taS | h.Pir-ra-i§-§e-tas | h.Pir-ral§-e-tal,6,PF 570; PF 454; PF 6; PF 485; PF 455; PF 1163,744,GN tag,,as given,check
+PFA-GN-316,Pirramanam,Pirramanam,,h.rPirl-ra-'mal-na-um,2,Fort 3668; Fort 4,744,GN tag,,as given,
+PFA-GN-317,Pirritimatis,Pirritimatis,,h.Pir-ri-ti-ma-ti-is,1,PF 2084,745,GN tag,,as given,check
+PFA-GN-318,Pirritukkas,Pirritukkas,,h.Pir-ri-tuk-ka',3,PF 269; PF 270; PF 271,745,GN tag,,as given,check
+PFA-GN-319,Pirukas,Pirukas,,h.Pi-ru-kal,4,PF 492; PF 493; PF 566; PF 645,745,GN tag,,as given,check
+PFA-GN-320,Pittannan,Pittannan,,h.Pi-ut-tan-na-an,10,PF 677; PF 871; PF 903; PF 904; PF 5; PF 957; PF 958; PF 1137; PF 1161; PF 1206,745,GN tag,,as given,
+PFA-GN-321,Pumu,Pumu,,h.Pu-mu,3,PF 16; PF 363; PF 488,746,GN tag,,as given,
+PFA-GN-322,Punastiš,Punastig,,h.Pu-na-as-ti-is,2,PF 1963; PF 25,746,GN tag,,as given,check
+PFA-GN-323,Puradana,Puradana,,h.Pu-ra[!]-da-na,1,PF 732,746,GN tag,,as given,
+PFA-GN-324,Purkadan,Purkadan,,h.rPul-ir-ka-da-an,1,PF 1487,746,GN tag,,as given,
+PFA-GN-325,Purus,Purus,,h.Pu-ru-is,2,PF 681; PF 12,746,GN tag,,as given,check
+PFA-GN-326,Puttaya,Puttaya,,h.Pu-ud-da-ya,2,XPh 23; A?P 27,746,Hallock identification,"""Libya,"" ""Libyan",as given,
+PFA-GN-327,Puttimanda,Puttimanda,,h.Pu-ut-ti-man-da,1,PF 1957,746,GN tag,,as given,
+PFA-GN-328,Radukka,Radukka,,h.Ra-a-du-uk-ka | h.Ra-ad-du-uk-ka,4,PF 1094; PF 6; PF 1116; PF 293,747,GN tag,,as given,
+PFA-GN-329,Raduma,Raduma,,h.Ra-du-ma | h.Radu-ma-an,3,PF 1796; PF 2079; PF 2076,747,GN tag,,as given,
+PFA-GN-330,Rakakus,Rakakus,,h.Ra-ka-ku-is,4,PF 908; PF 1062; PF 1134; Fort 7090,747,GN tag,,as given,check
+PFA-GN-331,Rakam,Rakam,,h.Ra-ka-um,2,PF 65; PF 66,747,GN tag,,as given,
+PFA-GN-332,Rakama,Rakama,,h.Ra-ka-ma,1,PF 866,747,GN tag,,as given,
+PFA-GN-333,Rakkan,Rakkan,,h.Rak-ka-an | h.Ra-ak-kaan,19,PF 657; PF 64; PF 1; DB 41; DB 2; DB 32; DB 36; PF 906; PF 1136; PF 1945; PF 3; PF 1946; PF 18; PF 1947; PF 17; PF 1971; PF 2072; PF 4; Fort 8864,747,GN tag,,as given,
+PFA-GN-334,Rakuttim,Rakuttim,,h.Ra-ik-ut-ti-um,2,PF 106; PF 7,747,GN tag,,as given,
+PFA-GN-335,Ramakanam,Ramakanam,,h.Ra-Fmal-ka-na-um,1,PF 1831,747,GN tag,,as given,
+PFA-GN-336,Ranmesa,Ranmesa,,h.Ra-an-me-sa,1,PF 1790,747,GN tag,,as given,
+PFA-GN-337,Rantukas,Rantukas,,h.Ra-an-tu-kas,1,PF 2076,747,GN tag,,as given,check
+PFA-GN-338,Rappisbena,Rappisbena,,h.Rap-pi-is-be-na | h.Rap-pi-is-be-nu,5,PF 55; PF 1950; PF 713; PF 724; PF 725,747,GN tag,,as given,
+PFA-GN-339,Rasinuzza,Rasinuzza,Raganuzza,h.Ra-si-nu-iz-za | h.Ra-si-nu-iz-za-an | h.Raga-nu-iz-za,6,PF 292; PF 1884; PF 42; PF 1989; PF 2004; PF 2084,748,GN tag,,as given,
+PFA-GN-340,Rasnumattiš,Rasnumattig,,h.Ra'-nu-ma-rutl-ti-is | h.Ras-nu-ut-ti-ii,1,PF 1956,748,GN tag,,as given,check
+PFA-GN-341,Raudamatis,Raudamatis,,h.Ra-u-da-ma-ti-is,2,PT 72; PT 1958,748,GN tag,,as given,check
+PFA-GN-342,Raudanuzza,Raudanuzza,,h.Ra-u-da-'nu,2,PF 1997; PF 6,748,GN tag,,as given,
+PFA-GN-343,Rautannus,Rautannus,,h.Ra-u-tan-nu-is,1,PF 2070,748,GN tag,,as given,check
+PFA-GN-344,Rautas,Rautas,,h.Ra-u-tas,1,PF 2070,748,place sign h.,,as given,check
+PFA-GN-345,Razakanus,Razakanus,,h.Ra-za-ka-nu[!]-is,1,PF 1914,748,GN tag,,as given,check
+PFA-GN-346,Razinamattiš,Razinamattig,,h.Ra-zi-na-ma-ut-ti-is | h.Ra-zi-na-ma-ut-ti | h.Ra-zi-nu-,2,PF 2084; PF 618,748,GN tag,,as given,check
+PFA-GN-347,Rimanauma,Rimanauma,,h.Ri-ma-na-u-ma | h.Ri-man-na-u-ma,3,PF 571; Fort 1020; PF 450,749,GN tag,,as given,
+PFA-GN-348,Runan,Runan,,h.Ru-na-a[n],1,PF 661,749,GN tag,,as given,
+PFA-GN-349,Rusda,Rusda,,h.Ru-is-da,1,PF 1344,749,GN tag,,as given,
+PFA-GN-350,Rutinuzzan,Rutinuzzan,Rutannuzzan,h.Ru-ti-nu-iz-za-an | h.Ru-tan-nu-iz-za-an,4,PF 1122; PF 317; PF 990; PF 14,749,GN tag,,as given,
+PFA-GN-351,Saramina,Saramina,,h.Sa-ra-mi-na,1,PF 513,751,GN tag,,as given,
+PFA-GN-352,Sulusuna,Sulusuna,,h.Su-lu-§u-na,1,PF 342,752,GN tag,,as given,
+PFA-GN-353,Suzza,Suzza,,h.Su-iz-za,1,DB 26,752,Hallock identification,village in Armenia,as given,
+PFA-GN-354,Sake,Sake,,h.Sa-ke[!],1,PF 1850,753,GN tag,,as given,
+PFA-GN-355,Sala,Sala,,h.Sa-la,4,PF 943; PF 944; Fort 9409; Fort 4,753,GN tag,,as given,
+PFA-GN-356,Sarakuš,SarakuB,,h.Sa-ra-ku-is,2,PF 1952; PF 1911,754,GN tag,,as given,check
+PFA-GN-357,Saramanda,Saramanda,,h.Sa-ra-man-da,1,PF 1954,754,GN tag,,as given,
+PFA-GN-358,SArit,SArit,,h.BX-ri-ut,1,DB 18,754,Hallock identification,"""reed-thicket(?)",as given,check
+PFA-GN-359,Sarukur,Sarukur,,h.Sa-ru-kur,1,PF 107,755,GN tag,,as given,
+PFA-GN-360,Sasukana,Sasukana,,h.Sa-su-ka-na | h.Sasu-ka-na-is,4,PF 1887; PF 231; PF 1952; PF 1955,755,GN tag,,as given,
+PFA-GN-361,Sattenus,Sattenus,,h.Sa-~ut-te-rnul-is,1,PF 721,755,GN tag,,as given,check
+PFA-GN-362,Sikkiumatis,Sikkiumatis,,h.Si-ik-ki-it-ma-ti-is,1,DB 13,757,Hallock identification,a walled town in Media,as given,check
+PFA-GN-363,Simparra,Simparra,Timparra,h.Si-um-par-ra | h.Si-umpar-ra-an | h.Si-um-bara | h.Ti-um-par-ra,6,PF 1961; PF 1960; PF 31; PT 1963-12; PF 1986; PF 1987,757,GN tag,,as given,
+PFA-GN-364,Siram,Siram,,h.Si-ra-um,2,PF 2018; PF 45,757,GN tag,,as given,
+PFA-GN-365,Sirumanda,Sirumanda,,h.Si-ru-man-da,1,PF 1960,757,Hallock identification,name of a mountain,as given,
+PFA-GN-366,Sirus,Sirus,,h.Si-[r]u-iS,1,PF 1924,757,GN tag,,as given,check
+PFA-GN-367,Siyakaš,Siyakag,,h.Si-ya-kas,5,PF 1584; PF 257; PF 742; PF 6; PF 1611,758,GN tag,,as given,check
+PFA-GN-368,Sišudanuš,SiSudanug,,h.Si-§u-da-nu-il,1,PF 1980,758,GN tag,,as given,check
+PFA-GN-369,Sudama,Sudama,,h.Su-da-ma,1,PF 1598,758,GN tag,,as given,
+PFA-GN-370,Sudukka,Sudukka,,h.Su-du-uk-ka | h.Su-duuk(!)-kas,2,PF 642; PF 574,758,GN tag,,as given,
+PFA-GN-371,Sugallan,Sugallan,,h.Su-gal-la-an,2,PF 1962; PF 11,758,GN tag,,as given,check
+PFA-GN-372,Sugtiyap,Sugtiyap,,h.Su-ug-ti-ya-ip,6,PF 1118; PF 1175; PF 1629; PF 3; PF 1132; DB 6,758,Hallock identification,"""Sogdians,"" ""Sogdia",as given,check
+PFA-GN-373,Sullakke,Sullakke,Sulakke,h.Su-ul-lak-ke | h.Su(!)ull-la-rkel | h.Su-rlakl-ke,4,PF 17; PF 465; PF 1215; PF 7,758,GN tag,,as given,
+PFA-GN-374,Sulluma,Sulluma,,h.Su-ul-lu-ma,1,Fort 1018,758,GN tag,,as given,
+PFA-GN-375,Sumarakse,Sumarakse,,h.Su-ma-rak[!]-Se | h.Su-ma-ir-ak-ai,2,PF 428; PF 717,758,GN tag,,as given,
+PFA-GN-376,Sumaru,Sumaru,Sumar,h.Su-ma-ru | h.Su-ma-ir,4,PF 439; PF 440; Fort 5902; Fort 2512,758,GN tag,,as given,
+PFA-GN-377,gursunkiri,gursunkiri,,h.Su-ur-m | h.Su-ur-sunki-ri | h.S[u-]ir-sunki-ri | h.Suur-su-un-kur-ri | h.Su-ir-su-unrkurl-ri | h.Su-ir-su-ka-ri,13,PF 122; PF 1056; PF 39; PF 132; PF 40; PF 2019; PF 10; PF 1229; PF 710; PF 126; PF 127; PF 235; PF 1626,759,GN tag,,as given,check
+PFA-GN-378,Sugan,Sugan,,h.Su-ga-an | h.Su-sa | h.Su-§u-in,26,PF 57; PF 1355; PF 13; PF 1953; PF 88; PF 89; PF 90; PF 91; PF 92; PF 136; PF 318; PF 737; PF 1246; PF 1752; PF 1781; PF 1784; PF 1786; PF 2050; PF 2056; Fort 7112; Susa 308; PT 9; PT 1960; PT 97; PT 78; DSf 3,759,Hallock identification,Susa,as given,check
+PFA-GN-379,Surauga,Surauga,,h.Su-ra-u-§a | h.Su-r[a(?)-]ru-sa,4,PF 1541; PF 5; Fort 8863; PF 682,759,GN tag,,as given,check
+PFA-GN-380,Surda,Surda,,h.Su-ur-da,1,PF 1185,759,GN tag,,as given,
+PFA-GN-381,Surkutur,Surkutur,,h.Su-ur-ku-tur,16,PF 123; PF 9; PF 506; PF 575; PF 576; PF 577; PF 578; PF 1021; PF 1088; PF 1222; PF 1267; PF 1668; PF 1713; Fort 2564; Fort 3567; Fort 6032,759,GN tag,,as given,
+PFA-GN-382,Tabban,Tabban,,,1,PF 679,759,GN tag,,as given,
+PFA-GN-383,Tammarsan,Tammarsan,,h.Tam-mar-ga-an,6,PF 472; PF 251; PF 473; PF 1130; PF 1131; PF 1583,760,place sign h.,,as given,
+PFA-GN-384,Tamukkan,Tamukkan,Daukan; Tamka; Tamkan,h.Tam-uk-ka-an | h.Tam-ka-an | h.Da- | h.Tam-ka,17,PF 1363; PF 444; PF 1452; PF 427; PF 1790; PF 157; PF 481; PF 679; PF 984; PF 1098; PF 1138; PF 1368; PF 1557; PF 1992; PF 2055; PF 2076; Fort 9408,760,GN tag,,as given,
+PFA-GN-385,Tandari,Tandari,,h.Tan-da-ri | h.Da-anda-ri,12,PF 114; PF 93; PF 94; PF 115; PF 124; PF 116; PF 310; PF 319; PF 394; PF 395; PF 579; PF 736,760,place sign h.,,as given,
+PFA-GN-386,Tappusnus,Tappusnus,,h.Tap-pu-i§-nu-is | h.Da-ap-pu-is-nu-is,3,PF 1961; PF 1958; PF 22,760,GN tag,,as given,check
+PFA-GN-387,Taspak,Taspak,,h.Tas-pa-ak | h.Ta§-paik,20,PF 234; PF 344; PF 345; PF 355; PF 509; PF 580; PF 915; PF 916; PF 917; PF 918; PF 919; PF 920; PF 996; PF 1019; PF 1089; PF 1200; PF 1590; PF 2029; Fort 3563; Fort 6032,761,GN tag,,as given,
+PFA-GN-388,Tenkak,Tenkak,,h.Te-en-ka-ak,1,PF 1441,761,GN tag,,as given,
+PFA-GN-389,Tenukku,Tenukku,,h.Te-in-uk-ku,7,PF 880; PF 658; PF 940; PF 1135; PF 1150; PF 1151; Fort 1638,761,GN tag,,as given,
+PFA-GN-390,Tigra,Tigra,,h.Ti-ig-ra,2,DB 18; DB 70,761,Hallock identification,river Tigris,as given,check
+PFA-GN-391,Tigra,Tigra,,h.Ti-ig-ra,1,DB 27,761,Hallock identification,a fortress in Armenia,as given,check
+PFA-GN-392,Tikrakkaš,Tikrakkag,,h.Ti-ik-rak-kaS | h.Ti-ik-rak-ka | h.Tuk-r[a]k-ka§,6,PF 2084; PF 352; PF 10; PF 1226; PF 2004; PF 2080,762,GN tag,,as given,check
+PFA-GN-393,Tiliman,Tiliman,,h.Ti-li-man | h.Ti-la-man | h.Ti-ul-ma-in,5,PF 202; PF 389; PF 1985; PF 9; PF 19,762,GN tag,,as given,
+PFA-GN-394,Tipir,Tipir,,h.Ti-pi-ir,1,PF 619,762,GN tag,,as given,
+PFA-GN-395,Tirazziya,Tirazziya,,h.Ti-ra-iz-zi-ya,1,PF 1811,762,Hallock identification,Shiraziyan,as given,
+PFA-GN-396,Tirazziš,Tirazzil,Sirazziš,h.Ti-ra-iz-zi-i~ | h.Tira-zi-is | h.Si-ra-iz-zi-is,29,PF 230; PF 18; PF 290; Fort 5234; PF 59; PF 60; PF 61; PF 128; PF 159; PF 689; PF 860; PF 865; PF 877; PF 947; PF 1003; PF 1028; PF 1041; PF 1042; PF 1043; PF 1105; PF 1832; PF 1944; PF 2018; Fort 2569; Fort 3569; Fort 5206; Fort 6662; PT 42; PT 60,762,Hallock identification,Shiraz,as given,check
+PFA-GN-397,Tiriman,Tiriman,,h.Ti-ri-ma-an,1,PF 1882,762,GN tag,,as given,
+PFA-GN-398,Tukras,Tukras,Tikraš,h.Tuk-ras | h.Ti-ik-ras,20,PF 492; PF 2073; PF 25; PF 581; PF 493; PF 566; PF 582; PF 938; PF 1006; PF 1024; PF 1108; PF 1164; PF 1201; PF 1841; PF 1941; PF 1947; PF 1971; PF 1981; PT 6; PT 83,763,GN tag,,as given,check
+PFA-GN-399,Tuppiruna,Tuppiruna,,h.Tup-pi-rrul-na,2,PF 1984; PF 1983,764,GN tag,,as given,
+PFA-GN-400,Turkan,Turkan,,h.Tur-ka-an,1,PF 1973,764,GN tag,,as given,
+PFA-GN-401,Tarnabazi,Tarnabazi,,h.Tar-na-ba-zi,2,Fort 2569; Fort 8,765,place sign h.,,as given,
+PFA-GN-402,Turratannus,Turratannus,,h.Tur-ra-tan-nu-is,1,PF 1857,765,GN tag,,as given,check
+PFA-GN-403,Turrauma,Turrauma,,,1,DB 40,765,GN tag,,as given,
+PFA-GN-404,Turrukurtis,Turrukurtis,,h.Tur-ru-kur-ti-iS,6,PF 584; PF 1956; PF 1970; PF 21; PF 1982; PF 2084,765,GN tag,,as given,check
+PFA-GN-405,Tursikkan,Tursikkan,,h.Tur-si-ik-ka-an | h.T[ur-]si-ka-an,2,PF 208; PF 2022,765,GN tag,,as given,
+PFA-GN-406,Turtukkan,Turtukkan,,h.Tur-tuk-ka-an,6,PF 1221; PF 1964; PF 1232; PF 17; PF 974; PF 1036,765,GN tag,,as given,
+PFA-GN-407,Tušin,TuSin,,h.Tu-ii-in,1,PF 586,766,GN tag,,as given,check
+PFA-GN-408,Ubatikinna,Ubatikinna,,,1,PF 975,766,GN tag,,as given,
+PFA-GN-409,Ubatiyanuš,UbatiyanuB,,,3,PF 2074; PF 3; PF 15,766,GN tag,,as given,check
+PFA-GN-410,Udarakka,Udarakka,Umadarakkas,,7,PF 1957; PF 12; PF 34; PF 39; PF 42; PF 1978; PF 306,766,GN tag,,as given,
+PFA-GN-411,Uhiyaba,Uhiyaba,,,1,PF 2005,766,GN tag,,as given,
+PFA-GN-412,Ukaruš,Ukaru§,,h.U-ka-ru-it,1,PF 1802,766,GN tag,,as given,check
+PFA-GN-413,Ukbakampiya,Ukbakampiya,,h.Uk-ba-kam-pi-ya | h.KI,7,PF 1956; PF 14; PF 1952; PF 3; PF 2084; PF 18; Fort 6575,767,GN tag,,as given,
+PFA-GN-414,Ukbakumaš,Ukbakumag,,h.Uk-ba-ku-ma§,3,PF 1941; PF 8; PF 15,767,GN tag,,as given,check
+PFA-GN-415,Ukbarakka,Ukbarakka,,,2,PF 1992; PF 6,767,GN tag,,as given,
+PFA-GN-416,Ullipitina,Ullipitina,,h.Ul-li-pi-ti-na,1,PF 56,768,GN tag,,as given,
+PFA-GN-417,Umarzana,Umarzana,,h.U-mar-za-na,2,PF 1885; PF 1952,768,GN tag,,as given,
+PFA-GN-418,Umbabanus,Umbabanus,,h.Um-rbal-ba-an | h.KI,3,PF 720; PF 2000; PF 14,768,GN tag,,as given,check
+PFA-GN-419,Umbaka,Umbaka,,,1,PF 693,768,GN tag,,as given,
+PFA-GN-420,Umiyagsa,Umiyagsa,,,1,PF 1972,769,GN tag,,as given,check
+PFA-GN-421,ummaUmmakur,ummaUmmakur,,h.Um-ma-ku-ur,1,PF 995,769,GN tag,,as given,check
+PFA-GN-422,Umpukka,Umpukka,,,1,PF 786,769,GN tag,,as given,
+PFA-GN-423,Umpuranus,Umpuranus,Ampuranuk,h.Am-pu-ra-nu-is | h.Umpu-ra-na | h.Um-pu-ra,11,PF 1022; PF 933; PF 709; PF 621; Fort 6767; PF 876; PF 8; PF 50; PF 1101; Fort 2563; PF 1115,769,GN tag,,as given,check
+PFA-GN-424,Unudadda,Unudadda,,,3,PF 209; PF 2074; PF 10,770,GN tag,,as given,
+PFA-GN-425,Upir,Upir,,,1,PF 56,770,GN tag,,as given,
+PFA-GN-426,Upratuš,Upratug,,h.U-ip-ra-du-i§,1,DB 19,770,Hallock identification,the river Euphrates,as given,check
+PFA-GN-427,Urandus,Urandus,Randus,h.U-ra-du-i§ | h.Ra-an-du-ig,21,PF 894; Teh 1957; PF 864; PF 859; PF 893; PF 895; PF 897; PF 949; PF 950; PF 951; PF 952; PF 953; PF 954; PF 955; PF 956; PF 1794; PF 1948; PF 13; PF 2025; PF 2031; Fort 7108,770,GN tag,,as given,check
+PFA-GN-428,Uratukkas,Uratukkas,,h.'U,1,PF 348,770,GN tag,,as given,check
+PFA-GN-429,Urgakampas,Urgakampas,,h.Ur-sa-kam-pa-iS,2,PF 2043; Fort 7109,770,GN tag,,as given,check
+PFA-GN-430,UBsaras,UBsaras,,,1,PF 1857,771,GN tag,,as given,check
+PFA-GN-431,Ugsakampan,Ugsakampan,,,5,PF 254; PF 989; PF 3; PF 646; PF 9,771,GN tag,,as given,check
+PFA-GN-432,Uskannas,Uskannas,,,1,PF 983,771,GN tag,,as given,check
+PFA-GN-433,Utinuš,Utinug,,h.U-ti-nu-is,1,PF 1907,771,GN tag,,as given,check
+PFA-GN-434,Uttiti,Uttiti,,,1,PF 733,771,GN tag,,as given,
+PFA-GN-435,Uzamannas,Uzamannas,,h.TU-za-man-na-a',6,PF 870; PF 5; PF 2046; PF 4; PF 2032; Fort 6031,771,GN tag,,as given,check
+PFA-GN-436,Uzikarras,Uzikarras,,h.UJ-zi-ik-ras,22,PF 963; PF 51; PF 52; PF 1813; PF 699; PF 744; PF 964; PF 1104; PF 1147; PF 1235; PF 1411; PF 1414; PF 1415; PF 1416; PF 1417; PF 1418; PF 1419; PF 1420; PF 1422; PF 1425; PF 1665; Fort 6833,771,GN tag,,as given,check
+PFA-GN-437,Wiyama,Wiyama,,h.U-i-ya-ma,1,DB 28,771,Hallock identification,fortress in Armenia,as given,
+PFA-GN-438,Yaparsa,Yaparsa,,h.Ya-par-sa,1,PF 1389,772,GN tag,,as given,
+PFA-GN-439,Zakzaku,Zakzaku,,h.Za-ak-za-ku | h.Za-ik-za-ik-man-na,20,PF 13; PF 1216; PF 19; PF 39; PF 248; PF 256; PF 413; PF 465; PF 585; PF 1034; PF 1053; PF 1066; PF 1087; PF 1233; PF 1608; PF 1628; PF 1931; PF 2066; Fort 1635; Fort 6036,772,GN tag,,as given,
+PFA-GN-440,Zappi,Zappi,,h.Zap-pi,14,PF 20; PF 21; PF 929; PF 930; PF 931; PF 932; PF 1012; PF 1090; PF 1113; PF 2041; Fort 2510; Fort 3545; Fort 5900; Fort 6365,773,GN tag,,as given,
+PFA-GN-441,ZarbaSba,ZarbaSba,,h.Za-ir-ba-aS-ba,1,PF 1886,773,GN tag,,as given,check
+PFA-GN-442,Zatukka,Zatukka,,h.Za-a-tuk-ka,1,PF 2000,773,GN tag,,as given,
+PFA-GN-443,Zazzan,Zazzan,,h.Za-iz-za-an,1,DB 19,774,GN tag,,as given,
+PFA-GN-444,Zikaran,Zikaran,,h.Zi-ka-ra-an,2,PF 946; PF 1796,774,GN tag,,as given,
+PFA-GN-445,Zila-Umpan,Zila-Umpan,,h.Zi-la-Um-pan | h.Zi-la-Hu-pan | h.Zi-la-Pan,9,PF 24; PF 388; PF 247; PF 22; PF 23; PF 524; PF 476; PF 523; PF 967,774,GN tag,,as given,check
+PFA-GN-446,Zirgamattiš,Zirgamattig,,h.Zir-§a-ma-ut-ti-il,1,PF 2003,775,GN tag,,as given,check
+PFA-GN-447,Zirramizza,Zirramizza,,h.Zir-ra-mi-iz-za,1,Fort 8960,775,GN tag,,as given,

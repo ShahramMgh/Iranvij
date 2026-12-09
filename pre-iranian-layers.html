@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <link rel="stylesheet" href="css/lang.css?v=1">
-<link rel="stylesheet" href="css/research.css?v=2">
+<link rel="stylesheet" href="css/research.css?v=4">
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
-<script src="js/research-table.js?v=2" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=2"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script src="js/research-table.js?v=3" defer></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=3"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -34,6 +34,7 @@
       <a href="#question">Question</a>
       <a href="#method">Method</a>
       <a href="#pilot">Pilot</a>
+      <a href="#data-places">Data</a>
       <a href="#progress">Progress</a>
       <a href="research.html">Research</a>
       <a href="languages.html">Languages</a>
@@ -261,6 +262,40 @@
 </div>
 </section>
 
+<!-- ══════════════════════ Dataset: Persepolis place names ══════════════════════ -->
+<section class="pe-section" id="data-places">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the place names of the Persepolis tablets</h2>
+    <p>The first dataset of the pilot: every place name in the glossary of Hallock's 1969 edition of the Persepolis Fortification Tablets, read from the book by a script, with its cuneiform spellings, the texts that name it and the page where Hallock discusses it.</p>
+  </div>
+  <div class="pe-callout warn">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>Machine-read, not yet checked</h4>
+      <p>The text layer of the 1969 scan often misreads the letter š (as g, B, s or §). The script corrects the commonest cases and flags every name it changed or could not trust. A flagged name must be checked against the printed page before it is used in any test.</p>
+    </div>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/pfa-place-names.csv">pfa-place-names.csv</a> · <a href="research/pre-iranian-layers/data/pfa-place-names.log">step counts</a></dd>
+      <dt>Source</dt><dd>R. T. Hallock, <a href="https://isac.uchicago.edu/publications/persepolis-fortification-tablets">Persepolis Fortification Tablets</a> (OIP 92, Chicago 1969), chapter V, pages 663–776. Licence CC BY-NC-ND 4.0. Downloaded 9 December 2026; SHA-256 3d9ee70f…4ab41d.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_pfa_places.py">script</a> reads each page column by column and keeps the entries Hallock marks as places. The extraction is done by the script alone; sample pages were read only to write it.</dd>
+      <dt>Steps</dt><dd>4,605 glossary entries read → 447 places: 384 tagged as a place name, 39 that Hallock identifies instead (such as Tirazziš, "Shiraz"), 24 marked only by the place sign. 79 cross-references, 50 attached to their entry. 3 unreadable text numbers dropped. 190 names flagged for checking.</dd>
+      <dt>Published</dt><dd>Names, spellings, text numbers, page and Hallock's short identification. His notes are not copied: the page number leads to them.</dd>
+      <dt>Basis</dt><dd>Why the entry counts as a place. Where Hallock identifies a place with a modern one, the location rests on that identification, so such names are kept out of the decisive tests.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/pfa-place-names.csv" data-filters="basis,certainty,ocr_check" data-hide="name_ocr"
+       data-hist="n_texts" data-hist-label="Place names by number of texts that name them"
+       data-cols='{"id":"ID","name":"Name","name_ocr":"As read","variants":"Variants","writings":"Cuneiform spellings","n_texts":"Texts","texts":"Text numbers","hallock_page":"Page","basis":"Basis","hallock_identification":"Hallock identifies it as","certainty":"Certainty","ocr_check":"Check"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 <!-- ══════════════════════ AI ══════════════════════ -->
 <section class="pe-section" id="ai">
 <div class="wrap">
@@ -318,6 +353,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First dataset of the pilot: 447 place names read by script from Hallock's 1969 glossary of the Persepolis tablets. 190 names are flagged for checking against the printed page.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Source inventory published: 72 online sources checked for access and licence. The standard Elamite dictionary, the main etymological dictionaries and most dialect dictionaries are not legally online, so the plan now uses open word lists, public-domain references and Hallock's glossary instead.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2 adopted. Decided to use online sources only, with no fieldwork for now. Phase 0 begins with an inventory of the sources available online.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Independent review of the first plan. It found that the known test cases would have been removed before they could be found, that some place-name locations already assume the match, that the chance tests reused what they learned from the real data, and that dialect dictionaries would bias the comparison. Plan v2 fixes all four.</p></li>

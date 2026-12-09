@@ -97,3 +97,11 @@
 .rs-chip.v-yes{background:color-mix(in srgb,var(--turq,#2a8) 18%,var(--surface2))}
 .rs-chip.v-no{background:color-mix(in srgb,var(--debate,#a33) 16%,var(--surface2))}
 .rs-chip.v-partly{background:color-mix(in srgb,var(--ochre,var(--gold)) 18%,var(--surface2))}
+.rs-hist-fig{margin:0 0 1rem;max-width:34rem}
+.rs-hist{width:100%;height:auto;display:block}
+.rs-hist rect{fill:var(--lapis)}
+.rs-hist text{fill:var(--ink);font-size:13px;font-variant-numeric:tabular-nums}
+.rs-hist text.ax{fill:var(--muted)}
+.rs-hist-fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.2rem}
+.rs-table-wrap .rs-data-table td[data-col=id]{white-space:nowrap}
+.rs-hist{direction:ltr}

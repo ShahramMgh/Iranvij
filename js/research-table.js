@@ -35,6 +35,31 @@
     if (text != null) e.textContent = text;
     return e;
   }
+  function histogram(vals, label) {
+    var bins = [[1, 1, "1"], [2, 2, "2"], [3, 5, "3–5"], [6, 10, "6–10"], [11, 20, "11–20"], [21, 1e9, "21+"]];
+    var counts = bins.map(function (b) { return vals.filter(function (v) { return v >= b[0] && v <= b[1]; }).length; });
+    var zero = vals.filter(function (v) { return v === 0; }).length;
+    var max = Math.max.apply(null, counts), W = 520, H = 150, bw = W / bins.length;
+    var ns = "http://www.w3.org/2000/svg", svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + (H + 40)); svg.setAttribute("class", "rs-hist");
+    svg.setAttribute("role", "img");
+    var fig = el("figure", { "class": "rs-hist-fig" });
+    var digits = function (x) { x = String(x); return window.HV_LANG === "fa" ? x.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; }) : x; };
+    svg.setAttribute("aria-label", fa(label) + ": " + bins.map(function (b, i) { return b[2] + " → " + counts[i]; }).join(", "));
+    counts.forEach(function (c, i) {
+      var h = max ? Math.round(c / max * H) : 0, x = i * bw + 8;
+      var r = document.createElementNS(ns, "rect");
+      r.setAttribute("x", x); r.setAttribute("y", H - h + 18); r.setAttribute("width", bw - 16); r.setAttribute("height", h);
+      r.setAttribute("rx", 2); svg.appendChild(r);
+      var t = document.createElementNS(ns, "text"); t.setAttribute("x", x + (bw - 16) / 2); t.setAttribute("y", H - h + 12);
+      t.setAttribute("text-anchor", "middle"); t.textContent = digits(c); svg.appendChild(t);
+      var l = document.createElementNS(ns, "text"); l.setAttribute("x", x + (bw - 16) / 2); l.setAttribute("y", H + 34);
+      l.setAttribute("text-anchor", "middle"); l.setAttribute("class", "ax"); l.textContent = digits(bins[i][2]); svg.appendChild(l);
+    });
+    fig.appendChild(svg);
+    fig.appendChild(el("figcaption", null, fa(label) + (zero ? " (" + digits(zero) + " " + fa("with none readable") + ")" : "")));
+    return fig;
+  }
   function build(box) {
     var src = box.getAttribute("data-src");
     var labels = JSON.parse(box.getAttribute("data-cols") || "{}");
@@ -75,7 +100,10 @@
       });
       thead.appendChild(tr); table.appendChild(thead);
       var tbody = el("tbody"); table.appendChild(tbody); wrap.appendChild(table);
-      box.textContent = ""; box.appendChild(bar); box.appendChild(wrap);
+      box.textContent = "";
+      var hcol = box.getAttribute("data-hist");
+      if (hcol && idx[hcol] != null) box.appendChild(histogram(all.map(function (r) { return +r[idx[hcol]] || 0; }), box.getAttribute("data-hist-label") || labels[hcol] || hcol));
+      box.appendChild(bar); box.appendChild(wrap);
       search.addEventListener("input", function () { state.q = search.value.toLowerCase(); draw(); });
 
       function draw() {
