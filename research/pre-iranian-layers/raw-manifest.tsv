@@ -11,3 +11,6 @@ iran-cities-v3-ostan.csv	9afdf3d714d4d4f39c31f12a09331ff8d8107c34cd77ea514fa8e47
 iran-cities-v3-shahr.csv	25ad83ee92cce87b7ef6ced26c866c08e7384de7aefc2c1882668c7df25c3bea	https://raw.githubusercontent.com/ahmadazizi/iran-cities/master/releases/v3.0/csv/shahr.csv
 iran-cities-v3-shahrestan.csv	67253673003312d5d0f9765ffd87f6ffac6add6d9880db0ddd9cb8c5ea7b8547	https://raw.githubusercontent.com/ahmadazizi/iran-cities/master/releases/v3.0/csv/shahrestan.csv
 gisland-Iran_Villages.rar	9290a728adf3591ff644b5a80043920ff871f6c83333f8914c525ae59ccf5b5e	(GISland village shapefile, gisland.org; download link on the page "لایه شیپ فایل روستاهای ایران"; extract Villages.* into raw/gisland-villages/)
+lilak-lexicon	4eeb621442cf38d6d9aac2923daced2b8ae17c770773a7260a02f3c3957daff6	https://raw.githubusercontent.com/b00f/lilak/master/src/data/lexicon
+lilak-dic_users	c15bb74d22e3dc5ad056b1bbaf26f2f8f8ff408e1578d2f96903e1ce400be221	https://raw.githubusercontent.com/b00f/lilak/master/src/data/dic_users
+wiktextract-iran.jsonl.gz	-	(made by scripts/filter_wiktextract.py from https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz, 9 Dec 2026)

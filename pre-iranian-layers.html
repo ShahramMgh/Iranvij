@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=14"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=15"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -35,6 +35,7 @@
       <a href="#method">Method</a>
       <a href="#pilot">Pilot</a>
       <a href="#data-places">Data</a>
+      <a href="#data-parts">Analysis</a>
       <a href="#progress">Progress</a>
       <a href="research.html">Research</a>
       <a href="languages.html">Languages</a>
@@ -362,6 +363,54 @@
   </div>
 </div>
 </section>
+<section class="pe-section" id="data-parts">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 1: the parts of today's names, and which ones the dictionaries explain</h2>
+    <p>Every name of the two modern lists is split into its parts, and each part is looked up in the open dictionaries. A part that no dictionary explains, or that only resembles some Arabic word, stays a candidate. The test against chance shows how far each kind of explanation can be trusted.</p>
+  </div>
+  <div class="pe-callout warn">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>A first sorting, for review</h4>
+      <p>"Not in the open dictionaries" does not mean "not Iranian": the open dictionaries of Luri, Laki and Bakhtiari are very small, so many local Iranian words stay among the candidates. The next step compares the south-west with the rest of Iran: a word that is common everywhere is unlikely to be a local survival.</p>
+    </div>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts.csv">name-parts.csv</a> · <a href="research/pre-iranian-layers/data/name-parts.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The modern names above (GeoNames, official village list). Dictionaries: <a href="https://kaikki.org/">Wiktionary through Wiktextract</a> (CC BY-SA 4.0) for Persian, Arabic, Turkic, Kurdish, Luri, Laki, Bakhtiari and other languages; the <a href="https://github.com/b00f/lilak">Lilak</a> Persian lexicon (Apache 2.0), without the names of towns, rivers, mountains and districts that it lists.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/name_parts.py">script</a> splits names at spaces and joins, separates آباد, and looks each part up: as a word, as a word plus a common ending (-ی, -ه, -ک, -و, -ان, -گاه, -داری …), or as two known pieces, one of which must be a common place-name element (a separate word in at least 20 names). The origin is the one the dictionary gives.</dd>
+      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 10,446; Arabic 3,379; Turkic 173; European 171; other Iranian 427; older loans in Persian 37; not explained 7,287. Candidates (weak or no explanation, four letters or more): 7,451 parts, 14,661 occurrences.</dd>
+    </dl>
+  </div>
+  <div class="rs-prose">
+    <h3>How far each explanation can be trusted</h3>
+    <p>Each part of three letters or more was also tested with its letters shuffled. If a kind of explanation fits shuffled strings almost as often as real parts, it explains nothing. A match in the large Arabic dictionary alone fits shuffled strings as often as real names, so it does not count. Parts of three letters are too short to judge: many shuffled ones find a match somewhere.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Kind of explanation</th><th scope="col">Real parts</th><th scope="col">Letters shuffled</th></tr></thead>
+      <tbody>
+        <tr><td>Persian dictionary entry (Wiktionary)</td><td>16.9%</td><td>3.1%</td></tr>
+        <tr><td>Persian lexicon (Lilak)</td><td>10.7%</td><td>1.4%</td></tr>
+        <tr><td>Word plus a common ending</td><td>13.4%</td><td>3.4%</td></tr>
+        <tr><td>Two known pieces</td><td>23.3%</td><td>7.2%</td></tr>
+        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>0.9%</td><td>0.5%</td></tr>
+        <tr><td>Only an Arabic look-alike</td><td>4.1%</td><td>5.6%</td></tr>
+        <tr><td>No explanation</td><td>30.9%</td><td>78.8%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts.csv" data-filters="candidate,strength,origin,main_province" data-hide="given_name,evidence" data-long="examples" data-page-size="25"
+       data-cols='{"part":"Part","n":"Names","origin":"Origin","strength":"Explained by","candidate":"Candidate","share_terrain_water":"Share on mountains and water","provinces":"Provinces","main_province":"Main province","examples":"Examples"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 
 
 
@@ -423,6 +472,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First analysis: today's names split into 23,883 different parts and looked up in the open dictionaries, with a test against chance. A match with an Arabic word alone proves nothing, so 7,451 parts remain candidates for review.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Village coordinates completed from the GISland village layer: 14,179 of the 23,541 villages are now placed. The two sources agree closely where both place a village (median distance 0.33 km).</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth dataset: the official list of 23,541 villages, with county, district and rural district; 8,067 of them placed by a single GeoNames match.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third dataset: 54,526 place names of south-western Iran today, from GeoNames, with the counts for every province as the comparison.</p></li>
