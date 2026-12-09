@@ -1,4 +1,4 @@
-# Methodology v2.1: computational search for pre-Iranian linguistic layers
+# Methodology v2.2: computational search for pre-Iranian linguistic layers
 
 Dec 9, 2026 · @Shah · revision of [v1](pre-iranian-layers-methodology-v1.md) after an independent methodological review; v2.1 amended the same day after the online source inventory
 
@@ -70,6 +70,25 @@ Decision of 9 Dec 2026: **online sources only, no fieldwork.** The inventory of 
     - confirm which part of Mann is in the archive.org volume;
     - write to the ALI editors (data release), CAL (bulk terms) and ISAC (computational use);
     - get a Semantic Scholar API key.
+
+## v2.2: Stage 3 redesigned after reading earlier work (9 Dec 2026)
+
+Six works were read (Kilani 2015 only as an abstract; it is closed access). Their findings and what each changes:
+
+1. **No published figure applies to us.** Every tested borrowing detector is supervised: the donor is known and has training data (Miller et al. 2020; Miller & List 2023; Miller, Pariasca & Beltrán Castañón 2021). Our residue rule, "fits no known source", has never been tested. Detection rates come only from our own simulation (6.4), and the preregistration says so.
+2. **Old, adapted loans are hard to see.** On real WOLD data the best monolingual models reach F1 about 0.60; with raw planted foreign words they reach 0.88–0.98 (Miller et al. 2020; the 2021 paper corrects the neural model's precision to 0.546 and recall to 0.697). Sound-shape scores are therefore used only to rank candidates, never as evidence on their own.
+3. **Planted loans must be adapted.** The power study plants (a) forms passed through the frozen sound-change chains of 5.4 and (b) real old loans of known source already adapted in Persian (Aramaic, Akkadian). Raw donor forms are never planted. Results are reported separately for (a) and (b), with realistic OCR noise.
+4. **Rarity lowers precision.** Below about 5% loans, the entropy methods do much worse than expected (Miller et al. 2020). If 2% of basic vocabulary is pre-Iranian, with recall 0.5 and a 5% false-alarm rate, about 17% of flagged items would be real (our arithmetic). The cut-off is set from simulated precision, the expected false alarms per variety are reported, and residue counts are analysed only in aggregate.
+5. **Train on large lexicons, score the small lists.** No study used lists under about 950 forms, and per-donor models below about 75 words lost (2021 paper). Source models are trained on thousands of forms (Wiktionary, Steingass, Jastrow, Turkic lexicons) and only score IE-CoR, ASJP and Belelli. Sources with fewer than about 100 forms (Khuzestani Arabic in ASJP, Mandaic) are used for lookup only. Learning curves are published.
+6. **Train on loans as they appear in Persian.** Adding raw Spanish raised precision but cut recall, because adapted loans no longer looked Spanish (2021 paper). The Arabic, Turkic and European models are trained mainly on known loans as attested in Persian and the dialects; "Arabic through Persian" is its own class. Otherwise adapted Arabic loans would pass every model and enter the residue as false positives.
+7. **Simple models.** A trigram model with Kneser-Ney smoothing is within 0.025 F1 of the neural model, and transformers and ensembles add about 0.01 (2020, 2021). Stage 3 uses segment trigrams scored by per-segment entropy, with one small recurrent model as a robustness check. This keeps refitting inside every permutation affordable.
+8. **Sounds, not spelling.** All the studies work on IPA segments; language models fail partly by over-relying on spelling (Sousa Silva & Ahmadi 2025). Every source is converted to one segment inventory through versioned orthography profiles, and a sound-class variant checks that results are not artefacts of transcription. Script without short vowels is never mixed unmarked with transcribed forms.
+9. **Score each word with a model that never saw it.** The inherited-Iranian model is fitted by cross-fitting in fixed folds split by concept, shared by all methods.
+10. **Widen the lookup.** Distance-based matching against a donor list reaches precision 0.93 (Miller & List 2023), but 45% of its misses were loans listed under a different meaning. Residue candidates are matched against whole lexicons, not only the same concept, using one global threshold on combined edit and sound-class distances; chance matches are measured under a meaning-shuffle null.
+11. **Remove names and learned words first.** Names and learned vocabulary cause most false alarms (Sousa Silva & Ahmadi 2025). Personal names, ethnonyms, place names and administrative or learned words are removed from the lexical lists before scoring; place names have their own stream (5.4).
+12. **No language model judges the residue.** Language models reach F1 0.23–0.47 at marking loans in ten languages, and about 0.5 in Northern Kurdish (Sousa Silva & Ahmadi 2025). This confirms section 8.
+13. **Reliability and variant sets, as in PHILOGLOSSA.** Each residue item gets a source-reliability tier and a variant-set identifier across dialects. PHILOGLOSSA's strongest signs were irregular alternations between variants of the same word, not single word shapes. A second Stage 3 signal is added: **irregular correspondences between dialect variants of one word**, which inherited words should not show (linked to the LexStat work in 5.3).
+14. **Dry run on a known case.** The PHILOGLOSSA dataset (CC BY 4.0; 634 items rated very reliable) is a candidate for a dry run of the pipeline, after IPA conversion and with an inherited Greek control list. Its items are alleged, not proven, substrate words, so it tests the pipeline, not truth.
 
 ## 1. Purpose, scope and research questions
 
@@ -146,15 +165,18 @@ Seven principles govern every stage. A result that breaks one of them is not rep
 
 ## 5. Analytical stages
 
-### 5.1 Stage 3: residue detection
+### 5.1 Stage 3: residue detection (revised in v2.2)
 
 1. **Confirmatory data.** RQ1 uses only the uniform concept list, collected the same way in every variety. Dictionary entries feed exploratory work only.
-2. **Lookup filter.** Remove words with an etymology in the authoritative references, or matching an Arabic root, a Turkic stem or an Iranian verbal root within a frozen edit-distance limit.
-3. **Shape filter.** Onomatopoeia, reduplication, hypocoristic and clipped forms are flagged by a rule fixed in advance and kept out of the residue.
-4. **Source-likeness models.** Character-level models per source, trained on equal-sized samples. Scores are calibrated, each as a percentile among held-out items of that source, so that a small training set does not make everything look foreign.
-5. **Residue.** Words below a frozen percentile threshold on every model enter the residue, with an explanation record: no dictionary match, nearest rejected candidate, and calibrated scores.
-6. **Audit.** Every residue item is checked against the page image or recording (100%). A stratified sample of the rest is audited, and the error rate is reported with its binomial confidence interval.
-7. **Analysis.** The residue rate is modelled with a mixed model: varieties and sources as random effects; dictionary size, compiler and documentation density as covariates. The confirmatory contrast is target area against matched controls.
+2. **Segments.** All forms are converted to one IPA segment inventory by versioned orthography profiles; a sound-class version is kept alongside.
+3. **Name and learned-word filter.** Names, ethnonyms, place names and learned or administrative words are removed by a list fixed in advance.
+4. **Lookup filter.** Remove words with an etymology in the authoritative references, or matching an Arabic root, a Turkic stem, an Aramaic word or an Iranian verbal root anywhere in those lexicons (not only under the same meaning), by a classifier on edit and sound-class distances with one global threshold.
+5. **Shape filter.** Onomatopoeia, reduplication, hypocoristic and clipped forms are flagged by a rule fixed in advance and kept out of the residue.
+6. **Source-likeness models.** Segment trigram models with Kneser-Ney smoothing, one per source, each trained on thousands of forms; loan sources are trained mainly on loans as attested in Persian and the dialects. The inherited model is cross-fitted so no word is scored by a model that saw it. Each word gets its per-segment entropy under every model, expressed as the difference from the best-fitting source.
+7. **Variant irregularity.** For words with variants in several dialects, sound correspondences that break the regular inherited correspondences are scored.
+8. **Residue.** Words that fit no source better than a cut-off set from simulated precision enter the residue, with an explanation record: no lookup match, nearest rejected candidate, entropy differences, variant irregularity, source-reliability tier and variant-set identifier.
+9. **Audit.** Every residue item is checked against the page image or recording (100%). A stratified sample of the rest is audited, and the error rate is reported with its binomial confidence interval.
+10. **Analysis.** The residue rate is modelled with a mixed model: varieties and sources as random effects; dictionary size, compiler and documentation density as covariates. The confirmatory contrast is target area against matched controls. Expected false alarms per variety are reported beside every count.
 
 ### 5.2 Stage 4: layer discovery
 
@@ -215,7 +237,7 @@ Seven principles govern every stage. A result that breaks one of them is not rep
 
 ### 6.4 Simulation and power (Phase 2)
 
-Plant k known loans into a realistic synthetic residue and run the full pipeline, varying k, the lexicon size and the reading noise. Report the detection rate and the false-discovery rate. A source layer with power below about 50% at a plausible k is dropped, and the preregistration says so. The minimum detectable effect goes in the risk table.
+Plant k loans into the real word lists and run the full pipeline, varying k, the lexicon size and the reading noise. Planted loans are adapted, never raw: (a) forms passed through the frozen sound-change chains of 5.4, and (b) real old loans of known source already adapted in Persian. Report detection rate, precision and false-discovery rate separately for (a) and (b), at prevalences of 1%, 2% and 5%. A source layer with power below about 50% at a plausible k is dropped, and the preregistration says so. The minimum detectable effect goes in the risk table. A dry run on the PHILOGLOSSA Greek data checks the pipeline end to end.
 
 ### 6.5 Blind expert review
 
@@ -313,4 +335,11 @@ These items come from v1 or from the review and are not yet sourced:
   - Iranica, "Divan i. The term";
   - CAD T s.v. *tinūru*;
   - Adamec, *Historical Gazetteer of Iran*.
-- **Still to obtain:** Ringe 1992; Kessler 2001; List 2014; the work of Miller, List and colleagues on loanword detection; Hinz & Koch 1987; Hallock 1969; Balkan 1954; Cheung 2007; de Blois 1994.
+- **Earlier computational work (read in v2.2):**
+  - J. E. Miller, T. Tresoldi, R. Zariquiey, C. A. Beltrán Castañón, N. Morozova, J.-M. List (2020), "Using lexical language models to detect borrowings in monolingual wordlists", *PLOS ONE* 15(12): e0242709; code PyBor, doi:10.5281/zenodo.4244667.
+  - J. E. Miller, J.-M. List (2023), "Detecting lexical borrowings from dominant languages in multilingual wordlists", EACL 2023, 2591–2597; code and data github.com/lexibank/sabor.
+  - J. E. Miller, E. Pariasca, C. A. Beltrán Castañón (2021), "Neural borrowing detection with monolingual lexical models", RANLP Student Research Workshop, 109–117.
+  - M. J. C. Scarborough, *The PHILOGLOSSA Dataset* v1.0 (2025), doi:10.5281/zenodo.16949388, CC BY 4.0; and "The formation of Ancient Greek: a view from construction and craft terminology", doi:10.5281/zenodo.16943175.
+  - Kilani (2015), "Calculating false cognates", *Diachronica* 32(3): 331–364 (abstract only).
+  - Sousa Silva, Ahmadi (2025), "Language models are borrowing-blind", arXiv:2510.26254.
+- **Still to obtain:** Ringe 1992; Kessler 2001; List 2014; Hinz & Koch 1987; Hallock 1969; Balkan 1954; Cheung 2007; de Blois 1994.

@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=5"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=6"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -162,6 +162,9 @@
     <h3>Setting aside what is explained</h3>
     <p>Words with an Iranian, Arabic, Turkic or other known origin are removed. Sound-symbolic words, nicknames and clipped forms are set aside by a rule fixed in advance. What remains is the residue, and each item in it records why it stayed. Every residue item is checked by hand against its source.</p>
     <p>The test of whether the south-west keeps more unexplained words uses one fixed list of concepts, gathered the same way in every variety. Dialect dictionaries are not enough for that test: they tend to list the words that differ from Persian, so they would measure how each dictionary was made rather than the dialect itself.</p>
+    <h3>What earlier work changes</h3>
+    <p>Programs that spot loanwords by their sound shape work well on recent, unadapted loans and poorly on old ones: on real data the best reach about 0.6 on a scale where 1 is perfect (Miller and colleagues 2020). Words borrowed 2,500 years ago will have been reshaped by Persian. So sound shape is used only to rank candidates, never as proof, and the test of power plants old loans already adapted to Persian, not raw foreign words.</p>
+    <p>Because such words are rare, most flagged words will be false alarms: if 2 in 100 basic words were pre-Iranian, perhaps one flagged word in six would be real. Each count is therefore shown beside the number of false alarms expected by chance. Names and learned words are removed first, since they cause most false alarms; known loans are modelled as they look in Persian, not in Arabic or Turkish; and the models are simple, which the studies show costs little. As in the PHILOGLOSSA study of Greek, irregular differences between dialect forms of one word are added as a second sign.</p>
 
     <h3>Finding groups before naming them</h3>
     <p>The residue is grouped by its sound patterns, by where it is found, and by its field of meaning: plants, animals, terrain, water, farming, herding. A group that holds together on all three becomes a candidate layer, named L1, L2 and so on, with no language attached.</p>
@@ -353,6 +356,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2.2: six earlier works read, five in full and one only as an abstract. The residue stage is redesigned: sound-shape scores only rank candidates, the power test plants adapted loans, the cut-off is set from expected precision, names are removed first, and irregular dialect variants are a second sign.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Search for earlier work: no comparable study of south-western Iran was found. Studies elsewhere show that sound patterns alone detect loanwords poorly, which supports measuring power first and leading with place names. Their findings are being read in full before the residue stage is designed.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>First dataset of the pilot: 447 place names read by script from Hallock's 1969 glossary of the Persepolis tablets. 190 names are flagged for checking against the printed page.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Source inventory published: 72 online sources checked for access and licence. The standard Elamite dictionary, the main etymological dictionaries and most dialect dictionaries are not legally online, so the plan now uses open word lists, public-domain references and Hallock's glossary instead.</p></li>
@@ -386,12 +390,14 @@
     <h3>Earlier computational work</h3>
     <p>We found no earlier study that searches the languages and place names of south-western Iran in this way. These works study parts of the problem elsewhere.</p>
     <ul>
-      <li>J. Miller, J.-M. List and colleagues (2020), <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242709">Using lexical language models to detect borrowings in monolingual wordlists</a>: sound patterns alone often fail to reveal loanwords.</li>
-      <li>J. Miller, J.-M. List (2023), <a href="https://arxiv.org/abs/2302.00189">Detecting lexical borrowings from dominant languages in multilingual wordlists</a>.</li>
+      <li>J. E. Miller, T. Tresoldi, R. Zariquiey, C. A. Beltrán Castañón, N. Morozova, J.-M. List (2020), <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242709">Using lexical language models to detect borrowings in monolingual wordlists</a>, PLOS ONE 15(12). Code: <a href="https://doi.org/10.5281/zenodo.4244667">PyBor</a>.</li>
+      <li>J. E. Miller, J.-M. List (2023), <a href="https://arxiv.org/abs/2302.00189">Detecting lexical borrowings from dominant languages in multilingual wordlists</a>, EACL 2023. Code and data: <a href="https://github.com/lexibank/sabor">SaBor</a>.</li>
+      <li>J. E. Miller, E. Pariasca, C. A. Beltrán Castañón (2021), <a href="https://aclanthology.org/2021.ranlp-srw.16/">Neural borrowing detection with monolingual lexical models</a>, RANLP student workshop.</li>
+      <li>M. J. C. Scarborough (2025), <a href="https://doi.org/10.5281/zenodo.16949388">The PHILOGLOSSA Dataset</a>: possible prehistoric loanwords in Ancient Greek, CC BY 4.0, from the <a href="https://cordis.europa.eu/project/id/101108732/reporting">PHILOGLOSSA</a> project; the nearest project to this one.</li>
+      <li>Kilani (2015), <a href="https://doi.org/10.1075/dia.32.3.02kil">Calculating false cognates</a>, Diachronica 32(3): how many chance matches to expect between Pre-Greek and other languages (abstract only; closed access).</li>
+      <li>Sousa Silva, Ahmadi (2025), <a href="https://arxiv.org/abs/2510.26254">Language models are borrowing-blind</a>: language models mark loanwords poorly.</li>
       <li>B. Kessler (2001), <a href="https://preview.aclanthology.org/fix_video/J01-4008.pdf">The Significance of Word Lists</a> (review): testing word comparisons against chance.</li>
       <li>A. Kassian and colleagues, <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DBB4841A08DB2195347CE67A8EF8A593/S2513843X21000281a_hi.pdf/permutation-test-applied-to-lexical-reconstructions-partially-supports-the-altaic-linguistic-macrofamily.pdf">A permutation test applied to lexical reconstructions</a>, and the <a href="https://www.jbe-platform.com/content/journals/10.1075/jhl.00018.ceo">reply</a> that disputes it.</li>
-      <li><a href="https://cordis.europa.eu/project/id/101108732/reporting">PHILOGLOSSA</a>, an open dataset of possible prehistoric loanwords in Greek: the nearest project to this one.</li>
-      <li><a href="https://benjamins.com/catalog/dia.32.3.02kil">Calculating false cognates</a> (Diachronica 32:3): how many chance matches to expect between Pre-Greek and Proto-Basque.</li>
       <li>M. Doerr, M. Papagelis, <a href="https://www.eecs.yorku.ca/%7Epapaggel/docs/papers/all/ECDL04_NKOSWorkshop-Precision_Estimation_for_Matching_Place_Names_to_a_Digital_Gazetteer.pdf">Precision estimation for matching place names to a digital gazetteer</a>.</li>
     </ul>
   </div>
