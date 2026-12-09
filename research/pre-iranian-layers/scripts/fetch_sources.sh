@@ -5,7 +5,12 @@ set -eu
 mkdir -p raw
 while IFS="$(printf '\t')" read -r file sha url; do
   case "$file" in ''|\#*|file) continue ;; esac
-  [ -f "raw/$file" ] || curl -sSL --fail -o "raw/$file" "$url"
+  if [ ! -f "raw/$file" ]; then
+    case "$url" in
+      http*) curl -sSL --fail -o "raw/$file" "$url" ;;
+      *) echo "$file  missing: not downloadable $url" >&2; continue ;;
+    esac
+  fi
   got=$(shasum -a 256 "raw/$file" | cut -d' ' -f1)
   if [ "$sha" = "-" ]; then echo "$file  $got  (no checksum recorded yet)"
   elif [ "$got" = "$sha" ]; then echo "$file  ok"

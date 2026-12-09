@@ -92,7 +92,8 @@ def tool_versions():
 
 L = r"[A-Za-z§$~ŠšḪḫ\[\]!?'’-]"
 # An entry starts with a headword (optionally numbered "(1)" or "I.") followed by " (".
-START = re.compile(r"^(?:\(\d\)\s*|[IV]+\.\s*)?([A-Za-z§$~ŠšḪḫ\[\]!?'’.,-]+(?:,\s*%s+)*)\s?\((?!\d)" % L)
+# A headword may carry Hallock's "(?)" (uncertain reading) before the parenthesis of writings.
+START = re.compile(r"^(?:\(\d\)\s*|[IV]+\.\s*)?([A-Za-z§$~ŠšḪḫ\[\]!'’.,-]+(?:,\s*%s+)*)\s?(\(\?\)\s?)?\((?!\d|\?\))" % L)
 XREF = re.compile(r"^(%s+(?:,\s*%s+)*)\s*\(GN\)\s*see\s+([^.;]+)" % (L, L))
 
 def entries(reading):
@@ -181,7 +182,7 @@ def parse(reading):
                 xrefs.append((norm_head(h), norm_head(x.group(2))))
             continue
         m = START.match(t)
-        i = t.index("(", m.end(1))
+        i = m.end() - 1                     # the parenthesis that opens the writings
         j = balanced(t, i)
         after = t[j:].lstrip()
         tagged = bool(re.match(r"GN\b", after))
@@ -204,7 +205,7 @@ def parse(reading):
         forms = [re.sub(r"(PF|PT|Fort\.?)$", "", f) for f in
                  re.findall(r"\bh\.\[?[A-Za-z§$~Ššḫ\[\]!?()'’-]+", t[:600])]
         rest = after[2:] if tagged else after
-        qualifier = "uncertain" if re.match(r"\s*\(\?\)", rest) or "(?)" in head_raw else ""
+        qualifier = "uncertain" if re.match(r"\s*\(\?\)", rest) or m.group(2) else ""
         head = norm_head(head_raw)
         # A final "il" whose first writing ends in a mangled iš (i~, i§, il) is iš (e.g. Tirazzil = Tirazziš).
         if re.search(r"il$", head) and forms and re.search(r"-i[l~§$š]$", forms[0]):

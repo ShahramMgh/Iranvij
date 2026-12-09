@@ -1,26 +1,26 @@
 reading 1	scan text layer, pdftotext version 26.06.0
 reading 2	tesseract 5.5.2, models ces 934bcaf97ef33484 and eng 7d4322bd2a774972 (sha256 prefix), 400 dpi
-glossary entries read (text layer / Tesseract)	4605 / 4548
-place-name entries	452
-  found by both readings	438
-  found by the text layer only	9
-  found by Tesseract only	5
-  basis: GN tag	388
-  basis: Hallock identification	40
+glossary entries read (text layer / Tesseract)	4536 / 4439
+place-name entries	491
+  found by both readings	473
+  found by the text layer only	11
+  found by Tesseract only	7
+  basis: GN tag	424
+  basis: Hallock identification	43
   basis: place sign h.	24
 references dropped as unreadable (PF number above 2200)	3
 cross-references to place names	79
   matched to an entry	66
   without a matching entry	13
-rows written	452
-rows on which the readings agree, or differ only by known confusions	231
-rows to check against the printed page	221
-  name to check	32
-  details to check	189
-  reason: writings differ	143
-  reason: text count differs	65
-  reason: number of writings differs	19
-  reason: names differ	17
-  reason: found in one reading only	14
-  reason: odd characters	3
-  reason: name corrected by rule	3
+rows written	491
+rows on which the readings agree, or differ only by known confusions	232
+rows to check against the printed page	259
+  name to check	41
+  details to check	218
+  reason: writings differ	172
+  reason: text count differs	73
+  reason: number of writings differs	22
+  reason: names differ	20
+  reason: found in one reading only	18
+  reason: odd characters	5
+  reason: name corrected by rule	4
