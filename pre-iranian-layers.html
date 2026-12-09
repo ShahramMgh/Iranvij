@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=17"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=18"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -418,6 +418,33 @@
   </div>
 </div>
 </section>
+<section class="pe-section" id="data-regional">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 2: which parts belong to the south-west</h2>
+    <p>The same parts are counted in the names of all of Iran. A part found mostly in the seven south-western provinces is a local word; a part found everywhere is not. Fahliyan, the name Arfaee gives to one of the areas of the Persepolis tablets, comes out as local, but so do Luri words and the Arabic of Khuzestan: local does not mean old.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts-regional.csv">name-parts-regional.csv</a> · <a href="research/pre-iranian-layers/data/name-parts-regional.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The official village list of all of Iran (<a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a>, MIT) and every GeoNames place of Iran with a Persian-script name (CC BY 4.0); the parts and their sorting from Analysis 1.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/regional_concentration.py">script</a> splits the names as in Analysis 1. Neighbouring places often share a name, so a part is counted once per area: a rural district for villages, a grid square of about 25 km for GeoNames places. The south-west holds 23.6% of all (part, area) pairs. For each part found in at least five areas, a binomial test asks whether its share in the south-west is higher than that; the q-value corrects for testing thousands of parts at once, and a part with q below 0.05 is called concentrated.</dd>
+      <dt>Steps</dt><dd>98,100 villages and 231,363 GeoNames places → 6,646 parts in at least five areas. Concentrated in the south-west: 863, of which 97 are candidates from Analysis 1. More in the south-west but not significant: 2,929. As common elsewhere or more: 2,854.</dd>
+      <dt>Check</dt><dd>With the areas given to the south-west or the rest at random, the same test finds no concentrated part.</dd>
+      <dt>Limits</dt><dd>The test compares regions only; dialect areas are large, so a word spread over the Luri or Bakhtiari lands counts as concentrated whatever its age. The official list and GeoNames are counted together, and a place listed in both counts in two areas.</dd>
+    </dl>
+  </div>
+  <div class="rs-prose">
+    <h3>What the concentrated parts are</h3>
+    <p>Of the 863 concentrated parts, 535 are Persian words with a local use, such as تنگ ("narrow pass"), تل ("mound"), چم and اشکفت; 154 are Arabic, most of them from Khuzestan, where Arabic is spoken. The 97 candidates, parts that no dictionary explains, are found mostly in Khuzestan (48), Fars (23), Kohgiluyeh and Boyer-Ahmad (9) and Chaharmahal and Bakhtiari (7). The most marked are قلات (in 136 areas of the south-west against 54 elsewhere, most of them in Fars), اشگفت, چندار, بنار, رزگه, گناوه and مخدان. Some are town names that recur in nearby places (جهرم, اندیمشک, دهلران). These are the names to check next, against Luri and Bakhtiari word lists and against the ancient names of the Persepolis tablets.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts-regional.csv" data-filters="verdict,candidate,origin,strength" data-hide="p" data-page-size="25"
+       data-cols='{"part":"Part","origin":"Origin","strength":"Explained by","candidate":"Candidate","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","share_south_west":"Share in the south-west","ratio_to_expected":"Times the expected share","q":"q-value","verdict":"Where it is found","main_provinces":"Main provinces (places)"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 
 
 
@@ -480,6 +507,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second analysis: the parts counted across all of Iran. 863 are concentrated in the south-west, 97 of them candidates no dictionary explains, among them قلات, اشگفت, چندار and فهلیان.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Gorani and Laki words cited in the open book of Karim and Gholami (2024) added to the lookup: 86 words, which explain only 15 parts of names. The Yazidi and Yarsan glossaries remain in printed books.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Old Iranian words added to the lookup through the later forms that Wiktionary lists for them; Peterson's Avestan word list kept as a table. No open glossary of Yazidi or Yarsan ritual words was found.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>First analysis: today's names split into 23,883 different parts and looked up in the open dictionaries, with a test against chance. A match with an Arabic word alone proves nothing, so 7,451 parts remain candidates for review.</p></li>

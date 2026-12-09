@@ -1,0 +1,15 @@
+names: official village list, all of Iran	98100
+names: GeoNames with a Persian-script name, all of Iran	231363
+(part, area) pairs: south-west / all of Iran	97284 / 411992
+expected share of the south-west	0.236
+parts tested (in >= 5 areas)	6646
+concentrated in the south-west	863
+  concentrated in the south-west: candidates	97
+  concentrated in the south-west: by origin	Persian 535; Arabic 154; not in the open dictionaries 96; other Iranian 23; European 14; Persian + Arabic 10
+more in the south-west, not significant	2929
+  more in the south-west, not significant: candidates	192
+  more in the south-west, not significant: by origin	Persian 1903; Arabic 579; not in the open dictionaries 207; other Iranian 79; European 36; Persian + Arabic 36
+as common elsewhere or more	2854
+  as common elsewhere or more: candidates	180
+  as common elsewhere or more: by origin	Persian 1805; Arabic 620; not in the open dictionaries 194; other Iranian 90; Turkic 60; European 35
+check: parts 'concentrated' when areas are given a random side	0
