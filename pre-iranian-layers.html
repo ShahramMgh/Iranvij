@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <link rel="stylesheet" href="css/lang.css?v=1">
-<link rel="stylesheet" href="css/research.css?v=5">
+<link rel="stylesheet" href="css/research.css?v=6">
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=6"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=7"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -270,30 +270,30 @@
 <div class="wrap">
   <div class="pe-section-head">
     <h2>Dataset: the place names of the Persepolis tablets</h2>
-    <p>The first dataset of the pilot: every place name in the glossary of Hallock's 1969 edition of the Persepolis Fortification Tablets, read from the book by a script, with its cuneiform spellings, the texts that name it and the page where Hallock discusses it.</p>
+    <p>The first dataset of the pilot: every place name in the glossary of Hallock's 1969 edition of the Persepolis Fortification Tablets, read from the book twice by a script, with its cuneiform spellings, the texts that name it and the page where Hallock discusses it.</p>
   </div>
   <div class="pe-callout warn">
     <div class="callout-sign">
       <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
     </div>
     <div>
-      <h4>Machine-read, not yet checked</h4>
-      <p>The text layer of the 1969 scan often misreads the letter š (as g, B, s or §). The script corrects the commonest cases and flags every name it changed or could not trust. A flagged name must be checked against the printed page before it is used in any test.</p>
+      <h4>Machine-read twice, 32 names still to check</h4>
+      <p>The book was read by two independent programs, each with its own typical errors: the scan's text layer loses the letter š, and the Tesseract reader confuses z with 2 and i with 1. Where they differ in a way these known errors explain, the script keeps the right letter. On 231 places the readings agree. For 32 the name itself is in doubt, and for 189 only a spelling or the number of texts differs. These must be checked against the printed page before a test uses them; the table says what differs.</p>
     </div>
   </div>
   <div class="rs-card">
     <dl>
       <dt>File</dt><dd><a href="research/pre-iranian-layers/data/pfa-place-names.csv">pfa-place-names.csv</a> · <a href="research/pre-iranian-layers/data/pfa-place-names.steps.tsv">step counts</a></dd>
       <dt>Source</dt><dd>R. T. Hallock, <a href="https://isac.uchicago.edu/publications/persepolis-fortification-tablets">Persepolis Fortification Tablets</a> (OIP 92, Chicago 1969), chapter V, pages 663–776. Licence CC BY-NC-ND 4.0. Downloaded 9 December 2026; SHA-256 3d9ee70f…4ab41d.</dd>
-      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_pfa_places.py">script</a> reads each page column by column and keeps the entries Hallock marks as places. The extraction is done by the script alone; sample pages were read only to write it.</dd>
-      <dt>Steps</dt><dd>4,605 glossary entries read → 447 places: 384 tagged as a place name, 39 that Hallock identifies instead (such as Tirazziš, "Shiraz"), 24 marked only by the place sign. 79 cross-references, 50 attached to their entry. 3 unreadable text numbers dropped. 190 names flagged for checking.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_pfa_places.py">script</a> reads each page column by column twice, from the scan's text layer and with the Tesseract reader (Czech model, which knows š), keeps the entries Hallock marks as places, pairs the two readings in page order and merges them letter by letter under fixed rules. The extraction is done by the script alone; sample pages were read only to write it.</dd>
+      <dt>Steps</dt><dd>4,605 glossary entries read → 452 places: 388 tagged as a place name, 40 that Hallock identifies instead (such as Tirazziš, "Shiraz"), 24 marked only by the place sign. 438 found by both readings, 9 by the text layer only, 5 by Tesseract only. 79 cross-references, 66 attached to their entry. 3 unreadable text numbers dropped. Readings agree on 231; 32 names and 189 details to check.</dd>
       <dt>Published</dt><dd>Names, spellings, text numbers, page and Hallock's short identification. His notes are not copied: the page number leads to them.</dd>
       <dt>Basis</dt><dd>Why the entry counts as a place. Where Hallock identifies a place with a modern one, the location rests on that identification, so such names are kept out of the decisive tests.</dd>
     </dl>
   </div>
-  <div class="rs-data" data-src="research/pre-iranian-layers/data/pfa-place-names.csv" data-filters="basis,certainty,ocr_check" data-hide="name_ocr" data-long="texts,writings,variants" data-page-size="25"
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/pfa-place-names.csv" data-filters="basis,certainty,ocr_check" data-hide="name_tesseract" data-long="texts,writings,variants,check_reason" data-page-size="25"
        data-hist="n_texts" data-hist-label="Place names by number of texts that name them"
-       data-cols='{"id":"ID","name":"Name","name_ocr":"As read","variants":"Variants","writings":"Cuneiform spellings","n_texts":"Texts","texts":"Text numbers","hallock_page":"Page","basis":"Basis","hallock_identification":"Hallock identifies it as","certainty":"Certainty","ocr_check":"Check"}'>
+       data-cols='{"id":"ID","name":"Name","name_tesseract":"Tesseract read","variants":"Variants","writings":"Cuneiform spellings","n_texts":"Texts","texts":"Text numbers","hallock_page":"Page","basis":"Basis","hallock_identification":"Hallock identifies it as","certainty":"Certainty","ocr_check":"Readings","check_reason":"What differs"}'>
     <p>Loading the table…</p>
   </div>
 </div>
@@ -356,6 +356,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Place names read a second time, with the Tesseract reader, and merged with the first reading under fixed rules. Names in doubt fall from 190 to 32; 5 places missed by the first reading are added, among them Batrakataš.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2.2: six earlier works read, five in full and one only as an abstract. The residue stage is redesigned: sound-shape scores only rank candidates, the power test plants adapted loans, the cut-off is set from expected precision, names are removed first, and irregular dialect variants are a second sign.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Search for earlier work: no comparable study of south-western Iran was found. Studies elsewhere show that sound patterns alone detect loanwords poorly, which supports measuring power first and leading with place names. Their findings are being read in full before the residue stage is designed.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>First dataset of the pilot: 447 place names read by script from Hallock's 1969 glossary of the Persepolis tablets. 190 names are flagged for checking against the printed page.</p></li>

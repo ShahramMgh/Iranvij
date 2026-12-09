@@ -125,3 +125,7 @@
 .rs-data-table td[data-col=texts]{min-width:12rem;font-size:.78rem;font-variant-numeric:tabular-nums}
 .rs-data-table td[data-col=source]{min-width:12rem}
 .rs-data-table tbody tr:hover td{background:color-mix(in srgb,var(--lapis) 8%,transparent)}
+.rs-chip.v-readingsagree{background:color-mix(in srgb,var(--turq,#2a8) 18%,var(--surface2))}
+.rs-chip.v-nametocheck{background:color-mix(in srgb,var(--debate,#a33) 16%,var(--surface2))}
+.rs-chip.v-detailstocheck{background:color-mix(in srgb,var(--ochre,var(--gold)) 18%,var(--surface2))}
+.rs-data-table td[data-col=check_reason]{min-width:12rem;font-size:.78rem}

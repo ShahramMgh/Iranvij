@@ -14,7 +14,7 @@ Data and scripts of the research project shown at `pre-iranian-layers.html`. The
 
 ## Reproduce
 
-From this folder (requires `curl`, `shasum`, Python 3 and `pdftotext` from poppler):
+From this folder (requires `curl`, `shasum`, Python 3, `pdftotext` and `pdftoppm` from poppler, and Tesseract 5 with the `ces` and `eng` models; the versions used are logged in the step counts):
 
 ```sh
 sh scripts/fetch_sources.sh            # download raw sources and check their checksums
