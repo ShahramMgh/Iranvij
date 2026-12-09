@@ -351,3 +351,15 @@ Object.assign(window.FA_PAGES["pre-iranian-layers"], {
 "Fars": "فارس", "Khuzestan": "خوزستان", "Kohgiluyeh and Boyer-Ahmad": "کهگیلویه و بویراحمد", "Bushehr": "بوشهر",
 "Chaharmahal and Bakhtiari": "چهارمحال و بختیاری", "Lorestan": "لرستان", "Ilam": "ایلام"
 });
+Object.assign(window.FA_PAGES["pre-iranian-layers"], {
+"Dataset: the official village list": "داده‌ها: فهرست رسمی آبادی‌ها",
+"The villages of the seven south-western provinces as the Statistical Centre of Iran lists them, each with its county, district and rural district. It checks and completes the GeoNames list, and gives the official spelling of each name.": "آبادی‌های هفت استان جنوب‌باختری چنان‌که مرکز آمار ایران فهرست کرده، هر یک با شهرستان، بخش و دهستانش. این فهرست GeoNames را می‌سنجد و کامل می‌کند، و نگارش رسمی هر نام را می‌دهد.",
+"census-villages-sw.csv · step counts": "<a href=\"research/pre-iranian-layers/data/census-villages-sw.csv\">census-villages-sw.csv</a> · <a href=\"research/pre-iranian-layers/data/census-villages.steps.tsv\">شمار هر گام</a>",
+"A. Azizi, iran-cities version 3.0 (August 2020), built from the official lists of the Statistical Centre of Iran. Licence MIT.": "احمد عزیزی، <a href=\"https://github.com/ahmadazizi/iran-cities\">iran-cities</a> نسخهٔ ۳٫۰ (مرداد ۱۳۹۹)، ساخته از فهرست‌های رسمی مرکز آمار ایران. پروانهٔ MIT.",
+"A script keeps the villages of the seven provinces, separates a second name given in parentheses, and takes coordinates from GeoNames when exactly one settlement of the same province has the same name.": "<a href=\"https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_census_villages.py\">اسکریپتی</a> آبادی‌های هفت استان را نگه می‌دارد، نام دومی را که در کمانک آمده جدا می‌کند، و هرگاه درست یک آبادی هم‌نام در همان استان در GeoNames باشد، مختصات را از آن برمی‌دارد.",
+"98,100 villages in Iran; 23,541 in the seven provinces (20,424 different names; 115 with a second name). Coordinates: 8,067 from a single GeoNames match, 3,245 with several possible matches, 12,229 without.": "۹۸٬۱۰۰ آبادی در ایران؛ ۲۳٬۵۴۱ در هفت استان (۲۰٬۴۲۴ نام گوناگون؛ ۱۱۵ با نام دوم). مختصات: ۸٬۰۶۷ از یک هم‌نام یگانه در GeoNames، ۳٬۲۴۵ با چند هم‌نام، ۱۲٬۲۲۹ بی مختصات.",
+"The list has no coordinates of its own; a village without a GeoNames match is placed only by its rural district. Some names are written without their spaces.": "فهرست خود مختصات ندارد؛ آبادیِ بی‌هم‌نام در GeoNames تنها با دهستانش جای‌یابی می‌شود. برخی نام‌ها بی‌فاصله نوشته شده‌اند.",
+"Fourth dataset: the official list of 23,541 villages, with county, district and rural district; 8,067 of them placed by a single GeoNames match.": "چهارمین مجموعه‌داده: فهرست رسمی ۲۳٬۵۴۱ آبادی با شهرستان، بخش و دهستان؛ ۸٬۰۶۷ از آن‌ها با یک هم‌نام یگانه در GeoNames جای‌یابی شده‌اند.",
+"Other name": "نام دیگر", "Kind": "گونه", "County": "شهرستان", "District": "بخش", "Rural district": "دهستان", "Coordinates": "مختصات",
+"village": "آبادی", "block (farm, unit)": "آبادی بلوکه (مزرعه، واحد)", "GeoNames, same name": "GeoNames، هم‌نام", "several GeoNames matches": "چند هم‌نام در GeoNames", "none": "ندارد"
+});
