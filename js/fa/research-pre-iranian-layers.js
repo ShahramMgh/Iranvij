@@ -334,3 +334,6 @@ Object.assign(window.FA_PAGES["pre-iranian-layers"], {
 "linked to the first group of road stops": "پیوسته به گروه نخست منزل‌های راه"
 });
 Object.assign(window.FA_PAGES["pre-iranian-layers"], {"no": "نه"});
+Object.assign(window.FA_PAGES["pre-iranian-layers"], {
+"Pilot paused with its data in place: 491 ancient place names and the areas of 89 of them. Its last step, the language of each ancient name, waits for an open source of etymologies. Work moves to the main material: the place names of south-western Iran today.": "آزمون نخست با داده‌هایش در جای خود درنگ کرد: ۴۹۱ نام‌جای باستانی و ناحیهٔ ۸۹ تا از آن‌ها. گام پایانی آن، زبانِ هر نام باستانی، چشم‌به‌راه منبعی باز از ریشه‌شناسی‌هاست. کار به مادهٔ اصلی می‌رود: نام‌جای‌های امروزِ جنوب‌باختری ایران."
+});
