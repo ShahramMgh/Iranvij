@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=11"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=12"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -320,6 +320,28 @@
   </div>
 </div>
 </section>
+<section class="pe-section" id="data-modern">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the place names of south-western Iran today</h2>
+    <p>The main material of the study: the names of villages, mountains, valleys, springs, rivers, shrines, farms and tribal areas in seven provinces, Fars, Khuzestan, Kohgiluyeh and Boyer-Ahmad, Bushehr, Chaharmahal and Bakhtiari, Lorestan and Ilam. The other provinces are counted too; they are the comparison.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/modern-place-names-sw.csv">modern-place-names-sw.csv</a> · <a href="research/pre-iranian-layers/data/modern-place-names-provinces.csv">counts by province</a> · <a href="research/pre-iranian-layers/data/modern-place-names.steps.tsv">step counts</a></dd>
+      <dt>Source</dt><dd><a href="https://www.geonames.org">GeoNames</a>, file IR.zip, downloaded 9 December 2026. Licence CC BY 4.0. The file changes daily; SHA-256 of the copy used: c0c9e0c8…ec63651.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_geonames.py">script</a> keeps settlements, terrain, water, sites, areas and vegetation, leaves out roads, administrative units and modern buildings (schools, factories, airports, oil fields), and takes the Persian-script names, written in one consistent way.</dd>
+      <dt>Steps</dt><dd>254,984 entries for Iran; 8,136 modern buildings and 2,585 roads or administrative units left out. In the south-west: 54,526 places, of which 20,618 settlements, 17,855 mountains, hills and valleys, 5,989 springs, rivers and wells. 51,281 have a Persian-script name (39,805 different names); 3,245 have only a romanised one.</dd>
+      <dt>Limits</dt><dd>GeoNames is a compiled gazetteer: some places may be deserted, some names are spelled in more than one way, and small places may be missing. The official village lists of the Statistical Centre of Iran will be added as a check.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/modern-place-names-sw.csv" data-filters="province,type" data-hide="geonameid,code,other_fa" data-page-size="25"
+       data-cols='{"name_fa":"Name","name_latin":"Romanised","type":"Type","province":"Province","lat":"Latitude","lon":"Longitude","elevation":"Elevation (m)"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 
 
 <!-- ══════════════════════ AI ══════════════════════ -->
@@ -379,6 +401,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third dataset: 54,526 place names of south-western Iran today, from GeoNames, with the counts for every province as the comparison.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Pilot paused with its data in place: 491 ancient place names and the areas of 89 of them. Its last step, the language of each ancient name, waits for an open source of etymologies. Work moves to the main material: the place names of south-western Iran today.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second dataset: the administrative area of 89 places, read from the headings of Arfaee's dissertation; 86 match the place list. A fault in the place-name script is fixed: names that Hallock marks as uncertain with "(?)" had been skipped, so the list grows from 452 to 491 places.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Survey of where the places can be located from open sources. Coordinates rest almost always on resemblance to modern names, so they cannot be used. Regions (Persepolis, Kamfiruz, Fahliyan) are assigned in the literature by seals, officials and journeys, independently of the names: about 25 to 35 places from sources free to read, about 70 counting the district headings in the open table of contents of Koch (1990). The pilot will therefore test regions, not coordinates, and the main missing source is Arfaee's 2008 thesis, which places 88 of the more frequent names.</p></li>
