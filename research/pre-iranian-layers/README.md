@@ -10,7 +10,7 @@ Data and scripts of the research project shown at `pre-iranian-layers.html`. The
 | `raw-manifest.tsv` | Every raw source: file name, SHA-256, download address | yes |
 | `raw/` | The raw sources as downloaded, and caches made from them | no (`.gitignore`) |
 | `scripts/` | Every step from raw to clean data; nothing is edited by hand | yes |
-| `data/` | Clean datasets (CSV) and the step counts of each script (`.log`) | yes |
+| `data/` | Clean datasets (CSV) and the step counts of each script (`.steps.tsv`) | yes |
 
 ## Reproduce
 

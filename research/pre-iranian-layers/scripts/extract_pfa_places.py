@@ -3,7 +3,7 @@
 
 Input : raw/oip92.pdf (see raw-manifest.tsv; checked by scripts/fetch_sources.sh)
 Output: data/pfa-place-names.csv   one row per place-name entry
-        data/pfa-place-names.log   counts for each step, for the data card
+        data/pfa-place-names.steps.tsv   counts for each step, for the data card
 
 Deterministic: pdftotext (poppler) per page and per column, then regular expressions.
 No language model extracts or rewrites the source text. To write the parser, its author
@@ -211,7 +211,7 @@ def main():
                         r["qualifier"] or "as given", "check" if odd else ""])
     log["rows written"] = len(rows)
     log["rows whose name needs an OCR check"] = flagged
-    with open("data/pfa-place-names.log", "w", encoding="utf8") as f:
+    with open("data/pfa-place-names.steps.tsv", "w", encoding="utf8") as f:
         for k, v in log.items():
             f.write("%s\t%s\n" % (k, v))
     for k, v in log.items():
