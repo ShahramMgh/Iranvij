@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=13"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=14"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -350,10 +350,10 @@
   <div class="rs-card">
     <dl>
       <dt>File</dt><dd><a href="research/pre-iranian-layers/data/census-villages-sw.csv">census-villages-sw.csv</a> · <a href="research/pre-iranian-layers/data/census-villages.steps.tsv">step counts</a></dd>
-      <dt>Source</dt><dd>A. Azizi, <a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a> version 3.0 (August 2020), built from the official lists of the Statistical Centre of Iran. Licence MIT.</dd>
-      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_census_villages.py">script</a> keeps the villages of the seven provinces, separates a second name given in parentheses, and takes coordinates from GeoNames when exactly one settlement of the same province has the same name.</dd>
-      <dt>Steps</dt><dd>98,100 villages in Iran; 23,541 in the seven provinces (20,424 different names; 115 with a second name). Coordinates: 8,067 from a single GeoNames match, 3,245 with several possible matches, 12,229 without.</dd>
-      <dt>Limits</dt><dd>The list has no coordinates of its own; a village without a GeoNames match is placed only by its rural district. Some names are written without their spaces.</dd>
+      <dt>Source</dt><dd>A. Azizi, <a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a> version 3.0 (August 2020), built from the official lists of the Statistical Centre of Iran. Licence MIT. Coordinates: GeoNames, and the village layer of <a href="https://gisland.org/">GISland</a> (110,588 points, 2016; no licence stated, used with the project lead's approval).</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_census_villages.py">script</a> keeps the villages of the seven provinces, separates a second name given in parentheses, and takes coordinates from GeoNames when exactly one settlement of the same province has the same name. Otherwise it takes a GISland point of the same name, but only if it lies within 25 km of the centre of the village's rural district.</dd>
+      <dt>Steps</dt><dd>98,100 villages in Iran; 23,541 in the seven provinces (20,424 different names; 115 with a second name). Coordinates: 8,067 from a single GeoNames match, 6,112 from GISland, 1,088 with several possible matches, 8,274 without. Where both sources place a village (6,391 cases), they lie a median 0.33 km apart, and 92.6% within 2 km.</dd>
+      <dt>Limits</dt><dd>The list has no coordinates of its own; a village without a match is placed only by its rural district. Some names are written without their spaces.</dd>
     </dl>
   </div>
   <div class="rs-data" data-src="research/pre-iranian-layers/data/census-villages-sw.csv" data-filters="province,kind,coordinates" data-hide="amar_code,geonameid,lat,lon" data-page-size="25"
@@ -423,6 +423,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Village coordinates completed from the GISland village layer: 14,179 of the 23,541 villages are now placed. The two sources agree closely where both place a village (median distance 0.33 km).</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth dataset: the official list of 23,541 villages, with county, district and rural district; 8,067 of them placed by a single GeoNames match.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third dataset: 54,526 place names of south-western Iran today, from GeoNames, with the counts for every province as the comparison.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Pilot paused with its data in place: 491 ancient place names and the areas of 89 of them. Its last step, the language of each ancient name, waits for an open source of etymologies. Work moves to the main material: the place names of south-western Iran today.</p></li>
