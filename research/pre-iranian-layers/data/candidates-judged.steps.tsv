@@ -1,0 +1,8 @@
+candidates concentrated in the south-west	86
+explained by a reviewer note	2
+explained by a suggestion	43
+still unexplained	41
+explained, by family	Arabic 22; Iranian 16; personal or tribal name 3; Iranian or Arabic 1; Iranian (local usage) 1; Turkic 1; other 1
+sound score: still unexplained above explained (AUC)	0.559 (39 vs 45)
+sound score: still unexplained above those explained as Iranian (AUC)	0.519 (39 vs 23)
+sound score: explained as Arabic above explained as Iranian (AUC)	0.428 (24 vs 23)
