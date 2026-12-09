@@ -70,7 +70,9 @@
       var all = parseCSV(txt), head = all.shift();
       var idx = {}; head.forEach(function (h, i) { idx[h] = i; });
       var shown = head.filter(function (h) { return hide.indexOf(h) < 0 && h !== linkCol; });
-      var state = { q: "", f: {}, sort: null, dir: 1 };
+      var state = { q: "", f: {}, sort: null, dir: 1, page: 1, size: +(box.getAttribute("data-page-size") || 25) };
+      var longCols = (box.getAttribute("data-long") || "").split(",").filter(Boolean);
+      var digits = function (x) { x = String(x); return window.HV_LANG === "fa" ? x.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; }) : x; };
 
       var bar = el("div", { "class": "rs-data-bar" });
       var search = el("input", { type: "search", placeholder: fa("Search the table"), "aria-label": fa("Search the table") });
@@ -80,7 +82,7 @@
         var sel = el("select", { "aria-label": fa(labels[col] || col) });
         sel.appendChild(el("option", { value: "" }, fa(labels[col] || col) + ": " + fa("all")));
         Object.keys(vals).sort().forEach(function (v) { sel.appendChild(el("option", { value: v }, fa(v) + " (" + vals[v] + ")")); });
-        sel.addEventListener("change", function () { state.f[col] = sel.value; draw(); });
+        sel.addEventListener("change", function () { state.f[col] = sel.value; state.page = 1; draw(); });
         bar.appendChild(sel);
       });
       var count = el("span", { "class": "rs-data-count", "aria-live": "polite" });
@@ -94,7 +96,7 @@
         var th = el("th", { scope: "col" });
         var b = el("button", { type: "button" }, fa(labels[h] || h));
         b.addEventListener("click", function () {
-          state.dir = state.sort === h ? -state.dir : 1; state.sort = h; draw();
+          state.dir = state.sort === h ? -state.dir : 1; state.sort = h; state.page = 1; draw();
         });
         th.appendChild(b); tr.appendChild(th);
       });
@@ -103,8 +105,54 @@
       box.textContent = "";
       var hcol = box.getAttribute("data-hist");
       if (hcol && idx[hcol] != null) box.appendChild(histogram(all.map(function (r) { return +r[idx[hcol]] || 0; }), box.getAttribute("data-hist-label") || labels[hcol] || hcol));
-      box.appendChild(bar); box.appendChild(wrap);
-      search.addEventListener("input", function () { state.q = search.value.toLowerCase(); draw(); });
+      var pager = el("nav", { "class": "rs-pager", "aria-label": fa("Table pages") });
+      box.appendChild(bar); box.appendChild(wrap); box.appendChild(pager);
+      search.addEventListener("input", function () { state.q = search.value.toLowerCase(); state.page = 1; draw(); });
+
+      function pageList(cur, n) {   // 1 … 4 5 [6] 7 8 … 20
+        var out = [], i;
+        for (i = 1; i <= n; i++) if (i === 1 || i === n || Math.abs(i - cur) <= 2) out.push(i);
+        var res = []; out.forEach(function (x, k) { if (k && x - out[k - 1] > 1) res.push(0); res.push(x); });
+        return res;
+      }
+      function drawPager(total) {
+        pager.textContent = "";
+        var n = state.size ? Math.max(1, Math.ceil(total / state.size)) : 1;
+        if (state.page > n) state.page = n;
+        function btn(label, page, opts) {
+          var b = el("button", { type: "button", "class": "rs-page" + (opts && opts.cur ? " cur" : "") }, label);
+          if (opts && opts.cur) b.setAttribute("aria-current", "page");
+          if (opts && opts.aria) b.setAttribute("aria-label", opts.aria);
+          if (page < 1 || page > n || (opts && opts.cur)) b.disabled = true;
+          b.addEventListener("click", function () { state.page = page; draw(); wrap.scrollIntoView({ block: "nearest" }); });
+          return b;
+        }
+        var fa_ = window.HV_LANG === "fa";
+        var list = el("div", { "class": "rs-pages" });
+        list.appendChild(btn(fa_ ? "›" : "‹", state.page - 1, { aria: fa("Previous page") }));
+        pageList(state.page, n).forEach(function (x) {
+          list.appendChild(x ? btn(digits(x), x, { cur: x === state.page, aria: fa("Page") + " " + x }) : el("span", { "class": "rs-gap" }, "…"));
+        });
+        list.appendChild(btn(fa_ ? "‹" : "›", state.page + 1, { aria: fa("Next page") }));
+        var from = total ? (state.page - 1) * (state.size || total) + 1 : 0, to = state.size ? Math.min(total, state.page * state.size) : total;
+        var info = el("span", { "class": "rs-page-info" }, digits(from) + "–" + digits(to) + " " + fa("of") + " " + digits(total));
+        var sizeSel = el("select", { "aria-label": fa("Rows per page") });
+        [25, 50, 100, 0].forEach(function (k) {
+          var o = el("option", { value: k }, k ? digits(k) + " " + fa("per page") : fa("all rows"));
+          if (k === state.size) o.selected = true; sizeSel.appendChild(o);
+        });
+        sizeSel.addEventListener("change", function () { state.size = +sizeSel.value; state.page = 1; draw(); });
+        pager.appendChild(info); if (n > 1) pager.appendChild(list); pager.appendChild(sizeSel);
+      }
+      function longCell(td, v) {   // "a; b; c; …" lists longer than 6 items: show 6, then a button for the rest
+        var sep = v.indexOf(" | ") >= 0 ? " | " : "; ", items = v.split(sep);
+        if (items.length <= 6) { td.textContent = v; return; }
+        var head = el("span", null, items.slice(0, 6).join(sep));
+        var more = el("button", { type: "button", "class": "rs-more" }, "+" + digits(items.length - 6));
+        more.setAttribute("aria-label", fa("Show all") + " (" + items.length + ")");
+        more.addEventListener("click", function () { td.textContent = v; });
+        td.appendChild(head); td.appendChild(document.createTextNode(" ")); td.appendChild(more);
+      }
 
       function draw() {
         var rows = all.filter(function (r) {
@@ -119,7 +167,9 @@
           th.setAttribute("aria-sort", shown[i] === state.sort ? (state.dir > 0 ? "ascending" : "descending") : "none");
         });
         tbody.textContent = "";
-        rows.forEach(function (r) {
+        drawPager(rows.length);
+        var pageRows = state.size ? rows.slice((state.page - 1) * state.size, state.page * state.size) : rows;
+        pageRows.forEach(function (r) {
           var tr = el("tr");
           shown.forEach(function (h, i) {
             var v = r[idx[h]], td = el("td", { "data-col": h, dir: "auto" });
@@ -127,13 +177,13 @@
               td.appendChild(el("a", { href: r[idx[linkCol]], rel: "noopener", target: "_blank" }, v));
             } else if (filters.indexOf(h) >= 0) {
               td.appendChild(el("span", { "class": "rs-chip v-" + v.replace(/[^a-z0-9-]/gi, "") }, fa(v)));
-            } else td.textContent = v;
+            } else if (longCols.indexOf(h) >= 0) longCell(td, v);
+            else td.textContent = v;
             tr.appendChild(td);
           });
           tbody.appendChild(tr);
         });
-        count.textContent = rows.length + " / " + all.length + " " + fa("rows");
-        if (window.HV_LANG === "fa") count.textContent = count.textContent.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; });
+        count.textContent = digits(rows.length + " / " + all.length) + " " + fa("rows");
       }
       draw();
     }).catch(function (e) {

@@ -267,3 +267,7 @@
 "Place names by number of texts that name them": "شمار نام‌جای‌ها بر پایهٔ شمار متن‌هایی که از آن‌ها نام می‌برند",
 "with none readable": "بی هیچ شمارهٔ خوانا"
 };
+Object.assign(window.FA_PAGES["pre-iranian-layers"], {
+"Table pages": "برگ‌های جدول", "Previous page": "برگ پیشین", "Next page": "برگ پسین", "Page": "برگ",
+"of": "از", "Rows per page": "ردیف در هر برگ", "per page": "در هر برگ", "all rows": "همهٔ ردیف‌ها", "Show all": "نمایش همه"
+});
