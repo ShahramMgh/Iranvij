@@ -616,3 +616,31 @@ Object.assign(window.FA_PAGES["pre-iranian-layers"], {
 "Iranian or Arabic": "ایرانی یا عربی",
 "Iranian (local usage)": "ایرانی (کاربرد بومی)"
 });
+Object.assign(window.FA_PAGES["pre-iranian-layers"], {
+"Analysis 6: the local candidates in the early Islamic geographers": "واکاوی ۶: نامزدهای بومی نزد جغرافی‌نویسان سده‌های نخست اسلامی",
+"The 41 names still unexplained were searched in seven Arabic geographies of the 3rd to 7th century AH (9th to 13th century CE). Only three are there in a south-western context: دورق, جهرم and مادوان. Their spelling then was the same as today, and none of the works says where a name comes from.": "۴۱ نامِ هنوز بی‌توضیح در هفت کتاب جغرافیای عربی از سدهٔ سوم تا هفتم هجری (نهم تا سیزدهم میلادی) جست‌وجو شدند. تنها سه‌تا در زمینه‌ای از جنوب‌باختری آمده‌اند: دورق، جهرم و مادوان. نوشتارشان آن روز همان امروز بود، و هیچ‌یک از این کتاب‌ها نمی‌گوید نامی از کجا آمده است.",
+"early-attestations-summary.csv · early-attestations.csv · step counts": "<a href=\"research/pre-iranian-layers/data/early-attestations-summary.csv\">early-attestations-summary.csv</a> · <a href=\"research/pre-iranian-layers/data/early-attestations.csv\">early-attestations.csv</a> · <a href=\"research/pre-iranian-layers/data/early-attestations.steps.tsv\">شمار هر گام</a>",
+"Texts of the OpenITI corpus (CC BY-NC-SA 4.0): al-Yaʿqubi, Ibn Khurradadhbih, Ibn Rusta, al-Istakhri, Ibn Hawqal, al-Muqaddasi and Yaqut's Muʿjam al-buldan. The short passages in the files are under the same licence.": "متن‌های <a href=\"https://openiti.org/\">پیکرهٔ OpenITI</a> (CC BY-NC-SA 4.0): یعقوبی، ابن خردادبه، ابن رسته، اصطخری، ابن حوقل، مقدسی و معجم‌البلدان یاقوت. پاره‌های کوتاهِ متن در پرونده‌ها زیر همین پروانه‌اند.",
+"Each name is written in the Arabic spellings these writers used for Persian sounds (گ as ج, ک or ق; چ as ص, ج or ش; پ as ف or ب) and searched as a whole word. A match counts only when a province or town of the south-west is named near it. The passages of the 41 unexplained names were read; one was rejected (an ordinary Arabic word). Matches of the 45 explained names were not read, and many of them are ordinary Arabic words (script).": "هر نام به نوشتارهای عربی‌ای که این نویسندگان برای آواهای فارسی به کار می‌بردند نوشته شد (گ به ج، ک یا ق؛ چ به ص، ج یا ش؛ پ به ف یا ب) و چون واژه‌ای درست جست‌وجو شد. یافته‌ای تنها هنگامی شمرده می‌شود که استان یا شهری از جنوب‌باختری نزدیکش نام برده شده باشد. پاره‌های متنِ ۴۱ نامِ بی‌توضیح خوانده شدند؛ یکی کنار گذاشته شد (واژه‌ای عادی در عربی). یافته‌های ۴۵ نامِ توضیح‌داده خوانده نشدند و بسیاری‌شان واژه‌های عادی عربی‌اند (<a href=\"https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/early_attestations.py\">اسکریپت</a>).",
+"Works": "کتاب‌ها",
+"Earliest": "کهن‌ترین",
+"What the texts say": "آنچه متن‌ها می‌گویند",
+"Ibn Khurradadhbih (d. 300 AH)": "ابن خردادبه (درگذشته ۳۰۰ ق)",
+"Ibn Hawqal (d. 367 AH)": "ابن حوقل (درگذشته ۳۶۷ ق)",
+"6": "۶",
+"5": "۵",
+"1": "۱",
+"A district and town of Khuzestan; \"Sarraq, which is Dawraq\". Yaqut: chief town of the district of Sarraq, also called Dawraq al-Furs.": "بخش و شهری در خوزستان؛ «سُرَّق که همان دورق است». یاقوت: مرکز کورهٔ سرّق که دورق‌الفرس نیز خوانده می‌شود.",
+"A rural district of Darabjird in Fars; known for its carpets (al-Muqaddasi, Yaqut).": "روستاقی از داراب‌گرد در پارس؛ نامدار به فرش‌هایش (مقدسی، یاقوت).",
+"Listed among the places of Fars that had a pulpit (a Friday mosque).": "در شمار جاهایی از پارس که منبر (مسجد آدینه) داشتند.",
+"Three of the 41 names are at least a thousand years old, and in the same form. The other 38 are not in these works: either they are younger, or they were too small to be named, or the geographers spelled them in a way the search did not try. Yaqut explains many foreign names, but not these. Older forms would have to come from Middle Persian texts and seals, or from the Elamite and Greek sources, which have to be searched name by name.": "سه‌تا از ۴۱ نام دست‌کم هزار سال دارند، و به همین ریخت. ۳۸ تای دیگر در این کتاب‌ها نیستند: یا جوان‌ترند، یا کوچک‌تر از آن بودند که نامشان بیاید، یا جغرافی‌نویسان آن‌ها را به نوشتاری آورده‌اند که جست‌وجو نیازمود. یاقوت بسیاری از نام‌های بیگانه را توضیح می‌دهد، ولی این‌ها را نه. ریخت‌های کهن‌تر را باید در متن‌ها و مهرهای پارسی میانه، یا در منابع ایلامی و یونانی، نام به نام جست.",
+"Status (Analysis 5)": "وضعیت (واکاوی ۵)",
+"Works (south-western context)": "کتاب‌ها (زمینهٔ جنوب‌باختری)",
+"Works with the word elsewhere only": "کتاب‌هایی که واژه را تنها جای دیگر دارند",
+"Earliest work": "کهن‌ترین کتاب",
+"Author died (AH)": "درگذشت نویسنده (ق)",
+"Headword in Yaqut": "سرواژه در یاقوت",
+"Yaqut gives origin or meaning": "یاقوت خاستگاه یا معنا می‌دهد",
+"Start of Yaqut’s entry": "آغاز درآیند یاقوت",
+"Sixth analysis: the 41 unexplained names searched in seven early Islamic geographers. Only دورق, جهرم and مادوان are attested, in the same form as today, and no text explains them.": "واکاوی ششم: ۴۱ نامِ بی‌توضیح در هفت کتاب جغرافی‌نویسان سده‌های نخست اسلامی جست‌وجو شدند. تنها دورق، جهرم و مادوان آمده‌اند، به همان ریخت امروز، و هیچ متنی توضیحشان نمی‌دهد."
+});

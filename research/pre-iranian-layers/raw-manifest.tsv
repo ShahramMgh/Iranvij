@@ -19,3 +19,10 @@ kaikki-proto-indo-iranian.jsonl	356e13696094424ec770bc268470df6b5828020442af2f44
 kaikki-old-persian.jsonl	f79efbdbf59f94c7be3bfcde4f1a6d83f584b0ee381596728f991819fef3a25a	https://kaikki.org/dictionary/Old%20Persian/kaikki.org-dictionary-OldPersian.jsonl
 avesta-org-avdict.htm	9271bdafb9a151b123fb0af127d511c9bbec38d8f57f70bddc75d58b5fd0448c	https://avesta.org/avdict/avdict.htm
 gorani2024.pdf	6819c7963344819859d9f3cd8c9c0fe9dbf24145da20b634702d6a2ac0bf0f6d	https://doi.org/10.1515/9783111168852 (open access, CC BY-NC-ND 4.0; publisher and OAPEN refuse scripted downloads, so it is fetched by hand)
+openiti/0292Yacqubi.Buldan	a13f86e6093aa5500592ec98bf75d0d6e3e7abf0529404ca54395cd020e9a903	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0300IbnKhurdadhbih.MasalikWaMamalik	721895dcf2fde743198a351cfe1e6158e308563f3d0e882c2a79baeb98659a98	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0300IbnRusta.AclaqNafisa	316faa87ee21c897c5d3143eb8c454fd9ab3c0908f35ba8b84546551d1a383d6	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0346Istakhri.MasalikWaMamalik	f20e84e1f62f537cc053c726c1575954242b123556b4dcd753816e768e78e4c3	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0367IbnHawqal.SuratArd	588a53982cf6bd43ba695962fe625e521e1e36fa00d152d5ac695902783e6758	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0390Muqaddasi.AhsanTaqasim	b205806028b73f765a9759c445f0c075583f1bc8ffab8c172b43b2bb07359be8	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)
+openiti/0626YaqutHamawi.MucjamBuldan	27fc56770bba143b2943b7899fb5fb64a0d85f97c61c996195ed15baab677134	https://github.com/OpenITI (CC BY-NC-SA 4.0; file path in scripts/early_attestations.py)

@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=22"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=23"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -564,6 +564,40 @@
   </div>
 </div>
 </section>
+<section class="pe-section" id="data-early">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 6: the local candidates in the early Islamic geographers</h2>
+    <p>The 41 names still unexplained were searched in seven Arabic geographies of the 3rd to 7th century AH (9th to 13th century CE). Only three are there in a south-western context: دورق, جهرم and مادوان. Their spelling then was the same as today, and none of the works says where a name comes from.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>Files</dt><dd><a href="research/pre-iranian-layers/data/early-attestations-summary.csv">early-attestations-summary.csv</a> · <a href="research/pre-iranian-layers/data/early-attestations.csv">early-attestations.csv</a> · <a href="research/pre-iranian-layers/data/early-attestations.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>Texts of the <a href="https://openiti.org/">OpenITI corpus</a> (CC BY-NC-SA 4.0): al-Yaʿqubi, Ibn Khurradadhbih, Ibn Rusta, al-Istakhri, Ibn Hawqal, al-Muqaddasi and Yaqut's Muʿjam al-buldan. The short passages in the files are under the same licence.</dd>
+      <dt>Method</dt><dd>Each name is written in the Arabic spellings these writers used for Persian sounds (گ as ج, ک or ق; چ as ص, ج or ش; پ as ف or ب) and searched as a whole word. A match counts only when a province or town of the south-west is named near it. The passages of the 41 unexplained names were read; one was rejected (an ordinary Arabic word). Matches of the 45 explained names were not read, and many of them are ordinary Arabic words (<a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/early_attestations.py">script</a>).</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Name</th><th scope="col">Works</th><th scope="col">Earliest</th><th scope="col">What the texts say</th></tr></thead>
+      <tbody>
+        <tr><td>دورق</td><td>6</td><td>Ibn Khurradadhbih (d. 300 AH)</td><td>A district and town of Khuzestan; "Sarraq, which is Dawraq". Yaqut: chief town of the district of Sarraq, also called Dawraq al-Furs.</td></tr>
+        <tr><td>جهرم</td><td>5</td><td>Ibn Khurradadhbih (d. 300 AH)</td><td>A rural district of Darabjird in Fars; known for its carpets (al-Muqaddasi, Yaqut).</td></tr>
+        <tr><td>مادوان</td><td>1</td><td>Ibn Hawqal (d. 367 AH)</td><td>Listed among the places of Fars that had a pulpit (a Friday mosque).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>Three of the 41 names are at least a thousand years old, and in the same form. The other 38 are not in these works: either they are younger, or they were too small to be named, or the geographers spelled them in a way the search did not try. Yaqut explains many foreign names, but not these. Older forms would have to come from Middle Persian texts and seals, or from the Elamite and Greek sources, which have to be searched name by name.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/early-attestations-summary.csv" data-filters="status,yaqut_headword" data-page-size="25" data-long="yaqut_entry_start"
+       data-cols='{"part":"Name","status":"Status (Analysis 5)","works_attesting":"Works (south-western context)","works_with_the_name_elsewhere_only":"Works with the word elsewhere only","earliest":"Earliest work","earliest_death_ah":"Author died (AH)","yaqut_headword":"Headword in Yaqut","yaqut_states_origin_or_meaning":"Yaqut gives origin or meaning","yaqut_entry_start":"Start of Yaqut\u2019s entry"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
 
 
 
@@ -631,6 +665,7 @@
   </div>
   <ol class="rs-log" reversed>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Revision of the first analysis: the origin now follows each word's whole etymology, not only the dictionary that lists it. منطقه, listed as Persian, is an Arabic loan; شوش, listed as an older loan, goes back through Old Persian to Elamite, one of 12 parts whose ancestry ends in Elamite, Akkadian or Sumerian; شادگان is شاد + -گان. Words listed in Persian without an etymology but written with letters of Arabic sounds now count as Arabic. Candidates: 6,869 parts (7,373 before); 86 are concentrated in the south-west (97 before). The later analyses keep their conclusions.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Sixth analysis: the 41 unexplained names searched in seven early Islamic geographers. Only دورق, جهرم and مادوان are attested, in the same form as today, and no text explains them.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fifth analysis: the 86 local candidates judged by the reviewer's notes, suggested origins and a sound test. 45 are explained, mostly as Arabic names or Luri words; 41 remain, mostly names of old towns and rivers. The sound test finds no Elamite trace.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth analysis: on 53 names whose Elamite and Persian forms are both known, the comparison by consonants finds true pairs hardly more often than chance look-alikes. It cannot find surviving names one by one; other ways are proposed.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third analysis, a negative result: today's unexplained name parts match the place names of the Persepolis tablets no more often than Persian words do. A comparison by consonants alone cannot tell survivals from chance.</p></li>
