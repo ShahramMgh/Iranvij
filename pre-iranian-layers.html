@@ -10,10 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <link rel="stylesheet" href="css/lang.css?v=1">
-<link rel="stylesheet" href="css/research.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=2">
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=1"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script src="js/research-table.js?v=2" defer></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=2"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -234,23 +235,28 @@
 <div class="wrap">
   <div class="pe-section-head">
     <h2>Sources</h2>
-    <p>The study uses only sources that can be read online. There is no fieldwork for now.</p>
-  </div>
-  <div class="rs-table-wrap">
-    <table class="el-grammar-table">
-      <thead><tr><th>Stream</th><th>What it gives</th></tr></thead>
-      <tbody>
-        <tr><td>Elamite</td><td>Published Persepolis tablets, Elamite glossaries, studies of Iranian names in Elamite</td></tr>
-        <tr><td>Mesopotamian and Aramaic</td><td>Akkadian, Sumerian and Aramaic dictionaries and corpora</td></tr>
-        <tr><td>Modern varieties</td><td>Online dialect atlases, word lists and dialect dictionaries of western and south-western Iran and of the control regions</td></tr>
-        <tr><td>Known origins</td><td>Etymological dictionaries of Persian and the Iranian languages; Arabic and Turkic references</td></tr>
-        <tr><td>Place names</td><td>Settlement lists, open gazetteers and maps; gazetteers and maps from before 1900</td></tr>
-        <tr><td>Historical geography</td><td>The Arabic geographers of the 10th century, Greek and Parthian sources</td></tr>
-      </tbody>
-    </table>
+    <p>The study uses only sources that can be read online. There is no fieldwork for now. Every source below was checked on 9 December 2026: whether its link works, what it contains, and whether its licence allows the use the study needs.</p>
   </div>
   <div class="rs-prose">
-    <p>A detailed inventory, listing each source with its link and licence, is the first task of Phase 0. It will be published here.</p>
+    <h3>What the check showed</h3>
+    <p><strong>Available and usable.</strong> Hallock's 1969 edition of the Persepolis tablets, with its glossary of Elamite words and place names; a digital corpus of older Elamite texts (DCCET); uniform word lists for many Iranian varieties (IE-CoR, ASJP); an open lexicon of the Laki of Harsin (Belelli 2021); older dialect studies now in the public domain (Mann, Lorimer); open gazetteers (GeoNames, OpenStreetMap, Wikidata, Pleiades); gazetteers from before 1900 (MacGregor 1885, Lorimer 1908); and the Arabic geographers in the OpenITI corpus.</p>
+    <p><strong>Not available.</strong> The standard Elamite dictionary (Hinz &amp; Koch 1987), the main Iranian etymological dictionaries (Cheung 2007, Hasandoust) and the dialect dictionaries of Lori, Bakhtiari, Dezfuli, Shushtari and Larestani are not legally online. No open gazetteer gives locations for the Persepolis place names. The data of the Atlas of the Languages of Iran cannot be downloaded. Nothing usable exists online for Kassite, and there is no open dictionary of Mandaic or of the Arabic of Khuzestan.</p>
+    <p><strong>What changes.</strong> The comparison of regions will rest on the open uniform word lists, which cover basic vocabulary only, so its power will be lower and will be measured first. Known etymologies will come from older public-domain references and open data, so more words will stay unexplained; the residue is therefore labelled "unexplained by the open references". Kassite is recorded as not testable. Place-name locations will be taken from the published literature, each with its citation and its uncertainty. Texts published by the Institute for the Study of Ancient Cultures in Chicago (Hallock, the Assyrian Dictionary) carry a no-derivatives licence and a ban on use in AI datasets, so they are processed only by fixed scripts, never by language models, and only identifiers and the study's own scores from them are published. Written permission will be requested.</p>
+
+    <h3>The inventory</h3>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/source-inventory.csv">source-inventory.csv</a></dd>
+      <dt>Checked</dt><dd>9 December 2026, by opening each link and reading its terms of use</dd>
+      <dt>Link checked</dt><dd>yes: the page or file was opened and its content confirmed that day; no: blocked, unreachable, found only through search, or not online</dd>
+      <dt>Usable</dt><dd>yes: can be used in the computations legally; partly: can be read or looked up, or its licence limits reuse; no: not legally available online</dd>
+      <dt>Licence of this table</dt><dd>CC BY 4.0</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/source-inventory.csv" data-filters="stream,usable,checked" data-link="url" data-link-on="source"
+       data-cols='{"id":"ID","stream":"Stream","source":"Source","gives":"What it gives","checked":"Link checked","licence":"Licence or terms","usable":"Usable","notes":"Notes"}'>
+    <p>Loading the table…</p>
   </div>
 </div>
 </section>
@@ -312,6 +318,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Source inventory published: 72 online sources checked for access and licence. The standard Elamite dictionary, the main etymological dictionaries and most dialect dictionaries are not legally online, so the plan now uses open word lists, public-domain references and Hallock's glossary instead.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2 adopted. Decided to use online sources only, with no fieldwork for now. Phase 0 begins with an inventory of the sources available online.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Independent review of the first plan. It found that the known test cases would have been removed before they could be found, that some place-name locations already assume the match, that the chance tests reused what they learned from the real data, and that dialect dictionaries would bias the comparison. Plan v2 fixes all four.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>First version of the methodology written.</p></li>

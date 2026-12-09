@@ -1,6 +1,6 @@
-# Methodology v2: computational search for pre-Iranian linguistic layers
+# Methodology v2.1: computational search for pre-Iranian linguistic layers
 
-Dec 9, 2026 · @Shah · revision of [v1](pre-iranian-layers-methodology-v1.md) after an independent methodological review
+Dec 9, 2026 · @Shah · revision of [v1](pre-iranian-layers-methodology-v1.md) after an independent methodological review; v2.1 amended the same day after the online source inventory
 
 ## What changed from v1
 
@@ -15,6 +15,61 @@ v1 had the right principles, but the review found five flaws that would have mad
 | Dialect dictionaries list mainly words that differ from Persian | RQ1 measures how compilers worked, not the varieties | RQ1 tested only on a uniform concept list; dictionaries are exploratory (Section 5.1) |
 
 The order of work also changes. A simulation study with planted signals comes before any real data is analysed, and the timeline is re-estimated from measured time trials.
+
+## v2.1: amendments after the source inventory
+
+Decision of 9 Dec 2026: **online sources only, no fieldwork.** The inventory of what is online, with links, licences and the date checked, is [`research/pre-iranian-layers/data/source-inventory.csv`](../../research/pre-iranian-layers/data/source-inventory.csv) (72 sources). Where this section conflicts with later sections, this section wins.
+
+1. **Elamite lexicon.**
+   - Hinz & Koch is not legally online and is not used.
+   - The Elamite sources are Hallock 1969 (OIP 92, chapter V glossary) and Cameron (OIP 65) for Achaemenid Elamite, and DCCET for older Elamite, which gives forms without meanings.
+   - Semantic matching is therefore possible only for Achaemenid Elamite.
+2. **ISAC texts.**
+   - OIP 92, OIP 65 and the CAD are licensed CC BY-NC-ND 4.0, and ISAC's terms forbid using them for AI training or AI datasets without written permission.
+   - They are processed only by deterministic scripts and never enter any language-model input or retrieval index.
+   - Only identifiers and the study's own derived scores are released from them.
+   - Written permission is requested from ISAC.
+3. **Archive-only material.** OCHRE (unpublished archive texts) is view-only and is not used.
+4. **Persepolis place names.**
+   - The list is the "geographical name" entries of Hallock's glossary, plus DCCET's Vallat lists for older names.
+   - No open gazetteer locates them. Each location is a cited assignment from the published literature, coded for provenance (5.4) and uncertainty.
+   - Pleiades (CC BY) is the only open coordinate source.
+5. **RQ1 data.**
+   - ALI is not downloadable.
+   - The confirmatory uniform data are IE-CoR (170 concepts, CC BY) and ASJP (40 items, CC BY). Both are basic vocabulary, which resists borrowing, so the power study (6.4) runs on these sizes before RQ1 is preregistered.
+   - If power is inadequate, RQ1 is downgraded to exploratory until the ALI editors release data.
+6. **Dialect material (exploratory).**
+   - Restricted to open sources:
+     - Belelli 2021 (Laki of Harsin, CC BY);
+     - Mann 1909–1910 and Mann & Hadank 1926 (public domain);
+     - Lorimer 1919 and 1922;
+     - open-access articles;
+     - Wiktionary, flagged.
+   - An OCR and normalisation step is added for the public-domain German and English sources. Copyrighted dialect dictionaries are dropped.
+7. **Etymological filter.**
+   - Cheung, Hasandoust and MacKenzie are not online. They are replaced by Horn 1893, Hübschmann 1895, Bartholomae 1904, IE-CoR cognate and loan data, Steingass, and Wiktionary (flagged).
+   - The residue is labelled "unexplained by the open references", and the number of items removed at each step is reported.
+8. **Kassite.** Recorded as not testable; the stream is dropped.
+9. **Aramaic and Mandaic.**
+   - CAL is used for manual checks only, with Jastrow (public domain) and Wiktionary for bulk work.
+   - Mandaic is lookup-only.
+   - Khuzestani Arabic has only the ASJP 40-item list, a limit recorded under the risks.
+10. **Place names, modern and historical.**
+    - The modern frame is GeoNames (CC BY), OpenStreetMap (ODbL) and Wikidata (CC0); census coordinates are not available.
+    - The pre-1900 layer is MacGregor's *Gazetteer of Persia* (1885), Lorimer's *Gazetteer of the Persian Gulf* (1908), Le Strange, Schwarz, the BGA editions and OpenITI (CC BY-NC-SA).
+    - The US Army Map Service sheets (public domain, from 1931) form a 20th-century layer.
+    - Adamec is removed.
+11. **Licence hygiene.**
+    - Share-alike terms are respected (Oracc CC BY-SA, OpenITI CC BY-NC-SA, OSM ODbL, Wiktionary CC BY-SA).
+    - Unauthorised archive.org uploads (Hinz & Koch, Tavernier 2007, Cheung, Nyberg, CDA) are never used.
+12. **Publication on the website.**
+    - Every dataset is published cleaned, as a filterable table with a data card (source, licence, date, cleaning steps with counts), together with the scripts that produce it.
+    - Where a licence forbids redistribution, the table carries identifiers, page references and derived values instead of the source text.
+13. **Still to do (Phase 0):**
+    - recheck Oracc, ARTA (achemenet), amar.org.ir, apll.ir, Iranica, LoC, NGA and mpcorpus, which were unreachable on 9 Dec 2026;
+    - confirm which part of Mann is in the archive.org volume;
+    - write to the ALI editors (data release), CAL (bulk terms) and ISAC (computational use);
+    - get a Semantic Scholar API key.
 
 ## 1. Purpose, scope and research questions
 

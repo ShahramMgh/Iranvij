@@ -74,3 +74,26 @@
 .rs-project h3{font-family:var(--display);font-weight:400;font-size:1.35rem;margin:.4rem 0 .5rem;color:var(--ink)}
 .rs-project p{margin:0 0 .5rem;color:var(--muted);font-size:.92rem;line-height:1.6;max-width:72ch}
 .rs-project .rs-meta{font-size:.82rem;color:var(--muted)}
+
+/* Data tables (js/research-table.js) */
+.rs-card{border:1px solid var(--rule);border-radius:var(--r-sm);padding:1rem 1.2rem;margin:0 0 1.2rem;max-width:76ch;font-size:.9rem;line-height:1.6}
+.rs-card dl{display:grid;grid-template-columns:9rem 1fr;gap:.35rem 1rem;margin:0}
+.rs-card dt{color:var(--muted)}
+.rs-card dd{margin:0}
+@media (max-width:560px){.rs-card dl{grid-template-columns:1fr}.rs-card dd{margin-bottom:.4rem}}
+.rs-data-bar{display:flex;flex-wrap:wrap;gap:.5rem .7rem;align-items:center;margin:0 0 .6rem;font-size:.85rem}
+.rs-data-bar input,.rs-data-bar select{font:inherit;padding:.35rem .55rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface);color:var(--ink)}
+.rs-data-bar input{min-width:14rem;flex:1 1 14rem}
+.rs-data-count{color:var(--muted);font-variant-numeric:tabular-nums;margin-inline-start:auto}
+.rs-data-table{font-size:.82rem}
+.rs-data-table th button{all:unset;cursor:pointer;font-weight:600}
+.rs-data-table th button:focus-visible{outline:2px solid var(--lapis);outline-offset:2px}
+.rs-data-table th[aria-sort=ascending] button::after{content:" ▲";font-size:.7em}
+.rs-data-table th[aria-sort=descending] button::after{content:" ▼";font-size:.7em}
+.rs-data-table td{vertical-align:top}
+.rs-data-table td[data-col=id]{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+.rs-data-table td[data-col=notes],.rs-data-table td[data-col=gives]{min-width:14rem}
+.rs-chip{display:inline-block;padding:.05rem .45rem;border-radius:999px;font-size:.78rem;white-space:nowrap;background:color-mix(in srgb,var(--lapis) 10%,var(--surface2))}
+.rs-chip.v-yes{background:color-mix(in srgb,var(--turq,#2a8) 18%,var(--surface2))}
+.rs-chip.v-no{background:color-mix(in srgb,var(--debate,#a33) 16%,var(--surface2))}
+.rs-chip.v-partly{background:color-mix(in srgb,var(--ochre,var(--gold)) 18%,var(--surface2))}
