@@ -776,3 +776,41 @@ window.FA_PAGES["dialects"] = {
 };
 Object.assign(window.FA_PAGES["dialects"], {"The Iranian Heritage":"یادگار ایران","Atlas of 100,000 years":"اطلس صد هزار سال","Research":"پژوهش","Languages":"زبان‌ها","Home":"خانه","Enter the atlas →":"ورود به اطلس ←","An ongoing research project of The Iranian Heritage atlas. See also":"پروژهٔ پژوهشیِ در جریانِ اطلس یادگار ایران. همچنین ببینید","and":"و","the languages of Iran":"زبان‌های ایران","Dialects of Iran — The Iranian Heritage":"گویش‌های ایران — یادگار ایران"});
 Object.assign(window.FA_PAGES["dialects"], {"Before the Iranian languages":"پیش از زبان‌های ایرانی"});
+Object.assign(window.FA_PAGES["dialects"], {
+"The catalogue": "فهرست کتاب‌ها",
+"Every book, with the details printed on its title page: 73 entries, among them 45 books on dialects of Iran, 13 from the south-west. Where the title page could not be read, the details come from the file name and the site's listing, and the column \"Basis\" says so; details still to be checked are marked \"to check\".": "هر کتاب، با آگاهی‌هایی که بر صفحهٔ عنوانش چاپ شده: ۷۳ درآیند، از آن میان ۴۵ کتاب دربارهٔ گویش‌های ایران، ۱۳ تا از جنوب‌باختری. هر جا صفحهٔ عنوان خوانا نبود، آگاهی‌ها از نام پرونده و فهرست تارنما آمده و ستون «پایه» این را می‌گوید؛ آگاهی‌هایی که هنوز باید سنجیده شوند نشان «to check» دارند.",
+"Files": "پرونده‌ها",
+"Method": "روش",
+"Text recognition (Tesseract) of the first pages of each book, kept as text; the details were then read from the imprint and the title page. Each book is given a short name that the other projects use (script).": "نویسه‌خوانی (Tesseract) صفحه‌های نخست هر کتاب، که چون متن نگه داشته شد؛ سپس آگاهی‌ها از شناسنامه و صفحهٔ عنوان خوانده شدند. هر کتاب نامی کوتاه می‌گیرد که پروژه‌های دیگر به کار می‌برند (<a href=\"https://github.com/ShahramMgh/Iranvij/blob/dialect-library/research/pre-iranian-layers/scripts/link_books.py\">اسکریپت</a>).",
+"Short name": "نام کوتاه",
+"Title": "نام کتاب",
+"Author": "نویسنده",
+"Year (solar hijri)": "سال (خورشیدی)",
+"Publisher": "ناشر",
+"Place": "جا",
+"Province": "استان",
+"Region": "سرزمین",
+"Group": "گروه",
+"Basis": "پایه",
+"south-west": "جنوب‌باختری",
+"south-east": "جنوب‌خاوری",
+"east": "خاور",
+"centre": "مرکز",
+"north": "شمال",
+"north-west": "شمال‌باختری",
+"west": "باختر",
+"beyond Iran": "بیرون از ایران",
+"to check": "باید سنجیده شود",
+"dialect of Iran": "گویش ایرانی",
+"Iranian language beyond Iran": "زبان ایرانی بیرون از ایران",
+"Turkic reference": "مرجع ترکی",
+"Kurdish reference": "مرجع کردی",
+"Persian reference": "مرجع فارسی",
+"title page": "صفحهٔ عنوان",
+"file name and site listing": "نام پرونده و فهرست تارنما",
+"file name": "نام پرونده",
+"Loading the table…": "بارگذاری جدول…",
+"Library: the catalogue of the books, 73 entries read from their title pages, among them 45 books on dialects of Iran.": "کتابخانه: فهرست کتاب‌ها، ۷۳ درآیند خوانده از صفحه‌های عنوانشان، از آن میان ۴۵ کتاب دربارهٔ گویش‌های ایران.",
+"In progress": "در جریان"
+});
+Object.assign(window.FA_PAGES["dialects"], {"dialect-books.csv":"<a href=\"research/pre-iranian-layers/data/dialect-books.csv\">dialect-books.csv</a>"});
