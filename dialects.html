@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=27"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=28"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -120,6 +120,12 @@
        data-cols='{"file":"Short name","title":"Title","author":"Author","year":"Year (solar hijri)","publisher":"Publisher","place":"Place","province":"Province","region":"Region","group":"Group","basis":"Basis"}'>
     <p>Loading the table…</p>
   </div>
+  <h3>Reading the word lists of the south-west</h3>
+  <p>The 16 south-western books were read by text recognition, about 3,800 pages, and the text is kept. In each book the word list was found from its table of contents and checked on the page images. Four dictionaries printed in two columns were read again one column at a time, because the first reading ran across both columns. Readers now take about 23,000 entries from 11 books. The check is made in two ways: for the dictionaries, the entries on one page counted by eye against those the reader returns; for the tables, the share of table lines that gave a form in Latin letters. Four books still need their own reader or a judgement on the text quality.</p>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/dialect-readers.csv" data-filters="layout" data-page-size="20"
+       data-cols='{"book":"Short name","layout":"Kind of word list","glossary_pdf_pages":"Pages (pdf)","entries_read":"Entries read","check":"Check","check_entries_on_page":"Entries or lines checked","check_read_correctly":"Read correctly","check_false":"False entries","note":"Note"}'>
+    <p>Loading the table…</p>
+  </div>
 </div>
 </section>
 
@@ -151,7 +157,7 @@
       <span class="rs-live">In progress</span>
       <h3>The dialect book library</h3>
       <p>A catalogue of the books and the tools to read them: who wrote each book and when, which dialect and place it describes, what kind of word list it has and on which pages. Every other project reads its words from here.</p>
-      <div class="rs-prose"><ul><li>A record for every book: title, author, year, publisher, place, province, region, kind of word list, pages.</li><li>Readers for each kind of word list: entries with a meaning, tables of Persian word and dialect form, tables of verbs.</li><li>A check of reading quality on sample pages of each book: how many entries are recovered.</li></ul><p><b>First result:</b> the catalogue as a table on this page.</p></div>
+      <div class="rs-prose"><ul><li>A record for every book: title, author, year, publisher, place, province, region, kind of word list, pages.</li><li>Readers for each kind of word list: entries with a meaning, tables of Persian word and dialect form, tables of verbs.</li><li>A check of reading quality on sample pages of each book: how many entries are recovered.</li></ul><p><b>First result:</b> the catalogue as a table on this page, and readers for the south-western word lists: about 23,000 entries from 11 books, checked on sample pages.</p></div>
       <span class="rs-meta">Branch <a href="https://github.com/ShahramMgh/Iranvij/tree/dialect-library"><code translate="no">dialect-library</code></a></span>
     </article>
     <article class="rs-project">
@@ -193,6 +199,7 @@
     <p>Newest first.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-10">10 Dec 2026</time><p>Library: the 16 south-western books read by text recognition and their word lists located; readers for dictionaries in two columns and for word tables. About 23,000 entries from 11 books; on sample dictionary pages 48 of 65 entries are read correctly.</p></li>
     <li><time datetime="2026-12-10">10 Dec 2026</time><p>Library: 47 more books catalogued, most of them on Old and Middle Iranian, among them a Bakhtiari word list and a Luri text of the 17th century. The catalogue now has 120 entries.</p></li>
     <li><time datetime="2026-12-10">10 Dec 2026</time><p>Library: the catalogue of the books, 73 entries read from their title pages, among them 45 books on dialects of Iran.</p></li>
     <li><time datetime="2026-12-10">10 Dec 2026</time><p>Project set up: the books listed and sorted by region, rules agreed, five projects planned, each on its own branch. The <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/PLAN-dialect-books.md">plan</a> is published.</p></li>

@@ -1,0 +1,18 @@
+book,layout,glossary_pdf_pages,entries_read,check,check_entries_on_page,check_read_correctly,check_false,note
+jiroft-kahnuj,entries,141-402,1611,,,,,first reader (Analysis 7)
+gurkani,pairs,107-123,515,,,,,first reader (Analysis 7)
+davani,columns,87-455,5278,pdf page 250 by eye,16,13,2,
+zarqan,columns,20-343,4268,pdf page 150 by eye,16,11,2,
+bakhtiari-chaharlang,columns,23-343,3667,pdf page 150 by eye,18,15,2,
+kazeruni,columns,218-241,190,pdf page 230 by eye,15,9,3,selected words only; slashes and vowel signs confuse the reader
+bakhtiari-nab,table: dialect / Latin / Persian,4-107,4126,table lines with a Latin form,4000,3856,,the book repeats some blocks: duplicates to remove
+borujerdi,table: Persian / dialect / Latin,165-253,2157,table lines with a Latin form,2095,1806,,
+boyerahmad,table: Persian / Luri (two pairs a line),133-154,845,table lines with a Latin form,515,479,,
+gavkoshk,table: Persian / Latin / dialect,129-144,403,table lines with a Latin form,299,266,,
+liravi-deylam,table: Bushehri / Persian / Liravi,270-280,347,table lines with a Latin form,204,190,,two dialect forms a row: columns still to be assigned
+kalhori,entries: Latin / Persian meaning,176-211,,,,,,reader still to write (no Persian headword)
+aligudarz,table: dialect / Persian (no Latin),97-141,,,,,,reader still to write (Persian script only)
+shushtari-wordlist,dense dictionary in Persian script,11-520,,,,,,OCR of this print is poor: to judge before reading
+luri-hasuri,none,,,,,,,short lists inside the grammar
+shushtari-vaziri,none,,,,,,,grammar with examples
+luri-text-17c,none,,,,,,,a short text

@@ -842,3 +842,19 @@ Object.assign(window.FA_PAGES["dialects"], {
 "text layer": "لایهٔ متنی",
 "title page (partly read)": "صفحهٔ عنوان (بخشی خوانده شد)"
 });
+Object.assign(window.FA_PAGES["dialects"], {
+"Reading the word lists of the south-west": "خواندن واژه‌نامه‌های جنوب‌باختری",
+"The 16 south-western books were read by text recognition, about 3,800 pages, and the text is kept. In each book the word list was found from its table of contents and checked on the page images. Four dictionaries printed in two columns were read again one column at a time, because the first reading ran across both columns. Readers now take about 23,000 entries from 11 books. The check is made in two ways: for the dictionaries, the entries on one page counted by eye against those the reader returns; for the tables, the share of table lines that gave a form in Latin letters. Four books still need their own reader or a judgement on the text quality.": "۱۶ کتاب جنوب‌باختری، نزدیک به ۳٬۸۰۰ صفحه، با نویسه‌خوانی خوانده شد و متنشان نگه داشته شد. واژه‌نامهٔ هر کتاب از روی فهرست مطالبش پیدا و بر تصویر صفحه‌ها وارسی شد. چهار فرهنگ دوستونی یک بار دیگر ستون به ستون خوانده شدند، چون خوانش نخست از روی هر دو ستون می‌گذشت. خواننده‌ها اکنون نزدیک به ۲۳٬۰۰۰ درآیند از ۱۱ کتاب برمی‌گیرند. وارسی به دو گونه است: در فرهنگ‌ها، درآیندهای یک صفحه با چشم شمرده و با آنچه خواننده برمی‌گرداند سنجیده شد؛ در جدول‌ها، سهم سطرهای جدول که صورتی به خط لاتین دادند. چهار کتاب هنوز خوانندهٔ ویژهٔ خود یا داوری دربارهٔ کیفیت متن را نیاز دارند.",
+"Short name": "نام کوتاه",
+"Kind of word list": "گونهٔ واژه‌نامه",
+"Pages (pdf)": "صفحه‌ها (pdf)",
+"Entries read": "درآیندهای خوانده‌شده",
+"Check": "وارسی",
+"Entries or lines checked": "درآیندها یا سطرهای وارسی‌شده",
+"Read correctly": "درست خوانده‌شده",
+"False entries": "درآیندهای نادرست",
+"Note": "یادداشت",
+"First result: the catalogue as a table on this page, and readers for the south-western word lists: about 23,000 entries from 11 books, checked on sample pages.": "نخستین برآیند: فهرست کتاب‌ها به‌صورت جدولی در همین صفحه، و خواننده‌هایی برای واژه‌نامه‌های جنوب‌باختری: نزدیک به ۲۳٬۰۰۰ درآیند از ۱۱ کتاب، وارسی‌شده بر صفحه‌های نمونه.",
+"the catalogue as a table on this page, and readers for the south-western word lists: about 23,000 entries from 11 books, checked on sample pages.": "فهرست کتاب‌ها به‌صورت جدولی در همین صفحه، و خواننده‌هایی برای واژه‌نامه‌های جنوب‌باختری: نزدیک به ۲۳٬۰۰۰ درآیند از ۱۱ کتاب، وارسی‌شده بر صفحه‌های نمونه.",
+"Library: the 16 south-western books read by text recognition and their word lists located; readers for dictionaries in two columns and for word tables. About 23,000 entries from 11 books; on sample dictionary pages 48 of 65 entries are read correctly.": "کتابخانه: ۱۶ کتاب جنوب‌باختری با نویسه‌خوانی خوانده و واژه‌نامه‌هایشان پیدا شد؛ خواننده‌هایی برای فرهنگ‌های دوستونی و جدول‌های واژه. نزدیک به ۲۳٬۰۰۰ درآیند از ۱۱ کتاب؛ در صفحه‌های نمونهٔ فرهنگ‌ها ۴۸ درآیند از ۶۵ درست خوانده می‌شود."
+});
