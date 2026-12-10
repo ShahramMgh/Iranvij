@@ -814,3 +814,31 @@ Object.assign(window.FA_PAGES["dialects"], {
 "In progress": "در جریان"
 });
 Object.assign(window.FA_PAGES["dialects"], {"dialect-books.csv":"<a href=\"research/pre-iranian-layers/data/dialect-books.csv\">dialect-books.csv</a>"});
+Object.assign(window.FA_PAGES["dialects"], {
+"About 120 books, some 37,000 scanned pages, found on asmaneketab.ir and other Persian sites. Almost none has a text layer: each is read by text recognition when a project needs it.": "نزدیک به ۱۲۰ کتاب، حدود ۳۷٬۰۰۰ صفحهٔ اسکن‌شده، یافته در asmaneketab.ir و تارنماهای فارسی دیگر. تقریباً هیچ‌یک لایهٔ متنی ندارد: هر کتاب هنگامی که پروژه‌ای نیازش دارد با نویسه‌خوانی خوانده می‌شود.",
+"16": "۱۶",
+"32": "۳۲",
+"18": "۱۸",
+"7": "۷",
+"20": "۲۰",
+"9": "۹",
+"5": "۵",
+"10": "۱۰",
+"Old and Middle Iranian": "ایرانی باستان و میانه",
+"Avestan dictionary (4 volumes), Old Persian (Kent), Pahlavi dictionaries and glossaries, Middle Persian and Parthian grammars, Khotanese": "فرهنگ واژه‌های اوستا (۴ جلد)، فارسی باستان (کنت)، فرهنگ‌ها و واژه‌نامه‌های پهلوی، دستور فارسی میانه و پارتی، ختنی",
+"Iranian philology": "زبان‌شناسی تاریخی ایرانی",
+"Oranskij's two surveys, Bartholomae on Iranian sounds, Kia on dialect words in Biruni": "دو کتاب ارانسکی، بارتولومه دربارهٔ واج‌های ایرانی، کیا دربارهٔ واژه‌های گویشی در نوشته‌های بیرونی",
+"Semitic and Indic reference": "مرجع‌های سامی و هندی",
+"Mashkour's comparative dictionary of Arabic with the Semitic and Iranian languages, Syriac words, Assyrian, Sanskrit words in Biruni": "فرهنگ تطبیقی مشکور (عربی با زبان‌های سامی و ایرانی)، واژه‌های سریانی، آشوری، لغات سانسکریت در ماللهند",
+"Religion and myth": "دین و اسطوره",
+"Mesopotamian and Iranian myths, Zurvan, the Yazidis and their two sacred texts": "اسطوره‌های میان‌رودان و ایران، زروان، ایزدیان و دو کتاب مقدسشان",
+"Every book, with the details printed on its title page: 120 entries, among them 48 on dialects of Iran, 16 from the south-west. Where the title page could not be read, the details come from the file name and the site's listing, and the column \"Basis\" says so; details still to be checked are marked \"to check\".": "هر کتاب، با آگاهی‌هایی که بر صفحهٔ عنوانش چاپ شده: ۱۲۰ درآیند، از آن میان ۴۸ تا دربارهٔ گویش‌های ایران، ۱۶ تا از جنوب‌باختری. هر جا صفحهٔ عنوان خوانا نبود، آگاهی‌ها از نام پرونده و فهرست تارنما آمده و ستون «پایه» این را می‌گوید؛ آگاهی‌هایی که هنوز باید سنجیده شوند نشان «to check» دارند.",
+"Library: 47 more books catalogued, most of them on Old and Middle Iranian, among them a Bakhtiari word list and a Luri text of the 17th century. The catalogue now has 120 entries.": "کتابخانه: ۴۷ کتاب دیگر به فهرست افزوده شد، بیشترشان دربارهٔ ایرانی باستان و میانه، از آن میان واژه‌نامه‌ای بختیاری و متنی لری از سدهٔ یازدهم هجری. فهرست اکنون ۱۲۰ درآیند دارد.",
+"Old and Middle Iranian reference": "مرجع ایرانی باستان و میانه",
+"Iranian philology reference": "مرجع زبان‌شناسی تاریخی ایرانی",
+"Semitic reference": "مرجع سامی",
+"Indic reference": "مرجع هندی",
+"religion and myth": "دین و اسطوره",
+"text layer": "لایهٔ متنی",
+"title page (partly read)": "صفحهٔ عنوان (بخشی خوانده شد)"
+});
