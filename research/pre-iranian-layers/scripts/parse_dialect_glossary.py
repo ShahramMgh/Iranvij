@@ -28,7 +28,10 @@ in the Latin).
   on one OCR line. Every Latin run of two letters or more (with a small letter: all-capital runs are
   noise) gives a row, with the Persian text right before it (persian_headword) and right after it
   (gloss) on the same line; which of these is the dialect word and which the Persian meaning depends on
-  the book, and the layout column of dialect-books.csv names the column order. Lines without a Latin
+  the book, and the layout column of dialect-books.csv names the column order. form_on_line numbers
+  the Latin forms of a line from the start of the OCR line (the right of the page): in Liravi 1 is
+  the Bushehri form and 2 the Liravi one; in Boyer-Ahmad the two pairs of a line. Identical rows are
+  removed (the Bakhtiari word list prints some blocks twice). Lines without a Latin
   run are counted, to measure how much of the table was read.
 
 Usage: python3 scripts/parse_dialect_glossary.py BOOK [PAGE ...]   (pages: a test on these pdf pages)
@@ -105,18 +108,29 @@ def main(book):
                 if i < 1 or len(PERSIAN.sub("", l)) == len(l) or len(l) < 4:
                     continue
                 n_lines += 1
-                found = False
+                found, k = False, 0
                 for m in lat_run.finditer(l):
                     la = m.group(0).strip()
                     if len(re.sub("[^A-Za-z]", "", la)) < 2 or not re.search("[a-z]", la):
                         continue
                     before = [x.strip() for x in PERSIAN.findall(l[:m.start()]) if len(x.strip()) > 1]
                     after = [x.strip() for x in PERSIAN.findall(l[m.end():]) if len(x.strip()) > 1]
+                    k += 1
                     rows.append({"latin": la, "persian_headword": before[-1] if before else "",
-                                 "gloss": after[0] if after else "", "pdf_page": p, "printed_page": p - offset})
+                                 "gloss": after[0] if after else "", "pdf_page": p, "printed_page": p - offset,
+                                 "form_on_line": k})
                     found = True
                 n_read += found
         print("%s: %d of %d table lines (%d%%) gave a Latin form" % (book, n_read, n_lines, 100 * n_read / max(n_lines, 1)))
+        # a book that prints a block twice: keep the first of identical rows
+        seen, kept = set(), []
+        for r in rows:
+            key = (r["latin"], r["persian_headword"], r["gloss"])
+            if key not in seen:
+                seen.add(key); kept.append(r)
+        if len(kept) < len(rows):
+            print("%s: %d identical rows removed" % (book, len(rows) - len(kept)))
+        rows = kept
     for p in (range(first, last + 1) if meta["layout"] == "entries" else []):
         f = "raw/dialects/ocr/%s/p%03d.txt" % (book, p)
         if not os.path.exists(f):
