@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <script src="js/research-table.js?v=4" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=24"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=25"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -36,6 +36,7 @@
       <a href="#pilot">Pilot</a>
       <a href="#data-places">Data</a>
       <a href="#data-parts">Analysis</a>
+      <a href="#next">Next</a>
       <a href="#progress">Progress</a>
       <a href="research.html">Research</a>
       <a href="languages.html">Languages</a>
@@ -634,6 +635,31 @@
 
 
 <!-- ══════════════════════ AI ══════════════════════ -->
+<section class="pe-section" id="next">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Next projects</h2>
+    <p>The dialect books gathered for Analysis 7 open two next steps. Each has its own branch of the code; the books themselves are catalogued by the sister project <a href="dialects.html">Dialects of Iran</a>.</p>
+  </div>
+  <div class="rs-projects">
+    <article class="rs-project">
+      <span class="rs-live">Next</span>
+      <h3>South-western words without a known origin</h3>
+      <p>Find everyday words used in several dialects of the south-west and in none of the other regions, that no Persian, Arabic, Turkic or Old Iranian source explains: candidates for an older layer.</p>
+      <div class="rs-prose"><ul><li>Read the word lists of the south-western books and of about ten books from other regions.</li><li>Count in how many books of each region a word is found, as Analysis 2 did for place names.</li><li>Set aside the words that Persian, Old Iranian, Turkic or Kurdish sources explain.</li><li>Review what remains with the reviewer's notes and marked suggestions.</li><li>Test whether the unexplained words gather in some fields of meaning, such as plants, animals, farming and landscape, as older layers do elsewhere.</li></ul><p><b>First result:</b> the words found in at least two south-western books and in no other, with their fields of meaning.</p></div>
+      <span class="rs-meta">Branch <a href="https://github.com/ShahramMgh/Iranvij/tree/dialect-southwest-words"><code translate="no">dialect-southwest-words</code></a></span>
+    </article>
+    <article class="rs-project">
+      <span class="rs-live">Planned</span>
+      <h3>Local words in place names</h3>
+      <p>Many parts of place names that no dictionary explains may be ordinary local words for the landscape: a dry riverbed, a spring, a pass. Look them up in the dialect glossaries of the same region.</p>
+      <div class="rs-prose"><ul><li>Match the unexplained parts of Analysis 1 with glossary headwords that have the same consonants and a meaning about land or water.</li><li>Keep a match only if the word belongs to the region where the place name is found.</li><li>Update Analyses 1, 5 and 6 with the parts explained.</li></ul><p><b>First result:</b> how many of the 6,869 unexplained parts, and of the 41 local candidates, a local word explains.</p></div>
+      <span class="rs-meta">Branch <a href="https://github.com/ShahramMgh/Iranvij/tree/dialect-place-words"><code translate="no">dialect-place-words</code></a></span>
+    </article>
+  </div>
+</div>
+</section>
+
 <section class="pe-section" id="ai">
 <div class="wrap">
   <div class="pe-section-head">
@@ -690,6 +716,7 @@
     <p>Newest first. Each entry records what was done and what was decided.</p>
   </div>
   <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-10">10 Dec 2026</time><p>Next projects set out: south-western words without a known origin, and local words in place names, each on its own branch. The dialect books become a sister project, <a href="dialects.html">Dialects of Iran</a>.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Revision of the first analysis: the origin now follows each word's whole etymology, not only the dictionary that lists it. منطقه, listed as Persian, is an Arabic loan; شوش, listed as an older loan, goes back through Old Persian to Elamite, one of 12 parts whose ancestry ends in Elamite, Akkadian or Sumerian; شادگان is شاد + -گان. Words listed in Persian without an etymology but written with letters of Arabic sounds now count as Arabic. Candidates: 6,869 parts (7,373 before); 86 are concentrated in the south-west (97 before). The later analyses keep their conclusions.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Seventh analysis, a pilot beyond place names: the word list of the Gurkani dialect of Fars, read from a scanned book. Of 515 words, 98 differ from the Persian; 18 remain unexplained.</p></li>
     <li><time datetime="2026-12-09">9 Dec 2026</time><p>Sixth analysis: the 41 unexplained names searched in seven early Islamic geographers. Only دورق, جهرم and مادوان are attested, in the same form as today, and no text explains them.</p></li>
