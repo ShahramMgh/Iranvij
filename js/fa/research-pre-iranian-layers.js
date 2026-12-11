@@ -861,3 +861,6 @@ Object.assign(window.FA_PAGES["dialects"], {
 Object.assign(window.FA_PAGES["dialects"], {
 "Library: readers for the last word lists, Kalhori and the Aligudarz table without Latin letters; the Liravi table split into its Bushehri and Liravi forms; repeated rows removed. About 25,000 entries from 13 books; on five sample dictionary pages 75 of 97 entries are read correctly. The Shushtari dictionary is set aside: its print defeats the text recognition.": "کتابخانه: خواننده‌هایی برای واپسین واژه‌نامه‌ها، کلهری و جدول بی خط لاتین الیگودرز؛ جدول لیراوی به صورت‌های بوشهری و لیراوی جدا شد؛ سطرهای تکراری برداشته شد. نزدیک به ۲۵٬۰۰۰ درآیند از ۱۳ کتاب؛ در پنج صفحهٔ نمونهٔ فرهنگ‌ها ۷۵ درآیند از ۹۷ درست خوانده می‌شود. فرهنگ شوشتری کنار گذاشته شد: نویسه‌خوانی از پس چاپ آن برنمی‌آید."
 });
+Object.assign(window.FA_PAGES["dialects"], {
+"11 Dec 2026": "۲۰ آذر ۱۴۰۵"
+});
