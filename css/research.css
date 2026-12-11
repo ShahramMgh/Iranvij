@@ -129,3 +129,8 @@
 .rs-chip.v-nametocheck{background:color-mix(in srgb,var(--debate,#a33) 16%,var(--surface2))}
 .rs-chip.v-detailstocheck{background:color-mix(in srgb,var(--ochre,var(--gold)) 18%,var(--surface2))}
 .rs-data-table td[data-col=check_reason]{min-width:12rem;font-size:.78rem}
+
+/* A figure (an SVG chart or tree) inside a research section */
+.rs-figure { margin: 1.5rem 0; }
+.rs-figure img { display: block; max-width: 100%; height: auto; background: #fff; border-radius: 4px; }
+.rs-figure figcaption { font-size: .9rem; margin-top: .5rem; opacity: .8; }

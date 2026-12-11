@@ -1,0 +1,304 @@
+number,english,book,dialect,form,form_normalized,script_form,meaning_as_read,match,pdf_page,printed_page
+5,mouth,jiroft-kahnuj,Jiroft and Kahnuj,kap,kap,کت,دهان,exact,318,301
+8,bone,jiroft-kahnuj,Jiroft and Kahnuj,Pestak,pestak,اشتک,استخوان,exact,148,131
+10,root,jiroft-kahnuj,Jiroft and Kahnuj,mohreygesmi,mohreygesmi,هر چشمی,نوعی مهرء سیاء رنگ با نقطه های سفید که از    برای دفع چشم زخم استفاده می شود,second sense,383,366
+18,flesh/meat,jiroft-kahnuj,Jiroft and Kahnuj,gowask,gowask,گوشک,گوساله,second sense,357,340
+20,fly,jiroft-kahnuj,Jiroft and Kahnuj,mas,mas,مش,مگس,exact,377,360
+23,neck,jiroft-kahnuj,Jiroft and Kahnuj,beykerden,beykerden,بی مک ردن,از واژه های مشترک     جیرفتی و زرتشتی می باشد و آن عبارت از خشک کردن علف و بونجه به شکل خاصی برای زمستان است که معمولا در اواخر اسفند ماه که مرانع سرسبز است علف زیادی,second sense,173,156
+25,to do/make,jiroft-kahnuj,Jiroft and Kahnuj,gentagent heSten,gentagenthesten,چنتاچنث هت,مد,second sense,238,221
+27,stone/rock,jiroft-kahnuj,Jiroft and Kahnuj,kork,kork,کرک,سنگ,exact,324,307
+32,big,jiroft-kahnuj,Jiroft and Kahnuj,gozer,gozer,گز,بزرگ,exact,350,333
+33,one,jiroft-kahnuj,Jiroft and Kahnuj,bolok,bolok,لک,مد,second sense,167,150
+36,to hit/beat,jiroft-kahnuj,Jiroft and Kahnuj,gagalaski zaden,gagalaskizaden,زدن,مد,second sense,235,218
+46,to bite,jiroft-kahnuj,Jiroft and Kahnuj,katarank,katarank,کترانک,کفش فرسوده و کهنه,second sense,319,302
+53,to give,jiroft-kahnuj,Jiroft and Kahnuj,gagaldaden,gagaldaden,کل دادن,مد,second sense,235,218
+55,to burn (intr.),jiroft-kahnuj,Jiroft and Kahnuj,gezgonden,gezgonden,چز گندن,نیش زدن,second sense,232,215
+67,to hide,jiroft-kahnuj,Jiroft and Kahnuj,yer kerden,yerkerden,یز کردن,پنهان کردن,exact,399,382
+71,ant,jiroft-kahnuj,Jiroft and Kahnuj,mUrik,murik,موریک,مورچه,second sense,382,365
+87,to cry/weep,jiroft-kahnuj,Jiroft and Kahnuj,geriyvaden,geriyvaden,گریوادن,گریه کردن,exact,350,333
+92,shade/shadow,jiroft-kahnuj,Jiroft and Kahnuj,sag,sag,ساگ,سایه,exact,288,271
+97,star,jiroft-kahnuj,Jiroft and Kahnuj,Pestal,pestal,اشتال,ستاره,exact,148,131
+1,fire,gurkani,Gurkani,tas,tas,,آتش,exact,107,105
+3,to go,gurkani,Gurkani,raftan,raftan,,رفتن,exact,114,112
+4,water,gurkani,Gurkani,al Ji mala so,aljimalaso,,آب,exact,107,105
+5,mouth,gurkani,Gurkani,kap/dahan,kapdahan,,دهان,exact,114,112
+6,tongue,gurkani,Gurkani,zovun,zovun,,زبان,exact,115,113
+7,blood,gurkani,Gurkani,xin,xin,,خون,exact,113,111
+8,bone,gurkani,Gurkani,?assaxun,assaxun,,استخوان,exact,108,106
+9,2sg pronoun,gurkani,Gurkani,to,to,,تو,exact,111,109
+10,root,gurkani,Gurkani,tumun,tumun,,ریشه,exact,115,113
+11,to come,gurkani,Gurkani,?andan,andan,,آمدن,exact,107,105
+12,breast,gurkani,Gurkani,sine,sine,,سینه,exact,116,114
+13,rain,gurkani,Gurkani,barun/burun,barunburun,,باران,exact,108,106
+14,1sg pronoun,gurkani,Gurkani,na:s owe mo,nAsowemo,,من,exact,122,120
+15,name,gurkani,Gurkani,num,num,,نام,exact,122,120
+18,flesh/meat,gurkani,Gurkani,gust,gust,,گوشت,exact,120,118
+21,night,gurkani,Gurkani,Sov,sov,,شب,exact,117,115
+22,ear,gurkani,Gurkani,gus,gus,,گوش,exact,120,118
+23,neck,gurkani,Gurkani,mol/gardan,molgardan,,گردن,exact,120,118
+24,far,gurkani,Gurkani,dir,dir,,دور,exact,114,112
+28,bitter,gurkani,Gurkani,bafikur,bafikur,,تلخ,exact,111,109
+30,tooth,gurkani,Gurkani,dandun,dandun,,دندان,exact,114,112
+31,hair,gurkani,Gurkani,mi,mi,,مو,exact,122,120
+33,one,gurkani,Gurkani,yak/ya,yakya,,یک,exact,123,121
+35,3sg pronoun,gurkani,Gurkani,hey,hey,,او,exact,108,106
+38,horn,gurkani,Gurkani,Sax,sax,,شاخ,exact,117,115
+40,fish,gurkani,Gurkani,moy,moy,,ماهی,exact,121,119
+41,yesterday,gurkani,Gurkani,digine,digine,,دیروز,exact,114,112
+43,black,gurkani,Gurkani,seya:,seyA,,سیاه,exact,116,114
+44,navel,gurkani,Gurkani,naf,naf,,ناف,exact,122,120
+47,back,gurkani,Gurkani,post,post,,پشت,exact,109,107
+49,smoke,gurkani,Gurkani,did,did,,دود,exact,114,112
+51,child (kin term),gurkani,Gurkani,bate,bate,,بچه,exact,108,106
+52,egg,gurkani,Gurkani,xag,xag,,تخم مرغ,exact,110,108
+53,to give,gurkani,Gurkani,dadan,dadan,,دادن,exact,113,111
+55,to burn (intr.),gurkani,Gurkani,soxtan,soxtan,,سوختن,exact,116,114
+56,not,gurkani,Gurkani,na,na,,نه,exact,122,120
+64,leaf,gurkani,Gurkani,balg,balg,,برگ,exact,109,107
+66,liver,gurkani,Gurkani,Jigar,jigar,,جگر,exact,111,109
+68,skin/hide,gurkani,Gurkani,pus,pus,,پوست,exact,110,108
+74,old,gurkani,Gurkani,nimdar,nimdar,,کهنه,exact,120,118
+76,thigh,gurkani,Gurkani,run,run,,ران,exact,114,112
+77,thick,gurkani,Gurkani,dayer/koloft,dayerkoloft,,کلفت,exact,119,117
+78,long,gurkani,Gurkani,deraz,deraz,,دراز,exact,113,111
+85,tail,gurkani,Gurkani,dom,dom,,دم,exact,114,112
+86,dog,gurkani,Gurkani,sag,sag,,سگ,exact,116,114
+90,sweet,gurkani,Gurkani,Sirin,sirin,,شیرین,exact,117,115
+92,shade/shadow,gurkani,Gurkani,saya/seya,sayaseya,,سایه,exact,115,113
+95,small,gurkani,Gurkani,ik,ik,,کوچک,exact,120,118
+5,mouth,davani,Davani,puz,puz,پوز,دهان,exact,162,159
+8,bone,davani,Davani,bordan,bordan,ترک برداشستن,استخوان,exact,253,250
+9,2sg pronoun,davani,Davani,po-y to bose :,poytobose,فلانی پیش پای,تو,second sense,156,153
+11,to come,davani,Davani,sala amedan,salaamedan,آمذن,آمدن,exact,295,292
+13,rain,davani,Davani,baren,baren,برن,باران,second sense,128,125
+14,1sg pronoun,davani,Davani,gatan,gatan,تن,من,exact,368,365
+23,neck,davani,Davani,mel,mel,بل,موء موی زهار و زیربغل,second sense,405,402
+25,to do/make,davani,Davani,adar avadan,adaravadan,در آوادن,کردن,exact,181,178
+26,house,davani,Davani,xun-o dun,xunodun,خون و دون,خانه,exact,231,228
+27,stone/rock,davani,Davani,bard,bard,برد,سنگ,exact,126,123
+31,hair,davani,Davani,palt,palt,لت دادن,مو,exact,159,156
+36,to hit/beat,davani,Davani,ze:tan,zetan,زب تن,زدن,exact,275,272
+37,leg/foot,davani,Davani,a dar Sedan,adarsedan,آدر شذن,گربختن,second sense,91,88
+42,to drink,davani,Davani,va xardan,vaxardan,واخزدن,آشامیدن,second sense,428,425
+51,child (kin term),davani,Davani,nu,nu,نو خر,فرزند,exact,422,419
+53,to give,davani,Davani,mata,mata,مار,دادن,exact,395,392
+54,new,davani,Davani,nen,nen,نن,نان,second sense,422,419
+55,to burn (intr.),davani,Davani,va jerkidan,vajerkidan,واحر کیدن,سوختن,exact,427,424
+57,good,davani,Davani,xu:na yaci,xunayaci,خو ن یکی,خو,second sense,231,228
+58,to know,davani,Davani,danessan Cpt,danessancpt,دنس,دانستن,exact,251,248
+59,knee,davani,Davani,zu:ni,zuni,زو نی,زانو,exact,281,278
+60,sand,davani,Davani,cet,cet,چت,شن,exact,207,204
+63,soil,davani,Davani,gel,gel,کل,خاک,exact,376,373
+66,liver,davani,Davani,jegar,jegar,جگر,کبد,second sense,195,192
+69,to suck,davani,Davani,mok,mok,مک,مک,second sense,405,402
+71,ant,davani,Davani,mu:ri,muri,مو ری,مورچه,exact,409,406
+73,to take,davani,Davani,got ke: tan,gotketan,گت کب تن,گرفتن,exact,370,367
+78,long,davani,Davani,deraz,deraz,دراز,بلند,exact,238,235
+80,wood,davani,Davani,diznidan,diznidan,دیزنیدان,سیلی,second sense,256,253
+82,to fall,davani,Davani,Jo dws bs Sy,jodwsbssy,از درد به,افتادن,second sense,195,192
+86,dog,davani,Davani,tila,tila,تیل,سگ,exact,189,186
+96,wide,davani,Davani,gal,gal,گال,فراخ,second sense,369,366
+100,to crush/grind,davani,Davani,sovessan,sovessan,شوش شن,ساییدن,exact,298,295
+4,water,zarqan,Zarqani,korze,korze,کرزه,مزرعه را پس از شنم زدن و هموار کردن به یک از این قسمت ها رایک کرزه می گویند      عمل ضرب المثل,second sense,241,222
+5,mouth,zarqan,Zarqani,kap,kap,کب,دهان,exact,235,216
+8,bone,zarqan,Zarqani,sakal,sakal,سکل,استخوان,exact,199,180
+12,breast,zarqan,Zarqani,gulun,gulun,گولون,پستان,exact,283,264
+14,1sg pronoun,zarqan,Zarqani,hnemme,hnemme,نمه,واحد سنجش وزن و از اجزای,second sense,314,295
+15,name,zarqan,Zarqani,num,num,نوم,نام,exact,315,296
+18,flesh/meat,zarqan,Zarqani,kufte-hulu,kuftehulu,کوفته هولو,کوفته هلو,second sense,260,241
+19,arm/hand,zarqan,Zarqani,dass,dass,دس قسم داشتن,دست,exact,158,139
+24,far,zarqan,Zarqani,dideguni,dideguni,دیده گونی,دور,exact,170,151
+25,to do/make,zarqan,Zarqani,Satal z,satalz,شتل زدن,کردن,exact,210,191
+26,house,zarqan,Zarqani,vatek,vatek,تک و واتک,خانه,exact,96,77
+32,big,zarqan,Zarqani,kayun,kayun,کیون,بزرگ,exact,267,248
+33,one,zarqan,Zarqani,yag,yag,یگ,به معنی,second sense,342,323
+35,3sg pronoun,zarqan,Zarqani,ow e rown,owerown,او رون,او,exact,36,17
+36,to hit/beat,zarqan,Zarqani,nevard,nevard,نورد زدن,سر و کله,second sense,315,296
+37,leg/foot,zarqan,Zarqani,pa o pel,paopel,پا,پا,exact,65,46
+40,fish,zarqan,Zarqani,moy,moy,می,ماهی,exact,308,289
+41,yesterday,zarqan,Zarqani,dig-ruz,digruz,دیگ,دیروز,exact,170,151
+43,black,zarqan,Zarqani,ras,ras,رش,سیاه,exact,175,156
+48,wind,zarqan,Zarqani,yal,yal,بل,نوعی نیم تنه زنانه بدون یقه که در گذشته زنان زرقان می پوشیدند,second sense,342,323
+49,smoke,zarqan,Zarqani,did,did,دید,دود,exact,170,151
+51,child (kin term),zarqan,Zarqani,bawa-narre,bawanarre,باو انره,فرزند,exact,45,26
+53,to give,zarqan,Zarqani,Silun,silun,شیلون دادن,دادن,exact,217,198
+54,new,zarqan,Zarqani,hi:le,hile,هیله,تازه,exact,338,319
+56,not,zarqan,Zarqani,nakme,nakme,نکمه,پاسخ سرزن     به کسی است که می گوبد,second sense,313,294
+58,to know,zarqan,Zarqani,dar,dar,دربردن,باد گرفتن,second sense,155,136
+59,knee,zarqan,Zarqani,gardun,gardun,گردون زانی,گردان زانو,second sense,271,252
+68,skin/hide,zarqan,Zarqani,kevele bassan,kevelebassan,له بسن,پوست,exact,261,242
+73,to take,zarqan,Zarqani,esadan,esadan,اسدن,استدن,second sense,30,11
+74,old,zarqan,Zarqani,lakante,lakante,لکنته,فرسوده,second sense,289,270
+80,wood,zarqan,Zarqani,hime,hime,هیمه,هیزم,exact,338,319
+85,tail,zarqan,Zarqani,domb,domb,دمب,دم,exact,161,142
+88,to tie,zarqan,Zarqani,massondan,massondan,مسندن,منعقد کردن,second sense,301,282
+93,bird,zarqan,Zarqani,balande,balande,بالنده,پرنده,exact,44,25
+95,small,zarqan,Zarqani,pili,pili,پیلیش,شکسته,second sense,84,65
+96,wide,zarqan,Zarqani,peqer-peyn,peqerpeyn,پغر پین,پهن,exact,74,55
+100,to crush/grind,zarqan,Zarqani,koft o ku,koftoku,کفت و کو,کفت و کوب,second sense,246,227
+1,fire,bakhtiari-chaharlang,Bakhtiari (Chaharlang),golaza,golaza,گلازه,گدازه,second sense,232,229
+3,to go,bakhtiari-chaharlang,Bakhtiari (Chaharlang),roftan,roftan,رفتن,رفتن,exact,147,144
+5,mouth,bakhtiari-chaharlang,Bakhtiari (Chaharlang),gam,gam,گم,دهان,exact,234,231
+6,tongue,bakhtiari-chaharlang,Bakhtiari (Chaharlang),zul,zul,زول,نام نوعی خار که از پودر ریشه    برای شست وشو استفاده می شود,second sense,160,157
+7,blood,bakhtiari-chaharlang,Bakhtiari (Chaharlang),xigula,xigula,خیکوله,خون,exact,127,124
+10,root,bakhtiari-chaharlang,Bakhtiari (Chaharlang),rocolong,rocolong,زجلنگ,ریشه,exact,147,144
+11,to come,bakhtiari-chaharlang,Bakhtiari (Chaharlang),owvedan,owvedan,آوودن,آمدن,exact,40,37
+14,1sg pronoun,bakhtiari-chaharlang,Bakhtiari (Chaharlang),man,man,من,من,second sense,259,256
+23,neck,bakhtiari-chaharlang,Bakhtiari (Chaharlang),garden,garden,گردن,گردن,exact,229,226
+25,to do/make,bakhtiari-chaharlang,Bakhtiari (Chaharlang),tasonnan,tasonnan,تا شتن,کردن,exact,80,77
+27,stone/rock,bakhtiari-chaharlang,Bakhtiari (Chaharlang),bard,bard,برد,سنگ,exact,50,47
+30,tooth,bakhtiari-chaharlang,Bakhtiari (Chaharlang),dennun,dennun,دنون,دندان,exact,139,136
+31,hair,bakhtiari-chaharlang,Bakhtiari (Chaharlang),mi,mi,می,مو,exact,262,259
+33,one,bakhtiari-chaharlang,Bakhtiari (Chaharlang),yak,yak,یک,یک,exact,293,290
+35,3sg pronoun,bakhtiari-chaharlang,Bakhtiari (Chaharlang),ho,ho,هو,او,exact,287,284
+36,to hit/beat,bakhtiari-chaharlang,Bakhtiari (Chaharlang),zeydan,zeydan,زبدن,زدن,exact,161,158
+37,leg/foot,bakhtiari-chaharlang,Bakhtiari (Chaharlang),lengai,lengai,لنگ لنگابی,پا,exact,246,243
+40,fish,bakhtiari-chaharlang,Bakhtiari (Chaharlang),maya mas,mayamas,مابه ماس,ماهی,exact,253,250
+43,black,bakhtiari-chaharlang,Bakhtiari (Chaharlang),diru,diru,دیرو,دیروز روز پیش,second sense,143,140
+46,to bite,bakhtiari-chaharlang,Bakhtiari (Chaharlang),gerettan,gerettan,گزه گرفتن,گاز گرفتن,exact,231,228
+49,smoke,bakhtiari-chaharlang,Bakhtiari (Chaharlang),deylaq,deylaq,دیلق,دود,exact,144,141
+51,child (kin term),bakhtiari-chaharlang,Bakhtiari (Chaharlang),bac,bac,پچ,بچه,exact,48,45
+53,to give,bakhtiari-chaharlang,Bakhtiari (Chaharlang),dadan,dadan,دادن,دادن,exact,128,125
+54,new,bakhtiari-chaharlang,Bakhtiari (Chaharlang),taza,taza,تازه,تازه,exact,79,76
+58,to know,bakhtiari-chaharlang,Bakhtiari (Chaharlang),dunessan,dunessan,دونشن,دانستن,exact,142,139
+59,knee,bakhtiari-chaharlang,Bakhtiari (Chaharlang),zuni,zuni,زونی,زانو,exact,160,157
+67,to hide,bakhtiari-chaharlang,Bakhtiari (Chaharlang),kep kerdan,kepkerdan,کپ کردن,مسدود کردن,second sense,207,204
+70,to carry,bakhtiari-chaharlang,Bakhtiari (Chaharlang),cologonnan,cologonnan,چلفنن,بردن,exact,114,111
+71,ant,bakhtiari-chaharlang,Bakhtiari (Chaharlang),muruz,muruz,موروز,مورچه,exact,261,258
+78,long,bakhtiari-chaharlang,Bakhtiari (Chaharlang),solal,solal,شلال,بلند,exact,181,178
+80,wood,bakhtiari-chaharlang,Bakhtiari (Chaharlang),gowsar kerdan,gowsarkerdan,گووسر کردن,چوب,second sense,236,233
+82,to fall,bakhtiari-chaharlang,Bakhtiari (Chaharlang),vasma,vasma,وسمه,افتادن,exact,280,277
+89,to see,bakhtiari-chaharlang,Bakhtiari (Chaharlang),didan,didan,دیدن,دیدن,exact,143,140
+93,bird,bakhtiari-chaharlang,Bakhtiari (Chaharlang),balenna,balenna,بالنه,پرنده,exact,47,44
+94,salt,bakhtiari-chaharlang,Bakhtiari (Chaharlang),nomerad,nomerad,نمراد,نمک,exact,270,267
+95,small,bakhtiari-chaharlang,Bakhtiari (Chaharlang),kotir,kotir,کچیر,کوچک,exact,209,206
+96,wide,bakhtiari-chaharlang,Bakhtiari (Chaharlang),pehen,pehen,بسن,پهن,exact,74,71
+97,star,bakhtiari-chaharlang,Bakhtiari (Chaharlang),assara,assara,آسازه,ستاره,exact,23,20
+100,to crush/grind,bakhtiari-chaharlang,Bakhtiari (Chaharlang),saidan,saidan,ساییدن,ساییدن,exact,163,160
+84,ash,kazeruni,Kazeruni,rast-e-cale:,rastecale,چاله,خاکستر,exact,228,225
+1,fire,borujerdi,Borujerdi,ates,ates,آتش,آتش آتش,start,166,154
+2,nose,borujerdi,Borujerdi,kemiLa,kemila,کمیله,بینی کمیله,start,228,216
+4,water,borujerdi,Borujerdi,ow,ow,),آب او,start,165,153
+5,mouth,borujerdi,Borujerdi,du,du,دو,دهان دو,start,202,190
+6,tongue,borujerdi,Borujerdi,zu,zu,زو,زبان زو,start,207,195
+13,rain,borujerdi,Borujerdi,baru,baru,بارو,باران بارو,start,171,159
+16,louse,borujerdi,Borujerdi,elbal/eliz,elbaleliz,/اجبوژ,شپش اجبوج,start,215,203
+18,flesh/meat,borujerdi,Borujerdi,siya),siya,ناخوشی,گوشت ناخوشی,start,245,233
+19,arm/hand,borujerdi,Borujerdi,das,das,دس,دست دس,start,199,187
+21,night,borujerdi,Borujerdi,Sow,sow,شو,شب شو,start,215,203
+23,neck,borujerdi,Borujerdi,garde,garde,گرده,گردن گرده,start,235,223
+24,far,borujerdi,Borujerdi,dir,dir,دور,دور دور,start,201,189
+26,house,borujerdi,Borujerdi,xuna,xuna,خوئه,خانه خوئه,start,193,181
+28,bitter,borujerdi,Borujerdi,ta:LL,tAll,تل,تلخ تل,start,183,171
+30,tooth,borujerdi,Borujerdi,dennu,dennu,دنو,دندان دنو,start,201,189
+31,hair,borujerdi,Borujerdi,mil,mil,مو,مو مو,start,244,232
+37,leg/foot,borujerdi,Borujerdi,wowyari,wowyari,«گویاری,پا,exact,197,185
+40,fish,borujerdi,Borujerdi,mahi,mahi,ماهی,ماهی ماهی,start,241,229
+41,yesterday,borujerdi,Borujerdi,diru,diru,دیرو,دیروز دیرو,start,203,191
+43,black,borujerdi,Borujerdi,ple,ple,تر,سیاه تر,start,213,201
+46,to bite,borujerdi,Borujerdi,gazagertta,gazagertta,گرفته,گاز گرفتن     گرفته,start,234,222
+49,smoke,borujerdi,Borujerdi,du,du,دو,دود دو,start,201,189
+51,child (kin term),borujerdi,Borujerdi,ruLa,rula,روله,فرزند,second sense,223,211
+52,egg,borujerdi,Borujerdi,toxmog/toxmag,toxmogtoxmag,/تخماغ,تخم مرغ تمغ,start,181,169
+64,leaf,borujerdi,Borujerdi,baLg,balg,بلگ,برگ بلگ,start,173,161
+68,skin/hide,borujerdi,Borujerdi,pus,pus,پوس,پوست پوس,start,179,167
+74,old,borujerdi,Borujerdi,ko:na,kona,کهنه,کهنه,exact,234,222
+78,long,borujerdi,Borujerdi,deraz,deraz,دراز,دراز دراز,start,198,186
+80,wood,borujerdi,Borujerdi,cu,cu,چو(؟,چوب چو,start,190,178
+85,tail,borujerdi,Borujerdi,dom,dom,دم,دم دم,start,200,188
+86,dog,borujerdi,Borujerdi,sey,sey,سی,سگ سی,start,212,200
+90,sweet,borujerdi,Borujerdi,Siri,siri,شیری,شیرین شیری,start,218,206
+6,tongue,gavkoshk,Gavkoshki,Ee,ee,,زبان,exact,134,130
+2,nose,boyerahmad,Boyer-Ahmadi Luri,noft/damaq,noftdamaq,,دماغ,exact,144,142
+3,to go,boyerahmad,Boyer-Ahmadi Luri,rahtan/raftan/ractan,rahtanraftanractan,,رفتن,exact,145,143
+5,mouth,boyerahmad,Boyer-Ahmadi Luri,dehun,dehun,,دهان,exact,145,143
+9,2sg pronoun,boyerahmad,Boyer-Ahmadi Luri,te/to,teto,,تو,exact,142,140
+10,root,boyerahmad,Boyer-Ahmadi Luri,risa,risa,,ریشه,exact,145,143
+12,breast,boyerahmad,Boyer-Ahmadi Luri,sina,sina,,سینه,exact,147,145
+14,1sg pronoun,boyerahmad,Boyer-Ahmadi Luri,man,man,,من,second sense,152,150
+18,flesh/meat,boyerahmad,Boyer-Ahmadi Luri,gust,gust,,گوشت,exact,151,149
+19,arm/hand,boyerahmad,Boyer-Ahmadi Luri,dahs/das/da:s,dahsdasdAs,,دست,exact,144,142
+20,fly,boyerahmad,Boyer-Ahmadi Luri,paxas/pa:sa,paxaspAsa,,مگس,exact,152,150
+21,night,boyerahmad,Boyer-Ahmadi Luri,sow,sow,,شب,exact,147,145
+23,neck,boyerahmad,Boyer-Ahmadi Luri,gardan,gardan,,گردن,exact,151,149
+24,far,boyerahmad,Boyer-Ahmadi Luri,dir,dir,,دور,exact,145,143
+26,house,boyerahmad,Boyer-Ahmadi Luri,huna,huna,,خانه,exact,143,141
+28,bitter,boyerahmad,Boyer-Ahmadi Luri,tahl,tahl,,تلخ,exact,142,140
+29,to say,boyerahmad,Boyer-Ahmadi Luri,go:tan/gohtan/goftan,gotangohtangoftan,,گفتن,exact,151,149
+30,tooth,boyerahmad,Boyer-Ahmadi Luri,dandun,dandun,,دندان,exact,145,143
+31,hair,boyerahmad,Boyer-Ahmadi Luri,mol/mel,molmel,,مو,exact,152,150
+32,big,boyerahmad,Boyer-Ahmadi Luri,gapu,gapu,,بزرگ,exact,140,138
+33,one,boyerahmad,Boyer-Ahmadi Luri,yakjya,yakjya,,یک,exact,154,152
+35,3sg pronoun,boyerahmad,Boyer-Ahmadi Luri,vo,vo,,او,exact,139,137
+37,leg/foot,boyerahmad,Boyer-Ahmadi Luri,pa,pa,,پا,exact,140,138
+38,horn,boyerahmad,Boyer-Ahmadi Luri,Sax,sax,,شاخ,exact,147,145
+40,fish,boyerahmad,Boyer-Ahmadi Luri,vy mahifmey,vymahifmey,,ماهی,exact,152,150
+41,yesterday,boyerahmad,Boyer-Ahmadi Luri,dig,dig,,دیروز,exact,145,143
+43,black,boyerahmad,Boyer-Ahmadi Luri,se/seh,seseh,,سیاه,exact,147,145
+44,navel,boyerahmad,Boyer-Ahmadi Luri,naf,naf,,ناف,exact,152,150
+49,smoke,boyerahmad,Boyer-Ahmadi Luri,did,did,,دود,exact,145,143
+52,egg,boyerahmad,Boyer-Ahmadi Luri,og,og,,تخم مرغ,exact,141,139
+53,to give,boyerahmad,Boyer-Ahmadi Luri,dadan,dadan,,دادن,exact,144,142
+54,new,boyerahmad,Boyer-Ahmadi Luri,taza,taza,,تازه,exact,141,139
+55,to burn (intr.),boyerahmad,Boyer-Ahmadi Luri,so:tan,sotan,,سوختن,exact,147,145
+56,not,boyerahmad,Boyer-Ahmadi Luri,na,na,,نه,exact,153,151
+63,soil,boyerahmad,Boyer-Ahmadi Luri,xol/xak/xahk,xolxakxahk,,خاک,exact,143,141
+64,leaf,boyerahmad,Boyer-Ahmadi Luri,balg,balg,,برگ,exact,140,138
+68,skin/hide,boyerahmad,Boyer-Ahmadi Luri,pus,pus,,پوست,exact,141,139
+71,ant,boyerahmad,Boyer-Ahmadi Luri,muri,muri,,مورچه,exact,152,150
+74,old,boyerahmad,Boyer-Ahmadi Luri,pit,pit,,پیر,exact,141,139
+76,thigh,boyerahmad,Boyer-Ahmadi Luri,run,run,,ران,exact,145,143
+77,thick,boyerahmad,Boyer-Ahmadi Luri,keloft,keloft,,کلفت,exact,150,148
+78,long,boyerahmad,Boyer-Ahmadi Luri,deraz,deraz,,دراز,exact,144,142
+80,wood,boyerahmad,Boyer-Ahmadi Luri,hima,hima,,هیزم,exact,154,152
+85,tail,boyerahmad,Boyer-Ahmadi Luri,domb,domb,,دم,exact,144,142
+86,dog,boyerahmad,Boyer-Ahmadi Luri,sag,sag,,سگ,exact,147,145
+90,sweet,boyerahmad,Boyer-Ahmadi Luri,serin,serin,,شیرین,exact,148,146
+91,rope,boyerahmad,Boyer-Ahmadi Luri,resmun,resmun,,ریسمان,exact,145,143
+92,shade/shadow,boyerahmad,Boyer-Ahmadi Luri,saya,saya,,سایه,exact,146,144
+97,star,boyerahmad,Boyer-Ahmadi Luri,setara,setara,,ستاره,exact,146,144
+1,fire,kalhori,Kalhori Kurdish,?ager,ager,,آتش,exact,176,167
+4,water,kalhori,Kalhori Kurdish,2aw,aw,,آب,exact,176,167
+8,bone,kalhori,Kalhori Kurdish,Seqan,seqan,,استخوان,exact,203,194
+10,root,kalhori,Kalhori Kurdish,riseg,riseg,,ریشه,exact,202,193
+12,breast,kalhori,Kalhori Kurdish,gwan,gwan,,پستان,exact,186,177
+13,rain,kalhori,Kalhori Kurdish,Waran,waran,,باران,exact,208,199
+15,name,kalhori,Kalhori Kurdish,bii,bii,,جغد,second sense,179,170
+21,night,kalhori,Kalhori Kurdish,Saw,saw,,شب,exact,206,197
+24,far,kalhori,Kalhori Kurdish,diir,diir,,دور,exact,183,174
+25,to do/make,kalhori,Kalhori Kurdish,Laqanen,laqanen,,کردن,exact,194,185
+30,tooth,kalhori,Kalhori Kurdish,degan,degan,,دندان,exact,182,173
+37,leg/foot,kalhori,Kalhori Kurdish,qwl,qwl,,پا,exact,200,191
+43,black,kalhori,Kalhori Kurdish,pole,pole,,سیاه,exact,182,173
+44,navel,kalhori,Kalhori Kurdish,Nawk,nawk,,ناف,exact,196,187
+48,wind,kalhori,Kalhori Kurdish,Hir,hir,,باد,exact,188,179
+51,child (kin term),kalhori,Kalhori Kurdish,rula,rula,,فرزند,exact,202,193
+52,egg,kalhori,Kalhori Kurdish,or,or,,تخم,exact,196,187
+54,new,kalhori,Kalhori Kurdish,Na,na,,تازه,exact,197,188
+56,not,kalhori,Kalhori Kurdish,(sue),sue,,نه,exact,197,188
+59,knee,kalhori,Kalhori Kurdish,(wéizen),wizen,,زانو,exact,208,199
+62,to hear,kalhori,Kalhori Kurdish,?aznaften,aznaften,,شنیدن,exact,177,168
+67,to hide,kalhori,Kalhori Kurdish,2awsarde,awsarde,,پنهان کردن,exact,177,168
+74,old,kalhori,Kalhori Kurdish,Set,set,,کهنه,exact,206,197
+78,long,kalhori,Kalhori Kurdish,barz,barz,,بلند,exact,178,169
+79,to blow,kalhori,Kalhori Kurdish,damanen,damanen,,دمیدن,exact,181,172
+80,wood,kalhori,Kalhori Kurdish,cexcila,cexcila,,هیزم,exact,180,171
+83,eye,kalhori,Kalhori Kurdish,gelara,gelara,,چشم,second sense,185,176
+84,ash,kalhori,Kalhori Kurdish,Xwal,xwal,,خاکستر,exact,210,201
+85,tail,kalhori,Kalhori Kurdish,dii,dii,,دم,exact,183,174
+91,rope,kalhori,Kalhori Kurdish,ban,ban,,بند,second sense,177,168
+96,wide,kalhori,Kalhori Kurdish,dil,dil,,پهن,exact,183,174
+98,in,kalhori,Kalhori Kurdish,Naw,naw,,داخل,exact,196,187
+100,to crush/grind,kalhori,Kalhori Kurdish,Kwtan,kwtan,,کوبیدن,exact,193,184
+11,to come,liravi-deylam,Liravi,oumadan,oumadan,اومدن,آمدن اومدن,start,275,274
+22,ear,liravi-deylam,Liravi,gusSrawvak,gussrawvak,رووک,گوش رووک,start,274,273
+28,bitter,liravi-deylam,Liravi,xatir,xatir,خطیر,تلخ خطیر,start,271,270
+31,hair,liravi-deylam,Liravi,mi,mi,می,مو می,start,278,277
+40,fish,liravi-deylam,Liravi,mohi,mohi,مهی,ماهی مهی,start,275,274
+80,wood,liravi-deylam,Liravi,hima,hima,هیمه,هیزم هیمه,start,276,275
+11,to come,liravi-deylam,Bushehri,andan,andan,اندن,آمدن اومدن,start,275,274
+28,bitter,liravi-deylam,Bushehri,tahl,tahl,تحل,تلخ خطیر,start,271,270
+31,hair,liravi-deylam,Bushehri,min,min,مین,مو می,start,278,277
+39,this,liravi-deylam,Bushehri,eiyal,eiyal,ایبل,این طرف,start,275,274
+40,fish,liravi-deylam,Bushehri,moy,moy,موی,ماهی مهی,start,275,274
+80,wood,liravi-deylam,Bushehri,xizom,xizom,خیزم,هیزم هیمه,start,276,275

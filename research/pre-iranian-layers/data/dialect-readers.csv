@@ -5,12 +5,12 @@ davani,columns,87-455,5278,pdf page 250 by eye,16,13,2,
 zarqan,columns,20-343,4268,pdf page 150 by eye,16,11,2,
 bakhtiari-chaharlang,columns,23-343,3667,pdf page 150 by eye,18,15,2,
 kazeruni,columns,218-241,190,pdf page 230 by eye,15,9,3,selected words only; slashes and vowel signs confuse the reader
-bakhtiari-nab,table: dialect / Latin / Persian,4-107,4067,table lines with a Latin form,4000,3856,,59 identical rows removed; repeated blocks read differently still to match on the Latin form
-borujerdi,table: Persian / dialect / Latin,165-253,2154,table lines with a Latin form,2095,1806,,
-boyerahmad,table: Persian / Luri (two pairs a line),133-154,843,table lines with a Latin form,515,479,,"two pairs a line, numbered by form_on_line"
-gavkoshk,table: Persian / Latin / dialect,129-144,403,table lines with a Latin form,299,266,,
-liravi-deylam,table: Bushehri / Persian / Liravi,270-280,346,table lines with a Latin form,204,190,,"form_on_line 1 = Bushehri, 2 = Liravi"
-kalhori,table: Persian meaning / Latin,176-211,849,table lines with a Latin form,860,752,,
+bakhtiari-nab,table: dialect / Latin / Persian,4-107,4067,table lines with a Latin form,4000,3856,,the source itself is misaligned: in places the Persian-script and meaning columns slip a row against the Latin; not used until re-aligned
+borujerdi,table: Persian / dialect / Latin,165-253,2353,table lines with a Latin form,2095,1806,,read by word position (scripts/read_table_boxes.py)
+boyerahmad,table: Persian / Luri (two pairs a line),133-154,876,table lines with a Latin form,515,479,,"two pairs a line, numbered by form_on_line; read by word position (scripts/read_table_boxes.py)"
+gavkoshk,table: Persian / Latin / dialect,129-144,411,table lines with a Latin form,299,266,,read by word position (scripts/read_table_boxes.py)
+liravi-deylam,table: Bushehri / Persian / Liravi,270-280,363,table lines with a Latin form,204,190,,"form_on_line 1 = Bushehri, 2 = Liravi; read by word position (scripts/read_table_boxes.py)"
+kalhori,table: Persian meaning / Latin,176-211,865,table lines with a Latin form,860,752,,read by word position (scripts/read_table_boxes.py)
 aligudarz,"ruled table: dialect / Persian, twice a page (no Latin)",107-141,899,pdf page 110 by eye,32,27,0,read by cell from the column rules (scripts/read_ruled_table.py); Persian script only
 shushtari-wordlist,dense dictionary in Persian script,11-520,,,,,,not read: only 48% of the OCR words are known Persian words (70-80% in the other books); this print needs another OCR or reading by hand
 luri-hasuri,none,,,,,,,short lists inside the grammar
