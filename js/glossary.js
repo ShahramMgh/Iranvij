@@ -15,7 +15,8 @@
     dialect: ["Dialect", "گویش"], form: ["Form", "واژه"], script: ["In Persian script", "به خط فارسی"],
     source: ["Source", "منبع"], check: ["Reading", "خوانش"], page: ["p.", "ص"],
     image: ["read from the page image", "خوانده از تصویر صفحه"], both: ["OCR, both spellings agree", "OCR، دو نوشتار هم‌خوان"],
-    ocr: ["OCR, not yet checked", "OCR، هنوز بررسی نشده"], noplace: ["place to check", "جای آن بررسی شود"],
+    ocr: ["OCR, not yet checked", "OCR، هنوز بررسی نشده"], fixed: ["OCR corrected in review, to check", "خطای OCR در بازبینی درست شد، بررسی شود"],
+    doubt: ["doubtful reading", "خوانش نامطمئن"], orig: ["OCR read", "OCR خوانده بود"], noplace: ["place to check", "جای آن بررسی شود"],
     approx: ["approximate place", "جای تقریبی"], missing: ["Not recorded yet in", "هنوز ثبت نشده در"],
     notfound: ["This word is not in the glossary.", "این واژه در واژه‌نامه نیست."],
     note: ["full meaning", "معنای کامل"], persian: ["Persian", "فارسی"],
@@ -155,7 +156,7 @@
       document.getElementById("gw-table").innerHTML = '<thead><tr><th>' + t("dialect") + '</th><th>' + t("form") + '</th><th>' + t("script") + '</th><th>' + t("source") + '</th><th>' + t("check") + '</th></tr></thead><tbody>' +
         rows.map(function (f) {
           var d = byD[f.d] || {};
-          return '<tr><td>' + esc(f.d) + '</td><td class="gw-form" translate="no">' + esc(f.f) + '</td><td lang="fa">' + esc(f.s) + '</td><td><span lang="fa">' + esc(d.title) + '</span>' +
+          return '<tr><td>' + esc(f.d) + '</td><td class="gw-form" translate="no">' + esc(f.f) + (f.o ? '<br><small class="gw-orig">' + t("orig") + ': ' + esc(f.o) + '</small>' : "") + '</td><td lang="fa">' + esc(f.s) + '</td><td><span lang="fa">' + esc(d.title) + '</span>' +
             (f.p || f.pp ? ', ' + t("page") + ' ' + num(f.p || f.pp) : "") + (f.n ? '<br><small>' + t("note") + ': <span lang="fa">' + esc(f.n) + '</span></small>' : "") +
             '</td><td><span class="gw-check ' + f.c + '">' + t(f.c) + '</span></td></tr>';
         }).join("") + '</tbody>';

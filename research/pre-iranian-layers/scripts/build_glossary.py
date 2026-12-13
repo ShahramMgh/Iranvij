@@ -17,6 +17,9 @@ but are filed under their first 5 words. Each form carries how it was checked:
   image  read from the page image by Opus (words-BOOK-opus)
   both   OCR, and the Latin and Persian-script spellings agree (consonant check)
   ocr    OCR only, not checked
+  fixed  OCR misreading corrected in the model review (data/glossary-review.tsv; original kept as o)
+  doubt  the model review could not tell
+Forms the review marked "drop" (OCR garbage, definition fragments, wrong meaning) are left out.
 Categories are assigned by keywords in the Persian meaning (CATS below); the rest are "other".
 
 Usage (from research/pre-iranian-layers): python3 scripts/build_glossary.py
@@ -71,6 +74,11 @@ def places():
 def main():
     meta = {r["file"]: r for r in csv.DictReader(open("data/dialect-books.csv", encoding="utf8"))}
     pl = places()
+    review = {}
+    if os.path.exists("data/glossary-review.tsv"):
+        for r in csv.DictReader(open("data/glossary-review.tsv", encoding="utf8"), delimiter="\t"):
+            review[(r["meaning_id"], r["dialect"], r["form"])] = r
+    dropped = 0
     meanings = collections.defaultdict(list)
     dialects, steps = [], []
     for key, (label, which, ff, mf, mode, sw) in BOOKS.items():
@@ -82,7 +90,7 @@ def main():
         kept = 0
         seen = set()
         for r in rows:
-            form = (r.get(ff) or "").strip()
+            form = re.sub("[\u200e\u200f\u202a-\u202e\ufeff]", "", r.get(ff) or "").strip()
             if len(form) < 2 or not re.search(r"[A-Za-z؀-ۿ]", form):
                 continue
             cl = D.clauses(r.get(mf))
@@ -104,7 +112,15 @@ def main():
             words = k.split()
             note = k if len(words) > 5 else ""
             k = " ".join(words[:5])
-            meanings[k].append(dict(d=label, f=form, s=(script or "").strip(), b=book,
+            orig = ""
+            rv = review.get((mid(k), label, form))
+            if rv and rv["decision"] == "drop":
+                dropped += 1; continue
+            if rv and rv["decision"] == "fix" and rv["new_form"].strip():
+                orig, form, check = form, rv["new_form"].strip(), "fixed"
+            if rv and rv["decision"] == "doubt":
+                check = "doubt"
+            meanings[k].append(dict(d=label, f=form, o=orig, s=re.sub("[\u200e\u200f]", "", script or "").strip(), b=book,
                                     p=r.get("printed_page") or "", pp=r.get("pdf_page") or "",
                                     c=check, n=note))
             kept += 1
@@ -136,6 +152,7 @@ def main():
         for s in steps:
             f.write("\t".join(map(str, s)) + "\n")
     c = collections.Counter(x[2] for x in index)
+    print("review: %d dropped" % dropped)
     print("%d meanings, %d forms, %d dialects; shared by 2+ dialects: %d" % (
         len(index), sum(x[4] for x in index), len(dialects), sum(1 for x in index if x[3] > 1)))
     print(dict(c))
