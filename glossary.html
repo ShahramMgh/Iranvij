@@ -14,11 +14,11 @@
 <link rel="stylesheet" href="css/tile.css?v=66">
 <script src="js/i18n.js?v=25"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="css/glossary.css?v=2">
+<link rel="stylesheet" href="css/glossary.css?v=3">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>window.GLOSSARY_COMMENTS={host:"",site:"iranvij"};</script>
-<script src="js/glossary.js?v=2" defer></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/glossary.js?v=1"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script src="js/glossary.js?v=3" defer></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/glossary.js?v=2"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 </head>
 <body>
 
@@ -59,6 +59,43 @@
 </header>
 
 <main>
+<nav class="wrap gl-jump" aria-label="On this page">
+  <a href="#guide">How to use</a>
+  <a href="#words">Browse the words</a>
+  <a href="#dialect-map">Map</a>
+  <a href="#dialects">The dialects</a>
+  <a href="#related">Related</a>
+</nav>
+
+<section class="pe-section" id="guide">
+<div class="wrap">
+  <div class="pe-section-head"><h2>How to use the glossary</h2></div>
+  <ol class="gl-guide">
+    <li><b>Find a meaning.</b> Type a Persian word, such as آب or مادر, or a dialect form in Latin letters, such as dey. Or browse without typing: pick a letter of the alphabet, a category or a dialect.</li>
+    <li><b>Open its page.</b> Each meaning has a page with a map of its forms, the word in every dialect that records it, and the book and page each form comes from.</li>
+    <li><b>Compare at a glance.</b> Switch to the table to see the meanings shared by several dialects side by side, one column per dialect.</li>
+  </ol>
+  <p class="gl-legend">How each form was read: <span class="gw-check image">read from the page image</span> <span class="gw-check both">OCR, both spellings agree</span> <span class="gw-check fixed">OCR corrected in review, to check</span> <span class="gw-check ocr">OCR, not yet checked</span> <span class="gw-check doubt">doubtful reading</span></p>
+</div>
+</section>
+
+<section class="pe-section" id="words">
+<div class="wrap">
+  <div class="pe-section-head"><h2>Browse the words</h2></div>
+  <input id="gl-q" class="gl-q" type="search" autocomplete="off" aria-label="Search">
+  <h3 class="gl-h">By letter</h3>
+  <div class="gl-chips gl-abc" id="gl-abc" lang="fa"></div>
+  <h3 class="gl-h">By category</h3>
+  <div class="gl-chips" id="gl-cats"></div>
+  <h3 class="gl-h">By dialect</h3>
+  <div class="gl-chips" id="gl-dialects"></div>
+  <div class="gl-bar-top"><p class="gl-count" id="gl-count" aria-live="polite"></p><div class="gl-chips gl-view" id="gl-view"></div></div>
+  <ol class="gl-list" id="gl-list"></ol>
+  <div class="rs-table-wrap gl-tablewrap" id="gl-table" hidden></div>
+  <button type="button" class="gl-more" id="gl-more" hidden></button>
+</div>
+</section>
+
 <section class="pe-section" id="dialect-map">
 <div class="wrap gl-top">
   <figure class="gl-mapbox">
@@ -67,20 +104,27 @@
   </figure>
   <div class="gl-side">
     <div class="gl-spread" id="gl-spread"></div>
-    <h3>Dialects</h3>
-    <div class="gl-chips gl-dialects" id="gl-dialects"></div>
+    <p class="gl-small">Most words are recorded in one book only: the books choose different words. The meanings shared by several dialects are the ones to compare.</p>
   </div>
 </div>
 </section>
 
-<section class="pe-section" id="words">
+<section class="pe-section" id="dialects">
 <div class="wrap">
-  <div class="pe-section-head"><h2>Meanings</h2></div>
-  <div class="gl-chips" id="gl-cats"></div>
-  <input id="gl-q" class="gl-q" type="search" autocomplete="off" aria-label="Search">
-  <p class="gl-count" id="gl-count" aria-live="polite"></p>
-  <ol class="gl-list" id="gl-list"></ol>
-  <button type="button" class="gl-more" id="gl-more" hidden></button>
+  <div class="pe-section-head"><h2>The dialects</h2><p>Each dialect comes from one book. Its most widely shared words are listed for a quick start.</p></div>
+  <div class="gl-dcards" id="gl-dcards"></div>
+</div>
+</section>
+
+<section class="pe-section" id="related">
+<div class="wrap">
+  <div class="pe-section-head"><h2>Related</h2></div>
+  <div class="ref-grid">
+    <article class="ref-card"><h3><a href="dialects.html" style="color:inherit;text-decoration:none">Dialects of Iran →</a></h3><p>The research project behind the glossary: the books, how they are read, and the comparisons between dialects.</p></article>
+    <article class="ref-card"><h3><a href="dialects.html#distances" style="color:inherit;text-decoration:none">How far apart are the dialects? →</a></h3><p>A first measurement of the distances between the south-western dialects, with its limits.</p></article>
+    <article class="ref-card"><h3><a href="languages.html" style="color:inherit;text-decoration:none">Languages of Iran →</a></h3><p>The written languages of ancient Iran, from Elamite and Old Persian to Middle Persian, Parthian and Sogdian.</p></article>
+    <article class="ref-card"><h3><a href="pre-iranian-layers.html" style="color:inherit;text-decoration:none">Before the Iranian languages →</a></h3><p>A search for words and place names older than the Iranian languages in western and south-western Iran.</p></article>
+  </div>
 </div>
 </section>
 </main>

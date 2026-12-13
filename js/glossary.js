@@ -22,7 +22,10 @@
     note: ["full meaning", "معنای کامل"], persian: ["Persian", "فارسی"],
     soon: ["Comments will open here soon. Until then, send corrections by opening an issue on GitHub.", "به‌زودی می‌توانید اینجا دیدگاه بنویسید. تا آن زمان، اصلاحات را با یک issue در گیت‌هاب بفرستید."],
     filter: ["Filter: %s", "پالایه: %s"], clear: ["clear", "پاک کردن"], spread: ["How many dialects share a meaning", "یک معنا در چند گویش آمده است"],
-    bycat: ["Meanings by category", "معناها بر پایهٔ دسته"]
+    bycat: ["Meanings by category", "معناها بر پایهٔ دسته"], alld: ["All dialects", "همهٔ گویش‌ها"],
+    allwords: ["All %n words", "همهٔ %n واژه"], thebook: ["About the book", "دربارهٔ کتاب"],
+    vcards: ["Cards", "کارت‌ها"], vtable: ["Table across dialects", "جدول در گویش‌ها"],
+    tnote: ["meanings found in two or more dialects", "معناهایی که در دو گویش یا بیشتر آمده‌اند"]
   };
   function t(k) { return T[k][FA ? 1 : 0]; }
   function num(n) { var s = String(n); return FA ? s.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; }) : s.replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
@@ -40,54 +43,85 @@
   }
 
   /* ---------------- directory ---------------- */
+  var LETTERS = "ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی".split(" ");
+  function first(s) { var c = (s || "").trim().charAt(0); return c === "آ" ? "ا" : c; }
+
   function directory(D) {
     var cats = {}; D.categories.forEach(function (c) { cats[c.id] = c; });
-    var state = { cat: "", dialect: -1, q: "", shown: 60 };
-    var list = document.getElementById("gl-list"), count = document.getElementById("gl-count");
-    var forms = null;   // all forms, loaded on the first query that looks like a dialect form
+    var P = new URLSearchParams(location.search);
+    var dByName = {}; D.dialects.forEach(function (d, i) { dByName[d.id] = i; });
+    var state = { cat: P.get("c") || "", dialect: P.has("d") && dByName[P.get("d")] != null ? dByName[P.get("d")] : -1,
+                  letter: P.get("l") || "", q: P.get("q") || "", view: P.get("v") === "table" ? "table" : "cards", shown: 60 };
+    var list = document.getElementById("gl-list"), count = document.getElementById("gl-count"), tbl = document.getElementById("gl-table");
+    var forms = null, table = null;
 
     document.getElementById("gl-stats").innerHTML =
       '<div><b>' + num(D.meanings.length) + '</b><span>' + t("meanings") + '</span></div>' +
       '<div><b>' + num(D.meanings.reduce(function (a, m) { return a + m[4]; }, 0)) + '</b><span>' + t("forms") + '</span></div>' +
       '<div><b>' + num(D.dialects.length) + '</b><span>' + t("dialects") + '</span></div>';
 
-    // map: one disc per dialect, area by number of entries
-    var map = baseMap("gl-map"), max = Math.max.apply(null, D.dialects.map(function (d) { return d.entries; }));
-    var marks = [];
+    // map
+    var map = baseMap("gl-map"), max = Math.max.apply(null, D.dialects.map(function (d) { return d.entries; })), marks = [];
     D.dialects.forEach(function (d, i) {
       if (d.lat == null) return;
       var m = L.circleMarker([d.lat, d.lon], { radius: 6 + 22 * Math.sqrt(d.entries / max), className: "gl-disc" + (d.precision === "approximate" ? " approx" : "") })
         .addTo(map).bindTooltip('<b>' + esc(d.id) + '</b><br>' + num(d.entries) + ' ' + t("forms") + (d.precision === "approximate" ? '<br><i>' + t("approx") + '</i>' : ""), { direction: "top" });
-      m.on("click", function () { state.dialect = state.dialect === i ? -1 : i; state.shown = 60; render(); });
+      m.on("click", function () { pick(i); });
       marks[i] = m;
     });
     var off = D.dialects.filter(function (d) { return d.lat == null; });
     if (off.length) document.getElementById("gl-map-note").textContent = off.map(function (d) { return d.id; }).join(", ") + ": " + t("noplace");
 
-    // dialect chips (also for dialects without a map point)
-    var dc = document.getElementById("gl-dialects");
-    dc.innerHTML = D.dialects.map(function (d, i) { return '<button type="button" data-d="' + i + '">' + esc(d.id) + ' <small>' + num(d.entries) + '</small></button>'; }).join("");
-    dc.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var i = +b.dataset.d; state.dialect = state.dialect === i ? -1 : i; state.shown = 60; render(); });
-
-    // spread chart: meanings by number of dialects
+    // spread chart
     var hist = {}; D.meanings.forEach(function (m) { hist[m[3]] = (hist[m[3]] || 0) + 1; });
     var hk = Object.keys(hist).map(Number).sort(function (a, b) { return a - b; }), hmax = Math.max.apply(null, hk.map(function (k) { return hist[k]; }));
     document.getElementById("gl-spread").innerHTML = '<h3>' + t("spread") + '</h3>' + hk.map(function (k) {
       return '<div class="gl-bar"><span>' + num(k) + '</span><i style="--w:' + Math.max(1, Math.sqrt(hist[k] / hmax) * 100).toFixed(1) + '%"></i><b>' + num(hist[k]) + '</b></div>';
     }).join("");
 
+    // dialect cards: book, place, shortcuts
+    var top = {}; D.dialects.forEach(function (d, i) { top[i] = []; });
+    D.meanings.forEach(function (m) { if (m[3] > 2) m[5].forEach(function (i) { if (top[i].length < 6) top[i].push(m); }); });
+    document.getElementById("gl-dcards").innerHTML = D.dialects.map(function (d, i) {
+      return '<article class="gl-dcard" id="d-' + i + '"><h3>' + esc(d.id) + '</h3>' +
+        '<p class="gl-dplace">' + esc(d.place || "") + (d.precision === "approximate" ? ' · ' + t("approx") : d.lat == null ? ' · ' + t("noplace") : "") + '</p>' +
+        '<p class="gl-dbook"><span lang="fa">' + esc(d.title) + '</span>' + (d.author ? ' — <span lang="fa">' + esc(d.author) + '</span>' : "") + (d.year ? ' (' + esc(d.year) + ')' : "") + '</p>' +
+        '<p class="gl-dtop">' + top[i].map(function (m) { return '<a lang="fa" href="glossary-word.html?m=' + m[0] + '">' + esc(m[1]) + '</a>'; }).join("") + '</p>' +
+        '<p class="gl-dlinks"><button type="button" data-d="' + i + '">' + t("allwords").replace("%n", num(d.entries)) + '</button> <a href="dialects.html#books">' + t("thebook") + '</a></p></article>';
+    }).join("");
+    document.getElementById("gl-dcards").addEventListener("click", function (e) { var b = e.target.closest("button[data-d]"); if (b) { pick(+b.dataset.d); document.getElementById("words").scrollIntoView(); } });
+
+    // dialect chips in the browser
+    var dc = document.getElementById("gl-dialects");
+    dc.innerHTML = '<button type="button" data-d="-1">' + t("alld") + '</button>' + D.dialects.map(function (d, i) { return '<button type="button" data-d="' + i + '">' + esc(d.id) + '</button>'; }).join("");
+    dc.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) pick(+b.dataset.d); });
+    function pick(i) { state.dialect = state.dialect === i ? -1 : i; state.shown = 60; render(); }
+
     // categories
     var cc = {}; D.meanings.forEach(function (m) { cc[m[2]] = (cc[m[2]] || 0) + 1; });
     var ce = document.getElementById("gl-cats");
-    ce.innerHTML = '<button type="button" data-c="" class="on">' + t("all") + '</button>' + D.categories.map(function (c) {
+    ce.innerHTML = '<button type="button" data-c="">' + t("all") + '</button>' + D.categories.map(function (c) {
       return '<button type="button" data-c="' + c.id + '">' + esc(catName(c)) + ' <small>' + num(cc[c.id] || 0) + '</small></button>';
     }).join("");
     ce.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; state.cat = b.dataset.c; state.shown = 60; render(); });
 
-    var input = document.getElementById("gl-q"); input.placeholder = t("search");
+    // alphabet
+    var lc = {}; D.meanings.forEach(function (m) { var f = first(m[1]); lc[f] = (lc[f] || 0) + 1; });
+    var ab = document.getElementById("gl-abc");
+    ab.innerHTML = '<button type="button" data-l="">' + t("all") + '</button>' + LETTERS.map(function (l) {
+      return '<button type="button" data-l="' + l + '"' + (lc[l] ? "" : " disabled") + '>' + l + '</button>';
+    }).join("");
+    ab.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; state.letter = b.dataset.l; state.shown = 60; render(); });
+
+    // view switch
+    var vs = document.getElementById("gl-view");
+    vs.innerHTML = '<button type="button" data-v="cards">' + t("vcards") + '</button><button type="button" data-v="table">' + t("vtable") + '</button>';
+    vs.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; state.view = b.dataset.v; state.shown = 60; render(); });
+
+    var input = document.getElementById("gl-q"); input.placeholder = t("search"); input.value = state.q;
     var timer; input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { state.q = input.value.trim(); state.shown = 60; render(); }, 150); });
-    document.getElementById("gl-more").textContent = t("more");
-    document.getElementById("gl-more").addEventListener("click", function () { state.shown += 120; render(); });
+    var more = document.getElementById("gl-more"); more.textContent = t("more");
+    more.addEventListener("click", function () { state.shown += 120; render(); });
 
     function loadForms() {
       if (forms) return Promise.resolve(forms);
@@ -97,29 +131,53 @@
         return forms;
       });
     }
+    function sync() {
+      var u = new URLSearchParams();
+      if (state.dialect >= 0) u.set("d", D.dialects[state.dialect].id);
+      if (state.cat) u.set("c", state.cat); if (state.letter) u.set("l", state.letter);
+      if (state.q) u.set("q", state.q); if (state.view === "table") u.set("v", "table");
+      var s = u.toString(); history.replaceState(null, "", s ? "?" + s + location.hash : location.pathname + location.hash);
+    }
 
     function render() {
       ce.querySelectorAll("button").forEach(function (b) { b.classList.toggle("on", b.dataset.c === state.cat); });
       dc.querySelectorAll("button").forEach(function (b) { b.classList.toggle("on", +b.dataset.d === state.dialect); });
-      marks.forEach(function (m, i) { if (m) m.getElement() && m.getElement().classList.toggle("on", i === state.dialect); });
-      var q = state.q.toLowerCase(), latin = /[a-zāšžčɣ]/i.test(q);
-      if (latin && !forms) { loadForms().then(render); }
+      ab.querySelectorAll("button").forEach(function (b) { b.classList.toggle("on", b.dataset.l === state.letter); });
+      vs.querySelectorAll("button").forEach(function (b) { b.classList.toggle("on", b.dataset.v === state.view); });
+      marks.forEach(function (m, i) { if (m && m.getElement()) m.getElement().classList.toggle("on", i === state.dialect); });
+      var q = state.q.toLowerCase(), latin = /[a-zāšžčɣ?]/i.test(q);
+      if (latin && !forms) loadForms().then(render);
+      if (state.view === "table" && !table) { get("table.json").then(function (x) { table = x; render(); }); }
       var rows = D.meanings.filter(function (m) {
+        if (state.view === "table" && m[3] < 2) return false;
         if (state.cat && m[2] !== state.cat) return false;
         if (state.dialect >= 0 && m[5].indexOf(state.dialect) < 0) return false;
+        if (state.letter && first(m[1]) !== state.letter) return false;
         if (!q) return true;
         if (m[1].indexOf(state.q) >= 0) return true;
         return !!(forms && forms[m[0]] && forms[m[0]].indexOf(q) >= 0);
       });
+      if (state.letter) rows = rows.slice().sort(function (a, b) { return a[1].localeCompare(b[1], "fa"); });
       var f = [];
       if (state.dialect >= 0) f.push(D.dialects[state.dialect].id);
       if (state.cat) f.push(catName(cats[state.cat]));
-      count.innerHTML = num(rows.length) + " " + t("meanings") + (f.length ? ' · ' + esc(t("filter").replace("%s", f.join(", "))) + ' <button type="button" id="gl-clear">' + t("clear") + '</button>' : "");
-      var cl = document.getElementById("gl-clear"); if (cl) cl.onclick = function () { state.cat = ""; state.dialect = -1; render(); };
-      list.innerHTML = rows.length ? rows.slice(0, state.shown).map(function (m) {
-        return '<li><a href="glossary-word.html?m=' + m[0] + '"><b lang="fa">' + esc(m[1]) + '</b><span>' + inN(m[3]) + '</span><i style="--n:' + m[3] + '"></i></a></li>';
-      }).join("") : '<li class="gl-none">' + t("none") + '</li>';
-      document.getElementById("gl-more").hidden = rows.length <= state.shown;
+      if (state.letter) f.push(state.letter);
+      count.innerHTML = num(rows.length) + " " + t("meanings") + (state.view === "table" ? " · " + t("tnote") : "") +
+        (f.length ? ' · ' + esc(t("filter").replace("%s", f.join(", "))) + ' <button type="button" id="gl-clear">' + t("clear") + '</button>' : "");
+      var cl = document.getElementById("gl-clear"); if (cl) cl.onclick = function () { state.cat = ""; state.dialect = -1; state.letter = ""; render(); };
+      var page = rows.slice(0, state.shown);
+      list.hidden = state.view === "table"; tbl.hidden = state.view !== "table";
+      if (state.view === "table") {
+        var cols = D.dialects.map(function (d, i) { return i; }).filter(function (i) { return page.some(function (m) { return m[5].indexOf(i) >= 0; }); });
+        tbl.innerHTML = !table ? "" : '<table class="el-grammar-table gl-matrix"><thead><tr><th>' + t("persian") + '</th>' + cols.map(function (i) { return '<th>' + esc(D.dialects[i].id) + '</th>'; }).join("") + '</tr></thead><tbody>' +
+          page.map(function (m) { var r = table[m[0]] || {}; return '<tr><th lang="fa"><a href="glossary-word.html?m=' + m[0] + '">' + esc(m[1]) + '</a></th>' + cols.map(function (i) { return '<td translate="no">' + esc(r[i] || "") + '</td>'; }).join("") + '</tr>'; }).join("") + '</tbody></table>';
+      } else {
+        list.innerHTML = rows.length ? page.map(function (m) {
+          return '<li><a href="glossary-word.html?m=' + m[0] + '"><b lang="fa">' + esc(m[1]) + '</b><span>' + inN(m[3]) + '</span><i style="--n:' + m[3] + '"></i></a></li>';
+        }).join("") : '<li class="gl-none">' + t("none") + '</li>';
+      }
+      more.hidden = rows.length <= state.shown;
+      sync();
     }
     render();
   }

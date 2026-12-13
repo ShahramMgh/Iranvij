@@ -9,6 +9,7 @@ Output: data/glossary/index.json   dialects (with map points), categories, meani
         data/glossary/m/XX.json     the forms of each meaning, sharded by the first two hex digits
                                     of the meaning id (md5 of the Persian meaning: stable across builds,
                                     so comment threads stay attached to their word)
+        data/glossary/table.json    forms of the meanings shared by 2+ dialects, by dialect number
         data/glossary.steps.tsv     counts per word list
 
 The meaning of an entry is the first clause of its definition (examples and second senses cut off,
@@ -143,6 +144,16 @@ def main():
     index.sort(key=lambda x: (-x[3], -x[4], x[1]))
     for s, d in shards.items():
         json.dump(d, open("data/glossary/m/%s.json" % s, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    # compact table of the meanings shared by two or more dialects: {id: {dialect number: "form / form"}}
+    table = {}
+    for k, forms in meanings.items():
+        if len({x["d"] for x in forms}) > 1:
+            row = collections.defaultdict(list)
+            for x in forms:
+                if x["f"] not in row[dix[x["d"]]]:
+                    row[dix[x["d"]]].append(x["f"])
+            table[mid(k)] = {str(d): " / ".join(v) for d, v in row.items()}
+    json.dump(table, open("data/glossary/table.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     cats = [dict(id=c[0], en=c[1], fa=c[2]) for c in CATS] + [dict(id="actions", en="Actions", fa="کارها"),
                                                               dict(id="other", en="Other", fa="دیگر")]
     json.dump(dict(dialects=dialects, categories=cats, meanings=index), open("data/glossary/index.json", "w", encoding="utf8"),
