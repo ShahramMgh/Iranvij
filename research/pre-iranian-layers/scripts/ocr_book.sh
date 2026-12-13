@@ -13,5 +13,5 @@ if [ "$1" = "--page" ]; then
 fi
 pdf="$1"; name=$(basename "$pdf" .pdf); out="raw/dialects/ocr/$name"; mkdir -p "$out"
 n=$(pdfinfo "$pdf" | awk '/^Pages:/{print $2}')
-seq 1 "$n" | xargs -P 6 -n 1 sh "$0" --page "$pdf" "$out"
+seq 1 "$n" | xargs -P "${JOBS:-6}" -n 1 sh "$0" --page "$pdf" "$out"
 echo "$name: $n pages, $(ls "$out" | grep -c txt) OCR files"
