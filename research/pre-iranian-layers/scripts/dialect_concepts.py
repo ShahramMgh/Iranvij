@@ -3,7 +3,7 @@
 
 Input : data/leipzig-jakarta-fa.csv   the 100 meanings (Tadmor 2009, from Concepticon) with Persian
                                       search words (a model translation, to check)
-        raw/dialects/words-BOOK.csv   the readers' output (scripts/parse_dialect_glossary.py,
+        raw/dialects/words-BOOK.csv   the readers' output (BOOK-opus: image readings by Opus, scripts/fullread_to_words.py; others: scripts/parse_dialect_glossary.py,
                                       scripts/read_table_boxes.py)
 Output: data/dialect-concepts.csv     one row per meaning and word list: the form found, its Persian
                                       meaning as read, the page; single words only
@@ -38,13 +38,13 @@ BOOKS = {
     "davani": ("Davani", None, "latin", "gloss", "exact", "persian_headword"),
     "zarqan": ("Zarqani", None, "latin", "gloss", "exact", "persian_headword"),
     "bakhtiari-chaharlang": ("Bakhtiari (Chaharlang)", None, "latin", "gloss", "exact", "persian_headword"),
-    "kazeruni": ("Kazeruni", None, "latin", "gloss", "exact", "persian_headword"),
+    "kazeruni-opus": ("Kazeruni", None, "latin", "gloss", "exact", "persian_form"),
     "borujerdi": ("Borujerdi", None, "latin", "right", "start", "last word of right"),
-    "gavkoshk": ("Gavkoshki", None, "latin", "right", "exact", "left"),
+    "gavkoshk-opus": ("Gavkoshki", None, "latin", "gloss", "exact", None),
     "boyerahmad": ("Boyer-Ahmadi Luri", None, "latin", "right", "exact", None),
     "kalhori": ("Kalhori Kurdish", None, "latin", "right", "exact", None),
-    "liravi-deylam": ("Liravi", "2", "latin", "right", "start", "last word of right"),
-    "liravi-deylam/bushehri": ("Bushehri", "1", "latin", "left", "start", "right"),
+    "liravi-deylam-opus": ("Liravi", "2", "latin", "gloss", "exact", "persian_form"),
+    "liravi-deylam-opus/bushehri": ("Bushehri", "1", "latin", "gloss", "exact", "persian_form"),
 }
 
 # Consonant classes, to check that the Latin form and the Persian-script form of the same word agree
