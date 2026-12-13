@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the public dialect glossary: every word read from the dialect books, grouped by meaning.
 
-Input : raw/dialects/words-BOOK.csv (readers; BOOK-opus = image readings), the book table of
+Input : data/dialect-areas.csv (where each dialect is spoken, per Wikipedia; places matched in GeoNames),
+        raw/dialects/words-BOOK.csv (readers; BOOK-opus = image readings), the book table of
         scripts/dialect_concepts.py, data/dialect-places.csv (+ raw/geonames-IR.zip for coordinates),
         data/dialect-books.csv (titles, page offsets).
 Output: data/glossary/index.json   dialects (with map points), categories, meanings
@@ -9,8 +10,10 @@ Output: data/glossary/index.json   dialects (with map points), categories, meani
         data/glossary/m/XX.json     the forms of each meaning, sharded by the first two hex digits
                                     of the meaning id (md5 of the Persian meaning: stable across builds,
                                     so comment threads stay attached to their word)
+        data/glossary/d/N.json      the words of dialect N; data/glossary/search.json  meanings + forms for search
         data/glossary/table.json    forms of the meanings shared by 2+ dialects, by dialect number
         data/glossary.steps.tsv     counts per word list
+        ../../js/dialect-links.js   atlas people id -> dialects, for the people pages of the atlas
 
 The meaning of an entry is the first clause of its definition (examples and second senses cut off,
 as in dialect_concepts.py), in Persian. Entries whose meaning is longer than 5 words keep it as a note
@@ -60,16 +63,32 @@ def category(key):
     return "other"
 
 def places():
-    geo = {}
+    geo, byname = {}, {}
+    norm = lambda s: re.sub(r"[^a-z]", "", s.lower().replace("-e ", "").replace("-ye ", ""))
     with zipfile.ZipFile("raw/geonames-IR.zip") as z:
         for line in io.TextIOWrapper(z.open("IR.txt"), encoding="utf8"):
             c = line.split("\t")
             geo[c[0]] = (round(float(c[4]), 4), round(float(c[5]), 4))
+            if c[6] == "P":
+                for nm in {c[1], c[2]} | set(c[3].split(",")):
+                    byname.setdefault((norm(nm), c[10]), []).append((int(c[14] or 0), c[0], c[2]))
+    areas = {}
+    for r in csv.DictReader(open("data/dialect-areas.csv", encoding="utf8")):
+        pts = []
+        for p in r["places"].split(";"):
+            nm, a = p.split("|")
+            hit = max(byname.get((norm(nm), a), [(0, None, None)]))
+            if hit[1]:
+                pts.append([geo[hit[1]][0], geo[hit[1]][1], nm])
+            else:
+                print("area place not in GeoNames:", r["dialect"], nm)
+        areas[r["dialect"]] = dict(area=pts, area_source=r["source"], area_scope=r["scope"])
     out = {}
     for r in csv.DictReader(open("data/dialect-places.csv", encoding="utf8")):
         lat, lon = geo.get(r["geonames_id"], (None, None))
         out[r["dialect"]] = dict(place=r["place_label"], lat=lat, lon=lon, precision=r["precision"],
-                                 geonames=r["geonames_id"], note=r["note"])
+                                 geonames=r["geonames_id"], note=r["note"], group=r.get("group", ""),
+                                 people=r.get("people", ""), **areas.get(r["dialect"], {}))
     return out
 
 def main():
@@ -98,6 +117,8 @@ def main():
             if not cl:
                 continue
             k = re.sub(r"\s+", " ", D.norm_fa(cl[0])).strip()
+            k_old = k                                                             # review ids were made before the cleaning below
+            k = re.sub(r"^[^\u0621-\u06FF]+|[^\u0621-\u06FF)]+$", "", k).strip()   # OCR symbols around the meaning
             if mode == "start":
                 k = " ".join(k.split()[:-1]) or k
             if not k or (k, form) in seen:
@@ -114,7 +135,9 @@ def main():
             note = k if len(words) > 5 else ""
             k = " ".join(words[:5])
             orig = ""
-            rv = review.get((mid(k), label, form))
+            if mode == "start":
+                k_old = " ".join(k_old.split()[:-1]) or k_old
+            rv = review.get((mid(k), label, form)) or review.get((mid(" ".join(k_old.split()[:5])), label, form))
             if rv and rv["decision"] == "drop":
                 dropped += 1; continue
             if rv and rv["decision"] == "fix" and rv["new_form"].strip():
@@ -153,6 +176,34 @@ def main():
                 if x["f"] not in row[dix[x["d"]]]:
                     row[dix[x["d"]]].append(x["f"])
             table[mid(k)] = {str(d): " / ".join(v) for d, v in row.items()}
+    # one file per dialect: [meaning id, meaning, form, how read], by Persian meaning
+    os.makedirs("data/glossary/d", exist_ok=True)
+    per = collections.defaultdict(list)
+    pair = collections.Counter()
+    for k, forms in meanings.items():
+        ds = sorted({dix[x["d"]] for x in forms})
+        for a in ds:
+            for b in ds:
+                if a != b:
+                    pair[(a, b)] += 1
+        for x in forms:
+            per[dix[x["d"]]].append([mid(k), k, x["f"], x["c"]])
+    for n, d in enumerate(dialects):
+        rows = sorted(per[n], key=lambda r: r[1])
+        json.dump(rows, open("data/glossary/d/%d.json" % n, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+        d["checked"] = sum(1 for r in rows if r[3] in ("image", "both", "fixed"))
+        d["shared"] = {str(b): c for (a, b), c in sorted(pair.items(), key=lambda x: -x[1]) if a == n}
+    # search list: [id, meaning, all forms in lower case]
+    json.dump([[mid(k), k, " ".join(sorted({x["f"].lower() for x in forms}))] for k, forms in meanings.items()],
+              open("data/glossary/search.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    # links from the atlas peoples to the glossary (js/dialect-links.js, loaded by explore.html)
+    links = collections.defaultdict(list)
+    for d in dialects:
+        for p in filter(None, (d.get("people") or "").split(";")):
+            links[p].append(d["id"])
+    with open("../../js/dialect-links.js", "w", encoding="utf8") as f:
+        f.write("/* Generated by research/pre-iranian-layers/scripts/build_glossary.py: atlas people id -> glossary dialects */\n")
+        f.write("window.HV_PEOPLE_DIALECTS = " + json.dumps(links, ensure_ascii=False) + ";\n")
     json.dump(table, open("data/glossary/table.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     cats = [dict(id=c[0], en=c[1], fa=c[2]) for c in CATS] + [dict(id="actions", en="Actions", fa="کارها"),
                                                               dict(id="other", en="Other", fa="دیگر")]

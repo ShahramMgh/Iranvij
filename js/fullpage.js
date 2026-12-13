@@ -156,6 +156,12 @@ function renderPeople(){
     h+='<section class="ppl-ep"><h3 class="fp-h ppl-eph"><span class="ep-n">'+(i+1)+'</span>'+esc(ep.t)+'</h3>'+
        [].concat(ep.b||[]).map(x=>'<p>'+esc(x)+'</p>').join("")+'</section>';
   });
+  const gd=(window.HV_PEOPLE_DIALECTS||{})[p.id]||[];
+  if(gd.length){
+    const fa=window.HV_LANG==="fa";
+    h+='<div class="ppl-places"><h3 class="fp-h">'+(fa?"واژه‌ها در واژه‌نامهٔ گویش‌ها":"Words in the dialect glossary")+'</h3><div class="ppl-place-chips">'+
+       gd.map(d=>'<a class="ppl-place" href="glossary.html?d='+encodeURIComponent(d)+'">'+esc(d)+'</a>').join("")+'</div></div>';
+  }
   if(p.refs&&p.refs.length){
     h+='<h3 class="fp-h">References</h3><ul class="refs">'+p.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
   }
