@@ -1,0 +1,56 @@
+/* Glossary of Iran's dialects (glossary.html, glossary-word.html) — uses the tile.css tokens */
+.gl-stats{display:flex;gap:2.2rem;margin-top:1.4rem;flex-wrap:wrap}
+.gl-stats div{display:flex;flex-direction:column}
+.gl-stats b{font-family:var(--title);font-size:2rem;line-height:1;color:var(--lapis)}
+.gl-stats span{font-size:.85rem;color:var(--muted)}
+
+.gl-top{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:1.6rem;align-items:start}
+@media (max-width:860px){.gl-top{grid-template-columns:1fr}}
+.gl-mapbox{margin:0}
+.gl-mapbox figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.gl-map{height:460px;border:1px solid var(--hairline);border-radius:var(--r-md);background:#e9e4d8}
+.gl-map .leaflet-tile-pane{filter:grayscale(.85) contrast(.8) brightness(1.08)}
+.gl-disc{fill:var(--lapis);fill-opacity:.55;stroke:#fff;stroke-width:1.5;cursor:pointer;transition:fill-opacity .2s}
+.gl-disc.approx{stroke-dasharray:3 2}
+.gl-disc:hover,.gl-disc.on{fill:var(--turq);fill-opacity:.85}
+
+.gl-side h3,.gl-spread h3{font-size:.95rem;margin:0 0 .6rem}
+.gl-spread{margin-bottom:1.4rem}
+.gl-bar{display:grid;grid-template-columns:1.6rem 1fr 3.4rem;align-items:center;gap:.4rem;font-size:.8rem;margin:.15rem 0}
+.gl-bar i{display:block;height:.7rem;width:var(--w);background:var(--lapis);opacity:.75;border-radius:2px}
+.gl-bar b{font-weight:500;color:var(--muted)}
+
+.gl-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1rem}
+.gl-chips button{font:inherit;font-size:.85rem;padding:.3rem .7rem;border:1px solid var(--hairline);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.gl-chips button small{color:var(--muted)}
+.gl-chips button.on{background:var(--lapis);border-color:var(--lapis);color:#fff}
+.gl-chips button.on small{color:#dfe7f5}
+.gl-chips button:focus-visible,.gl-more:focus-visible,.gl-q:focus-visible,.gl-list a:focus-visible{outline:2px solid var(--turq);outline-offset:2px}
+
+.gl-q{width:100%;max-width:34rem;font:inherit;padding:.6rem .8rem;border:1px solid var(--hairline);border-radius:var(--r-sm);background:var(--surface);color:var(--ink)}
+.gl-count{font-size:.85rem;color:var(--muted);margin:.6rem 0}
+.gl-count button{font:inherit;border:0;background:none;color:var(--lapis);text-decoration:underline;cursor:pointer}
+.gl-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.4rem}
+.gl-list a{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:.2rem .6rem;padding:.55rem .75rem;border:1px solid var(--hairline);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);background:var(--surface);position:relative;overflow:hidden}
+.gl-list a b{font-family:var(--fa);font-size:1.15rem;font-weight:500;direction:rtl}
+.gl-list a span{font-size:.75rem;color:var(--muted)}
+.gl-list a i{position:absolute;left:0;bottom:0;height:3px;width:calc(var(--n) * 7.6%);background:var(--turq)}
+.gl-list a:hover{border-color:var(--lapis)}
+.gl-none{color:var(--muted)}
+.gl-more{margin:1rem 0;font:inherit;padding:.5rem 1.2rem;border:1px solid var(--lapis);border-radius:var(--r-sm);background:none;color:var(--lapis);cursor:pointer}
+
+.gw-hero h1{font-family:var(--fa);font-size:clamp(2.6rem,7vw,4.4rem);margin:.2rem 0;direction:rtl;text-align:start}
+.gw-cat{margin:0;font-size:.9rem}
+.gw-sub{color:var(--muted);margin:0}
+.gw-map{height:520px;margin-bottom:1.4rem}
+.gw-label{background:none;border:0}
+.gw-label span{display:inline-block;white-space:nowrap;transform:translate(-50%,-100%);padding:.25rem .55rem;background:var(--lapis);color:#fff;border-radius:4px;font-size:.95rem;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.25);border-bottom:3px solid var(--turq)}
+.gw-label small{display:block;white-space:nowrap;transform:translate(-50%,-90%);font-size:.7rem;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff;text-align:center;width:max-content}
+.gw-label.approx span{background:#5b6f8f}
+.gw-table .gw-form{font-weight:600}
+.gw-check{font-size:.75rem;padding:.1rem .45rem;border-radius:999px;white-space:nowrap}
+.gw-check.image{background:#dff1ec;color:#145a4a}
+.gw-check.both{background:#e3eaf6;color:#20406f}
+.gw-check.ocr{background:#f5ecd9;color:#7a5512}
+.gw-missing{font-size:.85rem;color:var(--muted)}
+.gw-soon{color:var(--muted);font-style:italic}

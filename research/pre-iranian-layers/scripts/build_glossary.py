@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Build the public dialect glossary: every word read from the dialect books, grouped by meaning.
+
+Input : raw/dialects/words-BOOK.csv (readers; BOOK-opus = image readings), the book table of
+        scripts/dialect_concepts.py, data/dialect-places.csv (+ raw/geonames-IR.zip for coordinates),
+        data/dialect-books.csv (titles, page offsets).
+Output: data/glossary/index.json   dialects (with map points), categories, meanings
+                                    [id, Persian meaning, category, dialects, forms, [dialect numbers]]
+        data/glossary/m/XX.json     the forms of each meaning, sharded by the first two hex digits
+                                    of the meaning id (md5 of the Persian meaning: stable across builds,
+                                    so comment threads stay attached to their word)
+        data/glossary.steps.tsv     counts per word list
+
+The meaning of an entry is the first clause of its definition (examples and second senses cut off,
+as in dialect_concepts.py), in Persian. Entries whose meaning is longer than 5 words keep it as a note
+but are filed under their first 5 words. Each form carries how it was checked:
+  image  read from the page image by Opus (words-BOOK-opus)
+  both   OCR, and the Latin and Persian-script spellings agree (consonant check)
+  ocr    OCR only, not checked
+Categories are assigned by keywords in the Persian meaning (CATS below); the rest are "other".
+
+Usage (from research/pre-iranian-layers): python3 scripts/build_glossary.py
+"""
+import csv, hashlib, io, json, os, re, sys, zipfile, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dialect_concepts as D
+
+BOOKS = dict(D.BOOKS)
+BOOKS["aligudarz"] = ("Aligudarzi", None, "dialect_word", "gloss", "exact", None)
+BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
+
+CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)
+    ("body", "Body", "تن", "سر چشم گوش دهان دندان زبان لب بینی دماغ دست پا انگشت ناخن مو گیس ریش سبیل پوست خون استخوان دل قلب شکم کمر پشت گردن گلو سینه زانو پاشنه شانه بازو آرنج ران ساق صورت پیشانی ابرو مژه چانه گونه فک آرواره ناف جگر کبد کلیه روده معده مغز رگ عرق اشک آب‌دهان تف"),
+    ("people", "People and kin", "مردم و خویشان", "پدر مادر برادر خواهر پسر دختر زن شوهر عمو دایی خاله عمه نوه بچه کودک نوزاد عروس داماد مرد پیرمرد پیرزن خویش فامیل همسایه مهمان ارباب نوکر چوپان کشاورز"),
+    ("animals", "Animals", "جانوران", "گاو گوسفند بز بزغاله بره میش قوچ اسب الاغ خر استر شتر سگ گربه موش مار عقرب ملخ مگس پشه زنبور مورچه کرم پرنده مرغ خروس جوجه کبوتر گنجشک کلاغ عقاب شاهین جغد ماهی قورباغه لاک‌پشت روباه گرگ شغال خرگوش آهو پلنگ خرس سوسک شپش کک کنه حشره"),
+    ("plants", "Plants", "گیاهان", "درخت گیاه علف بوته گل برگ ریشه شاخه تنه میوه دانه تخم خرما نخل بادام انجیر انار انگور سیب گندم جو برنج ذرت عدس نخود لوبیا پیاز سیر کدو خیار هندوانه خربزه طالبی بلوط بنه کنار گز خار نی"),
+    ("food", "Food and drink", "خوراک", "نان آش غذا خوراک گوشت شیر ماست دوغ پنیر کره روغن تخم‌مرغ شکر قند نمک ادویه حلوا شیرینی چای آبگوشت کشک خرما"),
+    ("home", "House and tools", "خانه و ابزار", "خانه اتاق در دیوار سقف بام پنجره حیاط تنور اجاق دیگ کاسه بشقاب کوزه سبو مشک کیسه جوال طناب ریسمان بیل داس تبر چاقو کارد سوزن نخ فرش قالی گلیم لحاف بالش گهواره چراغ کلید قفل جارو غربال الک آسیاب"),
+    ("clothes", "Clothes", "پوشاک", "لباس پیراهن شلوار کفش کلاه چادر روسری دستمال جوراب کمربند قبا عبا"),
+    ("nature", "Land, water, sky", "زمین و آسمان", "آب زمین خاک سنگ کوه تپه دره رود رودخانه چشمه چاه دریا باران برف تگرگ باد ابر آسمان خورشید آفتاب ماه ستاره آتش دود گرد غبار گل‌ولای سیل جنگل بیابان صحرا دشت مزرعه باغ راه جاده"),
+    ("time", "Time", "زمان", "روز شب صبح ظهر عصر غروب سحر امروز دیروز فردا پس‌فردا سال ماه هفته بهار تابستان پاییز زمستان وقت"),
+    ("qualities", "Qualities and colours", "ویژگی‌ها و رنگ‌ها", "سرخ قرمز سیاه سفید زرد سبز آبی کبود رنگ بزرگ کوچک دراز کوتاه بلند پهن باریک کلفت نازک تلخ شور شیرین ترش گرم سرد داغ خشک تر خیس نو کهنه پیر جوان خوب بد زیبا زشت چاق لاغر کج راست تیز کند سنگین سبک"),
+]
+VERB = re.compile(r"(دن|تن|یدن)$")
+
+def mid(key):
+    return hashlib.md5(key.encode("utf8")).hexdigest()[:10]
+
+def category(key):
+    words = key.split()
+    for cid, _, _, kw in CATS:
+        if any(w in kw.split() for w in words):
+            return cid
+    if words and VERB.search(words[-1]):
+        return "actions"
+    return "other"
+
+def places():
+    geo = {}
+    with zipfile.ZipFile("raw/geonames-IR.zip") as z:
+        for line in io.TextIOWrapper(z.open("IR.txt"), encoding="utf8"):
+            c = line.split("\t")
+            geo[c[0]] = (round(float(c[4]), 4), round(float(c[5]), 4))
+    out = {}
+    for r in csv.DictReader(open("data/dialect-places.csv", encoding="utf8")):
+        lat, lon = geo.get(r["geonames_id"], (None, None))
+        out[r["dialect"]] = dict(place=r["place_label"], lat=lat, lon=lon, precision=r["precision"],
+                                 geonames=r["geonames_id"], note=r["note"])
+    return out
+
+def main():
+    meta = {r["file"]: r for r in csv.DictReader(open("data/dialect-books.csv", encoding="utf8"))}
+    pl = places()
+    meanings = collections.defaultdict(list)
+    dialects, steps = [], []
+    for key, (label, which, ff, mf, mode, sw) in BOOKS.items():
+        src = key.split("/")[0]
+        book = src.replace("-opus", "")
+        rows = list(csv.DictReader(open("raw/dialects/words-%s.csv" % src, encoding="utf8")))
+        if which:
+            rows = [r for r in rows if r.get("form_on_line") == which]
+        kept = 0
+        seen = set()
+        for r in rows:
+            form = (r.get(ff) or "").strip()
+            if len(form) < 2 or not re.search(r"[A-Za-z؀-ۿ]", form):
+                continue
+            cl = D.clauses(r.get(mf))
+            if not cl:
+                continue
+            k = re.sub(r"\s+", " ", D.norm_fa(cl[0])).strip()
+            if mode == "start":
+                k = " ".join(k.split()[:-1]) or k
+            if not k or (k, form) in seen:
+                continue
+            seen.add((k, form))
+            script = D.script_of(r, sw) if sw else (r.get("persian_form") or "")
+            if src.endswith("-opus"):
+                check = "image"
+            elif sw and D.agree(D.norm_lat(form), script):
+                check = "both"
+            else:
+                check = "ocr"
+            words = k.split()
+            note = k if len(words) > 5 else ""
+            k = " ".join(words[:5])
+            meanings[k].append(dict(d=label, f=form, s=(script or "").strip(), b=book,
+                                    p=r.get("printed_page") or "", pp=r.get("pdf_page") or "",
+                                    c=check, n=note))
+            kept += 1
+        dialects.append(dict(id=label, book=book, title=meta.get(book, {}).get("title", ""),
+                             author=meta.get(book, {}).get("author", ""), year=meta.get(book, {}).get("year", ""),
+                             entries=kept, **pl.get(label, {})))
+        steps.append((label, book, len(rows), kept))
+
+    os.makedirs("data/glossary/m", exist_ok=True)
+    for f in os.listdir("data/glossary/m"):
+        os.remove(os.path.join("data/glossary/m", f))
+    shards = collections.defaultdict(dict)
+    index = []
+    dix = {d["id"]: n for n, d in enumerate(dialects)}
+    for k, forms in meanings.items():
+        i = mid(k)
+        nd = len({x["d"] for x in forms})
+        shards[i[:2]][i] = dict(fa=k, cat=category(k), forms=forms)
+        index.append([i, k, category(k), nd, len(forms), sorted({dix[x["d"]] for x in forms})])
+    index.sort(key=lambda x: (-x[3], -x[4], x[1]))
+    for s, d in shards.items():
+        json.dump(d, open("data/glossary/m/%s.json" % s, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    cats = [dict(id=c[0], en=c[1], fa=c[2]) for c in CATS] + [dict(id="actions", en="Actions", fa="کارها"),
+                                                              dict(id="other", en="Other", fa="دیگر")]
+    json.dump(dict(dialects=dialects, categories=cats, meanings=index), open("data/glossary/index.json", "w", encoding="utf8"),
+              ensure_ascii=False, separators=(",", ":"))
+    with open("data/glossary.steps.tsv", "w", encoding="utf8") as f:
+        f.write("dialect\tbook\trows_read\tforms_kept\n")
+        for s in steps:
+            f.write("\t".join(map(str, s)) + "\n")
+    c = collections.Counter(x[2] for x in index)
+    print("%d meanings, %d forms, %d dialects; shared by 2+ dialects: %d" % (
+        len(index), sum(x[4] for x in index), len(dialects), sum(1 for x in index if x[3] > 1)))
+    print(dict(c))
+
+if __name__ == "__main__":
+    main()

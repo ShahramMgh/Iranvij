@@ -1,0 +1,14 @@
+dialect,book,place_label,geonames_id,precision,note
+Jiroft and Kahnuj,jiroft-kahnuj,Jiroft,6925362,town,the book covers Jiroft and Kahnuj; point at Jiroft
+Gurkani,gurkani,Bayegan (Firuzabad),141034,village,
+Davani,davani,Davan (Kazerun),137134,village,
+Zarqani,zarqan,Zarqan,111327,town,
+Bakhtiari (Chaharlang),bakhtiari-chaharlang,Shahr-e Kord,115770,approximate,"Chaharlang is a tribal division, not a town; point at the province centre, to check"
+Kazeruni,kazeruni,Kazerun,128321,town,
+Borujerdi,borujerdi,Borujerd,140044,town,
+Gavkoshki,gavkoshk,Gavkoshk,,unknown,"place not found in GeoNames; location to check"
+Boyer-Ahmadi Luri,boyerahmad,Yasuj,66093,approximate,"Boyer-Ahmad is a region; point at Yasuj, to check"
+Kalhori Kurdish,kalhori,Eslamabad-e Gharb,135175,approximate,"Kalhor is a tribal area; point at Eslamabad-e Gharb, to check"
+Liravi,liravi-deylam,Bandar-e Deylam,141676,town,
+Bushehri,liravi-deylam,Bushehr,139817,town,
+Aligudarzi,aligudarz,Aligudarz,143921,town,
