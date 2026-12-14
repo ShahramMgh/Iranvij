@@ -151,3 +151,4 @@
 .gl-suggest span,.gl-suggest small,.gl-suggest-none{color:#5d6475}
 .gl-search{z-index:40}.el-hero:has(.gl-search){z-index:30}
 .gd-close{grid-template-columns:9rem minmax(0,1fr) 2.6rem}.gd-close i{max-width:100%}
+.gl-mapnote{max-width:72ch;margin:0 0 .8rem;padding:.6rem .85rem;border-left:3px solid var(--turq,#2a8a7a);background:rgba(42,138,122,.07);color:var(--muted,#5d6475);font-size:.88rem;line-height:1.55}
