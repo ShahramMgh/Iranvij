@@ -120,6 +120,8 @@ def main(books):
                 continue
             if b == "qasran":                      # two readers wrote the book's open a as Greek α and as IPA ɑ
                 r["form"], r["latin"] = r["form"].replace("α", "ɑ"), r["latin"].replace("α", "ɑ")
+            if b == "hazaragi" and not str(r.get("printed_page") or "").strip():
+                r["printed_page"] = str(int(r["pdf_page"]) - 14)   # the handwritten number is missing on some pages; pdf - 14 throughout
             if b == "kurdish-mahabad":             # the book prints plain j for ج (caron only on š č ž); one reader wrote ǰ
                 r["form"], r["latin"] = r["form"].replace("ǰ", "j"), r["latin"].replace("ǰ", "j")
             rows.append(r)
