@@ -34,8 +34,9 @@ import dialect_concepts as D
 
 BOOKS = dict(D.BOOKS)
 BOOKS["aligudarz"] = ("Aligudarzi", None, "dialect_word", "gloss", "exact", None)
-BOOKS["rabor"] = ("Rabori", None, "latin", "gloss", "exact", "persian_headword")
-BOOKS["baft"] = ("Bafti", None, "latin", "gloss", "exact", "persian_headword")
+BOOKS["rabor-opus"] = ("Rabori", None, "form", "gloss", "exact", "persian_form")
+BOOKS["gughar-opus"] = ("Gughari", None, "form", "gloss", "exact", "persian_form")
+BOOKS["baft-opus"] = ("Bafti", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
 
 CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)

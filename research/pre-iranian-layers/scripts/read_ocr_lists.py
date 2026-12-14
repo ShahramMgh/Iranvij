@@ -9,7 +9,7 @@ import csv, re, sys
 
 FA = r"[؀-ۿ‌]"
 ENGLISH = set("a an of the thee and or is in on to it at as be by we he she me my no so do go up us if cure yell afk off all are was his her its our you not for but can may way say see sea one two own new old out who why how any".split())
-RANGES = {"rabor": [(34, 223), (239, 245), (261, 269)], "baft": [(18, 258)]}
+RANGES = {"isfahan": [(9, 170)], "rabor": [(34, 223), (239, 245), (261, 269)], "baft": [(18, 258)]}
 
 def pages(book):
     cur, buf = None, []
@@ -59,7 +59,17 @@ def baft(lines, p):
         if lat and gl:
             yield lat, m.group(1).strip(), gl
 
-READ = {"rabor": rabor, "baft": baft}
+def isfahan(lines, p):
+    ls = [l for l in lines if l.strip()]
+    for i, l in enumerate(ls):
+        m = re.match(r"^\s*(%s+(?:\s%s+){0,2})\s+([A-Za-z][A-Za-z\-' ]*?)\s*(?:-\s*(.*))?$" % (FA, FA), l)
+        if not m: continue
+        rest = m.group(3) or (ls[i + 1] if i + 1 < len(ls) and not re.search("[A-Za-z]", ls[i + 1]) else "")
+        lat, gl = clean_lat(m.group(2).replace("-", " ")), meaning(rest)
+        if lat and gl:
+            yield lat, m.group(1).strip(), gl
+
+READ = {"isfahan": isfahan, "rabor": rabor, "baft": baft}
 for book in sys.argv[1:]:
     out, seen = [], set()
     for p, lines in pages(book):

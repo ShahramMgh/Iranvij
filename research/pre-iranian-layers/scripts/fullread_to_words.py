@@ -72,15 +72,31 @@ def liravi(book):
                     if lat:
                         yield p, dict(latin_printed=lat, persian_form=fa, gloss=c[1].strip(), form_on_line=on)
 
-READERS = {"kazeruni": kazeruni, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+def tsv4(book):
+    """READING-RULES.md format: latin, persian_script, meaning, printed_page."""
+    for p, t in pages(book):
+        for l in t.splitlines():
+            c = (l.split("\t") + ["", "", "", ""])[:4]
+            if l.startswith("#") or not c[2].strip() or not (c[0].strip() or c[1].strip()):
+                continue
+            g = re.sub(r"^مت\s*[:：]\s*", "", c[2].strip())                  # 'مت:' = synonym of
+            m = re.match(r"^\[([^\]]+)\][.،:]?\s*(.*)$", g)        # '[standard Persian]. gloss'
+            if m:
+                g = m.group(2).strip() or m.group(1).strip()
+            yield p, dict(latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
+                          printed_page=c[3].strip())
+
+READERS = {"kazeruni": kazeruni, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
 def main(books):
     for b in books:
         off, rows = offset(b), []
         for p, r in READERS[b](b):
-            r.update(latin=fix_lat(r["latin_printed"]), pdf_page=p, printed_page=p - off if off else "")
+            r.update(latin=fix_lat(r["latin_printed"]), pdf_page=p,
+                     printed_page=r.get("printed_page") or (p - off if off else ""))
+            r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
             rows.append(r)
-        cols = ["latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
+        cols = ["form", "latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
         with open("raw/dialects/words-%s-opus.csv" % b, "w", newline="", encoding="utf8") as f:
             w = csv.DictWriter(f, fieldnames=cols, restval=""); w.writeheader(); w.writerows(rows)
         print("%s: %d rows" % (b, len(rows)))

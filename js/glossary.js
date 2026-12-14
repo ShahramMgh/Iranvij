@@ -46,7 +46,7 @@
   function inN(n) { return n === 1 ? t("in1") : t("inN").replace("%n", num(n)); }
   function wordUrl(id) { return "glossary-word.html?m=" + id; }
   function dialUrl(name) { return "glossary-dialect.html?d=" + encodeURIComponent(name); }
-  var COLORS = ["#2f5d9e", "#c0612b", "#2a8a7a", "#8a3d8f", "#b38a1f", "#3d7a2f", "#a33a4a", "#4f6fbf", "#6b5a3a", "#1f7f9e", "#9e4f1f", "#5a3d9e", "#2f8a4f", "#b04a7a", "#4a7f7f"];
+  var COLORS = ["#2f5d9e", "#c0612b", "#2a8a7a", "#8a3d8f", "#b38a1f", "#3d7a2f", "#a33a4a", "#4f6fbf", "#6b5a3a", "#1f7f9e", "#9e4f1f", "#5a3d9e", "#2f8a4f", "#b04a7a", "#4a7f7f", "#7f6a1f", "#3a5f7f", "#8f3d3d", "#3d8f6a"];
   function col(i) { return COLORS[i % COLORS.length]; }
   // search normalisation: Arabic letters as Persian, no vowel marks, Latin without diacritics
   function fold(s) {
