@@ -106,7 +106,9 @@ def main(books):
             r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
             if b in FIRST_VARIANT:                 # 'a/b', 'a, b', 'a→b': show the first form (all stay in latin)
                 r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*").rstrip(":;").strip()
-            if b == "sabzevar":                    # the book prints the glottal stop as a plain '?'
+            if b == "kelardasht":                  # 'ba - xen - ess - an' -> 'ba-xen-ess-an'; the book prints the glottal stop as '?'
+                r["form"] = re.sub(r"\s*-\s*", "-", r["form"]).replace("?", "ʔ")
+            if b in ("sabzevar", "esfarayen"):     # these books print the glottal stop as a plain "?"
                 r["form"] = r["form"].replace("?", "ʔ")
             if b == "raji" and "." in r["latin"]:   # '..-x' repeats the headword: show the script form
                 r["form"] = r["persian_form"]
