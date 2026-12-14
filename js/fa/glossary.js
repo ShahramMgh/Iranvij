@@ -18,6 +18,14 @@ window.FA_PAGES = window.FA_PAGES || {};
 });
 
   window.FA_PAGES["glossary"] = Object.assign({}, common, {
+    "Send us a dialect source": "سرچشمه‌ای گویشی برای ما بفرستید",
+    "Send a source": "فرستادن سرچشمه",
+    "Many dialects are still missing from the glossary, and some are disappearing with their last speakers. Any source on the local languages and dialects of the Iranian world helps.": "هنوز بسیاری از گویش‌ها در واژه‌نامه نیامده‌اند و برخی با آخرین گویندگانشان از میان می‌روند. هر سرچشمه‌ای دربارهٔ زبان‌ها و گویش‌های بومی جهان ایرانی یاری‌رسان است.",
+    "Dictionaries, word lists, books, theses and articles on a dialect.": "واژه‌نامه، فهرست واژه، کتاب، پایان‌نامه و جستار دربارهٔ یک گویش.",
+    "Scans or photos of pages, PDFs, typed or handwritten notes: any form is welcome.": "اسکن یا عکس برگ‌ها، PDF، یادداشت‌های تایپی یا دست‌نویس: هر گونه‌ای پذیرفته است.",
+    "We read the pages with AI and add the words, each with its source and page, so anyone can check it. We publish the words only, never the full text.": "برگ‌ها را با هوش مصنوعی می‌خوانیم و واژه‌ها را با سرچشمه و شمارهٔ برگ می‌افزاییم تا هر کس بتواند آن‌ها را بسنجد. تنها واژه‌ها را منتشر می‌کنیم، نه متن کامل را.",
+    "The glossary and the whole atlas are free for everyone, and will stay free forever.": "واژه‌نامه و همهٔ این اطلس برای همه رایگان است و همیشه رایگان خواهد ماند.",
+    "Send a source on GitHub": "‏<a class=\"cta ghost\" href=\"https://github.com/ShahramMgh/Iranvij/issues/new?title=Dialect%20source%3A%20\">فرستادن سرچشمه در گیت‌هاب</a>",
     "Glossary of Iran's dialects Look up a word and see how it is said across Iran": "واژه‌نامهٔ گویش‌های ایران <span>واژه‌ای را بجویید و ببینید در سراسر ایران چگونه گفته می‌شود</span>",
     "Word of the day": "واژهٔ روز", "Themes": "دسته‌ها", "Browse everything": "همهٔ واژه‌ها", "How the words were read": "واژه‌ها چگونه خوانده شده‌اند",
     "What you will find": "در اینجا چه می‌یابید",
