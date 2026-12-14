@@ -120,6 +120,8 @@ def main(books):
                 continue
             if b == "qasran":                      # two readers wrote the book's open a as Greek α and as IPA ɑ
                 r["form"], r["latin"] = r["form"].replace("α", "ɑ"), r["latin"].replace("α", "ɑ")
+            if b == "kurdish-mahabad":             # the book prints plain j for ج (caron only on š č ž); one reader wrote ǰ
+                r["form"], r["latin"] = r["form"].replace("ǰ", "j"), r["latin"].replace("ǰ", "j")
             rows.append(r)
         cols = ["form", "latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
         with open("raw/dialects/words-%s-opus.csv" % b, "w", newline="", encoding="utf8") as f:
