@@ -46,6 +46,7 @@ BOOKS["kashan-mahallat-opus/zar"] = ("Zari (Raji)", "zar", "form", "gloss", "exa
 BOOKS["kashan-mahallat-opus/meymeh"] = ("Meymei (Raji)", "meymeh", "form", "gloss", "exact", "persian_form")
 BOOKS["isfahan-opus"] = ("Isfahani", None, "form", "gloss", "exact", "persian_form")
 BOOKS["khur-opus"] = ("Khuri", None, "form", "gloss", "exact", "persian_form")
+BOOKS["qaen-opus"] = ("Qaeni", None, "form", "gloss", "exact", "persian_form")
 BOOKS["gughar-opus"] = ("Gughari", None, "form", "gloss", "exact", "persian_form")
 BOOKS["baft-opus"] = ("Bafti", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
