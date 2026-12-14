@@ -111,7 +111,7 @@
     /* static pages: one discussion per page, placed before the footer */
     var go = function () {
       var page = (location.pathname.split("/").pop() || "index.html").replace(/\.html?$/, "") || "index";
-      var id = new URLSearchParams(location.search).get("id");   // template pages (belief.html?id=…): one discussion per item
+      var qp = new URLSearchParams(location.search), id = qp.get("id") || qp.get("w") || qp.get("root");   // template pages (belief.html?id=…, etymology-word.html?w=…): one discussion per item
       if (id) page += ":" + id;
       var foot = document.querySelector("body > footer");
       var wrap = document.createElement("div"); wrap.className = "wrap hvd-wrap";
