@@ -49,6 +49,12 @@ BOOKS["khur-opus"] = ("Khuri", None, "form", "gloss", "exact", "persian_form")
 BOOKS["qaen-opus"] = ("Qaeni", None, "form", "gloss", "exact", "persian_form")
 BOOKS["gughar-opus"] = ("Gughari", None, "form", "gloss", "exact", "persian_form")
 BOOKS["baft-opus"] = ("Bafti", None, "form", "gloss", "exact", "persian_form")
+BOOKS["sari-opus"] = ("Sari (Mazandarani)", None, "form", "gloss", "exact", "persian_form")
+BOOKS["mazandarani-wordlist-opus"] = ("Mazandarani", None, "form", "gloss", "exact", "persian_form")
+BOOKS["qasran-opus"] = ("Qasrani", None, "form", "gloss", "exact", "persian_form")
+BOOKS["kurdish-mahabad-opus"] = ("Kurdish (Mahabad)", None, "form", "gloss", "exact", "persian_form")
+BOOKS["raji-opus"] = ("Raji (Hanjan)", None, "form", "gloss", "exact", "persian_form")
+BOOKS["sabzevar-opus"] = ("Sabzevari", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
 
 CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)
@@ -119,6 +125,8 @@ def main():
     for key, (label, which, ff, mf, mode, sw) in BOOKS.items():
         src = key.split("/")[0]
         book = src.replace("-opus", "")
+        if not os.path.exists("raw/dialects/words-%s.csv" % src):   # a book still being read
+            print("skipped (no word list yet):", key); continue
         rows = list(csv.DictReader(open("raw/dialects/words-%s.csv" % src, encoding="utf8")))
         if which:
             rows = [r for r in rows if r.get("form_on_line") == which]

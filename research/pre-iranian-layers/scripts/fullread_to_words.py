@@ -91,7 +91,9 @@ def tsv4(book):
             yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+
+FIRST_VARIANT = {"sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
 
 def main(books):
     for b in books:
@@ -100,6 +102,8 @@ def main(books):
             r.update(latin=fix_lat(r["latin_printed"]), pdf_page=p,
                      printed_page=r.get("printed_page") or (p - off if off else ""))
             r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
+            if b in FIRST_VARIANT:                 # 'a/b', 'a, b', 'a→b': show the first form (all stay in latin)
+                r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip()
             rows.append(r)
         cols = ["form", "latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
         with open("raw/dialects/words-%s-opus.csv" % b, "w", newline="", encoding="utf8") as f:
