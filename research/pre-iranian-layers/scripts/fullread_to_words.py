@@ -89,7 +89,7 @@ def tsv4(book):
             yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
 def main(books):
     for b in books:
