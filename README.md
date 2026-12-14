@@ -6,7 +6,7 @@
 
 **یادگار ایران: اطلسی از صد هزار سال تاریخ فلات ایران، جای به جای، به فارسی و انگلیسی.**
 
-[**Open the atlas →**](https://iranvij.satrap.cloud/explore.html) &nbsp;·&nbsp; [Home](https://iranvij.satrap.cloud/) &nbsp;·&nbsp; [Beliefs of Iran](https://iranvij.satrap.cloud/beliefs.html) &nbsp;·&nbsp; [Open data API](https://iranvij.satrap.cloud/api.html) &nbsp;·&nbsp; [نسخهٔ فارسی](https://iranvij.satrap.cloud/?lang=fa)
+[**Open the atlas →**](https://iranvij.satrap.cloud/explore.html) &nbsp;·&nbsp; [Home](https://iranvij.satrap.cloud/) &nbsp;·&nbsp; [Beliefs of Iran](https://iranvij.satrap.cloud/beliefs.html) &nbsp;·&nbsp; [Dialect glossary](https://iranvij.satrap.cloud/glossary.html) &nbsp;·&nbsp; [Open data API](https://iranvij.satrap.cloud/api.html) &nbsp;·&nbsp; [نسخهٔ فارسی](https://iranvij.satrap.cloud/?lang=fa)
 
 [![Live site](https://img.shields.io/badge/live-iranvij.satrap.cloud-1f3a8a)](https://iranvij.satrap.cloud)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-2a9d8f)](LICENSE)
@@ -29,6 +29,7 @@ an article, pictures and the sources it rests on.
 | **47 dynasties** | from Elam to the Pahlavis, with king lists, maps, coins and family trees |
 | **56 peoples and languages** | the Iranian and neighbouring peoples of the plateau |
 | **14 beliefs** | from prehistoric ritual to the faiths born in modern Iran |
+| **42 dialects, 32,152 meanings** | the dialect glossary: 57,023 words from dialect books, each with its book and page |
 | **1,103 pictures** | from Wikimedia Commons, each credited with its author and licence |
 | **Two languages** | every page in English and in Persian (right to left) |
 
@@ -57,6 +58,21 @@ born in modern Iran. For each it says first what we know it from, and then what 
 
 <img src="docs/screenshots/beliefs.jpg" alt="Beliefs of Iran: a time chart with one coloured bar per belief, from prehistoric ritual to the present" width="100%">
 
+### Compare a word across Iran's dialects
+
+The [dialect glossary](https://iranvij.satrap.cloud/glossary.html) groups the words of 42 local dialects by meaning,
+read from published dialect books: look up a Persian word and see how it is said from Mazandaran to Kerman, on a map.
+Every form names its book and page, and says how it was read (from the page image, or by OCR and how far that was
+checked). Each dialect has its own page with its place, its book and all its words.
+
+<img src="docs/screenshots/glossary.jpg" alt="A glossary word page: the Persian word for sister, خواهر, and its form in thirty dialects, each labelled with the dialect's name" width="100%">
+
+The glossary comes out of the atlas's [research projects](https://iranvij.satrap.cloud/research.html), which are
+done in the open with their methods and progress published:
+[Dialects of Iran](https://iranvij.satrap.cloud/dialects.html), the vocabulary of the local dialects compared
+across regions, and [Before the Iranian languages](https://iranvij.satrap.cloud/pre-iranian-layers.html), a search,
+tested against chance, for words and place names older than the Iranian languages.
+
 ### Also inside
 
 - **Guided tours** through periods and themes.
@@ -80,14 +96,16 @@ born in modern Iran. For each it says first what we know it from, and then what 
 
 یادگار ایران اطلسی سرچشمه‌دار است، ساخته از یافته‌های باستان‌شناسی، سنگ‌نبشته‌ها و نوشته‌های نویسندگان کهن.
 پادشاهی‌ها را سال به سال بر نقشه دنبال کنید و هر جایگاه، فرمانروا یا رویداد را با داستان، تصویرها و
-سرچشمه‌هایش بگشایید. همهٔ صفحه‌ها به فارسی نیز هستند: [یادگار ایران به فارسی](https://iranvij.satrap.cloud/?lang=fa).
+سرچشمه‌هایش بگشایید. [واژه‌نامهٔ گویش‌ها](https://iranvij.satrap.cloud/glossary.html?lang=fa) هر واژه را در ۴۲ گویش ایرانی، با کتاب و برگ سرچشمه‌اش، کنار هم می‌گذارد.
+همهٔ صفحه‌ها به فارسی نیز هستند: [یادگار ایران به فارسی](https://iranvij.satrap.cloud/?lang=fa).
 
 </div>
 
 ## Open data API
 
 Everything in the atlas is also available as JSON, free, with no key: entries with their articles, sources and
-pictures, dynasties with their rulers, beliefs and peoples, in English and Persian.
+pictures, dynasties with their rulers, beliefs and peoples, in English and Persian; and the dialect glossary, by
+dialect and by meaning, with a search by Persian meaning or by word.
 **Documentation and a live tester: [iranvij.satrap.cloud/api.html](https://iranvij.satrap.cloud/api.html).**
 
 ```sh
@@ -155,8 +173,15 @@ js/enrich.js                                 article text, pictures, sources, re
 js/beliefs.js, peoples.js, dynasties.js, …   topic data
 js/credits.js                                picture authors and licences (generated)
 js/fa/                                       Persian versions of all content
+glossary.html, glossary-word.html,           the dialect glossary: js/glossary.js, css/glossary.css; it reads
+  glossary-dialect.html                      research/pre-iranian-layers/data/glossary/
+research.html, dialects.html,                the research pages
+  pre-iranian-layers.html
+research/pre-iranian-layers/                 the research project: data, scripts (scripts/build_glossary.py builds
+                                             the glossary) and its own README; book scans and OCR stay out of git
+api.html                                     the open data API's documentation and console
 js/app.js, fullpage.js, …                    the application
-tools/                                       data check, entry-page builder and helper scripts
+tools/                                       data check, entry-page builder, API builder and server, helper scripts
 deploy/                                      server scripts (see below)
 docs/                                        roadmap, fact-check notes, screenshots
 ```
@@ -178,7 +203,7 @@ copies the files to https://iranvij.satrap.cloud (see `deploy/deploy.sh`). Work 
 
 On each deploy the server also builds a static page for every entry, in English and Persian, with a sitemap
 (`tools/build-pages.js`; `a/<id>.html`), so that search engines and link previews can find each article,
-and the API's JSON files (`tools/build-api.js`; `api/v1/`). The live part of the API runs in its own container
+and the API's JSON files (`tools/build-api.js`; `api/v1/`, about 34,000 files with one per glossary meaning). The live part of the API runs in its own container
 (`deploy/api-container.sh`) and reloads the data by itself after each deploy.
 Pictures are served through a cache on the server (`/img/`, see `deploy/site-iranvij.conf`), with Wikimedia Commons
 as the fallback. Once a week the server checks that every picture still exists on Commons
@@ -190,6 +215,8 @@ as the fallback. Once a week the server checks that every picture still exists o
 - **Texts and data** (entries, articles, translations and the other content in `js/data.js`, `js/enrich.js`,
   `js/fa/` and the topic data files): [CC BY-NC-SA 4.0](LICENSE-CONTENT.md). You may share and adapt them for
   non-commercial use, with credit, under the same licence.
+- **Glossary words** are quoted from the published dialect books named with each word, with the page; please cite
+  them the same way.
 - **Pictures** are shown from Wikimedia Commons and keep their own licences; each is credited where it appears.
   The pictures inside the screenshots in `docs/screenshots/` keep their licences too.
 - Map tiles © OpenStreetMap contributors and Esri. Historical borders from the

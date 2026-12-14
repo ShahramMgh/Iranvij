@@ -93,9 +93,9 @@ def tsv4(book):
             yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "khansari": tsv4, "kelardasht": tsv4, "taleshi-khoshabar": tsv4, "esfarayen": tsv4, "kavir": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "khansari": tsv4, "kelardasht": tsv4, "taleshi-khoshabar": tsv4, "esfarayen": tsv4, "kavir": tsv4, "hazaragi": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
-FIRST_VARIANT = {"khansari", "kelardasht", "taleshi-khoshabar", "esfarayen", "kavir", "sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
+FIRST_VARIANT = {"hazaragi", "khansari", "kelardasht", "taleshi-khoshabar", "esfarayen", "kavir", "sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
 
 def main(books):
     for b in books:
@@ -120,6 +120,10 @@ def main(books):
                 continue
             if b == "qasran":                      # two readers wrote the book's open a as Greek α and as IPA ɑ
                 r["form"], r["latin"] = r["form"].replace("α", "ɑ"), r["latin"].replace("α", "ɑ")
+            if b == "hazaragi" and not str(r.get("printed_page") or "").strip():
+                r["printed_page"] = str(int(r["pdf_page"]) - 14)   # the handwritten number is missing on some pages; pdf - 14 throughout
+            if b == "kurdish-mahabad":             # the book prints plain j for ج (caron only on š č ž); one reader wrote ǰ
+                r["form"], r["latin"] = r["form"].replace("ǰ", "j"), r["latin"].replace("ǰ", "j")
             rows.append(r)
         cols = ["form", "latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
         with open("raw/dialects/words-%s-opus.csv" % b, "w", newline="", encoding="utf8") as f:

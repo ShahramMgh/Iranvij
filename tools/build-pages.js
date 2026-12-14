@@ -104,7 +104,7 @@ function shell(o) {
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
     '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
     '<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap" rel="stylesheet">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=2">\n</head>\n<body>\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=2">\n<script src="/js/to-top.js?v=1" defer></script>\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +
@@ -166,7 +166,9 @@ EV.forEach(v => { fs.writeFileSync(path.join(dir, v.id + ".html"), page(v, false
 fs.writeFileSync(path.join(dir, "index.html"), indexPage(false));
 fs.writeFileSync(path.join(dir, "index-fa.html"), indexPage(true));
 const today = new Date().toISOString().slice(0, 10);
+const BELIEF_IDS = (() => { const w = {}; new Function("window", fs.readFileSync(path.join(__dirname, "..", "js", "beliefs.js"), "utf8"))(w); return (w.BELIEFS || []).map(b => b.id); })();
 const urls = ["/", "/explore.html", "/beliefs.html", "/proto-elamite.html", "/proto-elamite-signlist.html", "/proto-elamite-tablets.html", "/elamite.html", "/languages.html", "/research.html", "/pre-iranian-layers.html", "/old-persian.html", "/avestan.html", "/parthian.html", "/middle-persian.html", "/bactrian.html", "/sogdian.html", "/khwarezmian.html", "/saka.html", "/api.html", "/a/", "/a/index-fa.html"]
+  .concat(BELIEF_IDS.map(id => "/belief.html?id=" + id))
   .concat(EV.flatMap(v => ["/a/" + v.id + ".html", "/a/" + v.id + "-fa.html"]));
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");

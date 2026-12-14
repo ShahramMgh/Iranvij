@@ -63,6 +63,7 @@ BOOKS["taleshi-khoshabar-opus/masal"] = ("Taleshi (Masal)", "masal", "form", "gl
 BOOKS["taleshi-khoshabar-opus/asalem"] = ("Taleshi (Asalem)", "asalem", "form", "gloss", "exact", "persian_form")
 BOOKS["esfarayen-opus"] = ("Esfarayeni", None, "form", "gloss", "exact", "persian_form")
 BOOKS["kavir-opus"] = ("Arani-Bidgoli", None, "form", "gloss", "exact", "persian_form")
+BOOKS["hazaragi-opus"] = ("Hazaragi", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
 
 CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)
@@ -94,13 +95,14 @@ def category(key):
 def places():
     geo, byname = {}, {}
     norm = lambda s: re.sub(r"[^a-z]", "", s.lower().replace("-e ", "").replace("-ye ", ""))
-    with zipfile.ZipFile("raw/geonames-IR.zip") as z:
-        for line in io.TextIOWrapper(z.open("IR.txt"), encoding="utf8"):
-            c = line.split("\t")
-            geo[c[0]] = (round(float(c[4]), 4), round(float(c[5]), 4))
-            if c[6] == "P":
-                for nm in {c[1], c[2]} | set(c[3].split(",")):
-                    byname.setdefault((norm(nm), c[10]), []).append((int(c[14] or 0), c[0], c[2]))
+    for cc in ("IR", "AF"):                       # Iran, and Afghanistan for Hazaragi
+        with zipfile.ZipFile("raw/geonames-%s.zip" % cc) as z:
+            for line in io.TextIOWrapper(z.open("%s.txt" % cc), encoding="utf8"):
+                c = line.split("\t")
+                geo[c[0]] = (round(float(c[4]), 4), round(float(c[5]), 4))
+                if c[6] == "P" and cc == "IR":
+                    for nm in {c[1], c[2]} | set(c[3].split(",")):
+                        byname.setdefault((norm(nm), c[10]), []).append((int(c[14] or 0), c[0], c[2]))
     areas = {}
     for r in csv.DictReader(open("data/dialect-areas.csv", encoding="utf8")):
         pts = []
@@ -142,6 +144,8 @@ def main():
         seen = set()
         for r in rows:
             form = re.sub("[\u200e\u200f\u202a-\u202e\ufeff]", "", r.get(ff) or "").strip()
+            # a plain ? is the glottal stop as OCR and some readers wrote it; [?] marks an unreadable letter
+            form = form.replace("[?]", "\0").replace("?", "ʔ").replace("\0", "[?]")
             if len(form) < 2 or not re.search(r"[A-Za-z؀-ۿ]", form):
                 continue
             cl = D.clauses(r.get(mf))
@@ -172,7 +176,7 @@ def main():
             if rv and rv["decision"] == "drop":
                 dropped += 1; continue
             if rv and rv["decision"] == "fix" and rv["new_form"].strip():
-                orig, form, check = form, rv["new_form"].strip(), "fixed"
+                orig, form, check = form, rv["new_form"].strip().replace("[?]", "\0").replace("?", "ʔ").replace("\0", "[?]"), "fixed"
             if rv and rv["decision"] == "doubt":
                 check = "doubt"
             meanings[k].append(dict(d=label, f=form, o=orig, s=re.sub("[\u200e\u200f]", "", script or "").strip(), b=book,
