@@ -1,0 +1,21 @@
+dialect	rows_read	misread_rows_left_out	plain_meanings	in_tree
+Jiroft and Kahnuj	1611	88	258	no
+Gurkani	515	0	502	yes
+Davani	5278	1207	1051	yes
+Zarqani	4268	778	901	yes
+Bakhtiari (Chaharlang)	3667	772	924	yes
+Kazeruni	190	60	32	no
+Borujerdi	2353	1051	1024	yes
+Gavkoshki	411	381	13	no
+Boyer-Ahmadi Luri	876	0	572	yes
+Kalhori Kurdish	865	0	522	yes
+Liravi	132	42	76	no
+Bushehri	190	57	92	no
+
+group	height_ldnd	bootstrap_support
+Boyer-Ahmadi Luri + Gurkani	0.420	1.00
+Bakhtiari (Chaharlang) + Borujerdi	0.508	0.89
+Bakhtiari (Chaharlang) + Borujerdi + Boyer-Ahmadi Luri + Gurkani	0.582	0.93
+Bakhtiari (Chaharlang) + Borujerdi + Boyer-Ahmadi Luri + Gurkani + Zarqani	0.677	0.78
+Bakhtiari (Chaharlang) + Borujerdi + Boyer-Ahmadi Luri + Davani + Gurkani + Zarqani	0.730	1.00
+Bakhtiari (Chaharlang) + Borujerdi + Boyer-Ahmadi Luri + Davani + Gurkani + Kalhori Kurdish + Zarqani	0.824	1.00

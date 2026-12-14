@@ -1,0 +1,21 @@
+villages (abadi) in Iran, census list	98100
+GISland points read	110588
+check: villages placed by both sources	6391
+check: median distance between the two (km)	0.33
+check: share within 2 km	92.6%
+villages in the seven south-western provinces	23541
+  Bushehr	865
+  Chaharmahal and Bakhtiari	983
+  Fars	8377
+  Ilam	1134
+  Khuzestan	6433
+  Kohgiluyeh and Boyer-Ahmad	2269
+  Lorestan	3480
+  kind: village	22831
+  kind: block (farm, unit)	710
+  with another name in parentheses	115
+  distinct names	20424
+coordinates: GeoNames, same name	8067
+coordinates: GISland, same name near its rural district	6112
+coordinates: several GeoNames matches	1088
+coordinates: none	8274

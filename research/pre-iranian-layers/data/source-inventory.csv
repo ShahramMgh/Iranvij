@@ -1,0 +1,73 @@
+id,stream,source,gives,url,checked,licence,usable,notes
+S01,elamite,"Hinz & Koch, Elamisches Wörterbuch (1987)",The standard Elamite dictionary,,no,"© 1987, DAI / Reimer",no,No legal online edition. archive.org uploads are unauthorised and are not used.
+S02,elamite,"Hallock 1969, Persepolis Fortification Tablets (OIP 92)","About 2,100 texts; chapter V glossary of Achaemenid Elamite, with geographical names tagged",https://isac.uchicago.edu/publications/persepolis-fortification-tablets,yes,CC BY-NC-ND 4.0; ISAC terms forbid AI training or AI datasets without written permission,partly,The best legal Elamite source online. Private extraction allowed; release only identifiers and derived scores.
+S03,elamite,"Cameron, Persepolis Treasury Tablets (OIP 65)",Treasury texts,https://isac.uchicago.edu/publications/persepolis-treasury-tablets,yes,CC BY-NC-ND 4.0; ISAC terms as above,partly,Same limits as OIP 92.
+S04,elamite,"DCCET: Digital Corpus of Cuneiform Elamite Transliterations (van den Bold, Schmutz, Mäder 2018)","Transliterations of non-Achaemenid cuneiform Elamite (about 18,000 words), including Vallat's place-name and river-name lists",https://center-for-decipherment.ch/journal/2018_01__Van-den-Bold-et-al__Digital-Corpus-of-Cuneiform-Elamite-Transliterations.pdf,yes,No licence stated; published for automated processing,yes,"Forms only, no meanings. Ask before redistributing."
+S05,elamite,"CEPOAT Murcia, Elamite glossaries",Spanish-glossed basic and royal-inscription vocabulary,https://www.um.es/cepoat/elamita/?page_id=71,yes,© 2014 CEPOAT; no reuse licence,partly,Lookup only.
+S06,elamite,"Tavernier 2007, Iranica in the Achaemenid Period",Old Iranian names and loans in Elamite and other languages,,no,© Peeters,no,archive.org copy is unauthorised and is not used.
+S07,elamite,"Tavernier 2011, Iranians in Neo-Elamite Texts","Neo-Elamite Iranica, including place names and sound correspondences",https://research.dial.uclouvain.be/bitstreams/46302ada-018c-4c00-98a6-55b051b51100/download,yes,© Eisenbrauns; author's repository copy,partly,Read and cite; useful for reading weights.
+S08,elamite,ARIo (Oracc): Achaemenid Royal Inscriptions,"Lemmatised royal inscriptions, including Elamite versions",https://oracc.museum.upenn.edu/ario/,no,Oracc default CC BY-SA (to confirm),partly,Site refused connection on 9 Dec 2026; recheck.
+S09,pfa-places,PFA project in OCHRE,Draft editions of unpublished Persepolis texts and seals,https://ochre.lib.uchicago.edu/ochre/termsOfUse.html,yes,"Proprietary; no copying, no export",no,"Viewing only, unless the project grants permission."
+S10,pfa-places,"Hallock 1969, glossary (chapter V)","All Persepolis place names in the 1969 corpus, with text references",https://isac.uchicago.edu/publications/persepolis-fortification-tablets,yes,CC BY-NC-ND 4.0,partly,The only legal online list of Persepolis place names. No coordinates.
+S11,pfa-places,Pleiades,Gazetteer of ancient places with coordinates; 336 places in south-western Iran,https://pleiades.stoa.org/downloads,yes,CC BY 3.0,yes,Few names found only in the Persepolis archive.
+S12,pfa-places,ToposText,"About 8,150 places with ancient references, mostly Greek",https://topostext.org/,yes,All rights reserved,partly,Lookup only; coverage of Persia unconfirmed.
+S13,pfa-places,CDLI,"Catalogue and transliterations; 2,581 entries for Persepolis",https://cdli.earth/,yes,Text free to copy with credit; images non-commercial,yes,Bulk data at github.com/cdli-gh/data.
+S14,mesopotamian,"Chicago Assyrian Dictionary (CAD), all volumes",Akkadian lexicon,https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-2-b,yes,CC BY-NC-ND 4.0; ISAC AI terms,partly,PDF; needs parsing. Release only identifiers and derived scores.
+S15,mesopotamian,Oracc glossaries,Lemmatised Akkadian and Sumerian glossaries,https://oracc.museum.upenn.edu/doc/about/licensing/,no,Default CC BY-SA (to confirm); some projects differ,partly,Site refused connection on 9 Dec 2026; recheck.
+S16,mesopotamian,"eBL, electronic Babylonian Library",Akkadian dictionary and fragments,https://www.ebl.lmu.de/dictionary,yes,Code MIT; no data licence found,partly,Lookup only.
+S17,mesopotamian,"Wiktionary (kaikki.org): Akkadian, Sumerian","About 2,247 and 3,170 senses",https://kaikki.org/dictionary/,yes,CC BY-SA 4.0,yes,Not authoritative; flagged.
+S18,aramaic,Comprehensive Aramaic Lexicon (CAL),"All Aramaic dialects, 9th c. BCE to 13th c. CE",https://cal.huc.edu/,yes,No licence stated; cite with date of search,partly,Manual lookup only.
+S19,aramaic,"Drower & Macuch, A Mandaic Dictionary (1963)",Mandaic lexicon,https://archive.org/details/mandaicdictionar0000drow,yes,Controlled lending only,partly,Read only; no extraction. No open Mandaic dictionary exists.
+S20,aramaic,"Jastrow (1903), via Sefaria",Jewish Babylonian and Palestinian Aramaic,https://github.com/Sefaria/Sefaria-Export,yes,Jastrow text public domain,yes,
+S21,aramaic,SEDRA,Syriac lexicon,https://sedra.bethmardutho.org/,yes,Licence not found,partly,
+S22,aramaic,"Wiktionary (kaikki.org): Aramaic, Syriac, Neo-Aramaic","3,235 / 8,412 / 12,102 senses",https://kaikki.org/dictionary/,yes,CC BY-SA 4.0,yes,Not authoritative; flagged.
+S23,kassite,"Balkan 1954, Kassitenstudien I",The main Kassite lexicon,,no,©,no,Not online.
+S24,kassite,"Pinches 1907, The Language of the Kassites",An early study,https://zenodo.org/records/1739110/files/article.pdf?download=1,yes,Public domain,partly,Outdated.
+S25,modern,Atlas of the Languages of Iran (ALI),Interactive dialect maps,https://iranatlas.net/,yes,No data licence; no download,no,Browsing only. Data release would need the editors' permission.
+S26,modern,IE-CoR (CLDF),"170 concepts with cognate sets and loans; 53 Indo-Iranian varieties incl. Bakhtiari, Lari, Delvari, Southern and Central Kurdish, Hawrami, Tati, Balochi, Kumzari",https://github.com/lexibank/iecor,yes,CC BY 4.0,yes,Uniform but basic vocabulary.
+S27,modern,ASJP (CLDF),"40-item lists for 399 Indo-Iranian varieties incl. Dezfuli, Lurestani, Laki, Bakhtiari, Larestani, Bashkardi, Bushehri, Shirazi, Gilaki, Hawrami, Khuzestani Arabic",https://github.com/lexibank/asjp,yes,CC BY 4.0,yes,Too few items for the residue on its own; good for coverage and controls.
+S28,modern,NorthEuraLex (CLDF),"1,016 concepts; Persian, Northern Kurdish, Pashto, Ossetian",https://github.com/lexibank/northeuralex,yes,CC BY 4.0,yes,No south-western varieties beyond Persian.
+S29,modern,"Glottolog, WALS, Concepticon, Lexibank","Classification, typology, concept identifiers",https://concepticon.clld.org/,yes,CC BY 4.0,yes,
+S30,modern,"Belelli 2021, The Laki variety of Harsin: grammar, texts, lexicon",Full lexicon and texts,https://doi.org/10.20378/irb-51703,yes,CC BY 4.0,yes,The best open dialect lexicon of the target area found.
+S31,modern,"Mann, Kurdisch-persische Forschungen (1909–1910)",Texts and glossaries of Fars and Lur dialects,https://archive.org/details/bub_gb_9tFjAAAAMAAJ,yes,Public domain,yes,OCR needed; check which part the scan holds.
+S32,modern,"Mann & Hadank 1926, Mundarten von Khunsâr, Mahallât, Natänz, Nâyin, Samnân, Sîvänd, Sô-Kohrûd",Central Plateau and Semnani dialects (controls),https://archive.org/details/die-mundarten-von-khunsar-mahallat-natanz-nayin-samnan-sivand-und-so-kohrud,yes,Public domain (US),yes,OCR needed.
+S33,modern,"Lorimer 1922, Phonology of the Bakhtiari, Badakhshani and Madaglashti dialects",Bakhtiari phonology,https://archive.org/details/1922-phonology-of-bakhtiari-badakhshani-and-madaglashti-dialects-of-modern-persian-by-lorimer-s,yes,Public domain (US),yes,
+S34,modern,"Lorimer & Lorimer 1919, Persian Tales in Kermani and Bakhtiari",Texts,https://archive.org/details/persiantaleswrit0000unse,yes,Public domain,yes,
+S35,modern,"Wiktionary (kaikki.org): Persian, Kurdish, Talysh, Balochi, Mazandarani and others","Persian 17,651 words; Northern Kurdish 8,166 senses; Central Kurdish 1,730; Talysh 2,257",https://kaikki.org/dictionary/rawdata.html,yes,CC BY-SA 4.0,yes,Not authoritative; flagged.
+S36,modern,Manchester Database of Kurdish Dialects,Kurmanji and Sorani dialect vocabulary,https://kurdish.humanities.manchester.ac.uk/,yes,Terms not found,partly,Southern Kurdish and Laki coverage unconfirmed.
+S37,modern,Open-access journal articles with word lists,"Scattered word lists, e.g. Larestani; Iranian university journals",https://jlw.razi.ac.ir/,yes,"Mostly CC BY, per article",partly,Needs curation.
+S38,modern,"Dialect dictionaries: Izadpanah (Lori), Eqtedari (Larestani), Academy dialect series, MacKinnon (Dezfuli/Shushtari)",Dialect lexicons,,no,©,no,Not legally online.
+S39,modern,"ELAR, Endangered Languages Archive",Recorded deposits,https://www.elararchive.org/,yes,Per deposit,no,No deposits found for the target varieties.
+S40,etymology,"Cheung 2007, Etymological Dictionary of the Iranian Verb",Iranian verb etymologies,,no,© Brill (paywalled),no,
+S41,etymology,"Hasandoust, Etymological Dictionary of Persian",Persian etymologies,,no,©,no,Print only.
+S42,etymology,"MacKenzie 1971, Concise Pahlavi Dictionary",Middle Persian lexicon,,no,©,no,
+S43,etymology,MPCD: Middle Persian Corpus and Dictionary,"Corpus; dictionary of about 7,000 entries in progress",https://www.mpcorpus.org/,no,Open-access aim; terms not seen,partly,Blocked automated access on 9 Dec 2026; read manually.
+S44,etymology,"Bartholomae 1904, Altiranisches Wörterbuch",Old Iranian lexicon,https://archive.org/details/altiranischeswr00bartgoog,yes,Public domain,yes,OCR needed.
+S45,etymology,"Horn 1893, Grundriss der neupersischen Etymologie",Persian etymologies,https://archive.org/details/grundrissderneu00horngoog,no,Public domain,yes,Found by search; not yet opened. Old.
+S46,etymology,"Hübschmann 1895, Persische Studien",Persian etymologies,https://archive.org/details/persischestudie00hbgoog,no,Public domain,yes,Found by search; not yet opened. Old.
+S47,etymology,Encyclopaedia Iranica,"Articles, e.g. on the Dezfuli dialect",https://iranicaonline.org/,no,©,partly,Free to read in a browser; blocks automated access.
+S48,etymology,"Steingass 1892, Persian–English Dictionary",Persian lexicon,https://dsal.uchicago.edu/dictionaries/steingass/,yes,Public domain,yes,
+S49,contact,"Lane, Arabic–English Lexicon",Classical Arabic,https://archive.org/details/anarabicenglish00lanegoog,yes,Public domain,yes,Machine-readable text of mixed provenance.
+S50,contact,Wiktionary (kaikki.org): Arabic and dialects,"Arabic 256,920 senses; Gulf Arabic 1,039",https://kaikki.org/dictionary/,yes,CC BY-SA 4.0,yes,Not authoritative; flagged.
+S51,contact,Khuzestani Arabic,ASJP 40-item list only,https://asjp.clld.org/languages/ARABIC_KHUZESTANI,yes,CC BY 4.0,partly,No open Khuzestani Arabic lexicon exists.
+S52,contact,"Turkic: Wiktionary (Turkish, Azerbaijani, Ottoman, Khalaj); StarlingDB",Turkic vocabulary and etymologies,https://starlingdb.org/,yes,Wiktionary CC BY-SA; StarlingDB no licence,partly,Qashqai and Iranian Azeri poorly covered.
+S53,places,"GeoNames, Iran","254,984 records; 81,837 populated places",https://download.geonames.org/export/dump/IR.zip,yes,CC BY 4.0,yes,"Khuzestan 6,160; Fars 4,926; Kohgiluyeh and Boyer-Ahmad 2,418; Lorestan 4,021; Kermanshah 3,248; Ilam 979 populated places."
+S54,places,"OpenStreetMap, Iran extract",Settlements and features,https://download.geofabrik.de/asia/iran.html,yes,ODbL,yes,Share-alike applies to derived databases.
+S55,places,HDX administrative boundaries (cod-ab-irn),Province and county boundaries,https://data.humdata.org/dataset/cod-ab-irn,no,CC BY-IGO,yes,Found through the HDX API; page address not opened directly.
+S56,places,Statistical Centre of Iran settlement lists,Census village lists,https://www.amar.org.ir/,no,Unknown,no,Not reachable from outside Iran; coordinates unconfirmed.
+S57,places,Wikidata,Iranian settlements,https://query.wikidata.org/,yes,CC0,yes,
+S58,places,"US Army Map Service, Iraq and Iran 1:253,440 (from 1931)",Topographic sheets,https://maps.lib.utexas.edu/maps/ams/iraq_and_iran/,yes,Public domain (US government),yes,"20th century, not before 1900."
+S59,places,"MacGregor 1885, Gazetteer of Persia",Historical gazetteer,https://archive.org/details/in.ernet.dli.2015.109871,yes,Public domain,yes,OCR needed. Before 1900.
+S60,places,"Lorimer 1908, Gazetteer of the Persian Gulf, vol. II (geographical)",Historical gazetteer of the Gulf coast,https://archive.org/details/in.ernet.dli.2015.206964,yes,Public domain,yes,Coverage of Khuzestan to check.
+S61,places,"Adamec, Historical Gazetteer of Iran",Historical gazetteer,,no,© ADEVA,no,Not online.
+S62,places,"Razmara, Farhang-e joghrafiyai-ye Iran (1949–1953)",Village gazetteer,https://archive.org/details/05.krdstan-aylam-byjar-tvysrkan-sghz-snndj-shah-abad-ghsr-shyryn-krmanshah-mlayr,yes,Probably public domain; unconfirmed,partly,"Only volume 5 (Kurdistan, Ilam, Kermanshah) found."
+S63,places,"Dehkhoda, Loghatnameh",Dictionary with many village entries,https://dehkhoda.ut.ac.ir/,yes,© University of Tehran,partly,Lookup only.
+S64,places,David Rumsey Map Collection,Historical maps,https://www.davidrumsey.com/,yes,CC BY-NC-SA 3.0,yes,Non-commercial.
+S65,geography,"OpenITI: Istakhri, Ibn Hawqal, al-Maqdisi, Yaqut, Ibn al-Mustawfi",Machine-readable Arabic texts,https://github.com/OpenITI/RELEASE,yes,CC BY-NC-SA 4.0,yes,Non-commercial share-alike for derived text.
+S66,geography,"Le Strange 1905, The Lands of the Eastern Caliphate",Historical geography,https://archive.org/details/landsofeasternca00lest,yes,Public domain,yes,
+S67,geography,"Schwarz, Iran im Mittelalter nach den arabischen Geographen (from 1896)",Historical geography,https://archive.org/details/iranimmittelalt00schwgoog,no,Public domain,yes,Found by search; not yet opened.
+S68,geography,Bibliotheca Geographorum Arabicorum (de Goeje),Critical editions of the Arabic geographers,https://archive.org/details/bibliothecageogr03goej,no,Public domain,yes,Found by search; not yet opened.
+S69,literature,OpenAlex API,Literature metadata,https://api.openalex.org/works,yes,CC0,yes,
+S70,literature,Semantic Scholar API,Literature metadata,https://api.semanticscholar.org/,no,Free API key required,yes,Needs a key.
+S71,literature,"Lubotsky, The Indo-Iranian substratum",Substratum word list,https://scholarlypublications.universiteitleiden.nl/download/1887/2691/1?col=81522199570002711,yes,Open access,yes,
+S72,literature,"Anonby et al. 2019, overview of the Atlas of the Languages of Iran",Design and status of the atlas,,yes,CC BY-NC-ND,yes,Open PDF at Cambridge University Press (Iranian Studies).

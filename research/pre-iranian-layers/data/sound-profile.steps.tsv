@@ -1,0 +1,14 @@
+Elamite skeletons (2 classes or more)	412
+today's parts (2 classes or more)	22932
+test: held-out Elamite names score above held-out Iranian-root parts (AUC)	0.736
+test: held-out Elamite names score above held-out Semitic-root parts (AUC)	0.680
+unexplained, concentrated in the south-west: parts / sound more like the Elamite names than Iranian-root parts do (AUC)	84 / 0.498
+unexplained, concentrated in the south-west: share scoring above zero	32.1%
+unexplained, elsewhere or too few areas: parts / sound more like the Elamite names than Iranian-root parts do (AUC)	6649 / 0.545
+unexplained, elsewhere or too few areas: share scoring above zero	36.4%
+Semitic (Arabic) root: parts / sound more like the Elamite names than Iranian-root parts do (AUC)	3798 / 0.535
+Semitic (Arabic) root: share scoring above zero	37.0%
+other: parts / sound more like the Elamite names than Iranian-root parts do (AUC)	6014 / 0.530
+other: share scoring above zero	33.7%
+Iranian root: share scoring above zero	29.5%
+Elamite names (held out): share scoring above zero	65.5%

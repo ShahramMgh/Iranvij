@@ -1,0 +1,22 @@
+dialect_a,dialect_b,shared_meanings,ldn,ldnd
+Boyer-Ahmadi Luri,Gurkani,279,0.364,0.420
+Bakhtiari (Chaharlang),Borujerdi,95,0.438,0.508
+Bakhtiari (Chaharlang),Boyer-Ahmadi Luri,87,0.476,0.558
+Borujerdi,Boyer-Ahmadi Luri,130,0.499,0.572
+Borujerdi,Gurkani,134,0.528,0.597
+Bakhtiari (Chaharlang),Gurkani,78,0.518,0.601
+Borujerdi,Zarqani,65,0.543,0.610
+Gurkani,Zarqani,57,0.563,0.639
+Borujerdi,Davani,88,0.575,0.660
+Boyer-Ahmadi Luri,Davani,80,0.599,0.690
+Boyer-Ahmadi Luri,Zarqani,52,0.626,0.708
+Davani,Gurkani,80,0.631,0.714
+Bakhtiari (Chaharlang),Zarqani,60,0.664,0.751
+Boyer-Ahmadi Luri,Kalhori Kurdish,90,0.665,0.758
+Bakhtiari (Chaharlang),Davani,103,0.660,0.765
+Borujerdi,Kalhori Kurdish,80,0.688,0.783
+Bakhtiari (Chaharlang),Kalhori Kurdish,59,0.705,0.800
+Gurkani,Kalhori Kurdish,95,0.720,0.818
+Davani,Zarqani,63,0.717,0.821
+Davani,Kalhori Kurdish,74,0.762,0.882
+Kalhori Kurdish,Zarqani,47,0.799,0.904

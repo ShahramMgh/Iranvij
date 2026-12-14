@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before the Iranian languages — The Iranian Heritage</title>
+<meta name="description" content="An ongoing research project: a computational search, tested against chance, for words and place names older than the Iranian languages in western and south-western Iran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<link rel="stylesheet" href="css/lang.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=7">
+<link rel="stylesheet" href="css/tile.css?v=66">
+<script src="js/i18n.js?v=25"></script>
+<script src="js/research-table.js?v=4" defer></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/research-pre-iranian-layers.js?v=30"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+</head>
+<body>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#question">Question</a>
+      <a href="#method">Method</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#data-places">Data</a>
+      <a href="#data-parts">Analysis</a>
+      <a href="#next">Next</a>
+      <a href="#progress">Progress</a>
+      <a href="research.html">Research</a>
+      <a href="languages.html">Languages</a>
+      <a href="index.html">Home</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════ Hero ══════════════════════ -->
+<header class="el-hero">
+  <div class="el-hero-motif" aria-hidden="true"></div>
+  <div class="wrap">
+    <p><span class="rs-live">Ongoing research · started December 2026</span></p>
+    <h1 class="el-title">Before the Iranian languages
+      <span>A search for older words and place names in western and south-western Iran</span>
+    </h1>
+    <p class="el-lead">Before Iranian languages were spoken in Khuzestan, Fars and the Zagros, other peoples lived there: Elamites, and others known only from their names. Did any of their words survive, in local dialects or in the names of villages and rivers? This project looks for them with computational methods, and counts nothing as found unless it beats what chance alone would produce.</p>
+
+    <ol class="rs-track" aria-label="Phases of the project">
+      <li class="now"><b>0. Access</b><span>Sources and permissions</span><span class="rs-when">In progress</span></li>
+      <li><b>1–2. Trials</b><span>Time trials, simulation and power</span><span class="rs-when">Next</span></li>
+      <li><b>3. Preregistration</b><span>Rules frozen before results</span><span class="rs-when">Planned</span></li>
+      <li><b>4. Pilot</b><span>Persepolis place names</span><span class="rs-when">Planned</span></li>
+      <li><b>5–7. Words</b><span>Dialect vocabulary, layers, attribution</span><span class="rs-when">If the pilot passes</span></li>
+      <li><b>8. Release</b><span>Review, data and map</span><span class="rs-when">Planned</span></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap">
+  <div class="pe-callout warn" style="margin:2rem 0 0">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>No results yet</h4>
+      <p>This page describes a study in progress. Nothing on it is a finding. Results will appear here only after they have passed the tests described below, and each will carry its evidence and its grade.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════ Question ══════════════════════ -->
+<section class="pe-section" id="question">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>The question</h2>
+    <p>Ancient south-western Iran was a land of several languages. Elamite is the best known, but personal names in the ancient texts show other local languages, known from those names alone.</p>
+  </div>
+  <div class="rs-prose">
+    <p>The study asks four questions about the modern languages and place names of the region:</p>
+    <ol>
+      <li><strong>Unexplained words.</strong> Do the local varieties of the former Elamite lands keep more words of unexplained origin than comparable varieties elsewhere in Iran?</li>
+      <li><strong>Layers.</strong> Do those words form groups, by sound, place or meaning, that point to one or more lost languages?</li>
+      <li><strong>Names for the layers.</strong> Does any such group match a known ancient language (Elamite, Akkadian, Aramaic, Kassite) more closely than chance allows?</li>
+      <li><strong>Place names.</strong> Which modern place names continue names written in Elamite texts, above all in the Persepolis Fortification Archive?</li>
+    </ol>
+    <p><strong>Where.</strong> Persian, Lori (Lurestani, Bakhtiari, Southern Luri), Laki, Southern and Central Kurdish, Dezfuli, Shushtari and other varieties of Khuzestan; place names of Khuzestan, Fars, Kohgiluyeh and Boyer-Ahmad, Lorestan, Ilam and Kermanshah. Varieties from other parts of Iran serve as controls.</p>
+    <p><strong>Not part of the study:</strong> reconstructing Elamite grammar, deciphering Proto-Elamite, fieldwork, and any claim about genetics or ethnic origins.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Why it is hard ══════════════════════ -->
+<section class="pe-section" id="hard">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Why this is hard</h2>
+    <p>Claims that a Persian word is "really Elamite" or "really Sumerian" are easy to make and almost impossible to test. The study is built around three difficulties.</p>
+  </div>
+  <div class="rs-prose">
+    <p><strong>Chance look-alikes.</strong> Compare a few thousand local words with a few thousand ancient ones, allow loose matching of sounds and meanings, and hundreds of pairs will look related by accident. Adding more languages adds more accidents, not more evidence. Only patterns that chance cannot produce count: the same sound changes repeated across many words, or a concentration in one region and one field of meaning.</p>
+    <p><strong>What was never written down.</strong> The Elamite words we know come mostly from royal inscriptions and administrative tablets. The Elamite words for most plants, tools and animals are unknown, so a local word that descends from one cannot be matched to it. A negative result can therefore only mean "not detectable", never "absent".</p>
+    <p><strong>Answers hidden in the evidence.</strong> Some ancient place names were put on the map partly because they resemble a modern name. Testing those names against modern names would only find what scholars already assumed. The study records how every location was established and counts only those fixed independently.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Principles ══════════════════════ -->
+<section class="pe-section" id="principles">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Principles</h2>
+    <p>Seven rules govern every step. A result that breaks one of them is not reported as a finding.</p>
+  </div>
+  <div class="rs-prose">
+    <ol>
+      <li><strong>Find layers first, name them second.</strong> Unexplained material is isolated before it is compared with any known language, and "unknown layer" is a valid result.</li>
+      <li><strong>AI is an instrument, not a judge.</strong> Machine learning and language models extract, sort and tag. They never decide where a word comes from, and they never see the sealed test cases.</li>
+      <li><strong>Every match must beat chance,</strong> tested against shuffled and synthetic data that go through every step the real data go through.</li>
+      <li><strong>Rules are fixed before results are seen.</strong> Sound-change rules, thresholds and success criteria are written down and published before the main run.</li>
+      <li><strong>Nothing derived from the answer is used to find it.</strong> Locations, rules and test cases that already assume a match are left out of the decisive tests.</li>
+      <li><strong>Every claim keeps its source:</strong> the document, the page, the transcription, and how certain its reading is.</li>
+      <li><strong>Uncertainty is carried, not hidden.</strong> Cuneiform spellings do not fix pronunciation, and Persian script leaves out short vowels, so each form is kept as a set of possible readings, each with a weight.</li>
+    </ol>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Method ══════════════════════ -->
+<section class="pe-section" id="method">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>How it works</h2>
+    <p>Eight stages lead from the sources to published results. Stage 6, validation, also surrounds stages 3 to 5: nothing moves on until it has been tested against controls.</p>
+  </div>
+
+  <ol class="rs-pipe" aria-label="The eight stages">
+    <li><b>1</b><span>Collect the sources</span></li>
+    <li><b>2</b><span>Transcribe every form, with its possible readings</span></li>
+    <li class="loop"><b>3</b><span>Set aside every word with a known origin</span></li>
+    <li class="loop"><b>4</b><span>Group what is left by sound, place and meaning</span></li>
+    <li class="loop"><b>5</b><span>Compare each group with the ancient languages</span></li>
+    <li class="check"><b>6</b><span>Test against chance and known cases</span></li>
+    <li><b>7</b><span>Blind review by specialists</span></li>
+    <li><b>8</b><span>Publish data, map and paper</span></li>
+  </ol>
+  <div class="rs-loop-note"><p>Stages 3–5 are tested at every step by stage 6</p></div>
+
+  <div class="rs-prose">
+    <h3>Setting aside what is explained</h3>
+    <p>Words with an Iranian, Arabic, Turkic or other known origin are removed. Sound-symbolic words, nicknames and clipped forms are set aside by a rule fixed in advance. What remains is the residue, and each item in it records why it stayed. Every residue item is checked by hand against its source.</p>
+    <p>The test of whether the south-west keeps more unexplained words uses one fixed list of concepts, gathered the same way in every variety. Dialect dictionaries are not enough for that test: they tend to list the words that differ from Persian, so they would measure how each dictionary was made rather than the dialect itself.</p>
+    <h3>What earlier work changes</h3>
+    <p>Programs that spot loanwords by their sound shape work well on recent, unadapted loans and poorly on old ones: on real data the best reach about 0.6 on a scale where 1 is perfect (Miller and colleagues 2020). Words borrowed 2,500 years ago will have been reshaped by Persian. So sound shape is used only to rank candidates, never as proof, and the test of power plants old loans already adapted to Persian, not raw foreign words.</p>
+    <p>Because such words are rare, most flagged words will be false alarms: if 2 in 100 basic words were pre-Iranian, perhaps one flagged word in six would be real. Each count is therefore shown beside the number of false alarms expected by chance. Names and learned words are removed first, since they cause most false alarms; known loans are modelled as they look in Persian, not in Arabic or Turkish; and the models are simple, which the studies show costs little. As in the PHILOGLOSSA study of Greek, irregular differences between dialect forms of one word are added as a second sign.</p>
+
+    <h3>Finding groups before naming them</h3>
+    <p>The residue is grouped by its sound patterns, by where it is found, and by its field of meaning: plants, animals, terrain, water, farming, herding. A group that holds together on all three becomes a candidate layer, named L1, L2 and so on, with no language attached.</p>
+
+    <h3>Comparing with the ancient languages</h3>
+    <p>Each candidate layer is compared with Elamite, Akkadian, Aramaic and the other candidate sources. A word can be matched only through regular sound changes, and a whole layer is assigned to a language only if many of its words match with the same set of changes. Each word ends with one label: Elamite; Mesopotamian (directly, through Elamite or through Aramaic); Aramaic; Kassite; unattested Old Iranian; unknown layer; or unexplained.</p>
+
+    <h3>Place names</h3>
+    <p>Place names are the strongest evidence, because they outlast changes of language and stay in one place. Each ancient name is first sorted by language, since many names in the Persepolis archive are themselves Iranian. The known sound changes from Elamite to Old, Middle and New Persian are then applied, and the result is compared with modern names in the same region. Modern names recorded before 1900 come first, because some places were given revived ancient names in the 20th century. A chain with an intermediate form in Greek, Parthian or the 10th-century Arabic geographers counts for more than a direct jump.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Validation ══════════════════════ -->
+<section class="pe-section" id="tests">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>How results are tested</h2>
+    <p>A result counts only if it beats chance, recovers cases that are already known, and rejects known false friends.</p>
+  </div>
+  <div class="rs-prose">
+    <p><strong>Against chance.</strong> The same analysis is run thousands of times on shuffled and synthetic data: meanings swapped among words, ancient names moved between regions, and invented "Elamite-like" word lists. Every step that learns from the data is repeated in each run. A result must clearly beat all of them. Languages with no possible link to Iran serve as a further comparison.</p>
+    <p><strong>Against known answers.</strong> A list of cases already accepted in the literature, together with false friends that only look alike, is compiled by a specialist outside the project. It is kept sealed, away from the analyst and from every AI tool, until the rules are frozen. For a known word, its etymology is hidden from the method, which must then find it unaided.</p>
+    <p><strong>Against wishful thinking.</strong> All rules and thresholds are published before the main run. Specialists judge the best matches blind, mixed with decoys that score just as well.</p>
+    <p><strong>Power first.</strong> Before any real data are analysed, artificial loanwords are planted in realistic test data to measure what the method can detect at all. A language too thinly recorded to be detected is dropped, and the page will say so.</p>
+  </div>
+
+  <h3 class="rs-sub" style="font-family:var(--display);font-weight:400;font-size:1.2rem;margin:1.6rem 0 .4rem">Evidence grades</h3>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Grade</th><th>Meaning</th><th>Shown as a finding?</th></tr></thead>
+      <tbody>
+        <tr><td><span class="rs-grade">A</span>Replicated</td><td>Already proposed in the literature and recovered by the method</td><td>As confirmation, not as a discovery</td></tr>
+        <tr><td><span class="rs-grade">B</span>Strong</td><td>Beats chance after correction for many tests; regular sound changes; plausible meaning, place and date; endorsed in blind review</td><td>Yes</td></tr>
+        <tr><td><span class="rs-grade">C</span>Exploratory</td><td>Promising, but fails one test</td><td>No; listed apart</td></tr>
+        <tr><td><span class="rs-grade">D</span>Speculative</td><td>Looks good but does not beat chance</td><td>No</td></tr>
+        <tr><td><span class="rs-grade x">X</span>Rejected</td><td>Explained by a known origin, or fails the controls</td><td>No</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Pilot ══════════════════════ -->
+<section class="pe-section" id="pilot">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>First test: the place names of Persepolis</h2>
+    <p>The Persepolis Fortification Archive, clay tablets of the administration of Darius I written between 509 and 493 BCE, names hundreds of places in Fars and its neighbours. The pilot asks whether its non-Iranian names survive in the later place names of the same regions more often than chance predicts.</p>
+  </div>
+  <div class="rs-prose">
+    <p>The pilot comes first because place names are the strongest evidence and the cheapest to test. If it fails, the method is revised or dropped before the much larger work on dialect vocabulary begins.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Go / no-go criterion</th><th>Threshold</th></tr></thead>
+      <tbody>
+        <tr><td>Known cases recovered</td><td>At least 70% of the sealed known place names among the top 3 candidates of their region</td></tr>
+        <tr><td>Better than chance</td><td>The preregistered score beats the shuffled and synthetic data at p &lt; 0.01</td></tr>
+        <tr><td>Specialists can tell</td><td>Blind reviewers rate the real matches above the decoys</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <p>The number of new matches is reported but does not decide whether the work goes on, so that there is no reason to loosen the rules.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Sources ══════════════════════ -->
+<section class="pe-section" id="sources">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Sources</h2>
+    <p>The study uses only sources that can be read online. There is no fieldwork for now. Every source below was checked on 9 December 2026: whether its link works, what it contains, and whether its licence allows the use the study needs.</p>
+  </div>
+  <div class="rs-prose">
+    <h3>What the check showed</h3>
+    <p><strong>Available and usable.</strong> Hallock's 1969 edition of the Persepolis tablets, with its glossary of Elamite words and place names; a digital corpus of older Elamite texts (DCCET); uniform word lists for many Iranian varieties (IE-CoR, ASJP); an open lexicon of the Laki of Harsin (Belelli 2021); older dialect studies now in the public domain (Mann, Lorimer); open gazetteers (GeoNames, OpenStreetMap, Wikidata, Pleiades); gazetteers from before 1900 (MacGregor 1885, Lorimer 1908); and the Arabic geographers in the OpenITI corpus.</p>
+    <p><strong>Not available.</strong> The standard Elamite dictionary (Hinz &amp; Koch 1987), the main Iranian etymological dictionaries (Cheung 2007, Hasandoust) and the dialect dictionaries of Lori, Bakhtiari, Dezfuli, Shushtari and Larestani are not legally online. No open gazetteer gives locations for the Persepolis place names. The data of the Atlas of the Languages of Iran cannot be downloaded. Nothing usable exists online for Kassite, and there is no open dictionary of Mandaic or of the Arabic of Khuzestan.</p>
+    <p><strong>What changes.</strong> The comparison of regions will rest on the open uniform word lists, which cover basic vocabulary only, so its power will be lower and will be measured first. Known etymologies will come from older public-domain references and open data, so more words will stay unexplained; the residue is therefore labelled "unexplained by the open references". Kassite is recorded as not testable. Place-name locations will be taken from the published literature, each with its citation and its uncertainty. Texts published by the Institute for the Study of Ancient Cultures in Chicago (Hallock, the Assyrian Dictionary) carry a no-derivatives licence and a ban on use in AI datasets, so they are processed only by fixed scripts, never by language models, and only identifiers and the study's own scores from them are published. Written permission will be requested.</p>
+
+    <h3>The inventory</h3>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/source-inventory.csv">source-inventory.csv</a></dd>
+      <dt>Checked</dt><dd>9 December 2026, by opening each link and reading its terms of use</dd>
+      <dt>Link checked</dt><dd>yes: the page or file was opened and its content confirmed that day; no: blocked, unreachable, found only through search, or not online</dd>
+      <dt>Usable</dt><dd>yes: can be used in the computations legally; partly: can be read or looked up, or its licence limits reuse; no: not legally available online</dd>
+      <dt>Licence of this table</dt><dd>CC BY 4.0</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/source-inventory.csv" data-filters="stream,usable,checked" data-page-size="25" data-link="url" data-link-on="source"
+       data-cols='{"id":"ID","stream":"Stream","source":"Source","gives":"What it gives","checked":"Link checked","licence":"Licence or terms","usable":"Usable","notes":"Notes"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Dataset: Persepolis place names ══════════════════════ -->
+<section class="pe-section" id="data-places">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the place names of the Persepolis tablets</h2>
+    <p>The first dataset of the pilot: every place name in the glossary of Hallock's 1969 edition of the Persepolis Fortification Tablets, read from the book twice by a script, with its cuneiform spellings, the texts that name it and the page where Hallock discusses it.</p>
+  </div>
+  <div class="pe-callout warn">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>Machine-read twice, 41 names still to check</h4>
+      <p>The book was read by two independent programs, each with its own typical errors: the scan's text layer loses the letter š, and the Tesseract reader confuses z with 2 and i with 1. Where they differ in a way these known errors explain, the script keeps the right letter. On 232 places the readings agree. For 41 the name itself is in doubt, and for 218 only a spelling or the number of texts differs. These must be checked against the printed page before a test uses them; the table says what differs.</p>
+    </div>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/pfa-place-names.csv">pfa-place-names.csv</a> · <a href="research/pre-iranian-layers/data/pfa-place-names.steps.tsv">step counts</a></dd>
+      <dt>Source</dt><dd>R. T. Hallock, <a href="https://isac.uchicago.edu/publications/persepolis-fortification-tablets">Persepolis Fortification Tablets</a> (OIP 92, Chicago 1969), chapter V, pages 663–776. Licence CC BY-NC-ND 4.0. Downloaded 9 December 2026; SHA-256 3d9ee70f…4ab41d.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_pfa_places.py">script</a> reads each page column by column twice, from the scan's text layer and with the Tesseract reader (Czech model, which knows š), keeps the entries Hallock marks as places, pairs the two readings in page order and merges them letter by letter under fixed rules. The extraction is done by the script alone; sample pages were read only to write it.</dd>
+      <dt>Steps</dt><dd>4,536 glossary entries read → 491 places: 424 tagged as a place name, 43 that Hallock identifies instead (such as Tirazziš, "Shiraz"), 24 marked only by the place sign. 473 found by both readings, 11 by the text layer only, 7 by Tesseract only. 79 cross-references, 66 attached to their entry. 3 unreadable text numbers dropped. Readings agree on 232; 41 names and 218 details to check.</dd>
+      <dt>Published</dt><dd>Names, spellings, text numbers, page and Hallock's short identification. His notes are not copied: the page number leads to them.</dd>
+      <dt>Basis</dt><dd>Why the entry counts as a place. Where Hallock identifies a place with a modern one, the location rests on that identification, so such names are kept out of the decisive tests.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/pfa-place-names.csv" data-filters="basis,certainty,ocr_check" data-hide="name_tesseract" data-long="texts,writings,variants,check_reason" data-page-size="25"
+       data-hist="n_texts" data-hist-label="Place names by number of texts that name them"
+       data-cols='{"id":"ID","name":"Name","name_tesseract":"Tesseract read","variants":"Variants","writings":"Cuneiform spellings","n_texts":"Texts","texts":"Text numbers","hallock_page":"Page","basis":"Basis","hallock_identification":"Hallock identifies it as","certainty":"Certainty","ocr_check":"Readings","check_reason":"What differs"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-areas">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the administrative area of each place</h2>
+    <p>Where the places were, as far as the archive itself shows. Arfaee's 2008 dissertation assigns 89 places to three administrative areas, each defined by the regional seals on the tablets: the Persepolis area, the Kamfiruz area, and the Fahliyan area on the road to Susa.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/pfa-place-areas.csv">pfa-place-areas.csv</a> · <a href="research/pre-iranian-layers/data/pfa-place-areas.steps.tsv">step counts</a></dd>
+      <dt>Source</dt><dd>A. Arfaee, The Geographical Background of the Persepolis Tablets, PhD dissertation, University of Chicago, 2008 (ProQuest 3300414). Copyright; the dissertation is not redistributed. SHA-256 of the copy used: bcb33bea…7a1a1a.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_arfaee_areas.py">script</a> reads the headings of the dissertation: each place has its own heading inside the chapter of its area and the section that says how it is attached. The places are then matched to the place names of Hallock 1969.</dd>
+      <dt>Steps</dt><dd>89 places: 49 in the Persepolis area, 11 in the Kamfiruz area, 29 in the Fahliyan area. 86 match a place of Hallock 1969 (84 by the same name, 1 by a close spelling, 1 by Arfaee's corrected reading); 3 are known only from texts Hallock did not publish.</dd>
+      <dt>Basis</dt><dd>Membership of an area comes from the archive: the regional seal on the tablets, or shared officials, suppliers and journeys. Only three places are located by their resemblance to a modern name (Tirazziš, Narezzaš, Anzan); they are marked, and kept out of the decisive tests.</dd>
+      <dt>Limits</dt><dd>Arfaee studies mainly the places named more than five times, so the rare names stay without an area. One scholar's assignments; other studies (Henkelman 2008, Henkelman and Stolper 2021, Koch 1990) will be added as cross-checks.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/pfa-place-areas.csv" data-filters="area,basis,located_by_name,in_hallock_1969" data-hide="section,match" data-page-size="25"
+       data-cols='{"place_id":"ID","name":"Name","arfaee_heading":"Arfaee heading","area":"Area","section":"Section","basis":"How it is attached","arfaee_page":"Page","located_by_name":"Located by name","in_hallock_1969":"In Hallock 1969","match":"Match"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-modern">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the place names of south-western Iran today</h2>
+    <p>The main material of the study: the names of villages, mountains, valleys, springs, rivers, shrines, farms and tribal areas in seven provinces, Fars, Khuzestan, Kohgiluyeh and Boyer-Ahmad, Bushehr, Chaharmahal and Bakhtiari, Lorestan and Ilam. The other provinces are counted too; they are the comparison.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/modern-place-names-sw.csv">modern-place-names-sw.csv</a> · <a href="research/pre-iranian-layers/data/modern-place-names-provinces.csv">counts by province</a> · <a href="research/pre-iranian-layers/data/modern-place-names.steps.tsv">step counts</a></dd>
+      <dt>Source</dt><dd><a href="https://www.geonames.org">GeoNames</a>, file IR.zip, downloaded 9 December 2026. Licence CC BY 4.0. The file changes daily; SHA-256 of the copy used: c0c9e0c8…ec63651.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_geonames.py">script</a> keeps settlements, terrain, water, sites, areas and vegetation, leaves out roads, administrative units and modern buildings (schools, factories, airports, oil fields), and takes the Persian-script names, written in one consistent way.</dd>
+      <dt>Steps</dt><dd>254,984 entries for Iran; 8,136 modern buildings and 2,585 roads or administrative units left out. In the south-west: 54,526 places, of which 20,618 settlements, 17,855 mountains, hills and valleys, 5,989 springs, rivers and wells. 51,281 have a Persian-script name (39,803 different names); 3,245 have only a romanised one.</dd>
+      <dt>Limits</dt><dd>GeoNames is a compiled gazetteer: some places may be deserted, some names are spelled in more than one way, and small places may be missing. The official village lists of the Statistical Centre of Iran will be added as a check.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/modern-place-names-sw.csv" data-filters="province,type" data-hide="geonameid,code,other_fa" data-page-size="25"
+       data-cols='{"name_fa":"Name","name_latin":"Romanised","type":"Type","province":"Province","lat":"Latitude","lon":"Longitude","elevation":"Elevation (m)"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-villages">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Dataset: the official village list</h2>
+    <p>The villages of the seven south-western provinces as the Statistical Centre of Iran lists them, each with its county, district and rural district. It checks and completes the GeoNames list, and gives the official spelling of each name.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/census-villages-sw.csv">census-villages-sw.csv</a> · <a href="research/pre-iranian-layers/data/census-villages.steps.tsv">step counts</a></dd>
+      <dt>Source</dt><dd>A. Azizi, <a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a> version 3.0 (August 2020), built from the official lists of the Statistical Centre of Iran. Licence MIT. Coordinates: GeoNames, and the village layer of <a href="https://gisland.org/">GISland</a> (110,588 points, 2016; no licence stated, used with the project lead's approval).</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_census_villages.py">script</a> keeps the villages of the seven provinces, separates a second name given in parentheses, and takes coordinates from GeoNames when exactly one settlement of the same province has the same name. Otherwise it takes a GISland point of the same name, but only if it lies within 25 km of the centre of the village's rural district.</dd>
+      <dt>Steps</dt><dd>98,100 villages in Iran; 23,541 in the seven provinces (20,424 different names; 115 with a second name). Coordinates: 8,067 from a single GeoNames match, 6,112 from GISland, 1,088 with several possible matches, 8,274 without. Where both sources place a village (6,391 cases), they lie a median 0.33 km apart, and 92.6% within 2 km.</dd>
+      <dt>Limits</dt><dd>The list has no coordinates of its own; a village without a match is placed only by its rural district. Some names are written without their spaces.</dd>
+    </dl>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/census-villages-sw.csv" data-filters="province,kind,coordinates" data-hide="amar_code,geonameid,lat,lon" data-page-size="25"
+       data-cols='{"name":"Name","other_names":"Other name","kind":"Kind","province":"Province","county":"County","district":"District","rural_district":"Rural district","coordinates":"Coordinates"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-parts">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 1: the parts of today's names, and which ones the dictionaries explain</h2>
+    <p>Every name of the two modern lists is split into its parts, and each part is looked up in the open dictionaries. A part that no dictionary explains, or that only resembles some Arabic word, stays a candidate. The test against chance shows how far each kind of explanation can be trusted.</p>
+  </div>
+  <div class="pe-callout warn">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>A first sorting, for review</h4>
+      <p>"Not in the open dictionaries" does not mean "not Iranian": the open dictionaries of Luri, Laki and Bakhtiari are very small, so many local Iranian words stay among the candidates. The next step compares the south-west with the rest of Iran: a word that is common everywhere is unlikely to be a local survival.</p>
+    </div>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts.csv">name-parts.csv</a> · <a href="research/pre-iranian-layers/data/name-parts.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The modern names above (GeoNames, official village list). Dictionaries: <a href="https://kaikki.org/">Wiktionary through Wiktextract</a> (CC BY-SA 4.0) for Persian, Arabic, Turkic, Kurdish, Luri, Laki, Bakhtiari and other languages; the <a href="https://github.com/b00f/lilak">Lilak</a> Persian lexicon (Apache 2.0), without the names of towns, rivers, mountains and districts that it lists. Old Iranian words: the Wiktionary entries of Proto-Iranian, Proto-Indo-Iranian and Old Persian words, whose lists of later forms give the word in Luri, Laki, Bakhtiari, Kurdish, Gorani, Larestani and Persian.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/name_parts.py">script</a> splits names at spaces and joins, separates آباد, and looks each part up: as a word, as a word plus a common ending (-ی, -ه, -ک, -و, -ان, -گاه, -داری …), or as two known pieces, one of which must be a common place-name element (a separate word in at least 20 names). The origin is the one the dictionary gives. Since the revision of 9 Dec 2026 a <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/etymology.py">second script</a> reads each Wiktionary etymology: where the word came from directly and the oldest language its ancestry names (its root: Indo-European, Elamite, Arabic, Turkic …). The Persian suffixes that Wiktionary lists (ـدان, ـگان, ـستان …) are added to the endings. A word that a Persian dictionary lists without an etymology is tested for an Arabic form: a letter of an Arabic sound (ث ح ص ض ط ظ ع ء; found in 43.6% of Wiktionary's Arabic loans and 0.7% of its words of Iranian ancestry) makes it Arabic; the same spelling as an Arabic root word (38.8% against 9.2%) only marks it "possibly Semitic".</dd>
+      <dt>Steps</dt><dd>74,822 names → 163,780 part occurrences, 23,883 different parts. Explained as Persian 9,004; Arabic 4,572; Arabic or Turkic 26; Turkic 382; European 240; other loans 226; other Iranian 559; older Semitic loans 83; pre-Iranian words that came into Persian 12; not explained 6,730. Candidates (weak or no explanation, four letters or more): 6,869 parts, 13,463 occurrences.</dd>
+    </dl>
+  </div>
+  <div class="rs-prose">
+    <h3>How far each explanation can be trusted</h3>
+    <p>Each part of three letters or more was also tested with its letters shuffled. If a kind of explanation fits shuffled strings almost as often as real parts, it explains nothing. A match in the large Arabic dictionary alone fits shuffled strings as often as real names, so it does not count. Parts of three letters are too short to judge: many shuffled ones find a match somewhere.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Kind of explanation</th><th scope="col">Real parts</th><th scope="col">Letters shuffled</th></tr></thead>
+      <tbody>
+        <tr><td>Persian dictionary entry (Wiktionary)</td><td>15.9%</td><td>3.0%</td></tr>
+        <tr><td>Persian lexicon (Lilak)</td><td>6.3%</td><td>1.1%</td></tr>
+        <tr><td>Later form of an old Iranian word in a language of the region</td><td>0.2%</td><td>0.1%</td></tr>
+        <tr><td>Gorani or Laki word cited in Karim &amp; Gholami 2024</td><td>under 0.05%</td><td>under 0.05%</td></tr>
+        <tr><td>Word plus a common ending</td><td>21.5%</td><td>5.8%</td></tr>
+        <tr><td>Two known pieces</td><td>22.6%</td><td>7.1%</td></tr>
+        <tr><td>Entry in another language (Kurdish, Luri, Turkic …)</td><td>1.2%</td><td>0.6%</td></tr>
+        <tr><td>Only an Arabic look-alike</td><td>3.8%</td><td>5.3%</td></tr>
+        <tr><td>No explanation</td><td>28.5%</td><td>77.0%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>Old religious and old Iranian words</h3>
+    <p>Words of worship often keep old forms that everyday speech has lost. A part of a name that matches an old Iranian word is then Iranian, not older. Open word lists exist mainly for the written old Iranian languages, Avestan (the language of the Zoroastrian scriptures) and Old Persian, and for the reconstructed older stages. Wiktionary's entries for these old words list their later forms in the languages of the region, and these forms are now part of the lookup. They explain 50 more parts, among them چوار ("four", Proto-Iranian *čaθwā́rah, in Kurdish and Gorani). The same lists correct an earlier error: تنگ ("narrow"), in 2,389 names, had been sorted as Turkic because of a Turkic word with the same spelling; Wiktionary gives it as the Persian later form of Proto-Indo-Iranian *tanHúš.</p>
+    <p>J. H. Peterson's <a href="https://avesta.org/avdict/avdict.htm">list of the most common Avestan words</a> (1995, CC BY 4.0) is kept as a table, <a href="research/pre-iranian-layers/data/avestan-common-words.csv">avestan-common-words.csv</a> (1,477 headwords, made by <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/parse_avestan_list.py">a script</a>). Its words are in Latin letters and far older than today's names, so they cannot be compared by spelling; they wait for the step that compares sounds. The ritual words of the Yazidi and Yarsan religions are in printed glossaries that are not free online, so they are not used yet.</p>
+    <p>The ritual words of the Yazidi and Yarsan religions are mainly in printed books: Kreyenbroek and Rashow 2005 for the Yazidi hymns, and the Gorani lexicons of the Yarsan villages Gawraju (2012) and Zarda (2014). The one open book found is S. Karim and S. Gholami (eds.), <a href="https://doi.org/10.1515/9783111168852"><i>Gorani in its Historical and Linguistic Context</i></a> (De Gruyter 2024, CC BY-NC-ND 4.0), which studies Gorani, the language of the Yarsan sacred poetry, and the Laki of a Yarsan community. <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/extract_gorani_words.py">A script</a> collects the words it cites with a meaning, with their pages: 86 words, in <a href="research/pre-iranian-layers/data/gorani-laki-words.csv">gorani-laki-words.csv</a>. The book is about grammar, so most of them are common words such as rain, rope or two. Written in Persian letters and looked up, the words other than Arabic loans explain only 15 parts of names (30 occurrences), and these may be chance: مکی, for example, matches makī "salt" but is also an Arabic name.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts.csv" data-filters="candidate,strength,origin,root_family,main_province" data-hide="given_name,evidence" data-long="examples" data-page-size="25"
+       data-cols='{"part":"Part","n":"Names","origin":"Origin","strength":"Explained by","candidate":"Candidate","share_terrain_water":"Share on mountains and water","provinces":"Provinces","main_province":"Main province","examples":"Examples","root":"Oldest ancestor named","root_family":"Root","root_basis":"Root shown by"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-regional">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 2: which parts belong to the south-west</h2>
+    <p>The same parts are counted in the names of all of Iran. A part found mostly in the seven south-western provinces is a local word; a part found everywhere is not. Fahliyan, the name Arfaee gives to one of the areas of the Persepolis tablets, comes out as local, but so do Luri words and the Arabic of Khuzestan: local does not mean old.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/name-parts-regional.csv">name-parts-regional.csv</a> · <a href="research/pre-iranian-layers/data/name-parts-regional.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The official village list of all of Iran (<a href="https://github.com/ahmadazizi/iran-cities">iran-cities</a>, MIT) and every GeoNames place of Iran with a Persian-script name (CC BY 4.0); the parts and their sorting from Analysis 1.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/regional_concentration.py">script</a> splits the names as in Analysis 1. Neighbouring places often share a name, so a part is counted once per area: a rural district for villages, a grid square of about 25 km for GeoNames places. The south-west holds 23.6% of all (part, area) pairs. For each part found in at least five areas, a binomial test asks whether its share in the south-west is higher than that; the q-value corrects for testing thousands of parts at once, and a part with q below 0.05 is called concentrated.</dd>
+      <dt>Steps</dt><dd>98,100 villages and 231,363 GeoNames places → 6,646 parts in at least five areas. Concentrated in the south-west: 863, of which 86 are candidates from Analysis 1. More in the south-west but not significant: 2,929. As common elsewhere or more: 2,854.</dd>
+      <dt>Check</dt><dd>With the areas given to the south-west or the rest at random, the same test finds no concentrated part.</dd>
+      <dt>Limits</dt><dd>The test compares regions only; dialect areas are large, so a word spread over the Luri or Bakhtiari lands counts as concentrated whatever its age. The official list and GeoNames are counted together, and a place listed in both counts in two areas.</dd>
+    </dl>
+  </div>
+  <div class="rs-prose">
+    <h3>What the concentrated parts are</h3>
+    <p>Of the 863 concentrated parts, 450 are Persian words with a local use, such as تنگ ("narrow pass"), چم and اشکفت; 206 are Arabic, most of them from Khuzestan, where Arabic is spoken. The 86 candidates, parts that no dictionary explains, are found mostly in Khuzestan (45), Fars (19), Chaharmahal and Bakhtiari (7) and Kohgiluyeh and Boyer-Ahmad (6). The most marked are قلات (in 136 areas of the south-west against 54 elsewhere, most of them in Fars), اشگفت, رزگه, گناوه, چهارقاش and اشکنان. Some are town names that recur in nearby places (جهرم, اندیمشک, دهلران). These are the names to check next, against Luri and Bakhtiari word lists and against the ancient names of the Persepolis tablets.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/name-parts-regional.csv" data-filters="verdict,candidate,origin,strength" data-hide="p" data-page-size="25"
+       data-cols='{"part":"Part","origin":"Origin","strength":"Explained by","candidate":"Candidate","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","share_south_west":"Share in the south-west","ratio_to_expected":"Times the expected share","q":"q-value","verdict":"Where it is found","main_provinces":"Main provinces (places)"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-ancient">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 3: today's names and the names of the Persepolis tablets</h2>
+    <p>Do the unexplained local parts recall the place names of the Persepolis Fortification tablets more often than ordinary Persian words do? With the open data and a simple sound comparison, they do not: the result is negative.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/ancient-modern-matches.csv">ancient-modern-matches.csv</a> · <a href="research/pre-iranian-layers/data/ancient-modern-matches.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>The 491 place names of the tablets (Hallock 1969, see above), Arfaee's areas, and the parts of today's names with their sorting from Analyses 1 and 2.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/compare_ancient.py">script</a> reduces each name to its consonants, grouped in classes (p b f v w · t d · k g q · h x · s š z c j · r l · n · m), because Elamite writing does not tell voiced from voiceless consonants and Persian script leaves short vowels out. Repeated classes are merged and a final Elamite -š is left out. Two names match when their skeletons, of three classes or more, are the same.</dd>
+      <dt>Test of the method</dt><dd>Of four identifications made by Hallock and Arfaee, it finds Kurman = Kerman and Narezzaš = Neyriz, but misses Tirazziš = Shiraz (the first consonant differs, t against š) and Šušan = Susa (the ending -an).</dd>
+      <dt>Test against chance</dt><dd>Persian words are not survivals from before Persian, so they serve as the comparison: if the unexplained parts match the ancient names no more often than Persian words do, the matches are chance.</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Group of parts</th><th scope="col">Same skeleton as an ancient name (3 classes or more)</th><th scope="col">Same (4 classes or more)</th></tr></thead>
+      <tbody>
+        <tr><td>Unexplained, concentrated in the south-west</td><td>20 of 62 (32.3%)</td><td>1 of 21 (4.8%)</td></tr>
+        <tr><td>Unexplained, elsewhere or too rare to tell</td><td>1,323 of 5,764 (23.0%)</td><td>232 of 3,535 (6.6%)</td></tr>
+        <tr><td>Persian words</td><td>1,900 of 6,641 (28.6%)</td><td>390 of 3,642 (10.7%)</td></tr>
+        <tr><td>Arabic words</td><td>805 of 2,611 (30.8%)</td><td>100 of 1,037 (9.6%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>The unexplained parts match the ancient names no more often than Persian words (one-sided Fisher test, p = 0.31 at three classes, p = 0.91 at four). The skeletons are too coarse: one modern part in four finds an ancient name with the same consonants, whatever its origin. The pairs found, such as تاراز or دریس with Tirazziš, باروس with Parša, or مادوان with Matannan in Arfaee's Persepolis area, are therefore listed as possibilities, not as findings.</p>
+    <p>A negative result here does not mean that no ancient name survives; Kerman and Neyriz do. It means that this simple comparison cannot tell survivals from coincidences. A sharper comparison would need the sound changes from Elamite and Old Persian to today's languages (as between Tirazziš and Shiraz) and the location of each ancient place, which the open sources give for few of them.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/ancient-modern-matches.csv" data-filters="group,origin,ancient_area_arfaee" data-page-size="25"
+       data-cols='{"skeleton":"Skeleton","modern_part":"Today\u2019s part","group":"Group","origin":"Origin","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","main_provinces":"Main provinces (places)","ancient_id":"Ancient name ID","ancient_name":"Ancient name","ancient_texts":"Tablets","ancient_area_arfaee":"Area (Arfaee)","hallock_identification":"Hallock\u2019s identification"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-power">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 4: can a comparison by consonants find a surviving name at all?</h2>
+    <p>To know why Analysis 3 found nothing, the same comparison is run on names whose Elamite spelling and Persian form are both known. Under every rule tried, it finds true pairs hardly more often than it finds chance look-alikes, so with names this short it cannot tell a survival from a coincidence.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>File</dt><dd><a href="research/pre-iranian-layers/data/known-pairs.csv">known-pairs.csv</a> · <a href="research/pre-iranian-layers/data/known-pairs.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>Wiktionary's Old Persian entries (through <a href="https://kaikki.org/">kaikki.org</a>, CC BY-SA 4.0), which give for a name or word its Achaemenid Elamite spellings and its later Persian forms; Hallock's identifications Kurman = Kerman, Tirazziš = Shiraz, Šušan = Susa; Arfaee's Narezzaš = Neyriz. The pairs are as Wiktionary gives them, and some of its links are disputed.</dd>
+      <dt>Method</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/known_pairs.py">script</a> makes the skeletons as in Analysis 3 and counts a name as found when one of its Elamite spellings has the same skeleton as one of its Persian forms. For each rule, it also counts how many ordinary Persian name parts match some place name of the tablets under the same rule. Only skeletons of three classes or more are counted on both sides.</dd>
+      <dt>Steps</dt><dd>208 pairs of an Elamite spelling and a Persian form, for 53 names; 44 of them have an Elamite skeleton of three classes or more.</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Matching rule</th><th scope="col">Known names found</th><th scope="col">Persian name parts matching some tablet name</th></tr></thead>
+      <tbody>
+        <tr><td>Same skeleton</td><td>15 of 44 (34%)</td><td>1,900 of 6,641 (29%)</td></tr>
+        <tr><td>Same, with t~s, k~h and m~p counted as one</td><td>20 of 44 (45%)</td><td>4,345 of 6,641 (65%)</td></tr>
+        <tr><td>One class of difference allowed</td><td>32 of 44 (73%)</td><td>5,750 of 6,641 (87%)</td></tr>
+        <tr><td>Both</td><td>36 of 44 (82%)</td><td>6,453 of 6,641 (97%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>Even the strictest rule finds two names in three of the known pairs not at all, because of the way Elamite wrote the names and the changes since: in these pairs Elamite has m where Old Persian had v (marášmiia for Khwarazm, maumanna for Bahman), Persian gained an h (tammaašba, Tahmasp) or lost one, and endings were added or dropped. Each looser rule finds more of the true pairs but even more chance matches. The place names of the tablets are short and there are 491 of them, so almost any short modern name resembles one.</p>
+    <p>A name-by-name comparison will therefore not find surviving names in this material. What could work: comparing only places in the same area, once more ancient places are located (Arfaee's areas are a start); comparing long names only; or asking whether the sounds of the unexplained modern parts, taken together, are closer to Elamite than to Persian, which does not depend on single matches.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/known-pairs.csv" data-filters="source,same" data-hide="old_persian" data-page-size="25"
+       data-cols='{"source":"Source","gloss":"Meaning","elamite":"Elamite spelling","persian":"Persian form","elamite_skeleton":"Elamite skeleton","persian_skeleton":"Persian skeleton","same":"Same skeleton","differences":"Differences"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-judged">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 5: three ways to judge the local candidates</h2>
+    <p>Dictionaries say nothing about most dialect words, so the 86 parts that no dictionary explains and that are concentrated in the south-west were judged in three other ways: the reviewer's knowledge, suggested origins, and a test of how the parts sound. Together the first two explain 45; 41 remain, many of them names of old towns and rivers. The sound test finds no Elamite trace in them.</p>
+  </div>
+  <div class="pe-callout warn">
+    <div class="callout-sign">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M24 8l18 32H6z" stroke-width="2.2" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="29" stroke-width="2.4"/><circle cx="24" cy="34" r="1.4" fill="currentColor"/></svg>
+    </div>
+    <div>
+      <h4>Not checked against sources</h4>
+      <p>The suggested origins were written with the help of a language model, from general knowledge, and have not been checked against published sources; the reviewer notes are the project author's knowledge of the region. Both are shown as such, apart from the dictionary results, and are to be confirmed or corrected word by word.</p>
+    </div>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>Files</dt><dd><a href="research/pre-iranian-layers/data/candidates-judged.csv">candidates-judged.csv</a> · <a href="research/pre-iranian-layers/data/candidates-judged.steps.tsv">step counts</a> · <a href="research/pre-iranian-layers/data/reviewer-notes.csv">reviewer-notes.csv</a> · <a href="research/pre-iranian-layers/data/suggested-origins.csv">suggested-origins.csv</a> · <a href="research/pre-iranian-layers/data/sound-profile.csv">sound-profile.csv</a> · <a href="research/pre-iranian-layers/data/sound-profile.steps.tsv">sound test counts</a></dd>
+      <dt>A. Reviewer notes</dt><dd>The reviewer's knowledge of local words (قاش, مخدان, شادگان, چغا, صغاد), with the web sources found for them: Dehkhoda, Moein and Amid for چکاد (through abadis.ir), the Luri word list of Persian Wikipedia for چغا ("hill"), the Soghad municipality website for صغاد. Each note says whether it is the reviewer's own proposal, a web source or a dictionary.</dd>
+      <dt>B. Suggested origins</dt><dd>For each of the 86 parts, a suggested language family, a short explanation and a confidence (high, medium, low). A part counts as explained when the family is given with high or medium confidence.</dd>
+      <dt>C. Sound test</dt><dd>A <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/sound_profile.py">script</a> learns which consonant classes follow each other in the Elamite place names of the tablets and in parts of today's names with an Iranian root, and scores every part by which it resembles more. Each word is scored by models that did not see it.</dd>
+      <dt>Steps</dt><dd>86 candidates → explained by a reviewer note 2, by a suggestion 43 (Arabic 22, Iranian 15, tribal names 3, other 3), still unexplained 41 (<a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/judge_candidates.py">script</a>).</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Sound test</th><th scope="col">AUC</th></tr></thead>
+      <tbody>
+        <tr><td>Held-out Elamite names score above held-out Iranian-root parts (does the test work?)</td><td>0.74</td></tr>
+        <tr><td>Unexplained parts concentrated in the south-west, above Iranian-root parts</td><td>0.50</td></tr>
+        <tr><td>Unexplained parts elsewhere, above Iranian-root parts</td><td>0.55</td></tr>
+        <tr><td>Arabic-root parts, above Iranian-root parts</td><td>0.54</td></tr>
+        <tr><td>Among the 86: still unexplained, above those explained as Iranian</td><td>0.52</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>An AUC of 0.5 means no difference, 1 a perfect one. The test tells Elamite names from Iranian words fairly well (0.74), yet the local candidates sound no more Elamite than Persian words (0.50), and the unexplained parts elsewhere no more than Arabic words, which cannot be Elamite. With consonants alone and 491 short names, the sound of a word does not show an Elamite origin.</p>
+    <p>Of the three ways, the reviewer's knowledge and the suggestions sort the candidates, and they remove most of the noise: Arabic tribal and personal names of Khuzestan, Luri words for landscape (cave, hill, waterfall), plant names. What remains is mostly the names of old towns and rivers (جهرم, دهلران, اندیمشک, فهلیان, ازنا, گناوه, دورق, باشت) and a few names no one has explained (مادوان, هرمود, لارم, هوفل, وزگا). The next step is to look for older written forms of these names, in Middle Persian and early Islamic geographers, before asking where they come from.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/candidates-judged.csv" data-filters="status,family,suggestion_confidence" data-page-size="25"
+       data-cols='{"part":"Part","areas_south_west":"Areas in the south-west","areas_elsewhere":"Areas elsewhere","main_provinces":"Main provinces (places)","reviewer_note":"Reviewer note (source)","suggestion":"Suggested origin","suggested_family":"Suggested family","suggestion_confidence":"Confidence","sound_elamite_vs_iranian":"Sound score (above 0: more like the Elamite names)","status":"Status","family":"Family"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-early">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 6: the local candidates in the early Islamic geographers</h2>
+    <p>The 41 names still unexplained were searched in seven Arabic geographies of the 3rd to 7th century AH (9th to 13th century CE). Only three are there in a south-western context: دورق, جهرم and مادوان. Their spelling then was the same as today, and none of the works says where a name comes from.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>Files</dt><dd><a href="research/pre-iranian-layers/data/early-attestations-summary.csv">early-attestations-summary.csv</a> · <a href="research/pre-iranian-layers/data/early-attestations.csv">early-attestations.csv</a> · <a href="research/pre-iranian-layers/data/early-attestations.steps.tsv">step counts</a></dd>
+      <dt>Sources</dt><dd>Texts of the <a href="https://openiti.org/">OpenITI corpus</a> (CC BY-NC-SA 4.0): al-Yaʿqubi, Ibn Khurradadhbih, Ibn Rusta, al-Istakhri, Ibn Hawqal, al-Muqaddasi and Yaqut's Muʿjam al-buldan. The short passages in the files are under the same licence.</dd>
+      <dt>Method</dt><dd>Each name is written in the Arabic spellings these writers used for Persian sounds (گ as ج, ک or ق; چ as ص, ج or ش; پ as ف or ب) and searched as a whole word. A match counts only when a province or town of the south-west is named near it. The passages of the 41 unexplained names were read; one was rejected (an ordinary Arabic word). Matches of the 45 explained names were not read, and many of them are ordinary Arabic words (<a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/early_attestations.py">script</a>).</dd>
+    </dl>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th scope="col">Name</th><th scope="col">Works</th><th scope="col">Earliest</th><th scope="col">What the texts say</th></tr></thead>
+      <tbody>
+        <tr><td>دورق</td><td>6</td><td>Ibn Khurradadhbih (d. 300 AH)</td><td>A district and town of Khuzestan; "Sarraq, which is Dawraq". Yaqut: chief town of the district of Sarraq, also called Dawraq al-Furs.</td></tr>
+        <tr><td>جهرم</td><td>5</td><td>Ibn Khurradadhbih (d. 300 AH)</td><td>A rural district of Darabjird in Fars; known for its carpets (al-Muqaddasi, Yaqut).</td></tr>
+        <tr><td>مادوان</td><td>1</td><td>Ibn Hawqal (d. 367 AH)</td><td>Listed among the places of Fars that had a pulpit (a Friday mosque).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>Three of the 41 names are at least a thousand years old, and in the same form. The other 38 are not in these works: either they are younger, or they were too small to be named, or the geographers spelled them in a way the search did not try. Yaqut explains many foreign names, but not these. Older forms would have to come from Middle Persian texts and seals, or from the Elamite and Greek sources, which have to be searched name by name.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/early-attestations-summary.csv" data-filters="status,yaqut_headword" data-page-size="25" data-long="yaqut_entry_start"
+       data-cols='{"part":"Name","status":"Status (Analysis 5)","works_attesting":"Works (south-western context)","works_with_the_name_elsewhere_only":"Works with the word elsewhere only","earliest":"Earliest work","earliest_death_ah":"Author died (AH)","yaqut_headword":"Headword in Yaqut","yaqut_states_origin_or_meaning":"Yaqut gives origin or meaning","yaqut_entry_start":"Start of Yaqut\u2019s entry"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+<section class="pe-section" id="data-dialect">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Analysis 7: everyday words of a Fars dialect (pilot)</h2>
+    <p>A first test beyond place names, on the word list of one dialect: Gurkani, spoken in the village of Bayegan near Firuzabad in Fars. Of 515 pairs of a Persian word and its Gurkani form, 98 are not the same word. Read one by one, most are other Persian words, loans or reading errors; 5 look like Iranian dialect words and 18 are unexplained.</p>
+  </div>
+  <div class="rs-card">
+    <dl>
+      <dt>Files</dt><dd><a href="research/pre-iranian-layers/data/dialect-words-gurkani.csv">dialect-words-gurkani.csv</a> · <a href="research/pre-iranian-layers/data/dialect-words.steps.tsv">step counts</a> · <a href="research/pre-iranian-layers/data/dialect-books.csv">dialect-books.csv</a> · <a href="research/pre-iranian-layers/data/dialect-words-suggestions.csv">dialect-words-suggestions.csv</a></dd>
+      <dt>Sources</dt><dd>Afzal Moqimi, <i>Barrasi-ye guyesh-e Gurkani</i> (Tehran: Ruznegar, 2006), word list pp. 105–121. For comparison, Eslam Niknafs Dehqani, <i>Barrasi-ye guyesh-e Jiroft va Kahnuj</i> (Kerman Studies Centre, 1998), glossary pp. 124–385. Both scanned books were found on asmaneketab.ir. They are under copyright: the books and their full word lists are not published; only the 98 pairs, with their pages, are.</dd>
+      <dt>Reading the books</dt><dd>Text recognition (Tesseract, Persian and English) of each page, then a <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/parse_dialect_glossary.py">script</a> that reads the word list. It recovers about two thirds of the entries; Latin š and č are often misread.</dd>
+      <dt>Method</dt><dd>The Gurkani form and the Persian word are reduced to their consonants, in the same classes as Analysis 3. When they share less than half of their consonants in order, the pair counts as a different word (<a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/research/pre-iranian-layers/scripts/dialect_words.py">script</a>). Each different word was then given a suggested class, written with the help of a language model and not checked against sources. A word was also looked for in the Jiroft glossary, with the same consonants and the Persian word in its meaning.</dd>
+      <dt>Steps</dt><dd>515 pairs → 98 different words → Persian 36, reading errors 34, Arabic 3, Turkic 2, Iranian dialect words 5, unexplained 18. Found in the Jiroft glossary: 1.</dd>
+    </dl>
+  </div>
+  <div class="rs-prose">
+    <h3>What this means</h3>
+    <p>The method works on everyday words, and it reduces a word list to a few words worth asking about: unexplained are, among others, kahra (the night before last but one), tene (ladybird), naha (in front), girra (basket), tigudi (slap), vaxše (sneeze), godar (sheep) and yage (whoever). The comparison with a dialect of another region does not work yet: one book, read with gaps, cannot show that a word is missing there. It needs more books, from the south-west and from elsewhere, and a better reading of the scans.</p>
+  </div>
+  <div class="rs-data" data-src="research/pre-iranian-layers/data/dialect-words-gurkani.csv" data-filters="suggested_class,same_skeleton_in_jiroft" data-page-size="25"
+       data-cols='{"persian":"Persian word","gurkani":"Gurkani form","page":"Page","persian_skeleton":"Persian consonants","gurkani_skeleton":"Gurkani consonants","same_skeleton_in_jiroft":"In the Jiroft glossary","jiroft_example":"Jiroft entry (page)","suggested_class":"Suggested class","suggestion":"Suggestion"}'>
+    <p>Loading the table…</p>
+  </div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ══════════════════════ AI ══════════════════════ -->
+<section class="pe-section" id="next">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Next projects</h2>
+    <p>The dialect books gathered for Analysis 7 open two next steps. Each has its own branch of the code; the books themselves are catalogued by the sister project <a href="dialects.html">Dialects of Iran</a>.</p>
+  </div>
+  <div class="rs-projects">
+    <article class="rs-project">
+      <span class="rs-live">Next</span>
+      <h3>South-western words without a known origin</h3>
+      <p>Find everyday words used in several dialects of the south-west and in none of the other regions, that no Persian, Arabic, Turkic or Old Iranian source explains: candidates for an older layer.</p>
+      <div class="rs-prose"><ul><li>Read the word lists of the south-western books and of about ten books from other regions.</li><li>Count in how many books of each region a word is found, as Analysis 2 did for place names.</li><li>Set aside the words that Persian, Old Iranian, Turkic or Kurdish sources explain.</li><li>Review what remains with the reviewer's notes and marked suggestions.</li><li>Test whether the unexplained words gather in some fields of meaning, such as plants, animals, farming and landscape, as older layers do elsewhere.</li></ul><p><b>First result:</b> the words found in at least two south-western books and in no other, with their fields of meaning.</p></div>
+      <span class="rs-meta">Branch <a href="https://github.com/ShahramMgh/Iranvij/tree/dialect-southwest-words"><code translate="no">dialect-southwest-words</code></a></span>
+    </article>
+    <article class="rs-project">
+      <span class="rs-live">Planned</span>
+      <h3>Local words in place names</h3>
+      <p>Many parts of place names that no dictionary explains may be ordinary local words for the landscape: a dry riverbed, a spring, a pass. Look them up in the dialect glossaries of the same region.</p>
+      <div class="rs-prose"><ul><li>Match the unexplained parts of Analysis 1 with glossary headwords that have the same consonants and a meaning about land or water.</li><li>Keep a match only if the word belongs to the region where the place name is found.</li><li>Update Analyses 1, 5 and 6 with the parts explained.</li></ul><p><b>First result:</b> how many of the 6,869 unexplained parts, and of the 41 local candidates, a local word explains.</p></div>
+      <span class="rs-meta">Branch <a href="https://github.com/ShahramMgh/Iranvij/tree/dialect-place-words"><code translate="no">dialect-place-words</code></a></span>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="pe-section" id="ai">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>What AI may and may not do</h2>
+    <p>Language models make it possible to read far more literature and data than one person could. They also invent etymologies with confidence, so they are used only where their output can be checked.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Task</th><th>Allowed</th><th>Safeguard</th></tr></thead>
+      <tbody>
+        <tr><td>Searching the literature and listing published claims</td><td>Yes</td><td>Every claim keeps its link, page and exact wording; a sample is checked by hand</td></tr>
+        <tr><td>Turning scanned dictionary pages into records</td><td>Yes</td><td>Fixed format; checked against the scan; every unexplained word checked by hand</td></tr>
+        <tr><td>Tagging meanings and fields of meaning</td><td>Yes</td><td>Agreement with a hand-tagged sample is measured</td></tr>
+        <tr><td>Suggesting hypotheses</td><td>Yes</td><td>Tested like every other candidate, and counted among the tests</td></tr>
+        <tr><td>Writing code</td><td>Yes</td><td>Code review and tests; the sealed cases stay out of reach</td></tr>
+        <tr><td>Transcribing or normalising forms</td><td>No</td><td>Fixed conversion rules only</td></tr>
+        <tr><td>Supplying words, meanings or citations from memory</td><td>No</td><td>Every form comes from a source document</td></tr>
+        <tr><td>Deciding where a word comes from</td><td>No</td><td>Only the statistical tests assign a layer</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Expectations ══════════════════════ -->
+<section class="pe-section" id="expect">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>What can realistically be found</h2>
+    <p>An honest forecast, written before any data were analysed.</p>
+  </div>
+  <div class="rs-table-wrap">
+    <table class="el-grammar-table">
+      <thead><tr><th>Possible result</th><th>Likelihood</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Place names shown to continue names of the Elamite period</td><td>Good</td><td>Place names last; the Persepolis archive records hundreds of them</td></tr>
+        <tr><td>More unexplained words in the south-west than elsewhere</td><td>Possible</td><td>Hard to separate from uneven documentation and recent contact</td></tr>
+        <tr><td>Everyday local words traced to Elamite</td><td>Low</td><td>Most everyday Elamite words were never written down</td></tr>
+        <tr><td>Words traced to Kassite or Hurrian</td><td>Very low</td><td>Too little of these languages is known</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-prose">
+    <p>Specialists disagree on how much Elamite left behind. K. T. Van Bladel (2021) argues that the "Khuzi" language the Arabic geographers heard in Khuzestan was late Elamite, and M. Abedi (2020) studies the last phase of contact between Elamite and Iranian. A careful negative result would also be worth having: it would replace speculation with a measured answer.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ Progress ══════════════════════ -->
+<section class="pe-section" id="progress">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Progress</h2>
+    <p>Newest first. Each entry records what was done and what was decided.</p>
+  </div>
+  <ol class="rs-log" reversed>
+    <li><time datetime="2026-12-10">10 Dec 2026</time><p>Next projects set out: south-western words without a known origin, and local words in place names, each on its own branch. The dialect books become a sister project, <a href="dialects.html">Dialects of Iran</a>.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Revision of the first analysis: the origin now follows each word's whole etymology, not only the dictionary that lists it. منطقه, listed as Persian, is an Arabic loan; شوش, listed as an older loan, goes back through Old Persian to Elamite, one of 12 parts whose ancestry ends in Elamite, Akkadian or Sumerian; شادگان is شاد + -گان. Words listed in Persian without an etymology but written with letters of Arabic sounds now count as Arabic. Candidates: 6,869 parts (7,373 before); 86 are concentrated in the south-west (97 before). The later analyses keep their conclusions.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Seventh analysis, a pilot beyond place names: the word list of the Gurkani dialect of Fars, read from a scanned book. Of 515 words, 98 differ from the Persian; 18 remain unexplained.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Sixth analysis: the 41 unexplained names searched in seven early Islamic geographers. Only دورق, جهرم and مادوان are attested, in the same form as today, and no text explains them.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fifth analysis: the 86 local candidates judged by the reviewer's notes, suggested origins and a sound test. 45 are explained, mostly as Arabic names or Luri words; 41 remain, mostly names of old towns and rivers. The sound test finds no Elamite trace.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth analysis: on 53 names whose Elamite and Persian forms are both known, the comparison by consonants finds true pairs hardly more often than chance look-alikes. It cannot find surviving names one by one; other ways are proposed.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third analysis, a negative result: today's unexplained name parts match the place names of the Persepolis tablets no more often than Persian words do. A comparison by consonants alone cannot tell survivals from chance.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second analysis: the parts counted across all of Iran. 863 are concentrated in the south-west, 97 of them candidates no dictionary explains, among them قلات, اشگفت, چندار and فهلیان.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Gorani and Laki words cited in the open book of Karim and Gholami (2024) added to the lookup: 86 words, which explain only 15 parts of names. The Yazidi and Yarsan glossaries remain in printed books.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Old Iranian words added to the lookup through the later forms that Wiktionary lists for them; Peterson's Avestan word list kept as a table. No open glossary of Yazidi or Yarsan ritual words was found.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First analysis: today's names split into 23,883 different parts and looked up in the open dictionaries, with a test against chance. A match with an Arabic word alone proves nothing, so 7,451 parts remain candidates for review.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Village coordinates completed from the GISland village layer: 14,179 of the 23,541 villages are now placed. The two sources agree closely where both place a village (median distance 0.33 km).</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Fourth dataset: the official list of 23,541 villages, with county, district and rural district; 8,067 of them placed by a single GeoNames match.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Third dataset: 54,526 place names of south-western Iran today, from GeoNames, with the counts for every province as the comparison.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Pilot paused with its data in place: 491 ancient place names and the areas of 89 of them. Its last step, the language of each ancient name, waits for an open source of etymologies. Work moves to the main material: the place names of south-western Iran today.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Second dataset: the administrative area of 89 places, read from the headings of Arfaee's dissertation; 86 match the place list. A fault in the place-name script is fixed: names that Hallock marks as uncertain with "(?)" had been skipped, so the list grows from 452 to 491 places.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Survey of where the places can be located from open sources. Coordinates rest almost always on resemblance to modern names, so they cannot be used. Regions (Persepolis, Kamfiruz, Fahliyan) are assigned in the literature by seals, officials and journeys, independently of the names: about 25 to 35 places from sources free to read, about 70 counting the district headings in the open table of contents of Koch (1990). The pilot will therefore test regions, not coordinates, and the main missing source is Arfaee's 2008 thesis, which places 88 of the more frequent names.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Place names read a second time, with the Tesseract reader, and merged with the first reading under fixed rules. Names in doubt fall from 190 to 32; 5 places missed by the first reading are added, among them Batrakataš.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2.2: six earlier works read, five in full and one only as an abstract. The residue stage is redesigned: sound-shape scores only rank candidates, the power test plants adapted loans, the cut-off is set from expected precision, names are removed first, and irregular dialect variants are a second sign.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Search for earlier work: no comparable study of south-western Iran was found. Studies elsewhere show that sound patterns alone detect loanwords poorly, which supports measuring power first and leading with place names. Their findings are being read in full before the residue stage is designed.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First dataset of the pilot: 447 place names read by script from Hallock's 1969 glossary of the Persepolis tablets. 190 names are flagged for checking against the printed page.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Source inventory published: 72 online sources checked for access and licence. The standard Elamite dictionary, the main etymological dictionaries and most dialect dictionaries are not legally online, so the plan now uses open word lists, public-domain references and Hallock's glossary instead.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Plan v2 adopted. Decided to use online sources only, with no fieldwork for now. Phase 0 begins with an inventory of the sources available online.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>Independent review of the first plan. It found that the known test cases would have been removed before they could be found, that some place-name locations already assume the match, that the chance tests reused what they learned from the real data, and that dialect dictionaries would bias the comparison. Plan v2 fixes all four.</p></li>
+    <li><time datetime="2026-12-09">9 Dec 2026</time><p>First version of the methodology written.</p></li>
+  </ol>
+  <div class="rs-prose" style="margin-top:1.2rem">
+    <p>Full documents: <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/docs/research/pre-iranian-layers-methodology-v2.md">methodology v2</a> and <a href="https://github.com/ShahramMgh/Iranvij/blob/pre-iranian-layers/docs/research/pre-iranian-layers-methodology-v1.md">the first version</a>.</p>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════════════ References ══════════════════════ -->
+<section class="pe-section" id="references">
+<div class="wrap">
+  <div class="pe-section-head">
+    <h2>Background reading</h2>
+  </div>
+  <div class="rs-prose">
+    <ul>
+      <li>Encyclopaedia Iranica, <a href="https://www.iranicaonline.org/articles/iran-vii1-non-iranian-languages-overview-/">Iran vii. Non-Iranian languages (1) Overview</a> and <a href="https://www.iranicaonline.org/articles/iran-vii3-elamite/">(3) Elamite</a>.</li>
+      <li>D. T. Potts, <a href="https://cambridge.org/core/services/aop-cambridge-core/content/view/A60526D2ECAD64C68E96DF7EE8AB6097/9781316148501c1_p1-13_CBO.pdf/elam-what-when-where.pdf">Elam: what, when, where</a>.</li>
+      <li>G. P. Basello (2023), <a href="https://unora.unior.it/retrieve/c9aab82f-58c7-4351-8e3c-204708d88cb4/basello2023introduction-elamite.pdf">Introduction to Elamite</a>.</li>
+      <li>J. Tavernier (2007), <a href="https://archive.org/download/IranicaInTheAchaemenidPeriodca.550-330B.c..LexiconOfOldIranian/Tavernier2007_IranicaAchaemenidPeriod.pdf">Iranica in the Achaemenid Period</a>.</li>
+      <li>M. Abedi (2020), <a href="https://halshs.archives-ouvertes.fr/halshs-03890071">On the later phase of Elamite–Iranian language contact</a>.</li>
+      <li>K. T. Van Bladel (2021), <a href="https://cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/language-of-the-xuz-and-the-fate-of-elamite/C5ECAD489020B8323C6ADEA46139E09A">The Language of the Xūz and the Fate of Elamite</a>.</li>
+      <li>D. T. Potts (2017), <a href="https://www.cambridge.org/core/journals/iranian-studies/article/elamite-karintas-and-avestan-kvirinta-notes-on-the-early-history-of-kerend/0CAFA2E7475C42080E115386165E1F9B">Elamite Karintaš and Avestan Kvirinta</a>.</li>
+      <li>R. T. Nielsen (2023), <a href="https://scholarlypublications.universiteitleiden.nl/access/item%253A3656156/view">Prehistoric loanwords in Armenian</a>, a model for controlled research on lost layers.</li>
+    </ul>
+    <h3>Earlier computational work</h3>
+    <p>We found no earlier study that searches the languages and place names of south-western Iran in this way. These works study parts of the problem elsewhere.</p>
+    <ul>
+      <li>J. E. Miller, T. Tresoldi, R. Zariquiey, C. A. Beltrán Castañón, N. Morozova, J.-M. List (2020), <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0242709">Using lexical language models to detect borrowings in monolingual wordlists</a>, PLOS ONE 15(12). Code: <a href="https://doi.org/10.5281/zenodo.4244667">PyBor</a>.</li>
+      <li>J. E. Miller, J.-M. List (2023), <a href="https://arxiv.org/abs/2302.00189">Detecting lexical borrowings from dominant languages in multilingual wordlists</a>, EACL 2023. Code and data: <a href="https://github.com/lexibank/sabor">SaBor</a>.</li>
+      <li>J. E. Miller, E. Pariasca, C. A. Beltrán Castañón (2021), <a href="https://aclanthology.org/2021.ranlp-srw.16/">Neural borrowing detection with monolingual lexical models</a>, RANLP student workshop.</li>
+      <li>M. J. C. Scarborough (2025), <a href="https://doi.org/10.5281/zenodo.16949388">The PHILOGLOSSA Dataset</a>: possible prehistoric loanwords in Ancient Greek, CC BY 4.0, from the <a href="https://cordis.europa.eu/project/id/101108732/reporting">PHILOGLOSSA</a> project; the nearest project to this one.</li>
+      <li>Kilani (2015), <a href="https://doi.org/10.1075/dia.32.3.02kil">Calculating false cognates</a>, Diachronica 32(3): how many chance matches to expect between Pre-Greek and other languages (abstract only; closed access).</li>
+      <li>Sousa Silva, Ahmadi (2025), <a href="https://arxiv.org/abs/2510.26254">Language models are borrowing-blind</a>: language models mark loanwords poorly.</li>
+      <li>B. Kessler (2001), <a href="https://preview.aclanthology.org/fix_video/J01-4008.pdf">The Significance of Word Lists</a> (review): testing word comparisons against chance.</li>
+      <li>A. Kassian and colleagues, <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DBB4841A08DB2195347CE67A8EF8A593/S2513843X21000281a_hi.pdf/permutation-test-applied-to-lexical-reconstructions-partially-supports-the-altaic-linguistic-macrofamily.pdf">A permutation test applied to lexical reconstructions</a>, and the <a href="https://www.jbe-platform.com/content/journals/10.1075/jhl.00018.ceo">reply</a> that disputes it.</li>
+      <li>M. Doerr, M. Papagelis, <a href="https://www.eecs.yorku.ca/%7Epapaggel/docs/papers/all/ECDL04_NKOSWorkshop-Precision_Estimation_for_Matching_Place_Names_to_a_Digital_Gazetteer.pdf">Precision estimation for matching place names to a digital gazetteer</a>.</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+</main>
+
+<footer class="wrap" style="padding:2rem 0 3rem;font-size:.88rem;color:var(--muted)">
+  An ongoing research project of The Iranian Heritage atlas. See also <a href="elamite.html">the Elamite language</a> and <a href="languages.html">the languages of Iran</a>.
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>

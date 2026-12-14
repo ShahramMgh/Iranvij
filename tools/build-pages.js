@@ -166,7 +166,7 @@ EV.forEach(v => { fs.writeFileSync(path.join(dir, v.id + ".html"), page(v, false
 fs.writeFileSync(path.join(dir, "index.html"), indexPage(false));
 fs.writeFileSync(path.join(dir, "index-fa.html"), indexPage(true));
 const today = new Date().toISOString().slice(0, 10);
-const urls = ["/", "/explore.html", "/beliefs.html", "/proto-elamite.html", "/proto-elamite-signlist.html", "/proto-elamite-tablets.html", "/elamite.html", "/languages.html", "/old-persian.html", "/avestan.html", "/parthian.html", "/middle-persian.html", "/bactrian.html", "/sogdian.html", "/khwarezmian.html", "/saka.html", "/api.html", "/a/", "/a/index-fa.html"]
+const urls = ["/", "/explore.html", "/beliefs.html", "/proto-elamite.html", "/proto-elamite-signlist.html", "/proto-elamite-tablets.html", "/elamite.html", "/languages.html", "/research.html", "/pre-iranian-layers.html", "/old-persian.html", "/avestan.html", "/parthian.html", "/middle-persian.html", "/bactrian.html", "/sogdian.html", "/khwarezmian.html", "/saka.html", "/api.html", "/a/", "/a/index-fa.html"]
   .concat(EV.flatMap(v => ["/a/" + v.id + ".html", "/a/" + v.id + "-fa.html"]));
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");

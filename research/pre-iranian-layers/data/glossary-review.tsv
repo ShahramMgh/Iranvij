@@ -1,0 +1,1689 @@
+meaning_id	dialect	form	decision	new_form	reason
+002c39c907	Gurkani	nun	keep		standard dialect form
+002c39c907	Davani	zedan	drop		script means 'a few drops of water'; not bread
+002c39c907	Davani	ya: xorde-yi	drop		definition/example fragment
+002c39c907	Borujerdi	pry	drop		OCR garbage (script = barley)
+002c39c907	Borujerdi	re	drop		OCR garbage (script = wheat)
+002c39c907	Borujerdi	Sle	drop		OCR garbage
+006837e418	Gurkani	aftovve	keep		plausible dialect form
+006837e418	Aligudarzi	َفتوّه	fix	اَفتوّه	initial alef lost, only fatha left
+00bcf7dfe6	Boyer-Ahmadi Luri	xol/xak/xahk	keep		variants of khak
+00e60aae6e	Gurkani	boz	keep		same as Persian
+00e60aae6e	Borujerdi	bozegat	doubt		script suggests castrated goat, compound
+00e60aae6e	Kalhori Kurdish	bezen	keep		Kurdish bizin
+016c9f7bf8	Gurkani	maj	keep		matches Gavkoshki Maj
+01e83dcf88	Kalhori Kurdish	Pacya	doubt		unclear word for chir
+01f27f2238	Aligudarzi	سیائوه	keep		matches Zarqani siya-towe
+021cc1d418	Bakhtiari (Chaharlang)	ow xord	doubt		phrase; script means 'very little'
+0226696487	Borujerdi	ort	drop		OCR garbage
+023561ff4a	Gurkani	yakhov	keep		cf. Gavkoshki yaho
+024a46c896	Aligudarzi	جالنیدن	doubt		unclear spelling
+0260b9e6c5	Kalhori Kurdish	lest	doubt		unclear Kurdish form
+0260d393a8	Gurkani	gerun	keep		standard dialect form
+0260d393a8	Boyer-Ahmadi Luri	is gerun	doubt		extra 'is', possibly phrase
+027df07722	Gurkani	sib	keep		standard form
+027df07722	Davani	Se:v	keep		dialect sev
+027df07722	Boyer-Ahmadi Luri	sib	keep		standard form
+027df07722	Kalhori Kurdish	Sef	keep		Kurdish sew/sef
+032ce00f9e	Gurkani	tasme	keep		strap/belt
+032ce00f9e	Borujerdi	one	drop		OCR garbage
+033f1f0a64	Kalhori Kurdish	Wareg	doubt		unclear Kurdish form
+033f1f0a64	Aligudarzi	حیجه	fix	جیجه	missing dot: Lori jije
+04c390329d	Kalhori Kurdish	defin	doubt		unclear; maybe OCR of dirin
+04cd9d74cf	Kalhori Kurdish	Lafawaw	keep		Kurdish lafaw flood
+0510de4900	Gurkani	dar	keep		same as Persian
+0510de4900	Boyer-Ahmadi Luri	dar	keep		same as Persian
+05c323cdf1	Borujerdi	goLara	drop		means eyeball (script = eye)
+05c323cdf1	Kalhori Kurdish	or	doubt		unclear
+05c323cdf1	Kalhori Kurdish	Siiwam	doubt		unclear
+05c323cdf1	Kalhori Kurdish	Xa	keep		Kurdish xa egg
+05d1361aa6	Gurkani	mosk	keep		dialect moshk
+0601150c20	Gurkani	dard	keep		same as Persian
+0601150c20	Boyer-Ahmadi Luri	dard	keep		same as Persian
+066a634b09	Aligudarzi	پرپروک	keep		dialect parparuk
+067621a06f	Gurkani	tov we pa:li/pahli	doubt		phrase, not a clean headword
+067621a06f	Borujerdi	hf	drop		OCR garbage
+06dd7ee100	Gurkani	patil/digbar	keep		pot words
+06dd7ee100	Boyer-Ahmadi Luri	rugan	drop		means oil/grease
+07cb11e32a	Zarqani	jaxt	drop		script means 'to harden'; mis-assigned
+07ddedab1c	Boyer-Ahmadi Luri	tix	keep		tix
+07ddedab1c	Kalhori Kurdish	Tix	keep		tix
+07ec90a962	Gurkani	rextan	keep		standard form
+07ec90a962	Kalhori Kurdish	resanen	keep		plausible Kurdish rishanin
+0840524a91	Gurkani	neyni/nani	keep		cradle word
+0840524a91	Boyer-Ahmadi Luri	neyni	keep		cradle word
+0860315891	Kalhori Kurdish	Weraz	keep		Kurdish weraz boar
+0860315891	Kalhori Kurdish	Weiaz	fix	Weraz	i/r OCR confusion
+08b770875f	Borujerdi	ead	drop		OCR garbage
+091177fa64	Gurkani	rob	keep		same as Persian
+091177fa64	Boyer-Ahmadi Luri	rob	keep		same as Persian
+09b003f0e5	Gurkani	num	keep		dialect num
+09b003f0e5	Kalhori Kurdish	Naw	keep		Kurdish naw
+09e7b3edf9	Gurkani	nastey	keep		nashta
+09e7b3edf9	Boyer-Ahmadi Luri	Za::f/zaht	doubt		unclear form
+09e7b3edf9	Kalhori Kurdish	qewalteg	keep		Kurdish qawalti breakfast
+0a375884f5	Aligudarzi	نور |	fix	نور	stray pipe removed
+0a4373a5c2	Gurkani	sini	keep		same as Persian
+0a4373a5c2	Boyer-Ahmadi Luri	sini	keep		same as Persian
+0a6a43ae1a	Gurkani	zin	keep		same as Persian
+0a6a43ae1a	Boyer-Ahmadi Luri	zin	keep		same as Persian
+0a7cc68c29	Gurkani	darre/dare	keep		dialect forms
+0a7cc68c29	Boyer-Ahmadi Luri	dara	keep		dara
+0a7cc68c29	Kalhori Kurdish	darwan	doubt		unclear Kurdish form
+0a7cc68c29	Kalhori Kurdish	gelal	keep		Kurdish gelal valley
+0b62f8f74b	Boyer-Ahmadi Luri	dar	keep		dar tree
+0b62f8f74b	Kalhori Kurdish	Saq	doubt		unclear Kurdish form
+0b62f8f74b	Kalhori Kurdish	Wac	doubt		unclear Kurdish form
+0b62f8f74b	Aligudarzi	دار |	fix	دار	stray pipe removed
+0b6892e049	Gurkani	xin	keep		dialect xin
+0b6892e049	Aligudarzi	خینْ	keep		dialect xin
+0b68f1cd57	Gurkani	zanjil	keep		dialect zanjil
+0ba4656d96	Davani	Ud ps	drop		OCR garbage (script = burying)
+0ba4656d96	Davani	vod pe	drop		OCR garbage, script about parents
+0ba4656d96	Boyer-Ahmadi Luri	morda	keep		morda
+0baa3fd888	Davani	atk	drop		OCR garbage
+0baa3fd888	Aligudarzi	ترک	keep		crack
+0be644300c	Bakhtiari (Chaharlang)	Ol PL	drop		OCR garbage
+0c001876f6	Boyer-Ahmadi Luri	?iso	keep		ise/iso now
+0c001876f6	Aligudarzi	ایسه	keep		ise now
+0c10fded1e	Gurkani	zerb	doubt		zarb is a specific drum
+0c10fded1e	Boyer-Ahmadi Luri	saz	keep		saz
+0c5c17dbd1	Gurkani	al Ji mala so	drop		OCR garbage phrase
+0c5c17dbd1	Borujerdi	ols	drop		OCR garbage
+0c5c17dbd1	Kalhori Kurdish	2aw	fix	?aw	2 misread for glottal ?
+0c71bff85e	Gurkani	sirme	keep		sirme
+0c71bff85e	Kalhori Kurdish	Stiwarmeg	doubt		unclear Kurdish form
+0c87291a63	Gurkani	dokun	keep		dokun
+0c87291a63	Boyer-Ahmadi Luri	dekun	keep		dekun
+0c87d458f1	Borujerdi	gla	drop		OCR garbage
+0cd333a3ec	Borujerdi	rvs	drop		OCR garbage
+0d1cb9add9	Boyer-Ahmadi Luri	maviz/kesmes	keep		raisin words
+0d24fe4a67	Gurkani	nukar/novkar	keep		nukar
+0d24fe4a67	Boyer-Ahmadi Luri	nukat	fix	nukar	t/r OCR confusion
+0dacb56c11	Aligudarzi	جم‌جول	keep		jom-jul movement
+0dacb56c11	Aligudarzi	جم	keep		jom
+0ddd089e1e	Borujerdi	ol)	drop		OCR garbage
+0e3cb66ead	Gurkani	?ovsan	keep		ovsan
+0e3cb66ead	Kalhori Kurdish	?awes	keep		Kurdish awis
+0e9226f3f0	Kalhori Kurdish	Ha war	doubt		model guess, not applied: Hawar (split word; Kurdish hawar cry)
+0e9226f3f0	Kalhori Kurdish	Jar	keep		jar cry
+0e9226f3f0	Kalhori Kurdish	raw	doubt		unclear
+0e9226f3f0	Aligudarzi	جار	keep		jar cry
+0e9226f3f0	Aligudarzi	چزچیک	doubt		unclear
+0e9226f3f0	Aligudarzi	چزشت	doubt		unclear
+0efbd865bb	Gurkani	?andaze	keep		andaze
+0efbd865bb	Borujerdi	enaza	keep		enaza
+0efbd865bb	Boyer-Ahmadi Luri	Pandaza	fix	?andaza	P misread for glottal ?
+100e222637	Gurkani	pus	keep		pus
+100e222637	Boyer-Ahmadi Luri	pus	keep		pus
+10a5d47d38	Kalhori Kurdish	delen(deleng)	doubt		unclear Kurdish form
+10a5d47d38	Kalhori Kurdish	Jeneg	doubt		unclear Kurdish form
+10b000c4e2	Gurkani	ja?ve/ja? be	fix	ja?ve/ja?be	stray space
+10b000c4e2	Boyer-Ahmadi Luri	capog	doubt		unclear
+10eb4c3e54	Boyer-Ahmadi Luri	deru	doubt		unclear
+11316b7353	Gurkani	reSta/Surba	keep		kinds of ash
+113194401b	Kalhori Kurdish	Safaq	keep		shafaq dawn
+113194401b	Kalhori Kurdish	Tiile	doubt		unclear
+114bbb8f40	Aligudarzi	تک‌نال. ۰	fix	تک‌نال	trailing junk removed
+131c1e13c8	Borujerdi	dovara	keep		dovara
+13fad30012	Gurkani	mive	keep		mive
+140d5f77e4	Borujerdi	mayaz	doubt		unclear form
+140d5f77e4	Boyer-Ahmadi Luri	paxas/pa:sa	keep		pashe variants
+1417d9c8cf	Gurkani	farq/tafovot	keep		farq
+1417d9c8cf	Boyer-Ahmadi Luri	farx	keep		farx
+143e0d572d	Gurkani	:  Qasal	fix	Qasal	leading punctuation removed
+143e0d572d	Boyer-Ahmadi Luri	hasal	keep		hasal
+14ae9e28d7	Davani	eseOan -:	drop		garbled; script means marrying
+14ba038256	Gurkani	parigine	keep		plausible dialect form
+14ba038256	Borujerdi	Sct	drop		OCR garbage
+14ba038256	Boyer-Ahmadi Luri	parig	keep		parig
+155c85b507	Gurkani	?angostari	keep		angostari
+155c85b507	Boyer-Ahmadi Luri	Pangostari	fix	?angostari	P misread for glottal ?
+156784f0f3	Kalhori Kurdish	?efaqa	doubt		unclear Kurdish form
+1589434d6d	Aligudarzi	تندیر	keep		tandir
+15ac3ea31c	Kalhori Kurdish	Saétan	doubt		unclear Kurdish form
+1618f7bac7	Borujerdi	tu	drop		OCR garbage (script = barley)
+1618f7bac7	Boyer-Ahmadi Luri	jun	keep		jun
+1618f7bac7	Kalhori Kurdish	gyan	keep		Kurdish gyan
+1621bf3b9b	Gurkani	al	drop		OCR garbage
+16619fe5ce	Gurkani	?andan	keep		andan come
+167eba86ee	Gurkani	barik	keep		barik
+167eba86ee	Boyer-Ahmadi Luri	tang/barik	keep		variants
+16f8af258c	Davani	sey	keep		sey look
+17190d0445	Kalhori Kurdish	cyani	keep		Kurdish kani/kyani spring
+17c1616987	Bakhtiari (Chaharlang)	oly	drop		OCR garbage
+182fc6d6fb	Gurkani	kur	keep		kur
+182fc6d6fb	Borujerdi	kur	keep		kur
+182fc6d6fb	Boyer-Ahmadi Luri	kur	keep		kur
+183378fd0e	Boyer-Ahmadi Luri	sowzi	keep		sowzi
+183378fd0e	Kalhori Kurdish	SawZi	keep		Kurdish sawzi
+183f56fc1e	Gurkani	gordele//qolve	doubt		unclear
+187cdabd4b	Gurkani	numzad	keep		numzad
+187cdabd4b	Boyer-Ahmadi Luri	numzad	keep		numzad
+187cdabd4b	Kalhori Kurdish	daziiran	doubt		model guess, not applied: dazgiran (gi misread as ii; Kurdish dazgiran)
+1919a8ee67	Boyer-Ahmadi Luri	se	keep		se three
+195a7976bf	Aligudarzi	پث‌تیتبلیشیده	drop		OCR garbage
+19d8e44ff2	Aligudarzi	سوو	keep		suve race/lineage
+19e570dd23	Gurkani	Sas	keep		shas
+19e8431201	Gurkani	sovar	keep		sovar
+19e8431201	Boyer-Ahmadi Luri	swar/sovar	keep		variants
+1a22e49a2a	Aligudarzi	بات	doubt		unclear
+1a23032c0b	Gurkani	jijim/ijom	keep		jajim variants
+1a3b8e4156	Davani	eSka:san gp	fix	eSka:san	trailing junk removed
+1a48ffa3cf	Gurkani	Sarik/hombari	keep		sharik
+1a48ffa3cf	Boyer-Ahmadi Luri	Sarik	keep		sharik
+1a532ddbed	Gurkani	zahr/zaqaltom	keep		zahr
+1a5eabcaa5	Aligudarzi	خینی	keep		xini bloody
+1ab07a8276	Boyer-Ahmadi Luri	konji	keep		konji
+1ad3db594c	Gurkani	SOs	fix	sos	capital O junk; not sh
+1ad3db594c	Kalhori Kurdish	So	doubt		unclear Kurdish form
+1b46eb6d6c	Gurkani	angir	keep		angir
+1bf25c83aa	Gurkani	bahre	keep		bahre share
+1bf25c83aa	Boyer-Ahmadi Luri	gesmat	keep		qesmat
+1bf25c83aa	Kalhori Kurdish	Lat	keep		Kurdish lat piece
+1c74fcb336	Gurkani	bova	keep		bova
+1c74fcb336	Davani	ba	keep		ba father
+1c74fcb336	Borujerdi	Gi	drop		OCR garbage (script = big)
+1c74fcb336	Kalhori Kurdish	Kaka	doubt		Kurdish kaka usually elder brother
+1c90367ed3	Gurkani	hendune	keep		hendune
+1c90367ed3	Boyer-Ahmadi Luri	xeyar	drop		means cucumber
+1c90367ed3	Kalhori Kurdish	Samii	doubt		unclear
+1c9e87a670	Gurkani	ma:	keep		ma
+1c9e87a670	Boyer-Ahmadi Luri	ma	keep		ma
+1d5df28bed	Kalhori Kurdish	xarman	keep		xarman
+1d8ad28d58	Kalhori Kurdish	?askameli	keep		eskemli
+1d9f32ecf6	Gurkani	taj	keep		taj
+1d9f32ecf6	Boyer-Ahmadi Luri	taJ	keep		taj
+1da01f3e68	Borujerdi	qaLmetir	keep		kalbatin variant
+1da01f3e68	Boyer-Ahmadi Luri	kalmatir	keep		kalbatin variant
+1dc6784eb9	Boyer-Ahmadi Luri	keybenu	keep		keyvanu
+1de582a9ca	Gurkani	sad	keep		sad
+1de582a9ca	Boyer-Ahmadi Luri	sad	keep		sad
+1df5e92b8c	Kalhori Kurdish	awa (s aw	drop		OCR garbage
+1e1ea9546a	Gurkani	tigudi	doubt		unclear
+1e1ea9546a	Boyer-Ahmadi Luri	telangus	doubt		unclear
+1e3cd3113a	Zarqani	rea iS	drop		OCR garbage
+1ebc7dc321	Gurkani	malaq/malaq	keep		malax
+1ebc7dc321	Borujerdi	als	drop		OCR garbage
+1edb1ee7d0	Borujerdi	gs	drop		OCR garbage
+1edb1ee7d0	Kalhori Kurdish	daspéceg	doubt		unclear Kurdish form
+1edb1ee7d0	Kalhori Kurdish	Palp	keep		Kurdish palp pretext
+1edddd4210	Boyer-Ahmadi Luri	dahs/das/da:s	keep		das variants
+1edddd4210	Aligudarzi	دش	doubt		das expected; dot confusion?
+1eeb42255f	Kalhori Kurdish	gwrza	doubt		unclear Kurdish form
+1fce762235	Gurkani	lov	keep		lov
+1fce762235	Gurkani	lop/golop	keep		lop/golop
+1fce762235	Borujerdi	Law	keep		law
+1fce762235	Boyer-Ahmadi Luri	low	keep		low
+1fce762235	Boyer-Ahmadi Luri	lop/gelop	keep		lop/gelop
+1fce762235	Kalhori Kurdish	Léw	keep		Kurdish lew
+2015cf1bce	Gurkani	saya/seya	keep		saya
+2015cf1bce	Boyer-Ahmadi Luri	saya	keep		saya
+2015cf1bce	Aligudarzi	سا	keep		sa shade
+2057fd104f	Borujerdi	pessu	keep		pestu
+2057fd104f	Borujerdi	Anca	doubt		baby-talk word, unclear
+2057fd104f	Kalhori Kurdish	gwan	keep		Kurdish guhan udder
+20851e63c7	Kalhori Kurdish	Wahar	keep		Kurdish wahar
+210e9c3f93	Gurkani	bolang	keep		balang cucumber variety
+210e9c3f93	Boyer-Ahmadi Luri	baleng	keep		baleng
+212049d0a0	Gurkani	pelle	keep		pelle
+212049d0a0	Aligudarzi	پارچینّه	keep		dialect stair word
+21bb5a9536	Gurkani	Seyat/Seyati	keep		shayad
+21bb5a9536	Boyer-Ahmadi Luri	Sayat	keep		shayad
+21bb5a9536	Aligudarzi	گاش	keep		Lori gash maybe
+21c2d0a246	Borujerdi	da	drop		OCR garbage
+21c2d0a246	Kalhori Kurdish	gelara	doubt		Kurdish glena eyeball?
+21cc21d585	Boyer-Ahmadi Luri	hayat	keep		hayat
+21fba24498	Aligudarzi	چالی	keep		chali
+225e60aaa4	Borujerdi	als	drop		OCR garbage
+22ff99ed91	Davani	qorun oat	fix	qorun	trailing junk removed
+22ff99ed91	Boyer-Ahmadi Luri	qarun	keep		qarun
+22ff99ed91	Aligudarzi	ترا	doubt		unclear
+234645f05c	Gurkani	zan	keep		zan
+234645f05c	Borujerdi	ny	drop		OCR garbage (script = clever)
+234645f05c	Boyer-Ahmadi Luri	zan	keep		zan
+23cb7b7773	Zarqani	nemadi	drop		mis-assigned (script about drying)
+23d43e20d4	Borujerdi	terru	doubt		unclear; maybe OCR of tarsu
+23d43e20d4	Kalhori Kurdish	Kawyjerat	doubt		unclear compound
+23d43e20d4	Kalhori Kurdish	Kawrexen	doubt		unclear compound
+23d43e20d4	Kalhori Kurdish	Kawzeyaleg	doubt		unclear compound
+23d4b4c189	Bakhtiari (Chaharlang)	mag manna	doubt		means stunned
+23d4b4c189	Borujerdi	ak	drop		OCR garbage
+23f4b9fd76	Gurkani	geli/xerr	keep		geli/xerr
+23f4b9fd76	Boyer-Ahmadi Luri	geli	keep		geli
+23f4b9fd76	Kalhori Kurdish	qwiég	doubt		unclear Kurdish form
+23f4b9fd76	Aligudarzi	َشبّی	doubt		unclear
+243bd60f28	Davani	ciyal	doubt		unclear
+243bd60f28	Borujerdi	ao	drop		OCR garbage
+243bd60f28	Kalhori Kurdish	giij	doubt		maybe Kurdish gewij, garbled
+2441105531	Kalhori Kurdish	cu	keep		chu
+24579983c9	Gurkani	Sotor	keep		shotor
+24579983c9	Boyer-Ahmadi Luri	Setor	keep		shetor
+24891163ba	Zarqani	We	drop		OCR garbage
+24a32c5ec6	Zarqani	ee	drop		OCR garbage
+24a32c5ec6	Boyer-Ahmadi Luri	mos/mes	keep		mosh/mesh
+24a32c5ec6	Kalhori Kurdish	gwimeéca	doubt		unclear Kurdish form
+2501f8dd4f	Davani	bor	keep		bor flock/group
+2501f8dd4f	Kalhori Kurdish	gal	keep		gal group
+256787707a	Boyer-Ahmadi Luri	nesa:san/nesahsan	keep		nesastan
+256787707a	Kalhori Kurdish	Nisten	keep		Kurdish nishtin
+258fb422e7	Aligudarzi	عمارت	keep		emarat
+25ee840d2c	Kalhori Kurdish	Lafeg	doubt		unclear Kurdish form
+25ee840d2c	Aligudarzi	لاش	keep		lash
+264b163d69	Gurkani	?omr	keep		omr
+264b163d69	Boyer-Ahmadi Luri	?orm/?omr	keep		metathesis variant
+2672385588	Gurkani	?arzun	keep		arzun
+2672385588	Aligudarzi	آرزر	doubt		maybe OCR of arzun (r/n)
+2675847728	Borujerdi	etal	drop		OCR garbage
+2679b7fe4a	Gurkani	hey	keep		plausible pronoun
+2679b7fe4a	Boyer-Ahmadi Luri	vo	keep		vo he
+26aeabd0c9	Davani	bar-e murd :	drop		headword missing (dash)
+26aeabd0c9	Davani	OSs	drop		headword missing; garbage
+26aeabd0c9	Zarqani	ty	drop		headword missing; garbage
+26aeabd0c9	Zarqani	dom x	drop		headword missing; fragment
+26aeabd0c9	Bakhtiari (Chaharlang)	dow	drop		headword missing; fragment
+26cad1e9cb	Aligudarzi	آونو	keep		avonu they
+274cadd4fe	Gurkani	madeyun	keep		madeyun
+274cadd4fe	Kalhori Kurdish	Mayn	keep		Kurdish mayin
+27aa2a0902	Kalhori Kurdish	deru	keep		Kurdish diru
+27aa2a0902	Aligudarzi	دورو .	fix	دورو	trailing dot removed
+27bb688c8e	Davani	joy	drop		definition fragment
+27bb688c8e	Aligudarzi	ص‌‌	drop		OCR garbage
+281627676b	Gurkani	Sov	keep		shov
+281627676b	Boyer-Ahmadi Luri	sow	keep		sow
+281627676b	Kalhori Kurdish	Saw	keep		Kurdish shaw
+281627676b	Aligudarzi	شو	keep		show
+28d397e873	Bakhtiari (Chaharlang)	Golo	drop		headword is junk
+28d397e873	Borujerdi	peLLa	drop		headword is junk
+28d397e873	Borujerdi	(LowLowkerda)	drop		headword is junk
+2948abd62f	Gurkani	zamin ont ruqune	drop		phrase/garbage
+2948abd62f	Boyer-Ahmadi Luri	mu	doubt		unclear
+2975033076	Gurkani	mi	keep		mi ewe
+2975033076	Kalhori Kurdish	Waran	doubt		Kurdish beran means ram
+29caf4c393	Boyer-Ahmadi Luri	cerk	keep		cherk
+29fe1b0049	Boyer-Ahmadi Luri	kefa	keep		kefa cough
+29fe1b0049	Aligudarzi	کته	doubt		unclear
+2a2dab7e5d	Gurkani	pirame	doubt		unclear
+2a455853ab	Boyer-Ahmadi Luri	setara	keep		setara
+2af0922fc4	Kalhori Kurdish	Naxwra	doubt		unclear Kurdish form
+2af0922fc4	Aligudarzi	سیل	doubt		unclear
+2b80fd9fb8	Davani	Obs	drop		headword junk; garbage
+2ba1e8c384	Kalhori Kurdish	gev	doubt		unclear
+2ba1e8c384	Kalhori Kurdish	qez	keep		Kurdish qij hair
+2d1cc9c99a	Gurkani	dus	keep		dus
+2d1cc9c99a	Boyer-Ahmadi Luri	dus	keep		dus
+2d2e99fbed	Borujerdi	peed	drop		OCR garbage
+2d2e99fbed	Borujerdi	pas	drop		OCR garbage
+2d2e99fbed	Kalhori Kurdish	Celés	doubt		unclear Kurdish form
+2db2d6646d	Gurkani	safq/sagf	keep		metathesis variants
+2db2d6646d	Boyer-Ahmadi Luri	ma: da	doubt		unclear
+2db2d6646d	Boyer-Ahmadi Luri	saxt	doubt		unclear
+2e0c1aab3f	Gurkani	Zamat/za:mat	keep		zahmat variants
+2e0c1aab3f	Boyer-Ahmadi Luri	zahmat	keep		zahmat
+2e179096aa	Kalhori Kurdish	dereg	keep		Kurdish dirk thorn
+2e4c12c1b4	Gurkani	?assaxun	keep		assaxun
+2e4c12c1b4	Borujerdi	osoxong	keep		dialect form
+2e4c12c1b4	Kalhori Kurdish	Seqan	doubt		unclear
+2ef4b4c1df	Kalhori Kurdish	Tam	keep		Kurdish tam fog
+2ef4b4c1df	Aligudarzi	کرمّه	doubt		unclear
+2f1464933b	Aligudarzi	تّ	drop		OCR garbage
+2f6ff32cbb	Gurkani	das	keep		das
+2f6ff32cbb	Boyer-Ahmadi Luri	das	keep		das
+2fa1ac1691	Gurkani	segar/sogar	keep		segar
+2fa1ac1691	Boyer-Ahmadi Luri	segar	keep		segar
+2fe1c444f1	Kalhori Kurdish	Sawzelani	keep		sawzelani
+3006eece8a	Boyer-Ahmadi Luri	kowg	keep		kowg
+3006eece8a	Kalhori Kurdish	Kaw	keep		Kurdish kaw
+3057fe6987	Gurkani	ma	keep		ma
+3057fe6987	Aligudarzi	ایما	keep		ima we
+3070d7b4a1	Gurkani	zard	keep		zard
+3070d7b4a1	Boyer-Ahmadi Luri	zard	keep		zard
+309991d8cf	Boyer-Ahmadi Luri	xis	keep		xish plough
+309991d8cf	Kalhori Kurdish	Gawasen	keep		gaw-asen plough
+30c46ce1b2	Gurkani	doyom/dovom	keep		dovom
+30c46ce1b2	Boyer-Ahmadi Luri	dovom	keep		dovom
+31478f7c29	Borujerdi	Resogyle	drop		OCR garbage
+31478f7c29	Boyer-Ahmadi Luri	xis	keep		xish
+318830a05e	Gurkani	naf	keep		naf
+318830a05e	Boyer-Ahmadi Luri	naf	keep		naf
+318830a05e	Kalhori Kurdish	Nawk	keep		Kurdish nawk
+32034c98af	Borujerdi	be	drop		OCR garbage
+32034c98af	Borujerdi	Ki goats	drop		OCR garbage
+32034c98af	Kalhori Kurdish	capég	doubt		unclear
+32034c98af	Aligudarzi	چچّه ۱	fix	چچّه	trailing digit removed
+32544661f8	Borujerdi	Ze	drop		OCR garbage
+32544661f8	Borujerdi	canguL	keep		changul pinch
+32544661f8	Kalhori Kurdish	qwrinjeg	keep		Kurdish qurinjk pinch
+327d820f0d	Davani	xatnidan Oder	doubt		unclear; trailing junk
+3288ea8e56	Boyer-Ahmadi Luri	berar mira	keep		brother-in-law phrase
+32f0ed0744	Kalhori Kurdish	Wayen	doubt		unclear Kurdish form
+32f0ed0744	Aligudarzi	فلنگبستن	keep		idiom felang bastan
+32f0ed0744	Aligudarzi	گرختن	keep		gorixtan flee
+33439b9d65	Boyer-Ahmadi Luri	taza	keep		taza
+33439b9d65	Kalhori Kurdish	Na	doubt		unclear
+33bf27749f	Davani	Ody	drop		OCR garbage
+33bf27749f	Davani	ser	doubt		unclear
+341694607e	Gurkani	patil	doubt		patil usually pot
+34a5405a4a	Gurkani	hamum	keep		hamum
+34a5405a4a	Boyer-Ahmadi Luri	hamum	keep		hamum
+34a5405a4a	Aligudarzi	حَمم	keep		hamom spelling
+34aca23a3f	Kalhori Kurdish	rasen	keep		Kurdish resen rope
+34bf3a8909	Kalhori Kurdish	Leq	keep		Kurdish liq branch
+35110d380e	Gurkani	?adas	keep		adas
+35110d380e	Boyer-Ahmadi Luri	gendi	doubt		unclear
+35110d380e	Aligudarzi	نیشک	keep		Lori nishk lentil
+3644e2c441	Gurkani	yal	keep		yal
+3644e2c441	Boyer-Ahmadi Luri	yal	keep		yal
+36a37be0b3	Boyer-Ahmadi Luri	deska	keep		matches Ali dashke
+36a37be0b3	Aligudarzi	دشکه	keep		dialect form
+37425db45c	Gurkani	dune	doubt		unclear
+37425db45c	Boyer-Ahmadi Luri	dus	keep		dush
+374ea4d787	Bakhtiari (Chaharlang)	amala	drop		means enema
+374ea4d787	Boyer-Ahmadi Luri	?ambor	keep		ambor
+37c03d63cf	Gurkani	hamiSe	keep		hamishe
+37c03d63cf	Boyer-Ahmadi Luri	hamisa	keep		hamisha
+382302ba76	Gurkani	dayer/koloft	keep		variants
+382302ba76	Zarqani	glo vole	drop		definition about well wheel
+382302ba76	Boyer-Ahmadi Luri	keloft	keep		keloft
+38c2257c80	Gurkani	pasm	keep		pashm
+38c2257c80	Boyer-Ahmadi Luri	pasm	keep		pashm
+38c2257c80	Kalhori Kurdish	Kwlk	keep		Kurdish kulk wool
+38c2257c80	Kalhori Kurdish	Xwri	keep		Kurdish xuri wool
+394c5588a0	Gurkani	?avad/?ovad	keep		avad
+39ac001d09	Gurkani	dumad	keep		dumad
+39ac001d09	Boyer-Ahmadi Luri	duma	keep		duma
+39aef9eef4	Kalhori Kurdish	?alaten	keep		Kurdish helatin rise
+3a2ba722e6	Borujerdi	nukamez	drop		OCR garbage
+3a2ba722e6	Boyer-Ahmadi Luri	Sir	keep		shir
+3af230d22d	Aligudarzi	پالو	keep		palu
+3b4a8244a0	Borujerdi	gow	doubt		unclear
+3b4a8244a0	Boyer-Ahmadi Luri	gapu	keep		gapu big
+3b4a8244a0	Aligudarzi	گپ	keep		gap big
+3b5613f548	Aligudarzi	خوار زینه	keep		wife's sister
+3b6cac45ca	Gurkani	kap/dahan	keep		kap/dahan
+3b6cac45ca	Boyer-Ahmadi Luri	dehun	keep		dehun
+3b6cac45ca	Aligudarzi	گم	doubt		unclear
+3b8a9d1245	Gurkani	?asiyov	keep		asiyov
+3b8a9d1245	Borujerdi	js	drop		OCR garbage
+3b8a9d1245	Kalhori Kurdish	Kakila	doubt		unclear
+3bb3342088	Kalhori Kurdish	Sér	keep		matches Davani She:r
+3bfadfa0f6	Boyer-Ahmadi Luri	keru	keep		keru elbow
+3bfadfa0f6	Kalhori Kurdish	balacaq	doubt		unclear compound
+3bfadfa0f6	Kalhori Kurdish	balamerk	keep		compound with merk
+3bfadfa0f6	Aligudarzi	برک	doubt		maybe merk misread
+3d1474ea1c	Gurkani	zest	keep		zesht
+3d1474ea1c	Boyer-Ahmadi Luri	zest	keep		zesht
+3d51faba53	Gurkani	gerdu	keep		gerdu
+3d51faba53	Kalhori Kurdish	gerda kan	doubt		unclear
+3d617c1164	Borujerdi	Lil	drop		OCR garbage
+3d617c1164	Boyer-Ahmadi Luri	tett	doubt		unclear
+3d617c1164	Kalhori Kurdish	Lef	doubt		unclear
+3e12dfb5b1	Gurkani	?ahangar	keep		ahangar
+3e12dfb5b1	Boyer-Ahmadi Luri	?ahengar	keep		ahengar
+3e12dfb5b1	Kalhori Kurdish	?asenar(a-sen gar)	keep		Kurdish asinger
+3e4619cca6	Bakhtiari (Chaharlang)	tol	drop		script means memory; mis-assigned
+3ef4244798	Aligudarzi	چار	keep		char
+3f33dfbb64	Boyer-Ahmadi Luri	kica	keep		kucha variant
+3f959c43fd	Gurkani	malafe	keep		malafe
+3f959c43fd	Boyer-Ahmadi Luri	malafa	keep		malafa
+3fb5d2380b	Kalhori Kurdish	beriiwa	keep		Kurdish birû eyebrow
+40137c982a	Gurkani	varine/vorine	keep		varune variants
+40137c982a	Boyer-Ahmadi Luri	varina	keep		varina
+406891d483	Borujerdi	pla a	drop		OCR garbage
+406891d483	Aligudarzi	پیشو	keep		pishu (child word)
+406891d483	Aligudarzi	چَر	keep		Lori cher urine
+40847d45bb	Boyer-Ahmadi Luri	sed	keep		sed ladder
+40847d45bb	Aligudarzi	تردنگ	fix	نردنگ	dot confusion; cf. Bor nardong
+417bb696a9	Borujerdi	gowt de duneta)	drop		example sentence fragment
+427b619941	Gurkani	girra	doubt		unclear
+4280cc0837	Gurkani	tazbi	keep		tasbih variant
+4280cc0837	Boyer-Ahmadi Luri	tazbe	keep		tasbih variant
+429cda7473	Gurkani	fenjun	keep		fenjun
+429cda7473	Boyer-Ahmadi Luri	fenjun	keep		fenjun
+42ab712e30	Boyer-Ahmadi Luri	lata	keep		Lori lat plot of land
+42ae1e64f7	Borujerdi	Si	drop		OCR garbage
+42e5a31ef7	Aligudarzi	عاموزا	keep		amuza
+4385276513	Kalhori Kurdish	Lui wat (rii wat)	doubt		garbled; variant of riiwat?
+4385276513	Kalhori Kurdish	riiwat (riit)	keep		Kurdish rut naked
+43a96c91ab	Gurkani	sir	keep		sir
+43a96c91ab	Boyer-Ahmadi Luri	Sir	doubt		capital S may mean shir (milk)
+43ede1cf27	Gurkani	kelil	keep		kelil
+43ede1cf27	Boyer-Ahmadi Luri	kell	doubt		maybe truncated kelil
+4406d7c1fb	Aligudarzi	که	keep		koh
+440e2b5b84	Davani	Sa:san Cp	fix	Sa:san	trailing junk removed
+44618763d1	Gurkani	i/naxasi	fix	naxasi	stray prefix removed
+44618763d1	Boyer-Ahmadi Luri	naxesi	keep		naxesi
+4468c7cbdb	Davani	wt	drop		OCR garbage
+4480dedb68	Aligudarzi	مف	keep		mof
+44b5d88a8e	Boyer-Ahmadi Luri	Xow	keep		xow
+44ce21c887	Gurkani	yak/ya	keep		yak/ya
+44ce21c887	Boyer-Ahmadi Luri	yakjya	fix	yak/ya	j misread for slash
+455007d477	Gurkani	som	keep		som hoof
+455007d477	Kalhori Kurdish	Sem	keep		Kurdish sem
+4567586e1d	Gurkani	xerpof	keep		plausible snore word
+4567586e1d	Borujerdi	Wits	drop		OCR garbage
+45b3b07541	Gurkani	sabin	keep		sabin
+45b3b07541	Boyer-Ahmadi Luri	sabin	keep		sabin
+45b3b07541	Aligudarzi	صاوین	keep		savin
+45be5f6d71	Aligudarzi	فاش	keep		fash
+45c960afde	Aligudarzi	جیّت	doubt		unclear
+45ec91201e	Gurkani	gus	keep		gush
+45ec91201e	Zarqani	Lacl	drop		definition fragment
+46b3aa215d	Gurkani	teta/tata	keep		tata uncle
+46b3aa215d	Aligudarzi	| تائّه	fix	تائّه	stray pipe removed
+46b3aa215d	Aligudarzi	عامو	keep		amu
+46b7a41f21	Gurkani	Jomolu/jomalu	keep		jomolu twins
+46b7a41f21	Boyer-Ahmadi Luri	jemelu	keep		jemelu
+46b7a41f21	Kalhori Kurdish	Lefaneg	keep		Kurdish lifane twins
+46bab89ebb	Boyer-Ahmadi Luri	nana	keep		nana
+477b8ddde0	Aligudarzi	چند	doubt		unclear; maybe garbled
+47fcffcae3	Gurkani	vaqm	keep		matches Davani vaxm
+48246b6152	Gurkani	sorfe	keep		sorfe
+48246b6152	Boyer-Ahmadi Luri	sorta	fix	sorfa	t/f OCR confusion
+48ae9e247e	Gurkani	gard	keep		gard
+48ae9e247e	Boyer-Ahmadi Luri	gerd	keep		gerd
+48ae9e247e	Boyer-Ahmadi Luri	xol	keep		xol dust
+48ae9e247e	Kalhori Kurdish	gelii nek(gelének)	doubt		unclear Kurdish form
+491d10e56e	Kalhori Kurdish	Wargen	keep		matches Bakh bargen
+49238001ea	Davani	KER Ley	drop		OCR garbage
+4925431f21	Kalhori Kurdish	?alesan	keep		Kurdish helsan rise
+49b320261e	Aligudarzi	ولشماتی	doubt		unclear
+49be5af969	Gurkani	vaxt	keep		vaxt
+49be5af969	Borujerdi	ee)	drop		OCR garbage
+49f4ed4539	Gurkani	rang	keep		rang
+49f4ed4539	Boyer-Ahmadi Luri	rang	keep		rang
+4a241093cb	Gurkani	sag	keep		sag
+4a241093cb	Boyer-Ahmadi Luri	sag	keep		sag
+4a241093cb	Aligudarzi	مَي	doubt		maybe garbled sey
+4a5de8c6bd	Gurkani	altik	doubt		initial letter likely lost
+4a5de8c6bd	Boyer-Ahmadi Luri	Caltik	keep		chaltik
+4a8c7291ae	Gurkani	zovun	keep		zovun
+4a8c7291ae	Aligudarzi	زوون	keep		zovun
+4aa908b9d7	Gurkani	jorov	keep		jorov
+4aa908b9d7	Bakhtiari (Chaharlang)	jurdv	fix	jurow	script جوراو; d misread
+4aa908b9d7	Boyer-Ahmadi Luri	jurow	keep		jurow
+4aa908b9d7	Kalhori Kurdish	Jiiraw	keep		Kurdish juraw
+4ab13e8b6e	Kalhori Kurdish	Naway.	fix	Naway	trailing dot removed
+4b471b286e	Gurkani	heySu/?unalu	keep		pronoun variants
+4b471b286e	Boyer-Ahmadi Luri	?ungal	keep		plausible pronoun
+4b82e2b4b6	Aligudarzi	حاشا	keep		hasha
+4bce28668e	Gurkani	tene	doubt		unclear
+4c4af20e21	Kalhori Kurdish	cam	keep		Kurdish chem river
+4c761f170e	Jiroft and Kahnuj	Sahgaz	drop		headword is junk
+4c761f170e	Borujerdi	wb wl	drop		headword is junk
+4c761f170e	Kalhori Kurdish	Kani	drop		headword is junk
+4c761f170e	Kalhori Kurdish	Kwaneg	drop		headword is junk
+4d0b859b8b	Borujerdi	carxak	keep		charxak spool
+4d7d604397	Aligudarzi	لوا سنگ	keep		lava-sang sling
+4e0f9992e6	Boyer-Ahmadi Luri	Ji mela:/mala:	fix	mela:/mala:	stray prefix removed
+4e0f9992e6	Kalhori Kurdish	Senaw	keep		Kurdish senaw swimming
+4e2c4da2dc	Gurkani	rekab	keep		rekab
+4e2c4da2dc	Boyer-Ahmadi Luri	rekab	keep		rekab
+4ef60eed4e	Gurkani	Sut/Site	keep		sut
+4ef60eed4e	Boyer-Ahmadi Luri	Sut	keep		sut
+4ef60eed4e	Kalhori Kurdish	cika	doubt		unclear
+4ef60eed4e	Kalhori Kurdish	fika	keep		fika whistle
+4ef60eed4e	Aligudarzi	شیتاک	keep		shitak whistle
+4f9b1ab9b8	Gurkani	tort	keep		tort
+4fbcd48416	Davani	gablorg que	drop		script means black grape; garbled
+4fd861ee15	Gurkani	sardard	keep		sardard
+4fd861ee15	Boyer-Ahmadi Luri	sardard	keep		sardard
+4fff6acc1e	Gurkani	?oris/?aris	keep		arus variants
+4fff6acc1e	Boyer-Ahmadi Luri	?arus/?arus/	fix	?arus	duplicate and trailing slash removed
+4fff6acc1e	Kalhori Kurdish	Wayw	doubt		unclear Kurdish form
+4fff6acc1e	Aligudarzi	عارئس	doubt		maybe garbled arus
+50340b80eb	Zarqani	bibi	keep		bibi
+50340b80eb	Borujerdi	nena	keep		nena
+504a62fbbe	Aligudarzi	جَرْقه	doubt		unclear
+50a5f1317d	Davani	Oban	drop		OCR garbage
+50a5f1317d	Kalhori Kurdish	Xar	keep		xar
+5107347ea0	Gurkani	majaki/?ossa	keep		cane words
+5107347ea0	Kalhori Kurdish	gucan	doubt		unclear Kurdish form
+5141da7a60	Kalhori Kurdish	dalaki	keep		dalaki barber
+5141da7a60	Aligudarzi	لاک	doubt		maybe truncated dalak
+5148f238d0	Davani	Sob :	doubt		unclear
+5148f238d0	Kalhori Kurdish	ge	doubt		maybe truncated
+51a4e4f68b	Gurkani	cader	keep		chader
+51a4e4f68b	Borujerdi	ne	drop		OCR garbage
+52b209e85b	Aligudarzi	خوار زا	keep		xwarza
+52cb117e6c	Gurkani	ras	keep		ras
+52cb117e6c	Boyer-Ahmadi Luri	ras	keep		ras
+52cb117e6c	Aligudarzi	شَقّ	keep		shaq straight
+52d9ac7fad	Gurkani	sine	keep		sine
+52d9ac7fad	Boyer-Ahmadi Luri	sina	keep		sina
+535995c45f	Gurkani	naste/nasta	keep		nashta
+535995c45f	Boyer-Ahmadi Luri	nosta	keep		nosta
+537ccdb78e	Borujerdi	us	drop		OCR garbage
+539fbea78e	Aligudarzi	زا	keep		za
+54583168e8	Gurkani	xamir	keep		xamir
+54583168e8	Kalhori Kurdish	Xatir	doubt		maybe misread xamir
+54a698f354	Gurkani	homsade	keep		homsade
+556ac89431	Borujerdi	ro	drop		OCR garbage (script = apprentice)
+556ac89431	Boyer-Ahmadi Luri	huna	keep		huna
+557eddb61e	Borujerdi	Ane,	drop		OCR garbage
+557eddb61e	Aligudarzi	غلویر	keep		galvir
+55921c6d9a	Gurkani	panj	keep		panj
+55921c6d9a	Boyer-Ahmadi Luri	panj	keep		panj
+56012c89f5	Gurkani	nur	keep		nur
+56012c89f5	Boyer-Ahmadi Luri	nur	keep		nur
+56012c89f5	Kalhori Kurdish	Niir	keep		Kurdish nur
+56a99bf84d	Gurkani	gusa/konj	keep		gusha/konj
+56a99bf84d	Boyer-Ahmadi Luri	gusa	keep		gusa
+56a99bf84d	Aligudarzi	سیکلونی	keep		sik-luni corner
+56b5dd387a	Kalhori Kurdish	ganal (ga na la)	doubt		unclear
+56b5dd387a	Kalhori Kurdish	ganalxa	doubt		unclear
+573ae4a36b	Aligudarzi	پل	keep		pul
+57cb1348e3	Gurkani	yaza	keep		yaza
+57cb1348e3	Boyer-Ahmadi Luri	yaza	keep		yaza
+5859a97f46	Gurkani	rag	keep		rag
+588a504a25	Borujerdi	peg	drop		OCR garbage
+588a504a25	Boyer-Ahmadi Luri	towsun/tavesun	keep		tavesun
+58a760518a	Boyer-Ahmadi Luri	2aser	fix	?aser	2 misread for glottal ?
+58f62a1d68	Gurkani	sb Salaq	fix	Salaq	stray prefix removed
+58f62a1d68	Boyer-Ahmadi Luri	selaq	keep		shelaq
+5954d14e0a	Gurkani	bafikur	doubt		unclear
+5954d14e0a	Boyer-Ahmadi Luri	tahl	keep		tahl
+5958eeb053	Bakhtiari (Chaharlang)	esteva	keep		eshteva appetite
+597e6a0c3e	Gurkani	qaSang	drop		means pretty, not beard
+597e6a0c3e	Boyer-Ahmadi Luri	ris	keep		rish
+597e6a0c3e	Kalhori Kurdish	ris	keep		rish
+59d6ff9f32	Kalhori Kurdish	Nasin	keep		Kurdish nasin
+59e310f57f	Borujerdi	ara	doubt		unclear
+5aa08648aa	Gurkani	deyzan	keep		plausible
+5aa08648aa	Boyer-Ahmadi Luri	xasi	keep		xasu
+5b4dc5b433	Borujerdi	Seal’	drop		OCR garbage
+5cbfe44107	Gurkani	saf	keep		saf
+5cbfe44107	Boyer-Ahmadi Luri	saf	keep		saf
+5cdbe628d3	Gurkani	pi:	keep		pi
+5cdbe628d3	Boyer-Ahmadi Luri	peh	keep		peh
+5d12e310ba	Gurkani	maze	keep		maze
+5d12e310ba	Boyer-Ahmadi Luri	meza	keep		meza
+5de3bc5562	Kalhori Kurdish	dawan	keep		Kurdish dawan
+5e58989b25	Gurkani	fardeSov	keep		fardashov
+5ee3e7175b	Gurkani	zoqal	keep		zoqal
+5ee3e7175b	Boyer-Ahmadi Luri	zeqal	keep		zeqal
+5f31574e93	Bakhtiari (Chaharlang)	joe	drop		OCR garbage (script = yawn)
+5f31574e93	Kalhori Kurdish	daneg	keep		Kurdish dande rib
+5f56ff72fa	Gurkani	ruze	keep		ruze
+5f56ff72fa	Boyer-Ahmadi Luri	ruza	keep		ruza
+5f88064021	Kalhori Kurdish	dul	keep		Kurdish dol bucket
+5fa9a702b1	Gurkani	mi	keep		mi hair
+5fa9a702b1	Borujerdi	ys	drop		OCR garbage
+5fa9a702b1	Boyer-Ahmadi Luri	mol/mel	doubt		unclear
+5fa9a702b1	Boyer-Ahmadi Luri	raz	keep		raz vine
+5fa9a702b1	Aligudarzi	می	keep		mi
+5fe37026e4	Davani	Stilt	drop		headword is junk
+5fe37026e4	Zarqani	Siye	drop		headword is junk
+5fe37026e4	Zarqani	es	drop		headword is junk
+5ffe32e5c4	Boyer-Ahmadi Luri	zamin	keep		zamin
+606f6ccade	Bakhtiari (Chaharlang)	wits	drop		OCR garbage
+60cef54434	Gurkani	bad ob ?aye	fix	?aye	junk prefix removed
+60cef54434	Boyer-Ahmadi Luri	Pagar	fix	?agar	P misread for glottal ?
+6103a2f0c4	Kalhori Kurdish	(bawe$)	fix	bawaS	brackets/$ junk; Kurdish bawash hug
+6162db6daf	Zarqani	ta	doubt		unclear
+6162db6daf	Zarqani	va	keep		va open
+6162db6daf	Kalhori Kurdish	caqanen(dacaqanen)	doubt		unclear Kurdish form
+616f0778e4	Boyer-Ahmadi Luri	ro boxca	doubt		unclear
+619231c08f	Gurkani	do	keep		do
+61b4d6b084	Gurkani	parne	keep		parne
+61b4d6b084	Boyer-Ahmadi Luri	par	keep		par
+6203496dc8	Kalhori Kurdish	Xawan	keep		Kurdish xawan owner
+6203496dc8	Aligudarzi	صاحاو	keep		sahav
+63202e1eeb	Gurkani	bovagotu	keep		grandfather compound
+63202e1eeb	Boyer-Ahmadi Luri	bava	keep		bava
+63a761f581	Gurkani	dir	keep		dir far
+63a761f581	Boyer-Ahmadi Luri	dir	keep		dir far
+63a761f581	Kalhori Kurdish	diir	keep		Kurdish dur
+63da9ae6ee	Gurkani	menji	keep		menji
+63da9ae6ee	Boyer-Ahmadi Luri	menji	keep		menji
+63dfa9f9b0	Aligudarzi	همونه	keep		hamyune
+63ff698755	Borujerdi	de	drop		OCR garbage
+63ff698755	Kalhori Kurdish	caft	keep		matches Bakh caft
+645e334758	Gurkani	pas sova	keep		pas-sova
+645e334758	Borujerdi	ond	drop		OCR garbage
+64bc536c58	Kalhori Kurdish	?asema	keep		Kurdish asman variant
+64bc536c58	Aligudarzi	آسمو	keep		asemu
+65216e7f54	Boyer-Ahmadi Luri	kamutar	keep		kamutar
+6597e53709	Gurkani	ri	keep		ri face
+6597e53709	Boyer-Ahmadi Luri	ri	keep		ri face
+6597e53709	Kalhori Kurdish	ru	keep		Kurdish ru face
+6597e53709	Aligudarzi	ری	keep		ri face
+65c2f7d6f5	Gurkani	kar	keep		kar
+65c2f7d6f5	Boyer-Ahmadi Luri	kar	keep		kar
+65d56144d6	Jiroft and Kahnuj	kahre	keep		kahre kid
+65d56144d6	Boyer-Ahmadi Luri	kahra	keep		kahra kid
+65d56144d6	Kalhori Kurdish	gisk	keep		Kurdish gisk kid
+65dce4e0f2	Gurkani	da:snemaz	keep		dastnamaz
+65dce4e0f2	Boyer-Ahmadi Luri	dosnemaz	keep		dastnamaz
+667bfe1f62	Kalhori Kurdish	qwmc(qwm ca)	doubt		unclear Kurdish form
+667bfe1f62	Aligudarzi	واز	keep		Lori vaz jump
+66caa535a2	Bakhtiari (Chaharlang)	tarat	keep		tarat
+66caa535a2	Aligudarzi	طارّت	keep		tarat
+66d6e6bffa	Aligudarzi	آشر لاش	doubt		unclear phrase
+66ddcd97cf	Davani	bosil-e	drop		headword is junk
+66ddcd97cf	Davani	Ap AS	drop		headword is junk
+66e5682fb9	Davani	hal amedan gael	drop		phrase; script fragment
+66e5682fb9	Boyer-Ahmadi Luri	caq	keep		chaq
+6702edb75e	Gurkani	zanune	doubt		unclear
+6702edb75e	Boyer-Ahmadi Luri	fz	drop		OCR garbage
+671e7d7b69	Gurkani	sum	keep		shum
+67da77fd6e	Kalhori Kurdish	Kelas	keep		Kurdish kelash
+68125e17eb	Gurkani	bong/jar	doubt		unclear
+68125e17eb	Kalhori Kurdish	Jeft	keep		Kurdish jift ploughing
+68125e17eb	Kalhori Kurdish	Wart	doubt		unclear Kurdish form
+685a7bf8d1	Zarqani	ligne de faite	drop		French gloss, not a word
+68c83cde83	Bakhtiari (Chaharlang)	Vlg	drop		OCR garbage
+68d397d2c3	Kalhori Kurdish	Sepel	keep		Kurdish sipil spleen
+68f703e033	Kalhori Kurdish	Xertenak	keep		cf. Bakh xert-xerti
+68fa37197b	Gurkani	vaduxtan	keep		vaduxtan
+68fa37197b	Zarqani	ihe	drop		OCR garbage
+68fa37197b	Kalhori Kurdish	diiranen	keep		Kurdish dirunen sew
+6978853666	Aligudarzi	کیره	keep		cf. Bor kira
+6986ecfe35	Gurkani	bala	keep		bala
+6986ecfe35	Kalhori Kurdish	ban	keep		Kurdish ban top
+69af1b2058	Boyer-Ahmadi Luri	cala	keep		chala
+69d091cdf1	Boyer-Ahmadi Luri	narm	keep		narm
+69d091cdf1	Aligudarzi	مرف	doubt		unclear
+6a9e5210dc	Gurkani	jib	keep		jib
+6a9e5210dc	Borujerdi	div	fix	jiv	d misread; script جیو
+6a9e5210dc	Boyer-Ahmadi Luri	jiv	keep		jiv
+6a9e5210dc	Kalhori Kurdish	gir fan	fix	girfan	stray space; Kurdish girfan pocket
+6ace136c32	Kalhori Kurdish	Beals	drop		OCR garbage
+6ad2602a7b	Gurkani	kapderre	keep		kapderre yawn
+6ad2602a7b	Boyer-Ahmadi Luri	kas ka vor	doubt		unclear phrase
+6ae083a8fa	Kalhori Kurdish	Lixen	keep		Kurdish lixin muddy
+6af1dca2ff	Aligudarzi	شا	keep		sha
+6b139e210b	Gurkani	rugan	keep		rugan
+6b603c99b9	Aligudarzi	جازی عاریس	keep		jahaz-e arus
+6bb1aff729	Gurkani	bate	keep		plausible child word
+6bb1aff729	Borujerdi	pee	drop		OCR garbage
+6cf20e5ef1	Kalhori Kurdish	Keftata	doubt		unclear
+6cff047854	Davani	Sly	drop		headword is junk
+6cff047854	Davani	bi:dan oboe	drop		headword is junk
+6cff047854	Davani	ee i:	drop		headword is junk
+6d0238f474	Kalhori Kurdish	darbal	doubt		unclear Kurdish form
+6d11201d20	Gurkani	lile	keep		lile
+6d11201d20	Borujerdi	motkka	doubt		unclear
+6d11201d20	Boyer-Ahmadi Luri	lula	keep		lula
+6d11201d20	Kalhori Kurdish	Lila	keep		Kurdish lula pipe
+6e63a5f0af	Kalhori Kurdish	Pyani	keep		Kurdish pani width
+6e63a5f0af	Aligudarzi	ور	keep		var width
+6e8145af04	Gurkani	piside	keep		piside
+6ea29f2e57	Gurkani	fars	keep		farsh
+6ea29f2e57	Borujerdi	ee	drop		OCR garbage
+6ea29f2e57	Borujerdi	ics	drop		OCR garbage
+6ea29f2e57	Boyer-Ahmadi Luri	galam	keep		Lori galim rug
+6ea29f2e57	Aligudarzi	جُل	keep		jol cover
+6f204c3745	Gurkani	kabgir	keep		kafgir variant
+6f204c3745	Boyer-Ahmadi Luri	aS	doubt		unclear
+6fa6b0ba03	Gurkani	rude	keep		rude
+6fa6b0ba03	Boyer-Ahmadi Luri	ru	keep		ru gut
+6fa6b0ba03	Aligudarzi	مرو	doubt		unclear
+7002648741	Boyer-Ahmadi Luri	gosna	keep		gosna
+7002648741	Kalhori Kurdish	Werseg	keep		Kurdish wirsi hungry
+700dc8d901	Gurkani	aderSov	doubt		initial ch probably lost
+700dc8d901	Boyer-Ahmadi Luri	Sow	doubt		maybe truncated
+70544973b5	Gurkani	dandun	keep		dandun
+70544973b5	Boyer-Ahmadi Luri	dandun	keep		dandun
+70544973b5	Kalhori Kurdish	degan	keep		Kurdish ddan variant
+70544973b5	Aligudarzi	دندون	keep		dandun
+70914701a0	Boyer-Ahmadi Luri	ji	doubt		unclear
+70914701a0	Kalhori Kurdish	Htwa	doubt		unclear
+70af1fa539	Gurkani	Sur	keep		shur
+70af1fa539	Boyer-Ahmadi Luri	Sur	keep		shur
+70af1fa539	Kalhori Kurdish	Sur	keep		shur
+7183510e46	Borujerdi	jas	drop		OCR garbage
+7185edbee1	Bakhtiari (Chaharlang)	saglui	drop		mis-assigned (script = horse)
+7185edbee1	Kalhori Kurdish	Haw	keep		Kurdish haw- together
+71c543f81d	Gurkani	vaxSe	keep		vaxshe sneeze
+71c543f81d	Kalhori Kurdish	Pezma	keep		Kurdish pishme sneeze
+71dd43e9a0	Aligudarzi	صاوینی	keep		savini grape
+71f04348d9	Gurkani	?axore	doubt		unclear
+72351a6213	Boyer-Ahmadi Luri	gandom	keep		gandom
+7240145b63	Davani	ke:	doubt		ambiguous headword
+7240145b63	Bakhtiari (Chaharlang)	dassom Geleng Avid	drop		example phrase
+726877a910	Aligudarzi	فرز	keep		ferz
+726dfde5fc	Gurkani	?avda/hivde	keep		hivde
+72bf56d831	Gurkani	tavar	keep		tavar
+72bf56d831	Kalhori Kurdish	Tawr	keep		Kurdish tawr axe
+72c065af78	Davani	vajovi	doubt		unclear
+72d8331283	Gurkani	bixtan/ bextan	fix	bixtan/bextan	stray space removed
+733a616783	Borujerdi	ca	drop		OCR garbage
+733a616783	Kalhori Kurdish	Lewart	doubt		unclear Kurdish form
+735718eceb	Gurkani	silag	doubt		unclear
+735718eceb	Bakhtiari (Chaharlang)	lS	drop		OCR garbage
+735718eceb	Boyer-Ahmadi Luri	sema	doubt		unclear
+735718eceb	Kalhori Kurdish	es	doubt		unclear
+735718eceb	Kalhori Kurdish	Kal	drop		dialect label read as form
+735718eceb	Kalhori Kurdish	Kwna	keep		Kurdish kun hole
+735718eceb	Aligudarzi	سیلاخ	keep		silax
+737aa05635	Gurkani	sard	keep		sard
+737aa05635	Kalhori Kurdish	(ye	drop		OCR garbage
+73804d7091	Gurkani	punze	keep		punze
+73cd194dd3	Gurkani	kar	doubt		maybe truncated
+73cd194dd3	Boyer-Ahmadi Luri	Sekal	keep		shekal
+73fca2a9f5	Aligudarzi	بسقمین	doubt		unclear
+7457a70983	Gurkani	raxt	keep		raxt
+7466a4a543	Gurkani	pak SL	drop		OCR garbage
+7466a4a543	Aligudarzi	آش	drop		ash is a different dish
+7472f904ca	Aligudarzi	کم	keep		cf. Zarqani kam
+74c49bf7f1	Borujerdi	ot	drop		OCR garbage
+74c49bf7f1	Borujerdi	pasfardasow	drop		means night after tomorrow
+74c49bf7f1	Boyer-Ahmadi Luri	jis saba	doubt		unclear
+74c49bf7f1	Kalhori Kurdish	Su	keep		Kurdish su tomorrow
+7546817dde	Aligudarzi	عاریسی	keep		arusi
+7570586ed2	Jiroft and Kahnuj	doman	keep		plausible
+7570586ed2	Gurkani	dom	keep		dom
+7570586ed2	Boyer-Ahmadi Luri	domb	keep		domb
+7570586ed2	Kalhori Kurdish	dii	doubt		unclear Kurdish form
+75932f1dab	Gurkani	badom	keep		badom
+75953246d6	Bakhtiari (Chaharlang)	Sow	doubt		truncated
+75953246d6	Borujerdi	Sowea:ra	fix	Sowca:ra	c misread as e
+760147c87d	Bakhtiari (Chaharlang)	os	drop		OCR garbage
+7648345903	Kalhori Kurdish	Hir deg	doubt		unclear
+766c895271	Gurkani	tabut/jenaza	keep		variants
+766c895271	Boyer-Ahmadi Luri	Jenaza/tabut	keep		variants
+76bff395a1	Boyer-Ahmadi Luri	hafta	keep		hafta
+76cadd65dd	Boyer-Ahmadi Luri	bi.	fix	bi	trailing dot removed
+76cadd65dd	Kalhori Kurdish	bii	keep		Kurdish bi was
+76e082236f	Gurkani	nar	doubt		ambiguous headword
+76e082236f	Boyer-Ahmadi Luri	par	doubt		ambiguous headword
+7778a92f48	Gurkani	kola:/kolah	keep		kolah
+7778a92f48	Boyer-Ahmadi Luri	gari	doubt		unclear
+7778a92f48	Kalhori Kurdish	Kelaw	keep		Kurdish kelaw
+77b88ef466	Gurkani	doxtan/dusidan	keep		dushidan variants
+780a79d4ce	Kalhori Kurdish	deruzen	keep		Kurdish deruzen liar
+781095a04c	Bakhtiari (Chaharlang)	Lb	drop		OCR garbage
+7873923214	Gurkani	loxt	keep		loxt
+7873923214	Borujerdi	Sy	drop		OCR garbage
+7873923214	Aligudarzi	ریت	keep		Lori rit naked
+7873923214	Aligudarzi	یالقوز	doubt		yalquz means single/alone
+791b1d261d	Gurkani	fa:le	keep		fa:le
+794bc5f494	Borujerdi	arr	drop		OCR garbage
+79848d02ed	Davani	oS HH	drop		OCR garbage
+79a776f450	Borujerdi	som	keep		som hoof
+79a776f450	Boyer-Ahmadi Luri	sem/som	keep		sem/som
+79c6157f1e	Borujerdi	low	doubt		maybe misread tow
+79f8323e90	Gurkani	ol abi	drop		OCR garbage phrase
+79f8323e90	Boyer-Ahmadi Luri	?ungal	drop		pronoun, mis-assigned
+79f8323e90	Kalhori Kurdish	Kaw	keep		Kurdish kaw blue
+7b04e8559b	Kalhori Kurdish	bera	keep		Kurdish bera
+7b13b4944d	Gurkani	garma	keep		garma
+7b13b4944d	Boyer-Ahmadi Luri	garma	keep		garma
+7b854372cf	Davani	lat-o lo: Sedan cy	fix	lat-o lo: Sedan	trailing junk removed
+7b97bfcfb9	Davani	ser-e	drop		fragment
+7b97bfcfb9	Kalhori Kurdish	lg	drop		OCR garbage
+7ba0a70c21	Borujerdi	dareki	doubt		unclear
+7bbdedcd2b	Gurkani	ov	doubt		unclear
+7c5acccd4d	Borujerdi	naxu	keep		naxun
+7c7f579a99	Gurkani	sizan	keep		sizan
+7c7f579a99	Boyer-Ahmadi Luri	sizan	keep		sizan
+7c7f579a99	Kalhori Kurdish	darzi	keep		Kurdish derzi needle
+7cb2cdbc04	Gurkani	kaftar	keep		kaftar
+7cb2cdbc04	Boyer-Ahmadi Luri	kaftar	keep		kaftar
+7cb2cdbc04	Kalhori Kurdish	Kamtar	keep		Kurdish kamtar
+7d2aa963fe	Gurkani	sar	keep		sar
+7d2aa963fe	Zarqani	ee	drop		OCR garbage
+7d2aa963fe	Boyer-Ahmadi Luri	sar	keep		sar
+7d2aa963fe	Kalhori Kurdish	Siiwarza	doubt		unclear Kurdish form
+7d2aa963fe	Kalhori Kurdish	Saneg	doubt		unclear Kurdish form
+7d3e632951	Aligudarzi	چاروا	keep		charva
+7e5a52b22a	Gurkani	to	keep		to
+7e5a52b22a	Bakhtiari (Chaharlang)	Soo	drop		OCR garbage
+7e5a52b22a	Boyer-Ahmadi Luri	te/to	keep		te/to
+7e5dadf715	Davani	Jel	drop		OCR garbage
+7e5dadf715	Kalhori Kurdish	rula	keep		Kurdish rula child
+7ed0b6aea0	Aligudarzi	رشک	keep		reshk nit
+7eebe04c8c	Kalhori Kurdish	Kerin jeg	doubt		unclear Kurdish form
+7f35a69ffc	Gurkani	qul/qulak	keep		qul
+7f35a69ffc	Boyer-Ahmadi Luri	gul	keep		gul
+7f515cbe66	Gurkani	ney	keep		ney
+7f515cbe66	Boyer-Ahmadi Luri	neyn	keep		plausible variant
+7f515cbe66	Kalhori Kurdish	Nay	keep		Kurdish nay
+7f7b8ccfde	Boyer-Ahmadi Luri	pa	keep		pa
+7f7b8ccfde	Kalhori Kurdish	qwl	keep		Kurdish qul leg
+7f80605146	Aligudarzi	حجومت	keep		hajumat
+7fa0ff781b	Kalhori Kurdish	darwac	doubt		unclear word for window
+8044dd716d	Gurkani	sovok	keep		plausible dialect form
+8044dd716d	Boyer-Ahmadi Luri	sabok	keep		plausible dialect form
+80bbde013e	Kalhori Kurdish	Seladan	doubt		unclear OCR, capital junk
+80bf645cf0	Borujerdi	bua/bawya	doubt		meaning garbled; form unclear
+80bf645cf0	Boyer-Ahmadi Luri	pamba	keep		plausible dialect form
+80dc6580ca	Aligudarzi	چهشتن	doubt		unclear Persian-script form
+810719cb1a	Gurkani	felfel	keep		plausible dialect form
+810719cb1a	Boyer-Ahmadi Luri	felfel	keep		plausible dialect form
+81cb03fc6e	Gurkani	xorus	keep		plausible dialect form
+81cb03fc6e	Davani	gatan -:	drop		means crowing (call), not rooster
+81cb03fc6e	Kalhori Kurdish	Kalasér	keep		plausible dialect form
+81e4de6a04	Kalhori Kurdish	fera	keep		plausible dialect form
+8215e1296d	Kalhori Kurdish	Sakat	keep		plausible dialect form
+822a714650	Gurkani	qablame	keep		plausible dialect form
+822a714650	Boyer-Ahmadi Luri	qabelama	keep		plausible dialect form
+82d7f9e7b1	Gurkani	tala Lb lahm/Sal	fix	Sal	strip OCR junk before form
+82d7f9e7b1	Borujerdi	ravu	doubt		unclear meaning match
+82d7f9e7b1	Boyer-Ahmadi Luri	Sal	keep		plausible dialect form
+82d7f9e7b1	Kalhori Kurdish	raw	doubt		unclear meaning match
+82e6e6211c	Davani	barc-e ri	doubt		meaning 'ری' unclear
+82e6e6211c	Bakhtiari (Chaharlang)	ee	drop		OCR garbage
+82e6e6211c	Borujerdi	Sarvatxori	doubt		unclear, possibly mis-assigned
+82f5a55269	Borujerdi	Sha gi	drop		OCR garbage
+831134e053	Borujerdi	Os oe	drop		OCR garbage
+831134e053	Borujerdi	py	drop		OCR garbage
+831134e053	Boyer-Ahmadi Luri	nexod	keep		plausible dialect form
+838d0976ff	Kalhori Kurdish	ris	keep		plausible dialect form
+843518b170	Boyer-Ahmadi Luri	na:ibaki	fix	na:lbaki	i/l confusion
+84d332a027	Boyer-Ahmadi Luri	teryak/tereyak	keep		plausible dialect form
+84de637c62	Gurkani	doSmun/dosnum	keep		plausible dialect form
+84ded774fa	Gurkani	tar yp Peyle/piyale	fix	peyle/piyale	strip OCR junk prefix
+84ded774fa	Boyer-Ahmadi Luri	peyla	keep		plausible dialect form
+85253c6ae7	Aligudarzi	شرخوردن	keep		plausible dialect form
+855ae09876	Gurkani	ur	doubt		unclear form for flood
+855ae09876	Borujerdi	ai	drop		OCR garbage
+855ae09876	Kalhori Kurdish	Law	doubt		possibly truncated (lafaw)
+857fbbf538	Gurkani	konjer/kunjir	keep		plausible dialect form
+85a159f26d	Gurkani	asp	keep		plausible dialect form
+85a159f26d	Boyer-Ahmadi Luri	?asp	keep		plausible dialect form
+85a159f26d	Kalhori Kurdish	?asp	keep		plausible dialect form
+8617dbf306	Gurkani	sehne/Sehke	keep		plausible dialect form
+8617dbf306	Boyer-Ahmadi Luri	sehna	keep		plausible dialect form
+8617dbf306	Kalhori Kurdish	Hila	keep		plausible dialect form
+8617dbf306	Kalhori Kurdish	Sipa	doubt		unclear form
+8655964062	Aligudarzi	لیّق	keep		plausible dialect form
+8656b44e2b	Aligudarzi	که	doubt		possibly گه misread
+866ff35490	Davani	oe	drop		OCR garbage
+866ff35490	Boyer-Ahmadi Luri	zerb	doubt		stray b? unclear
+86ff1adcb5	Gurkani	novbat/nove	keep		plausible dialect form
+86ff1adcb5	Borujerdi	pey/ge	doubt		unclear split
+86ff1adcb5	Boyer-Ahmadi Luri	nowbat	keep		plausible dialect form
+86ff1adcb5	Aligudarzi	گی	keep		plausible dialect form
+8707bd32fa	Gurkani	doz	keep		plausible dialect form
+8707bd32fa	Boyer-Ahmadi Luri	doz/dez	keep		plausible dialect form
+87e368bdd2	Boyer-Ahmadi Luri	zur	keep		plausible dialect form
+88111d8e36	Gurkani	dir	keep		plausible dialect form
+8811d938e3	Aligudarzi	بون	keep		plausible dialect form
+881f5384fb	Gurkani	rig/tiz	keep		plausible dialect form
+881f5384fb	Boyer-Ahmadi Luri	rigiriz	keep		plausible dialect form
+881f5384fb	Kalhori Kurdish	tix	keep		plausible dialect form
+884917b0cf	Kalhori Kurdish	Kwzuz	doubt		capital-letter junk?
+884917b0cf	Kalhori Kurdish	qerten	keep		plausible dialect form
+884917b0cf	Aligudarzi	گناس	keep		plausible dialect form
+88f3851a99	Davani	be: Le :	drop		OCR garbage
+894ef14a58	Borujerdi	gh	drop		OCR garbage
+89719f9120	Kalhori Kurdish	(wéizen)	doubt		unclear, not usual knee word
+89f28ac068	Davani	pors ke:tan	keep		plausible dialect form
+8a2e0f5ea1	Boyer-Ahmadi Luri	cenar	keep		plausible dialect form
+8a32334880	Aligudarzi	سار	doubt		possibly truncated
+8aa4968e41	Gurkani	tarik	keep		plausible dialect form
+8aa4968e41	Boyer-Ahmadi Luri	tarik	keep		plausible dialect form
+8b4e42651d	Borujerdi	SabkoLays gaLemard	drop		OCR junk, mixed fragments
+8b4e42651d	Boyer-Ahmadi Luri	ols merd	fix	merd	strip junk prefix 'ols'
+8b4e42651d	Kalhori Kurdish	Peyag	keep		plausible dialect form
+8b510f61be	Gurkani	paru/peru	keep		plausible dialect form
+8b510f61be	Boyer-Ahmadi Luri	paru	keep		plausible dialect form
+8b556ab468	Kalhori Kurdish	berazen	keep		plausible dialect form
+8b556ab468	Aligudarzi	ژن کاکا	keep		plausible dialect form
+8bc5a758f1	Gurkani	korre	keep		plausible dialect form
+8bc5a758f1	Gurkani	kare	keep		plausible dialect form
+8bc5a758f1	Boyer-Ahmadi Luri	kera	keep		plausible dialect form
+8c02051835	Aligudarzi	پززلا که	drop		Persian fragment, garbage
+8c1f3f343f	Gurkani	haftad	keep		plausible dialect form
+8c1f3f343f	Boyer-Ahmadi Luri	haftad	keep		plausible dialect form
+8c4178e45f	Aligudarzi	کلا	keep		plausible dialect form
+8cb8fcd3f2	Gurkani	goni	keep		plausible dialect form
+8cb8fcd3f2	Boyer-Ahmadi Luri	geni	keep		plausible dialect form
+8d2db852aa	Gurkani	digine	keep		plausible dialect form
+8d2db852aa	Boyer-Ahmadi Luri	dig	keep		plausible dialect form
+8dbab224ed	Boyer-Ahmadi Luri	terazin	keep		plausible dialect form
+8de995d411	Aligudarzi	قاییم	keep		plausible dialect form
+8e2e8ec819	Gurkani	par	keep		plausible dialect form
+8e2e8ec819	Gurkani	por	keep		plausible dialect form
+8e2e8ec819	Kalhori Kurdish	Per	keep		plausible dialect form
+8e30bc5329	Davani	Shi	drop		OCR garbage
+8e30bc5329	Boyer-Ahmadi Luri	bafur	keep		plausible dialect form
+8e426bc8ab	Gurkani	xag	keep		plausible dialect form
+8e426bc8ab	Boyer-Ahmadi Luri	og	doubt		unclear egg form
+8e8263ac76	Bakhtiari (Chaharlang)	Aolio jt	drop		OCR garbage
+8eedf9d29a	Aligudarzi	فرش	keep		plausible dialect form
+8f71c9a454	Gurkani	dadan	keep		plausible dialect form
+8f71c9a454	Davani	gl	drop		OCR garbage
+8f71c9a454	Zarqani	tak	doubt		fragment of phrase
+8f71c9a454	Boyer-Ahmadi Luri	dadan	keep		plausible dialect form
+8faf3f615d	Borujerdi	xaran	keep		plausible dialect form
+8fd2273e8e	Kalhori Kurdish	qazmari	keep		plausible dialect form
+904966735a	Aligudarzi	قیث	doubt		unclear Persian-script form
+905db0ceb7	Gurkani	doxtardade/xarzade	keep		plausible dialect form
+905db0ceb7	Boyer-Ahmadi Luri	kerdaya/ xarza	keep		plausible dialect form
+908a9e4d6d	Gurkani	ar yak	doubt		model guess, not applied: car yak (lost initial c)
+908a9e4d6d	Boyer-Ahmadi Luri	Car yak	keep		plausible dialect form
+90c6e254ca	Borujerdi	mayar	keep		plausible dialect form
+910bad0c94	Aligudarzi	سیل	keep		plausible dialect form
+91779fc713	Kalhori Kurdish	Hur	doubt		unclear form
+91ea0f708e	Kalhori Kurdish	Xwtanen	doubt		unclear form
+92570ee3ef	Gurkani	natn	fix	nam	rn/m-type OCR confusion
+92570ee3ef	Boyer-Ahmadi Luri	nam	keep		plausible dialect form
+9379979ef1	Bakhtiari (Chaharlang)	runa	doubt		unclear match
+9403f8e763	Davani	Ol pea	drop		OCR garbage
+9403f8e763	Aligudarzi	بُروه	doubt		meaning garbled
+94e11e14d6	Borujerdi	Dee	drop		OCR garbage
+94e11e14d6	Boyer-Ahmadi Luri	mostarab	keep		plausible dialect form
+954543e208	Aligudarzi	قم پُزدر کردن	keep		plausible dialect form
+95a28f6bb8	Gurkani	adam	keep		plausible dialect form
+95ffea7ea3	Gurkani	kafan	keep		plausible dialect form
+95ffea7ea3	Boyer-Ahmadi Luri	dafen	doubt		maybe kafen misread
+96edd07b95	Gurkani	difar/divar	keep		plausible dialect form
+96edd07b95	Boyer-Ahmadi Luri	divar	keep		plausible dialect form
+97425ed1f9	Boyer-Ahmadi Luri	xargus	keep		plausible dialect form
+9773ee95d9	Gurkani	Seyom/sovom	keep		plausible dialect form
+9773ee95d9	Boyer-Ahmadi Luri	sovom	keep		plausible dialect form
+97b0677c42	Kalhori Kurdish	dasének	keep		plausible dialect form
+97b7440a6c	Kalhori Kurdish	Tika	keep		plausible dialect form
+97c6cee4bb	Gurkani	soxtan	keep		plausible dialect form
+97c6cee4bb	Boyer-Ahmadi Luri	so:tan	keep		plausible dialect form
+97d6250096	Boyer-Ahmadi Luri	xar	keep		plausible dialect form
+983c698886	Gurkani	?azun	keep		plausible dialect form
+983c698886	Boyer-Ahmadi Luri	Pazun	fix	?azun	P misread for glottal ?
+988e3ca95b	Boyer-Ahmadi Luri	ceft	doubt		unclear button word
+990220c7dc	Aligudarzi	دلوچه	keep		plausible dialect form
+99070e8388	Kalhori Kurdish	gela	keep		plausible dialect form
+9917c412bf	Gurkani	salom	keep		plausible dialect form
+9917c412bf	Boyer-Ahmadi Luri	salom	keep		plausible dialect form
+9917c412bf	Kalhori Kurdish	?aza	keep		plausible dialect form
+9917c412bf	Kalhori Kurdish	Saq	keep		plausible dialect form
+993061f899	Bakhtiari (Chaharlang)	dassa	doubt		meaning garbled
+993061f899	Borujerdi	oF	drop		OCR garbage
+994a420c12	Gurkani	did	keep		plausible dialect form
+994a420c12	Boyer-Ahmadi Luri	did	keep		plausible dialect form
+994a420c12	Aligudarzi	دید	keep		plausible dialect form
+997b1218e6	Boyer-Ahmadi Luri	top	keep		plausible dialect form
+99adcecc01	Aligudarzi	هولی	keep		plausible dialect form
+99d151ef66	Davani	fi SE	drop		OCR garbage
+99d151ef66	Zarqani	MS dn	drop		OCR garbage
+99d151ef66	Zarqani	Sle pee	drop		OCR garbage
+99d151ef66	Borujerdi	pasenepaspayru	drop		OCR garbage
+99d151ef66	Kalhori Kurdish	Kawan	drop		meaning 'و' mis-assigned
+99d151ef66	Kalhori Kurdish	Kw lir	drop		meaning 'و' mis-assigned
+99fb17e6e4	Boyer-Ahmadi Luri	Eangal	fix	cangal	E misread for c
+99fb92edad	Gurkani	na:s owe mo	drop		sentence fragment
+99fb92edad	Gurkani	deSka on man	drop		sentence fragment
+99fb92edad	Boyer-Ahmadi Luri	man	keep		plausible dialect form
+9a3cdf060c	Gurkani	taqarg	keep		plausible dialect form
+9a8fcb8983	Aligudarzi	زرجوه	keep		plausible dialect form
+9a9fab72b0	Aligudarzi	رده	keep		plausible dialect form
+9ad4a8932a	Bakhtiari (Chaharlang)	kelas-e lanjin	doubt		unclear phrase
+9ae8c8202e	Boyer-Ahmadi Luri	darz	keep		plausible dialect form
+9b0d42fc3f	Gurkani	daq	keep		plausible dialect form
+9b0d42fc3f	Boyer-Ahmadi Luri	dag	keep		plausible dialect form
+9b0d42fc3f	Kalhori Kurdish	Siiwar	doubt		unclear form
+9b120e5585	Boyer-Ahmadi Luri	tela”	fix	tela	stray quote mark
+9b43d45b08	Aligudarzi	آبزی	doubt		unclear script form
+9b4bbd6189	Kalhori Kurdish	Séweyan	doubt		unclear form
+9b8dda137f	Gurkani	gala	keep		plausible dialect form
+9b8dda137f	Boyer-Ahmadi Luri	kala	keep		plausible dialect form
+9b8f9aeb32	Boyer-Ahmadi Luri	xosk	keep		plausible dialect form
+9bceb9c290	Kalhori Kurdish	Jajeg	doubt		unclear form
+9be4b2aa94	Gurkani	zemesun	keep		plausible dialect form
+9be4b2aa94	Boyer-Ahmadi Luri	zemesun	keep		plausible dialect form
+9be4e93765	Gurkani	kuse	keep		plausible dialect form
+9be4e93765	Boyer-Ahmadi Luri	kusa	keep		plausible dialect form
+9c93a43887	Aligudarzi	پشک	keep		plausible dialect form
+9ce960f7f9	Gurkani	nimdar	keep		plausible dialect form
+9ce960f7f9	Kalhori Kurdish	Set	doubt		unclear form
+9ce960f7f9	Kalhori Kurdish	Sei	doubt		unclear form
+9d051fd46b	Aligudarzi	تنکه	keep		plausible dialect form
+9d1b9824f3	Kalhori Kurdish	Wasa	doubt		unclear form
+9d240ab9bf	Gurkani	lahaf/laf	keep		plausible dialect form
+9d8f82534f	Gurkani	kodi	keep		plausible dialect form
+9d8f82534f	Zarqani	gale	doubt		defined as cucurbit plant
+9d8f82534f	Boyer-Ahmadi Luri	kedi	keep		plausible dialect form
+9df4f88fb6	Kalhori Kurdish	dil	doubt		unclear form
+9df4f88fb6	Kalhori Kurdish	Pyan	doubt		unclear form
+9e2659e930	Gurkani	barre/bare	keep		plausible dialect form
+9e2659e930	Boyer-Ahmadi Luri	bara	keep		plausible dialect form
+9e2659e930	Kalhori Kurdish	Kawert	keep		plausible dialect form
+9e2659e930	Kalhori Kurdish	Se	drop		OCR garbage fragment
+9e2659e930	Kalhori Kurdish	Wark	doubt		unclear form
+9e29f60874	Gurkani	toman	keep		plausible dialect form
+9e29f60874	Borujerdi	Aas	drop		OCR garbage
+9e29f60874	Boyer-Ahmadi Luri	temen	keep		plausible dialect form
+9e3a2ac121	Gurkani	piyade	keep		plausible dialect form
+9e3a2ac121	Boyer-Ahmadi Luri	peyada	keep		plausible dialect form
+9eaec38fcc	Gurkani	rayat/ra:yat	keep		plausible dialect form
+9eaec38fcc	Boyer-Ahmadi Luri	rayat/ra	keep		plausible dialect form
+9f0632c98b	Gurkani	kamar	keep		plausible dialect form
+9f0632c98b	Boyer-Ahmadi Luri	se	doubt		unclear form
+9f0632c98b	Aligudarzi	قَد ا	fix	قَد	strip stray letter
+9f2b36fbe2	Davani	pe	drop		meaning mis-assigned (game)
+9f2b36fbe2	Zarqani	oh	drop		example sentence fragment
+9f2b36fbe2	Zarqani	als	drop		definition fragment
+9f2b36fbe2	Bakhtiari (Chaharlang)	Martinet nori	drop		scientific name fragment
+9f2b36fbe2	Bakhtiari (Chaharlang)	has	drop		sentence fragment
+9f2b36fbe2	Kalhori Kurdish	sertit	drop		meaning 'است' mis-assigned
+9f9c553021	Aligudarzi	گادونّه از	fix	گادونّه	strip trailing 'از'
+9fac071767	Gurkani	jerz	keep		plausible dialect form
+9fac071767	Boyer-Ahmadi Luri	jerz	keep		plausible dialect form
+a09fbeacd6	Gurkani	pisinikband/dasmal	keep		plausible dialect form
+a09fbeacd6	Boyer-Ahmadi Luri	carqad	keep		plausible dialect form
+a0e7e7ab1d	Gurkani	fis	keep		plausible dialect form
+a0e7e7ab1d	Boyer-Ahmadi Luri	fis	keep		plausible dialect form
+a113bc9e1b	Zarqani	ol	drop		OCR garbage
+a113bc9e1b	Borujerdi	owsar	keep		plausible dialect form
+a113bc9e1b	Kalhori Kurdish	Laqaw	keep		plausible dialect form
+a196543695	Gurkani	?aba/?oba Le Sam	fix	Sam	strip junk prefix
+a196543695	Boyer-Ahmadi Luri	sam	keep		plausible dialect form
+a1a30fc33d	Gurkani	malufe/?	doubt		unclear form
+a1a30fc33d	Borujerdi	alos	drop		OCR garbage
+a1a30fc33d	Boyer-Ahmadi Luri	?emama	keep		plausible dialect form
+a20f3ee8a9	Gurkani	deraz	keep		plausible dialect form
+a20f3ee8a9	Boyer-Ahmadi Luri	deraz	keep		plausible dialect form
+a20f3ee8a9	Kalhori Kurdish	deriz	keep		plausible dialect form
+a230522c2b	Kalhori Kurdish	balyak	doubt		unclear form
+a2e9c39c3f	Aligudarzi	چَق	keep		plausible dialect form
+a301b90205	Gurkani	da:smal	keep		plausible dialect form
+a301b90205	Boyer-Ahmadi Luri	dasmat	fix	dasmal	t/l confusion
+a301b90205	Kalhori Kurdish	per	doubt		unclear form
+a301b90205	Aligudarzi	دشمال	keep		plausible dialect form
+a31d568cf4	Kalhori Kurdish	2awsarde	fix	?awsarde	2 misread for ?
+a31d568cf4	Kalhori Kurdish	Sarden	keep		plausible dialect form
+a34ef033b5	Kalhori Kurdish	gel	doubt		unclear form
+a34ef033b5	Aligudarzi	هلّم	doubt		unclear form
+a386a11d68	Borujerdi	sang	keep		plausible dialect form
+a386a11d68	Aligudarzi	برد	keep		plausible dialect form
+a399269c27	Gurkani	?eyd	keep		plausible dialect form
+a399269c27	Boyer-Ahmadi Luri	?eyd/nowruz	keep		plausible dialect form
+a4532f0157	Kalhori Kurdish	cul	keep		plausible dialect form
+a46d566f67	Gurkani	dombe	keep		plausible dialect form
+a490e8b94c	Gurkani	gure	keep		plausible dialect form
+a490e8b94c	Boyer-Ahmadi Luri	gura	keep		plausible dialect form
+a4c2518e4e	Davani	ey	doubt		meaning garbled
+a4ef44cc9e	Gurkani	boxar	keep		plausible dialect form
+a4ef44cc9e	Kalhori Kurdish	Helm	keep		plausible dialect form
+a50a58105d	Boyer-Ahmadi Luri	ersi/?eresi	keep		plausible dialect form
+a50a58105d	Kalhori Kurdish	Kaws	keep		plausible dialect form
+a571c59fab	Gurkani	kovt	keep		plausible dialect form
+a571c59fab	Boyer-Ahmadi Luri	kowt	keep		plausible dialect form
+a5b326d810	Gurkani	toro	doubt		possibly truncated
+a5b326d810	Boyer-Ahmadi Luri	teros	keep		plausible dialect form
+a5f8451505	Gurkani	gorje	keep		plausible dialect form
+a5f8451505	Borujerdi	gorla/gawda	doubt		unclear form
+a60e8ec580	Gurkani	raftan	keep		plausible dialect form
+a60e8ec580	Zarqani	Ow I	drop		phrase fragment
+a60e8ec580	Boyer-Ahmadi Luri	rahtan/raftan/ractan	keep		plausible dialect form
+a67563b705	Gurkani	jume	keep		plausible dialect form
+a67563b705	Boyer-Ahmadi Luri	jum	keep		plausible dialect form
+a67563b705	Kalhori Kurdish	Sati (Sayw)	doubt		unclear form
+a753bcf982	Boyer-Ahmadi Luri	na:8/nahs	doubt		8 misread, s or S unclear
+a753bcf982	Kalhori Kurdish	Las	keep		plausible dialect form
+a77dd4ac28	Gurkani	povse/hayat	doubt		unclear form
+a77dd4ac28	Boyer-Ahmadi Luri	carb	keep		plausible dialect form
+a82401feb3	Gurkani	kalbuk/deymaruk	keep		plausible dialect form
+a82401feb3	Borujerdi	marmiLiik	keep		plausible dialect form
+a82401feb3	Boyer-Ahmadi Luri	pes marmalesk	fix	marmalesk	strip junk prefix
+a82401feb3	Aligudarzi	مارمیلک	keep		plausible dialect form
+a8980965ba	Aligudarzi	ژن تاته	keep		plausible dialect form
+a8d1a9f3c0	Kalhori Kurdish	?alqwranen	doubt		unclear form
+a907c51db8	Borujerdi	kerr	doubt		unclear form
+a907c51db8	Kalhori Kurdish	Kwl	doubt		unclear form
+a95d47c6f1	Gurkani	pof	keep		plausible dialect form
+a95d47c6f1	Aligudarzi	بشم	doubt		unclear form
+a9d2a1f21f	Gurkani	post	keep		plausible dialect form
+a9d2a1f21f	Aligudarzi	گرده |	fix	گرده	strip stray bar
+aa70059d3f	Boyer-Ahmadi Luri	muri	keep		plausible dialect form
+aac7d1e045	Jiroft and Kahnuj	homrti	doubt		likely homru(z), unclear
+aac7d1e045	Gurkani	?omru	keep		plausible dialect form
+aac7d1e045	Boyer-Ahmadi Luri	Pomruz	fix	?omruz	P misread for glottal ?
+aae03dbb74	Aligudarzi	شولات	doubt		unclear form
+ab4d3807ae	Gurkani	dul	keep		plausible dialect form
+ab590ab559	Aligudarzi	صَرارژی	doubt		unclear form
+ab9d8c1dc9	Aligudarzi	زنالو	keep		plausible dialect form
+abfbc48a75	Zarqani	cel	doubt		unclear form
+abfbc48a75	Aligudarzi	غارت	keep		plausible dialect form
+ac00a32093	Gurkani	tumun	doubt		unclear form
+ac00a32093	Boyer-Ahmadi Luri	risa	keep		plausible dialect form
+ac00a32093	Kalhori Kurdish	riseg	keep		plausible dialect form
+ac0a610ef4	Borujerdi	Sad	drop		OCR garbage
+ad37d088de	Gurkani	seft	keep		plausible dialect form
+ad37d088de	Borujerdi	Jin	drop		OCR garbage
+ad37d088de	Boyer-Ahmadi Luri	seft	keep		plausible dialect form
+ad959d3ee4	Borujerdi	ars matenasiry	drop		OCR garbage
+ad959d3ee4	Boyer-Ahmadi Luri	senat	keep		plausible dialect form
+adb3effa3d	Gurkani	bades	keep		plausible dialect form
+adb3effa3d	Boyer-Ahmadi Luri	beres	keep		plausible dialect form
+adb3effa3d	Kalhori Kurdish	Weza	doubt		unclear form
+aeb1ed8ee7	Aligudarzi	زف‌زار	keep		plausible dialect form
+aeb1ed8ee7	Aligudarzi	یل	doubt		unclear form
+aee40ff0c8	Kalhori Kurdish	Kuma	keep		plausible dialect form
+aef7f28d98	Davani	Sly	drop		OCR garbage
+aef7f28d98	Davani	serka	drop		means astringent, mis-assigned
+aef7f28d98	Aligudarzi	شَنْدن	keep		plausible dialect form
+aef7f28d98	Aligudarzi	وندن	keep		plausible dialect form
+aeff9e1d6c	Gurkani	garib	keep		plausible dialect form
+aeff9e1d6c	Borujerdi	9b	drop		OCR garbage
+af3401fece	Kalhori Kurdish	Xwaysk	keep		plausible dialect form
+af3401fece	Aligudarzi	خوار	keep		plausible dialect form
+af391f4e1f	Aligudarzi	اوگده	keep		plausible dialect form
+af391f4e1f	Aligudarzi	تاشکه	keep		plausible dialect form
+af6aaee7b0	Gurkani	gust	keep		plausible dialect form
+af6aaee7b0	Boyer-Ahmadi Luri	gust	keep		plausible dialect form
+b02c9ee5b8	Davani	pila	keep		plausible dialect form
+b0eed44068	Borujerdi	angeL	doubt		unclear form
+b1c608bee2	Gurkani	Sune	keep		plausible dialect form
+b1c608bee2	Gurkani	uw kul	fix	kul	strip junk prefix
+b1c608bee2	Boyer-Ahmadi Luri	guna	doubt		unclear form
+b1c608bee2	Boyer-Ahmadi Luri	(iS)	drop		OCR garbage
+b23095fa53	Borujerdi	Savak	drop		OCR garbage
+b2401cbdab	Boyer-Ahmadi Luri	dardun/daralidun/loj	keep		plausible dialect form
+b258820813	Gurkani	pambe	keep		plausible dialect form
+b258820813	Kalhori Kurdish	Pameg	keep		plausible dialect form
+b29d285393	Gurkani	del	keep		plausible dialect form
+b29d285393	Boyer-Ahmadi Luri	del	keep		plausible dialect form
+b2e2b9fd32	Gurkani	te:na	keep		plausible dialect form
+b2e2b9fd32	Boyer-Ahmadi Luri	tena	keep		plausible dialect form
+b315663978	Gurkani	mehmun	keep		plausible dialect form
+b315663978	Borujerdi	pos!	drop		OCR garbage
+b315663978	Boyer-Ahmadi Luri	meymun	keep		plausible dialect form
+b31857edb1	Aligudarzi	نازیله	keep		plausible dialect form
+b37ca40b2e	Gurkani	kalu	keep		plausible dialect form
+b37ca40b2e	Borujerdi	divuna	keep		plausible dialect form
+b37ca40b2e	Kalhori Kurdish	Leywa	keep		plausible dialect form
+b3a9589a24	Gurkani	naha	keep		plausible dialect form
+b3a9589a24	Boyer-Ahmadi Luri	jalow/naha/neha	keep		plausible dialect form
+b3a9589a24	Kalhori Kurdish	Newa	keep		plausible dialect form
+b3a9589a24	Aligudarzi	نوا	keep		plausible dialect form
+b3b56b7f95	Gurkani	ik	doubt		unclear form
+b3b56b7f95	Davani	Sas	drop		OCR garbage
+b3b56b7f95	Borujerdi	Sym	drop		OCR garbage
+b3dcc15370	Aligudarzi	پر ئه	doubt		unclear form
+b3e1472cc2	Aligudarzi	رح	doubt		unclear form
+b3fa8d7da0	Davani	s S	drop		meaning garbled, garbage
+b3fa8d7da0	Davani	pools	drop		meaning garbled, garbage
+b3fa8d7da0	Bakhtiari (Chaharlang)	pak xordesun	drop		meaning garbled
+b3fa8d7da0	Boyer-Ahmadi Luri	?ungala veyma geroht	drop		meaning garbled
+b3fa8d7da0	Boyer-Ahmadi Luri	yakidana	drop		meaning garbled
+b3fa8d7da0	Boyer-Ahmadi Luri	?i	drop		meaning garbled
+b427e1c721	Borujerdi	is	drop		OCR garbage
+b4679ce932	Gurkani	pasin	keep		plausible dialect form
+b4679ce932	Borujerdi	gl	drop		OCR garbage
+b4679ce932	Boyer-Ahmadi Luri	pasin	keep		plausible dialect form
+b48de8b189	Borujerdi	fal	drop		OCR garbage
+b4b84033c6	Boyer-Ahmadi Luri	cader	keep		plausible dialect form
+b5189bd76b	Gurkani	magaz ok deySigar	drop		OCR garbage
+b5189bd76b	Davani	Ce	drop		OCR garbage
+b5189bd76b	Boyer-Ahmadi Luri	xasi	keep		plausible dialect form
+b52515848a	Gurkani	dalun	keep		plausible dialect form
+b52515848a	Boyer-Ahmadi Luri	dalun	keep		plausible dialect form
+b52ce4bcd0	Gurkani	na	keep		plausible dialect form
+b52ce4bcd0	Boyer-Ahmadi Luri	na	keep		plausible dialect form
+b52ce4bcd0	Kalhori Kurdish	(sue)	drop		OCR garbage
+b55eac508a	Gurkani	kaka	keep		plausible dialect form
+b55eac508a	Borujerdi	stots	drop		OCR garbage
+b55eac508a	Boyer-Ahmadi Luri	Kaka/berar	keep		plausible dialect form
+b5c9eaa683	Kalhori Kurdish	bayta	doubt		unclear form
+b5e0599d8d	Aligudarzi	طوّق	keep		plausible dialect form
+b63e6112eb	Aligudarzi	دنگلوز	keep		plausible dialect form
+b63e6112eb	Aligudarzi	در	doubt		unclear form
+b6773ed893	Aligudarzi	بوبوسلیمینک	keep		plausible dialect form
+b67f6e4e8e	Kalhori Kurdish	ger	doubt		unclear form
+b67f6e4e8e	Aligudarzi	فیت	doubt		unclear form
+b6d4406c93	Gurkani	kahra	doubt		unclear form
+b6d4406c93	Boyer-Ahmadi Luri	pas parandus	keep		plausible dialect form
+b71f83f4d2	Zarqani	reece	drop		OCR garbage
+b745b43d5c	Kalhori Kurdish	Wejax	keep		plausible dialect form
+b774c4ea1d	Borujerdi	sight	drop		OCR garbage
+b774c4ea1d	Boyer-Ahmadi Luri	mela/mezle	keep		plausible dialect form
+b7d2e533dd	Gurkani	jol	keep		plausible dialect form
+b7d2e533dd	Borujerdi	gligorvaga	drop		OCR garbage
+b7d2e533dd	Boyer-Ahmadi Luri	jol	keep		plausible dialect form
+b7d8a56e81	Davani	a: ya	drop		OCR garbage
+b87cf927a5	Gurkani	sob	keep		plausible dialect form
+b87cf927a5	Boyer-Ahmadi Luri	sob	keep		plausible dialect form
+b91a7add63	Borujerdi	ra:fa	keep		plausible dialect form
+b91ae535fd	Aligudarzi	لشْتن	keep		plausible dialect form
+b95074668a	Borujerdi	peger	doubt		unclear form
+b95074668a	Kalhori Kurdish	Semat	doubt		unclear form
+b95856b183	Kalhori Kurdish	baliik	doubt		unclear form
+b96a72a2e5	Boyer-Ahmadi Luri	xestak	keep		plausible dialect form
+b98e311318	Boyer-Ahmadi Luri	gab	doubt		unclear form
+b9c8b0a37e	Gurkani	Sovdar	keep		plausible dialect form
+b9c8b0a37e	Aligudarzi	شودر	keep		plausible dialect form
+b9dba58804	Aligudarzi	حَمَده	doubt		unclear form
+ba0c6f8914	Kalhori Kurdish	Jiq	doubt		unclear form
+ba9964a285	Gurkani	puz	keep		plausible dialect form
+ba9964a285	Boyer-Ahmadi Luri	puz	keep		plausible dialect form
+ba9f105982	Gurkani	run	keep		plausible dialect form
+ba9f105982	Boyer-Ahmadi Luri	run	keep		plausible dialect form
+babb560172	Gurkani	si	keep		plausible dialect form
+babb560172	Borujerdi	seykoLa lS	drop		OCR garbage
+babb560172	Boyer-Ahmadi Luri	Si	keep		plausible dialect form
+bb525635ea	Boyer-Ahmadi Luri	éu	drop		OCR garbage
+bbd8313e3a	Gurkani	sade/?asun	keep		plausible dialect form
+bbd8313e3a	Boyer-Ahmadi Luri	sada/sat sadeq	keep		plausible dialect form
+bc2ba92159	Borujerdi	du	keep		plausible dialect form
+bc2ba92159	Boyer-Ahmadi Luri	du	keep		plausible dialect form
+bc2ba92159	Kalhori Kurdish	du	keep		plausible dialect form
+bc2ba92159	Aligudarzi	دو	keep		plausible dialect form
+bc2ba92159	Aligudarzi	ماستوه |	fix	ماستوه	strip stray bar
+bc490667a8	Kalhori Kurdish	Kwt	doubt		unclear form
+bc490667a8	Aligudarzi	آت	doubt		unclear form
+bc6ec89db6	Kalhori Kurdish	Manga (mana)	keep		plausible dialect form
+bc6ec89db6	Aligudarzi	ماگا	keep		plausible dialect form
+bcacd81636	Bakhtiari (Chaharlang)	pie	drop		OCR garbage
+bcacd81636	Boyer-Ahmadi Luri	?asun	keep		plausible dialect form
+bcfb237403	Gurkani	tas	keep		plausible dialect form
+bcfb237403	Kalhori Kurdish	?ager	keep		plausible dialect form
+bcfb237403	Kalhori Kurdish	Glo	doubt		unclear form
+bd699633c3	Kalhori Kurdish	Kur pa	doubt		unclear form
+bd699633c3	Aligudarzi	وه	doubt		unclear form
+bd6dbc349b	Kalhori Kurdish	Lapar	doubt		unclear form
+bd6dbc349b	Aligudarzi	ایز	doubt		unclear form
+bd9a4c255d	Borujerdi	Al	drop		meaning garbled, garbage
+bd9feb8b8a	Gurkani	tiSe	keep		plausible dialect form
+bd9feb8b8a	Boyer-Ahmadi Luri	tisa	keep		plausible dialect form
+bdcf03ae78	Davani	Slo F	drop		OCR garbage
+bed7c4fdb6	Gurkani	panja	keep		plausible dialect form
+bed7c4fdb6	Bakhtiari (Chaharlang)	Og po	drop		OCR garbage, mis-assigned
+bed7c4fdb6	Boyer-Ahmadi Luri	panja	keep		plausible dialect form
+beefdc6a33	Aligudarzi	دل‌پیچه	keep		plausible dialect form
+bf06770c0e	Gurkani	mot	keep		plausible dialect form
+c0722c46c5	Gurkani	gel	keep		plausible dialect form
+c0722c46c5	Gurkani	gol	keep		plausible dialect form
+c0722c46c5	Borujerdi	oe Pee	drop		OCR garbage
+c0722c46c5	Boyer-Ahmadi Luri	gel/xol	keep		plausible dialect form
+c0722c46c5	Kalhori Kurdish	ote	drop		OCR garbage
+c076cde4c3	Gurkani	?ambor	keep		plausible dialect form
+c0c52147bb	Aligudarzi	پا کار	keep		plausible dialect form
+c0c52147bb	Aligudarzi	ناطور	keep		plausible dialect form
+c0ccfa8991	Borujerdi	Jie	drop		OCR garbage
+c0ccfa8991	Kalhori Kurdish	Pati	doubt		unclear form
+c11b61ac3c	Gurkani	sotin	keep		plausible dialect form
+c11b61ac3c	Kalhori Kurdish	Siin	doubt		unclear form
+c17c274203	Borujerdi	ys	drop		OCR garbage
+c17c274203	Boyer-Ahmadi Luri	vaxt	keep		plausible dialect form
+c17c274203	Aligudarzi	رخت	doubt		unclear form
+c1a5fb5db9	Gurkani	morqovvi/morgovyi	doubt		unclear form
+c1a5fb5db9	Boyer-Ahmadi Luri	laqat	keep		plausible dialect form
+c1a5fb5db9	Kalhori Kurdish	Laga	keep		plausible dialect form
+c1ccfde9d2	Gurkani	rafiq	keep		plausible dialect form
+c1ccfde9d2	Boyer-Ahmadi Luri	rafig	keep		plausible dialect form
+c1ee3390e8	Gurkani	gardane/mahar	keep		plausible dialect form
+c1ee3390e8	Boyer-Ahmadi Luri	aga gardana	fix	gardana	strip junk prefix
+c218957052	Gurkani	gorbe	keep		plausible dialect form
+c218957052	Boyer-Ahmadi Luri	gel	doubt		unclear form
+c27c19b355	Boyer-Ahmadi Luri	xalqa	keep		plausible dialect form
+c27c19b355	Kalhori Kurdish	Xeléf	doubt		unclear form
+c2b3e54546	Gurkani	sanduq	keep		plausible dialect form
+c2b3e54546	Boyer-Ahmadi Luri	sanduq/sandiq	keep		plausible dialect form
+c2e64b0b72	Davani	tu gos-i	doubt		phrase, unclear
+c31f2d5a48	Gurkani	panj yak	keep		plausible dialect form
+c31f2d5a48	Boyer-Ahmadi Luri	panj yak	keep		plausible dialect form
+c379eee142	Boyer-Ahmadi Luri	gi	keep		plausible dialect form
+c379eee142	Kalhori Kurdish	qarsa (tarsa qwl)	doubt		unclear form
+c379eee142	Kalhori Kurdish	qwl	doubt		unclear form
+c3e864bcf5	Borujerdi	als	drop		OCR garbage
+c3e864bcf5	Boyer-Ahmadi Luri	ga-la/qahla	keep		plausible dialect form
+c3e97dd6e9	Davani	eS	drop		meaning garbled, garbage
+c3e97dd6e9	Davani	ie	drop		meaning garbled, garbage
+c3e97dd6e9	Bakhtiari (Chaharlang)	awe	drop		meaning garbled
+c405b11784	Gurkani	xasgar/xahun	keep		plausible dialect form
+c405b11784	Boyer-Ahmadi Luri	xasgar	keep		plausible dialect form
+c4a3d76bcb	Borujerdi	Lagar	doubt		unclear form
+c4a3d76bcb	Aligudarzi	مه	doubt		unclear form
+c51219f565	Kalhori Kurdish	gwl	doubt		unclear form
+c529777504	Gurkani	zardalu	keep		plausible dialect form
+c529777504	Boyer-Ahmadi Luri	zardali	keep		plausible dialect form
+c58ce7a567	Gurkani	jangal pee torbe	fix	torbe	strip junk prefix
+c6167dd8b4	Boyer-Ahmadi Luri	tambal	keep		plausible dialect form
+c677423fcc	Zarqani	Cel	drop		OCR garbage
+c7abfc1504	Gurkani	aftov	keep		plausible dialect form
+c7abfc1504	Kalhori Kurdish	Xwar	keep		plausible dialect form
+c7abfc1504	Aligudarzi	آفتر	doubt		unclear form
+c7ed83493c	Borujerdi	pag	drop		OCR garbage
+c7ed83493c	Kalhori Kurdish	ban	keep		plausible dialect form
+c85cb01c5a	Aligudarzi	ممینه	keep		plausible dialect form
+c886654e80	Boyer-Ahmadi Luri	kuvaki/kuyaki	keep		plausible dialect form
+c991882d60	Kalhori Kurdish	Tiiteg	keep		plausible dialect form
+c991882d60	Aligudarzi	سَی یله	doubt		unclear form
+c9d122ea4d	Gurkani	godar	doubt		may mean calf, not sheep
+c9d122ea4d	Boyer-Ahmadi Luri	mis	keep		plausible dialect form
+c9d122ea4d	Kalhori Kurdish	pas	keep		plausible dialect form
+c9d122ea4d	Kalhori Kurdish	Pas	keep		plausible dialect form
+c9d122ea4d	Kalhori Kurdish	Salak	doubt		unclear form
+c9d122ea4d	Kalhori Kurdish	Sewan	doubt		may mean shepherd
+c9dc40146b	Davani	po	drop		OCR garbage
+c9dc40146b	Zarqani	gale	doubt		unclear match
+caabd0124b	Gurkani	kuta:	keep		plausible dialect form
+caabd0124b	Borujerdi	Js	drop		OCR garbage
+caabd0124b	Boyer-Ahmadi Luri	kuta	keep		plausible dialect form
+caabd0124b	Kalhori Kurdish	Kwl	keep		plausible dialect form
+caabd0124b	Kalhori Kurdish	Nezm	keep		plausible dialect form
+cb1dd9bff9	Gurkani	pal/gis	keep		plausible dialect form
+cb2801c52a	Aligudarzi	ژژه	keep		plausible dialect form
+cbb184dd8e	Borujerdi	aol	drop		meaning garbled, garbage
+cbeb697591	Kalhori Kurdish	de wer	doubt		unclear form
+cc212c29c6	Aligudarzi	مَجَمه	keep		plausible dialect form
+cc3ed8ce21	Kalhori Kurdish	Lila	doubt		unclear form
+cc3f25f920	Gurkani	xalu	keep		plausible dialect form
+cc3f25f920	Boyer-Ahmadi Luri	halu	keep		plausible dialect form
+cc55cf798b	Aligudarzi	چعت	doubt		unclear form
+cc7731dfce	Gurkani	xaheSt	keep		plausible dialect form
+cc7731dfce	Boyer-Ahmadi Luri	xahest	keep		plausible dialect form
+cca799291e	Kalhori Kurdish	Ser	doubt		unclear form
+cca799291e	Aligudarzi	سر	keep		plausible dialect form
+ccc61761f0	Boyer-Ahmadi Luri	arm	doubt		model guess, not applied: carm (lost initial c)
+ccc61761f0	Kalhori Kurdish	qayws	keep		plausible dialect form
+ccfa7bcc9e	Boyer-Ahmadi Luri	kerker	keep		plausible dialect form
+cd2b32095f	Boyer-Ahmadi Luri	resmun	keep		plausible dialect form
+cd2b32095f	Aligudarzi	پرک	doubt		unclear form
+cd395d5a22	Aligudarzi	کیلیم	doubt		unclear form
+cd6f912e32	Boyer-Ahmadi Luri	jow	keep		plausible dialect form
+cd6f912e32	Boyer-Ahmadi Luri	ju	keep		plausible dialect form
+cd997aebc6	Borujerdi	ot	drop		OCR garbage
+cde0a5fb95	Gurkani	Sigar	keep		plausible dialect form
+cde0a5fb95	Borujerdi	pel	drop		OCR garbage
+cde0a5fb95	Boyer-Ahmadi Luri	mira	keep		plausible dialect form
+cde0a5fb95	Kalhori Kurdish	Si	keep		plausible dialect form
+cde0a5fb95	Aligudarzi	میزه	doubt		unclear form
+ce9ca87e88	Bakhtiari (Chaharlang)	tera	doubt		unclear form
+ce9ca87e88	Kalhori Kurdish	rikanen	doubt		unclear form
+ce9ca87e88	Aligudarzi	تاشیدن	keep		plausible dialect form
+cf28db806e	Borujerdi	koLoq	keep		plausible dialect form
+cf48529488	Davani	ba gS	drop		OCR garbage
+cf5d4d7f5c	Gurkani	joda/jeda	keep		plausible dialect form
+cf5d4d7f5c	Boyer-Ahmadi Luri	jeda	keep		plausible dialect form
+cfeddcdddd	Borujerdi	Ald	drop		OCR garbage
+cfeddcdddd	Boyer-Ahmadi Luri	dwar/ dovar	keep		plausible dialect form
+d07e32a31c	Aligudarzi	ماچ	keep		plausible dialect form
+d201684eb0	Gurkani	deraza	doubt		unclear form
+d201684eb0	Boyer-Ahmadi Luri	xerest	keep		plausible dialect form
+d22b460fc6	Davani	avadan ons	drop		OCR garbage
+d22b460fc6	Bakhtiari (Chaharlang)	aSi	drop		sentence fragment
+d22b460fc6	Borujerdi	le	drop		OCR garbage
+d24991791d	Kalhori Kurdish	Wezin	keep		plausible dialect form
+d258390086	Aligudarzi	سییه ریز	doubt		unclear form
+d2977a9e4c	Gurkani	mes	keep		plausible dialect form
+d2977a9e4c	Boyer-Ahmadi Luri	mes	keep		plausible dialect form
+d34a78be2a	Gurkani	mas	keep		plausible dialect form
+d34a78be2a	Boyer-Ahmadi Luri	mas	keep		plausible dialect form
+d3a35802e2	Gurkani	nimza	doubt		unclear form
+d3a35802e2	Boyer-Ahmadi Luri	nunza	keep		plausible dialect form
+d3e0af7c33	Gurkani	sevil	keep		plausible dialect form
+d44a02c37f	Gurkani	duSov	keep		plausible dialect form
+d44a02c37f	Boyer-Ahmadi Luri	dusow	keep		plausible dialect form
+d482885663	Davani	bal Jk	drop		OCR garbage
+d482885663	Borujerdi	of	drop		OCR garbage
+d482885663	Borujerdi	a	drop		OCR garbage
+d482885663	Kalhori Kurdish	barz	keep		plausible dialect form
+d4f146bf6c	Borujerdi	Shai	drop		OCR garbage
+d4f146bf6c	Boyer-Ahmadi Luri	gurow	doubt		unclear form
+d4f146bf6c	Kalhori Kurdish	Piigala	doubt		unclear form
+d5d0b6476a	Gurkani	tapole/gi os	drop		OCR garbage
+d5d0b6476a	Boyer-Ahmadi Luri	siza	keep		plausible dialect form
+d61af29922	Gurkani	Sax	keep		plausible dialect form
+d61af29922	Borujerdi	.axenavat)	drop		OCR garbage
+d61af29922	Boyer-Ahmadi Luri	Sax	keep		plausible dialect form
+d67d6b73c4	Gurkani	sal	keep		plausible dialect form
+d67d6b73c4	Boyer-Ahmadi Luri	sal	keep		plausible dialect form
+d729c13729	Davani	Obj	drop		OCR garbage
+d7327bbf7f	Borujerdi	os	drop		OCR garbage
+d73e75077d	Davani	dune	drop		meaning garbled
+d73e75077d	Zarqani	Say	drop		meaning garbled
+d7700ff62e	Gurkani	balg	keep		plausible dialect form
+d7700ff62e	Boyer-Ahmadi Luri	balg	keep		plausible dialect form
+d7700ff62e	Aligudarzi	ولگ	keep		plausible dialect form
+d78ad0e447	Gurkani	masak	keep		plausible dialect form
+d78ad0e447	Boyer-Ahmadi Luri	sak	doubt		maybe truncated masak
+d7c6592881	Kalhori Kurdish	Kwr	keep		plausible dialect form
+d7c6592881	Aligudarzi	گر	keep		plausible dialect form
+d809ba0d20	Davani	janiva	doubt		unclear form
+d816acb145	Gurkani	kerm	keep		plausible dialect form
+d816acb145	Boyer-Ahmadi Luri	kerm	keep		plausible dialect form
+d845703883	Davani	Loy : - gap	drop		OCR garbage
+d845703883	Davani	abs	drop		OCR garbage
+d845703883	Zarqani	ey	drop		OCR garbage
+d845703883	Kalhori Kurdish	Laqanen	doubt		unclear form
+d885d1f9b8	Boyer-Ahmadi Luri	hima	keep		plausible dialect form
+d885d1f9b8	Kalhori Kurdish	cexcila	doubt		unclear form
+d8c569e9d5	Gurkani	koland	keep		plausible dialect form
+d8c569e9d5	Boyer-Ahmadi Luri	keland	keep		plausible dialect form
+d8cd725d00	Kalhori Kurdish	capél	keep		plausible dialect form
+d8f90fb216	Gurkani	guvar/godar	keep		plausible dialect form
+d8f90fb216	Boyer-Ahmadi Luri	gwar govar	keep		plausible dialect form
+d8f90fb216	Kalhori Kurdish	gur	keep		plausible dialect form
+d8f90fb216	Kalhori Kurdish	giir	doubt		unclear form
+d9cd64efaa	Gurkani	penje	doubt		unclear form
+d9cd64efaa	Borujerdi	ki	drop		OCR garbage
+d9cd64efaa	Borujerdi	xis	doubt		unclear form
+d9cd64efaa	Kalhori Kurdish	Ke leg	doubt		model guess, not applied: Keleg (stray space inside word)
+d9cd64efaa	Aligudarzi	کِلک	keep		plausible dialect form
+da09615418	Gurkani	bad	keep		plausible dialect form
+da09615418	Kalhori Kurdish	gan	keep		plausible dialect form
+da0ec02a8a	Borujerdi	ry	drop		OCR garbage
+da896f6caf	Aligudarzi	تیت	keep		plausible dialect form
+dab1cb536d	Gurkani	made	keep		plausible dialect form
+dab1cb536d	Kalhori Kurdish	Ma (maya)	keep		plausible dialect form
+dab1cb536d	Aligudarzi	دل	doubt		unclear form
+dab1cb536d	Aligudarzi	ما	keep		plausible dialect form
+dbb424e564	Aligudarzi	شیوه	doubt		unclear form
+dbd0a9bac9	Boyer-Ahmadi Luri	geraz	keep		plausible dialect form
+dbd0a9bac9	Aligudarzi	| وزاز	doubt		stray bar, word unclear
+dc55b5ff6f	Zarqani	cpl	drop		OCR garbage
+dc59c4d85a	Kalhori Kurdish	Hu ka ra	drop		OCR garbage
+dc9ab436c9	Boyer-Ahmadi Luri	kamun	keep		plausible dialect form
+dc9def05cc	Gurkani	gorg Ss	drop		OCR garbage
+dc9def05cc	Gurkani	gar	keep		plausible dialect form
+dc9def05cc	Boyer-Ahmadi Luri	gar	keep		plausible dialect form
+dd34490ace	Gurkani	ame	keep		plausible dialect form
+dd34490ace	Boyer-Ahmadi Luri	?ama	keep		plausible dialect form
+dd5350b582	Boyer-Ahmadi Luri	ketab	keep		plausible dialect form
+dd5350b582	Kalhori Kurdish	Ketaw	keep		plausible dialect form
+dd6da715af	Gurkani	baziyar	keep		plausible dialect form
+dd6da715af	Boyer-Ahmadi Luri	bazyar	keep		plausible dialect form
+ddd7f46b43	Bakhtiari (Chaharlang)	galvir	drop		means sieve, mis-assigned
+ddd7f46b43	Aligudarzi	بازت	doubt		unclear form
+de1249867f	Gurkani	bis	keep		plausible dialect form
+de1249867f	Boyer-Ahmadi Luri	bis	keep		plausible dialect form
+de35b83263	Aligudarzi	واز گرفتن	keep		plausible dialect form
+ded03a0237	Borujerdi	rages	drop		OCR garbage
+df0dfb513c	Kalhori Kurdish	bext	keep		plausible dialect form
+e0c085f70b	Davani	wy	drop		OCR garbage
+e0d07ba13c	Gurkani	sim	keep		plausible dialect form
+e0d07ba13c	Boyer-Ahmadi Luri	sim	keep		plausible dialect form
+e0e683b2be	Gurkani	kolk	keep		plausible dialect form
+e0e683b2be	Borujerdi	gis	doubt		gis = hair? unclear
+e0e683b2be	Boyer-Ahmadi Luri	kolk	keep		plausible dialect form
+e13e263480	Bakhtiari (Chaharlang)	dafar neydom	doubt		phrase, unclear
+e13e263480	Borujerdi	geL	keep		plausible dialect form
+e13e263480	Aligudarzi	هل	doubt		unclear form
+e15ba2054e	Boyer-Ahmadi Luri	nar	keep		plausible dialect form
+e15ba2054e	Kalhori Kurdish	?anar	keep		plausible dialect form
+e211ce5ad7	Gurkani	ki	keep		plausible dialect form
+e211ce5ad7	Gurkani	key	keep		plausible dialect form
+e211ce5ad7	Boyer-Ahmadi Luri	tela	doubt		unclear form
+e211ce5ad7	Boyer-Ahmadi Luri	(gS 4x)	drop		OCR garbage
+e211ce5ad7	Boyer-Ahmadi Luri	key	keep		plausible dialect form
+e2dd5a0f9d	Borujerdi	pg	drop		OCR garbage
+e2dd5a0f9d	Boyer-Ahmadi Luri	bow	keep		plausible dialect form
+e352e87eae	Gurkani	ra:	keep		plausible dialect form
+e352e87eae	Bakhtiari (Chaharlang)	ro xOsa	drop		means stubbornness phrase
+e352e87eae	Boyer-Ahmadi Luri	ra/rah	keep		plausible dialect form
+e352e87eae	Aligudarzi	ر‌	doubt		truncated
+e3c8abcb8d	Gurkani	maveyn/meyun	keep		plausible dialect form
+e3c8abcb8d	Borujerdi	min}	fix	min	stray brace
+e3c8abcb8d	Boyer-Ahmadi Luri	mendel/mabeyn	keep		plausible dialect form
+e42d84a5f5	Gurkani	J gorov	fix	gorov	strip junk prefix
+e42d84a5f5	Boyer-Ahmadi Luri	gurow	keep		plausible dialect form
+e4efdb2798	Gurkani	gelim	keep		plausible dialect form
+e4efdb2798	Boyer-Ahmadi Luri	gelim	keep		plausible dialect form
+e4efdb2798	Kalhori Kurdish	Wat	doubt		unclear form
+e52ffae40f	Borujerdi	ab	drop		OCR garbage
+e52ffae40f	Kalhori Kurdish	rin	keep		plausible dialect form
+e5994be163	Kalhori Kurdish	Kelkerden	keep		plausible dialect form
+e59fb017d8	Aligudarzi	له	doubt		unclear form
+e5ade69609	Gurkani	moy	keep		plausible dialect form
+e5ade69609	Boyer-Ahmadi Luri	vy mahifmey	doubt		garbled form
+e5fb5e2d86	Gurkani	darsilakon	keep		plausible dialect form
+e5fb5e2d86	Boyer-Ahmadi Luri	dartelan	keep		plausible dialect form
+e60e1d2b0f	Gurkani	mol/gardan	keep		plausible dialect form
+e60e1d2b0f	Boyer-Ahmadi Luri	gardan	keep		plausible dialect form
+e60e1d2b0f	Aligudarzi	گرد	doubt		possibly truncated
+e682543d16	Gurkani	barf	keep		plausible dialect form
+e682543d16	Borujerdi	sa yi	drop		OCR garbage
+e682543d16	Boyer-Ahmadi Luri	barf	keep		plausible dialect form
+e757754db7	Gurkani	seya:	keep		plausible dialect form
+e757754db7	Zarqani	korre-y siyA	doubt		phrase (black colt)
+e757754db7	Boyer-Ahmadi Luri	se/seh	keep		plausible dialect form
+e757754db7	Kalhori Kurdish	pole	doubt		unclear form
+e757754db7	Kalhori Kurdish	ras	keep		plausible dialect form
+e757754db7	Kalhori Kurdish	Séya	keep		plausible dialect form
+e757754db7	Kalhori Kurdish	pole	doubt		unclear form
+e77f211bcc	Kalhori Kurdish	caqal	keep		plausible dialect form
+e7c40d8778	Borujerdi	pod	drop		OCR garbage
+e7c40d8778	Kalhori Kurdish	Xwal	keep		plausible dialect form
+e805ec838d	Aligudarzi	هزنگ	doubt		unclear form
+e81a804cba	Gurkani	kar	keep		plausible dialect form
+e81a804cba	Boyer-Ahmadi Luri	kar	keep		plausible dialect form
+e81a804cba	Aligudarzi	ک‌	doubt		truncated
+e86c77192f	Borujerdi	ass	drop		OCR garbage
+e86c77192f	Kalhori Kurdish	benawa	keep		plausible dialect form
+e8884e8bad	Gurkani	lajun/takide	doubt		unclear form
+e8884e8bad	Borujerdi	La:r	keep		plausible dialect form
+e8884e8bad	Boyer-Ahmadi Luri	lar	keep		plausible dialect form
+e8884e8bad	Kalhori Kurdish	Lar	keep		plausible dialect form
+e8e2617f43	Gurkani	na:I/na?	fix	na:l/na?	I misread for l
+e8e2617f43	Boyer-Ahmadi Luri	na:l	keep		plausible dialect form
+e9157013d1	Kalhori Kurdish	Lewéna	keep		plausible dialect form
+e9157013d1	Aligudarzi	آردآن	doubt		unclear form
+e9884d1cfc	Gurkani	kamun OLS keftoku/kotak	fix	keftoku/kotak	strip junk prefix
+e9a18a2d4c	Gurkani	?undlu	doubt		unclear form
+e9a18a2d4c	Borujerdi	owLa	keep		plausible dialect form
+e9a18a2d4c	Boyer-Ahmadi Luri	2owla	fix	?owla	2 misread for ?
+e9c0dfeb60	Gurkani	sendun	keep		plausible dialect form
+e9c0dfeb60	Borujerdi	sennu	keep		plausible dialect form
+e9c0dfeb60	Boyer-Ahmadi Luri	sendun	keep		plausible dialect form
+e9f1d2481a	Aligudarzi	زی	keep		plausible dialect form
+ea2fa2a755	Bakhtiari (Chaharlang)	qu	keep		plausible dialect form
+ea77c1a492	Kalhori Kurdish	Xwlk	doubt		unclear form
+ea8e468ae7	Boyer-Ahmadi Luri	homris	keep		plausible dialect form
+eb232354a8	Gurkani	mehtar	keep		plausible dialect form
+eb232354a8	Boyer-Ahmadi Luri	mehtar	keep		plausible dialect form
+eb232354a8	Aligudarzi	لوطی	keep		plausible dialect form
+eb23ef6eec	Borujerdi	cols	drop		OCR garbage
+eb23ef6eec	Boyer-Ahmadi Luri	ga	keep		plausible dialect form
+ec0d98a171	Gurkani	qalob	keep		plausible dialect form
+ec0d98a171	Davani	del	drop		OCR garbage
+ec0d98a171	Boyer-Ahmadi Luri	galob	keep		plausible dialect form
+ec360cc9c5	Borujerdi	ag ly	drop		OCR garbage
+ec360cc9c5	Kalhori Kurdish	Jam	keep		plausible dialect form
+ec3c2cfb30	Davani	bosil	keep		plausible dialect form
+ec3c2cfb30	Borujerdi	basiiLi	keep		plausible dialect form
+ecbfedc5aa	Kalhori Kurdish	qerqereg(qergenak)	keep		plausible dialect form
+ecbfedc5aa	Aligudarzi	گوارشت	keep		plausible dialect form
+ed57d0a74c	Gurkani	yavas/kond	keep		plausible dialect form
+ed96fe73e3	Borujerdi	ashy	drop		OCR garbage
+ed96fe73e3	Aligudarzi	آزرش	doubt		unclear form
+ed96fe73e3	Aligudarzi	ترخینه	doubt		different dish
+ee01647f34	Gurkani	bafur	doubt		bafur unlikely for peach
+ee01647f34	Boyer-Ahmadi Luri	helu	keep		plausible dialect form
+ee85475443	Bakhtiari (Chaharlang)	labs	drop		OCR garbage
+ee85475443	Kalhori Kurdish	bazeg	doubt		unclear form
+ee85475443	Aligudarzi	کلول	doubt		unclear form
+eeade59379	Gurkani	homkar	keep		plausible dialect form
+eeade59379	Boyer-Ahmadi Luri	homkar	keep		plausible dialect form
+eef37ff291	Boyer-Ahmadi Luri	?esa	keep		plausible dialect form
+eefa5cb9f4	Aligudarzi	کیزه	keep		plausible dialect form
+ef4bdf72f5	Davani	ur ry v	drop		OCR garbage
+ef4bdf72f5	Boyer-Ahmadi Luri	nemed	keep		plausible dialect form
+ef4bdf72f5	Kalhori Kurdish	Naw	doubt		unclear form
+ef6ee7060f	Gurkani	qafas	keep		plausible dialect form
+ef6ee7060f	Boyer-Ahmadi Luri	gafas	keep		plausible dialect form
+ef96078b15	Gurkani	Sirin	keep		plausible dialect form
+ef96078b15	Boyer-Ahmadi Luri	serin	keep		plausible dialect form
+efb0b0df4d	Borujerdi	teL	drop		OCR garbage
+efb0b0df4d	Borujerdi	acs	drop		OCR garbage
+efb0b0df4d	Aligudarzi	ده	doubt		unclear form
+efcb964264	Aligudarzi	کم ور	keep		plausible dialect form
+f05183ca1d	Gurkani	jerik jerik	keep		plausible dialect form
+f05183ca1d	Boyer-Ahmadi Luri	jik-jik	keep		plausible dialect form
+f05d3ed101	Gurkani	?anjir	keep		plausible dialect form
+f05d3ed101	Boyer-Ahmadi Luri	tiley sag	drop		means puppy, mis-assigned
+f09e854d80	Aligudarzi	چپ زدن	keep		plausible dialect form
+f0e804d0d0	Gurkani	Sa:r	keep		plausible dialect form
+f0e804d0d0	Boyer-Ahmadi Luri	Sa:r/sahr	keep		plausible dialect form
+f12847c79d	Gurkani	panir	keep		plausible dialect form
+f214334c13	Gurkani	pa pati	keep		plausible dialect form
+f214334c13	Borujerdi	yh	drop		OCR garbage
+f214334c13	Boyer-Ahmadi Luri	Kb papati	fix	papati	strip junk prefix
+f214334c13	Aligudarzi	پاپتی	keep		plausible dialect form
+f242bb02c9	Bakhtiari (Chaharlang)	Sow-Som	doubt		means dew? unclear
+f242bb02c9	Borujerdi	somatku	doubt		unclear form
+f2863bb281	Aligudarzi	سی	keep		plausible dialect form
+f28f6b96f6	Kalhori Kurdish	Liilanen	keep		plausible dialect form
+f2f018b2f8	Borujerdi	Sen de gaya aS	drop		OCR garbage phrase
+f2f018b2f8	Kalhori Kurdish	Stina	doubt		unclear form
+f410a27bc3	Kalhori Kurdish	Kawar	doubt		unclear form
+f4192148c9	Aligudarzi	یله	doubt		unclear form
+f470982201	Davani	va	drop		OCR garbage
+f470982201	Aligudarzi	دخل	keep		plausible dialect form
+f50fecf7e0	Gurkani	de:	keep		plausible dialect form
+f50fecf7e0	Gurkani	da:	keep		plausible dialect form
+f50fecf7e0	Borujerdi	de	keep		plausible dialect form
+f50fecf7e0	Boyer-Ahmadi Luri	de/deh	keep		plausible dialect form
+f542ad92ca	Kalhori Kurdish	Seyapertisenak	keep		plausible dialect form
+f58f4c3690	Gurkani	hast	keep		plausible dialect form
+f65d6a04d9	Gurkani	jJanemaz	fix	janemaz	doubled j
+f65d6a04d9	Boyer-Ahmadi Luri	janemaz	keep		plausible dialect form
+f6bbf6c10c	Gurkani	barun/burun	keep		plausible dialect form
+f6bbf6c10c	Kalhori Kurdish	Waran	keep		plausible dialect form
+f6bbf6c10c	Aligudarzi	وشند	doubt		unclear form
+f6d3fa0520	Boyer-Ahmadi Luri	deda/bong/kalo	keep		plausible dialect form
+f6d3fa0520	Kalhori Kurdish	dang (dan)	keep		plausible dialect form
+f6d3fa0520	Kalhori Kurdish	rep (repa)	doubt		unclear form
+f6d3fa0520	Aligudarzi	دنگ	keep		plausible dialect form
+f6e2575c8d	Aligudarzi	هنیم	keep		plausible dialect form
+f6e6597a6b	Zarqani	wl	drop		OCR garbage
+f6e6597a6b	Borujerdi	3f	drop		OCR garbage
+f74521967e	Aligudarzi	سیلاخه	keep		plausible dialect form
+f776565155	Jiroft and Kahnuj	GarQk	doubt		unclear form
+f776565155	Aligudarzi	چارقد	keep		plausible dialect form
+f9204f044c	Boyer-Ahmadi Luri	rwa/rova	keep		plausible dialect form
+f9ff8841a0	Aligudarzi	سیسهو	doubt		unclear form
+fb066893ba	Gurkani	mar	keep		plausible dialect form
+fb066893ba	Boyer-Ahmadi Luri	tiley mar	doubt		may mean young snake
+fb066893ba	Boyer-Ahmadi Luri	mar	keep		plausible dialect form
+fb0bd4b559	Gurkani	baq	keep		plausible dialect form
+fb0bd4b559	Borujerdi	Aout	drop		OCR garbage
+fb0bd4b559	Boyer-Ahmadi Luri	baq	keep		plausible dialect form
+fb1befd268	Borujerdi	mayica	keep		plausible dialect form
+fb1befd268	Aligudarzi	ماژه |	fix	ماژه	strip stray bar
+fb43ababda	Kalhori Kurdish	Xwazmeni	keep		plausible dialect form
+fbdb2653ce	Gurkani	gijal/gij	keep		plausible dialect form
+fbdb2653ce	Boyer-Ahmadi Luri	gif	doubt		maybe gij misread
+fbdb2653ce	Kalhori Kurdish	Wer	doubt		unclear form
+fbecd35d91	Borujerdi	ple	drop		OCR garbage
+fc0db2cfe8	Borujerdi	ws	drop		OCR garbage
+fc0db2cfe8	Kalhori Kurdish	betaw	doubt		unclear form
+fc0db2cfe8	Kalhori Kurdish	Jit	keep		plausible dialect form
+fc0db2cfe8	Aligudarzi	تنگ	keep		plausible dialect form
+fc0db2cfe8	Aligudarzi	قایم	keep		plausible dialect form
+fc0db2cfe8	Aligudarzi	قوص	doubt		unclear form
+fc3ee27207	Boyer-Ahmadi Luri	xezmat	keep		plausible dialect form
+fcc2d9c0a7	Gurkani	qosse	keep		plausible dialect form
+fcc2d9c0a7	Boyer-Ahmadi Luri	gesa	keep		plausible dialect form
+fcc2d9c0a7	Kalhori Kurdish	Xwsa	keep		plausible dialect form
+fce40daf49	Gurkani	ak/darz	doubt		unclear form
+fd42f59763	Gurkani	nist	keep		plausible dialect form
+fd438ddbc8	Kalhori Kurdish	?aru	doubt		unclear form
+fd438ddbc8	Kalhori Kurdish	Laws	doubt		unclear form
+fd5beab814	Gurkani	rovsan	keep		plausible dialect form
+fd5beab814	Boyer-Ahmadi Luri	rowsan	keep		plausible dialect form
+fe64185507	Gurkani	hame	keep		plausible dialect form
+fe64185507	Boyer-Ahmadi Luri	hama	keep		plausible dialect form
+fe83553f1d	Aligudarzi	قرماغه	keep		plausible dialect form
+fec3ffb7d3	Davani	ae glg	drop		OCR garbage
+ff97363560	Gurkani	barar Sigar	keep		plausible dialect form
+ffb4d95899	Gurkani	dey	keep		plausible dialect form
+ffb4d95899	Borujerdi	Ass	drop		OCR garbage
+ffb4d95899	Boyer-Ahmadi Luri	day	keep		plausible dialect form
+ffb4d95899	Kalhori Kurdish	da	keep		plausible dialect form
+ffb4d95899	Kalhori Kurdish	daleg	keep		plausible dialect form
+ffcc853082	Gurkani	ta	doubt		possibly truncated
+ffcc853082	Boyer-Ahmadi Luri	tast	keep		plausible dialect form
