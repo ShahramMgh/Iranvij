@@ -88,12 +88,14 @@ def tsv4(book):
             if m:
                 g = m.group(2).strip() or m.group(1).strip()
             var = next((v for v, a, b in KASHAN if a <= p <= b), "") if book == "kashan-mahallat" else ""
+            if book == "taleshi-khoshabar":        # comparison table: 5th cell = astara / masal / khoshabar
+                var = (l.split("\t") + [""] * 5)[4].strip() or "khoshabar"
             yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "khansari": tsv4, "kelardasht": tsv4, "taleshi-khoshabar": tsv4, "esfarayen": tsv4, "kavir": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
-FIRST_VARIANT = {"sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
+FIRST_VARIANT = {"khansari", "kelardasht", "taleshi-khoshabar", "esfarayen", "kavir", "sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
 
 def main(books):
     for b in books:
@@ -104,7 +106,13 @@ def main(books):
             r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
             if b in FIRST_VARIANT:                 # 'a/b', 'a, b', 'a→b': show the first form (all stay in latin)
                 r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*").rstrip(":;").strip()
-            if b == "sabzevar":                    # the book prints the glottal stop as a plain '?'
+            if b == "khansari" and r["gloss"].startswith("کنایه") and len(r["form"].split()) >= 4:
+                continue                           # a proverb (the rules skip them; one reader kept some)
+            if b == "khansari":                    # underlined digraphs (k̲h̲) written plain by some readers: drop the underline
+                r["form"], r["latin"] = r["form"].replace("\u0332", ""), r["latin"].replace("\u0332", "")
+            if b == "kelardasht":                  # 'ba - xen - ess - an' -> 'ba-xen-ess-an'; the book prints the glottal stop as '?'
+                r["form"] = re.sub(r"\s*-\s*", "-", r["form"]).replace("?", "ʔ")
+            if b in ("sabzevar", "esfarayen"):     # these books print the glottal stop as a plain "?"
                 r["form"] = r["form"].replace("?", "ʔ")
             if b == "raji" and "." in r["latin"]:   # '..-x' repeats the headword: show the script form
                 r["form"] = r["persian_form"]

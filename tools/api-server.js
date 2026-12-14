@@ -10,6 +10,8 @@
                                                near=lat,lng with km, debated, limit, offset)
      /api/v1/year/-330                         what was going on in a year
      /api/v1/random                            one entry at random
+     /api/v1/glossary/search?q=خواهر           the dialect glossary, by Persian meaning or by word (dialect, category,
+                                               min = found in at least that many dialects, limit, offset)
      /api/v1/health
    Every answer takes ?lang=fa for Persian. No dependencies: plain Node. It reads the data from the
    repository it runs in and reloads it when a deploy changes the files. On the server it runs in the
@@ -19,19 +21,20 @@
 "use strict";
 const http = require("http"), fs = require("fs");
 const atlas = require("./lib/atlas");
+const glossary = require("./lib/glossary");
 const PORT = +(process.argv[2] || process.env.PORT || 8080);
 const { SITE, LICENCE } = atlas;
 
 /* ---------- data, reloaded when a deploy changes it ---------- */
 let A = null, stamp = "", checked = 0, loaded = "";
-const mtimes = () => atlas.sourceFiles().map(f => { try { return fs.statSync(f).mtimeMs; } catch (e) { return 0; } }).join(",");
+const mtimes = () => atlas.sourceFiles().concat(glossary.sourceFiles()).map(f => { try { return fs.statSync(f).mtimeMs; } catch (e) { return 0; } }).join(",");
 function data() {
   const now = Date.now();
   if (A && now - checked < 30000) return A;
   checked = now;
   const s = mtimes();
   if (!A || s !== stamp) {
-    try { A = atlas.load(); stamp = s; loaded = new Date().toISOString(); index(); console.log(loaded + " data loaded"); }
+    try { A = atlas.load(); A.glossary = glossary.load(); stamp = s; loaded = new Date().toISOString(); index(); gindex(); console.log(loaded + " data loaded"); }
     catch (e) { console.error("reload failed, keeping the previous data:", e.message); if (!A) throw e; }
   }
   return A;
@@ -49,6 +52,15 @@ function index() {
       peoples: S.peoples.map(p => ({ o: p, title: h([p.name, p.nameFa].join(" ")), all: h([p.name, p.nameFa, p.language, p.family, p.branch].join(" ")) }))
     };
   }
+}
+// the glossary: folded meaning and forms of each meaning
+let GHAY = [];
+function gindex() {
+  const G = A.glossary;
+  GHAY = G.list.map(r => {
+    const m = G.meanings.get(r.id);
+    return { r, mean: glossary.fold(r.meaning), forms: m.forms.map(x => glossary.fold(x.form) + (x.script ? " " + glossary.fold(x.script) : "")) };
+  });
 }
 // English names are found from the Persian side too, and the other way round
 const enTwin = (lang, list, id) => lang === "fa" ? HAY.en[list].find(x => x.o.id === id) : HAY.fa[list].find(x => x.o.id === id);
@@ -139,6 +151,37 @@ function random(S, p) {
   return { data: atlas.entryOut(list[Math.floor(Math.random() * list.length)], true) };
 }
 
+// the dialect glossary: meanings first (exact, then at the start, then as a word, then anywhere), then words
+function gsearch(p) {
+  const G = A.glossary;
+  const raw = String(p.get("q") || "").trim();
+  if (!raw) throw new Bad("give a search with ?q=, a Persian meaning (خواهر) or a word (xuar)");
+  if (raw.length > 100) throw new Bad("the search is too long (100 characters at most)");
+  const q = glossary.fold(raw);
+  const limit = num(p.get("limit"), "limit", 1, 200) || 20, offset = num(p.get("offset"), "offset", 0, 100000) || 0;
+  const min = num(p.get("min"), "min", 1, G.dialects.length) || 1;
+  const dia = p.get("dialect"), cat = p.get("category");
+  if (dia && !G.dialects.some(d => d.id === dia)) throw new Bad("unknown dialect '" + dia + "'; see /api/v1/glossary/dialects.json");
+  if (cat && !G.categories.some(c => c.id === cat)) throw new Bad("unknown category '" + cat + "'; see /api/v1/glossary/categories.json");
+  const hits = [];
+  for (const h of GHAY) {
+    const r = h.r;
+    if (r.dialectCount < min || (cat && r.category !== cat) || (dia && !r.dialects.includes(dia))) continue;
+    let s = -1;
+    if (h.mean === q) s = 0; else if (h.mean.startsWith(q)) s = 1; else if ((" " + h.mean).includes(" " + q)) s = 2; else if (h.mean.includes(q)) s = 3;
+    else if (h.forms.some(f => (" " + f).includes(" " + q))) s = 4; else if (q.length > 2 && h.forms.some(f => f.includes(q))) s = 5;
+    if (s >= 0) hits.push([s, r]);
+  }
+  hits.sort((a, b) => a[0] - b[0] || b[1].dialectCount - a[1].dialectCount || a[1].meaning.length - b[1].meaning.length);
+  const data = hits.slice(offset, offset + limit).map(([s, r]) => {
+    const m = G.meanings.get(r.id);
+    const forms = dia ? m.forms.filter(x => x.dialect === dia) : m.forms;
+    return { id: r.id, meaning: r.meaning, category: r.category, dialectCount: r.dialectCount, formCount: r.formCount,
+      matched: s < 4 ? "meaning" : "word", forms, page: r.page };
+  });
+  return { data, meta: { query: raw, count: hits.length, limit, offset, note: "Meanings are in Persian. Words are as printed in the book named in each record; cite the book and page." } };
+}
+
 /* ---------- server ---------- */
 function send(res, code, body, cache) {
   const s = JSON.stringify(body);
@@ -160,11 +203,14 @@ const server = http.createServer((req, res) => {
     const S = data()[lang];
     const path = u.pathname.replace(/\/+$/, "");
     let out, cache = 300;
-    if (path === "/api/v1/health") out = { data: { ok: true, loaded, entries: S.entries.length } }, cache = 0;
+    if (path === "/api/v1/health") out = { data: { ok: true, loaded, entries: S.entries.length, glossaryMeanings: data().glossary.list.length } }, cache = 0;
     else if (path === "/api/v1/search") out = search(S, lang, p);
     else if (path === "/api/v1/entries") out = entries(S, p);
     else if (/^\/api\/v1\/year\/-?\d+$/.test(path)) out = year(S, path.split("/").pop());
     else if (path === "/api/v1/random") out = random(S, p), cache = 0;
+    else if (path === "/api/v1/glossary/search") out = gsearch(p);
+    else if (path === "/api/v1/glossary") { const G = data().glossary;   // nginx has no file for the bare folder
+      out = { data: { name: "IranVij dialect glossary", counts: G.counts, categories: G.categories, readings: G.readings } }; }
     else throw new Bad("no such endpoint; see " + SITE + "/api.html", 404);
     send(res, 200, { meta: Object.assign(meta, out.meta || {}), data: out.data }, cache);
   } catch (e) {

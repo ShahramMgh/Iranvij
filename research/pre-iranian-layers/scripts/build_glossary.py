@@ -55,6 +55,14 @@ BOOKS["qasran-opus"] = ("Qasrani", None, "form", "gloss", "exact", "persian_form
 BOOKS["kurdish-mahabad-opus"] = ("Kurdish (Mahabad)", None, "form", "gloss", "exact", "persian_form")
 BOOKS["raji-opus"] = ("Raji (Hanjan)", None, "form", "gloss", "exact", "persian_form")
 BOOKS["sabzevar-opus"] = ("Sabzevari", None, "form", "gloss", "exact", "persian_form")
+BOOKS["khansari-opus"] = ("Khansari", None, "form", "gloss", "exact", "persian_form")
+BOOKS["kelardasht-opus"] = ("Kelardashti", None, "form", "gloss", "exact", "persian_form")
+BOOKS["taleshi-khoshabar-opus/khoshabar"] = ("Taleshi (Khoshabar)", "khoshabar", "form", "gloss", "exact", "persian_form")
+BOOKS["taleshi-khoshabar-opus/astara"] = ("Taleshi (Astara)", "astara", "form", "gloss", "exact", "persian_form")
+BOOKS["taleshi-khoshabar-opus/masal"] = ("Taleshi (Masal)", "masal", "form", "gloss", "exact", "persian_form")
+BOOKS["taleshi-khoshabar-opus/asalem"] = ("Taleshi (Asalem)", "asalem", "form", "gloss", "exact", "persian_form")
+BOOKS["esfarayen-opus"] = ("Esfarayeni", None, "form", "gloss", "exact", "persian_form")
+BOOKS["kavir-opus"] = ("Arani-Bidgoli", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
 
 CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)
