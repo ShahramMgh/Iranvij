@@ -86,6 +86,8 @@
     /* static pages: one discussion per page, placed before the footer */
     var go = function () {
       var page = (location.pathname.split("/").pop() || "index.html").replace(/\.html?$/, "") || "index";
+      var id = new URLSearchParams(location.search).get("id");   // template pages (belief.html?id=…): one discussion per item
+      if (id) page += ":" + id;
       var foot = document.querySelector("body > footer");
       var wrap = document.createElement("div"); wrap.className = "wrap hvd-wrap";
       if (foot) foot.parentNode.insertBefore(wrap, foot); else document.body.appendChild(wrap);

@@ -255,7 +255,7 @@ function renderTopic(){
   if(t.sections){   // belief pages (js/beliefs.js): a lead, then headed sections, and the way to the overview page
     h+='<div class="fp-article">'+(t.summary?'<p class="topic-lead">'+cited(t.summary,t.refs)+'</p>':'')+
       t.sections.map(s=>'<h3 class="fp-h">'+esc(s.h)+'</h3>'+paras(s.p,t.refs)).join("")+
-      '<p class="topic-overview"><a href="beliefs.html#'+esc(t.id)+'">All the beliefs of Iran, on one page</a></p></div>';
+      '<p class="topic-overview"><a href="belief.html?id='+encodeURIComponent(t.id)+(window.HV_LANG==="fa"?"&lang=fa":"")+'">The full page on this belief</a> · <a href="beliefs.html">All the beliefs of Iran</a></p></div>';
   } else h+='<div class="fp-article">'+paras(t.body,t.refs)+'</div>';
   if(t.coinWall){
     const wall=evs.map(v=>({v,im:coinOf(t,v)})).filter(x=>x.im);

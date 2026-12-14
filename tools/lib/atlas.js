@@ -128,7 +128,7 @@ function shape(W, lang, credits) {
     picture: picture(b.img), gallery: (b.gallery || []).map(picture).filter(Boolean),
     sources: (b.refs || []).map(r => ({ label: r.label, url: r.url })),
     entries: (b.ev || []).slice(),
-    page: SITE + "/beliefs.html" + q + "#" + b.id,
+    page: SITE + "/belief.html?id=" + encodeURIComponent(b.id) + "&" + q.slice(1),
     atlas: SITE + "/explore.html" + q + "#topic=" + b.id
   }));
 
