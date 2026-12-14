@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glossary of Iran's dialects — The Iranian Heritage</title>
+<meta name="description" content="Look up a word and see how it is said in the dialects of Iran, with a map and the book and page each form comes from.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<link rel="stylesheet" href="css/lang.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=7">
+<link rel="stylesheet" href="css/tile.css?v=66">
+<script src="js/i18n.js?v=25"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/glossary.css?v=8">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>window.GLOSSARY_COMMENTS={host:"",site:"iranvij"};</script>
+<script src="js/glossary.js?v=8" defer></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/glossary.js?v=4"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+</head>
+<body>
+
+<!-- ══════════════════════ Masthead ══════════════════════ -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="index.html" aria-label="The Iranian Heritage — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><g fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="7" y="7" width="18" height="18" rx="1"/>
+          <rect x="7" y="7" width="18" height="18" rx="1" transform="rotate(45 16 16)"/>
+          <circle cx="16" cy="16" r="3.4"/></g></svg>
+      </span>
+      <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
+    </a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="glossary.html">Glossary</a>
+      <a href="glossary.html#dialects">Dialects</a>
+      <a href="languages.html">Languages</a>
+      <a href="index.html">Home</a>
+    </nav>
+    <div class="masthead-tools">
+      <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
+    </div>
+  </div>
+</header>
+
+<header class="el-hero gl-hero">
+  <div class="el-hero-motif" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1 class="el-title">Glossary of Iran's dialects
+      <span>Look up a word and see how it is said across Iran</span>
+    </h1>
+    <div class="gl-search gl-search-big" role="search">
+      <input type="search" autocomplete="off" aria-label="Search the glossary" lang="fa" dir="auto">
+      <div class="gl-suggest" role="listbox" hidden></div>
+      <p class="gl-try">Try: <button type="button" data-try="مادر" lang="fa">مادر</button> <button type="button" data-try="آب" lang="fa">آب</button> <button type="button" data-try="نان" lang="fa">نان</button> <button type="button" data-try="خانه" lang="fa">خانه</button> <button type="button" data-try="dey">dey</button></p>
+    </div>
+    <div class="gl-stats" id="gl-stats"></div>
+  </div>
+</header>
+
+<main>
+<nav class="wrap gl-jump" aria-label="On this page">
+  <a href="#today">Word of the day</a>
+  <a href="#themes">Themes</a>
+  <a href="#dialects">Dialects</a>
+  <a href="#browse">Browse everything</a>
+  <a href="#readings">How the words were read</a>
+</nav>
+
+<section class="pe-section" id="today">
+<div class="wrap gl-today">
+  <article class="gl-wotd" id="gl-wotd"></article>
+  <div class="gl-what">
+    <h2>What you will find</h2>
+    <dl>
+      <dt>A page for every meaning</dt><dd>The word in each dialect that records it, on a map, with the book and page it comes from.</dd>
+      <dt>A page for every dialect</dt><dd>Where it is spoken, the book it was read from, and all its words, from آ to ی.</dd>
+      <dt>Honest readings</dt><dd>Each word says how it was read, so you can tell a checked form from one that still needs checking.</dd>
+    </dl>
+  </div>
+</div>
+</section>
+
+<section class="pe-section" id="themes">
+<div class="wrap">
+  <div class="pe-section-head"><h2>Start with a theme</h2><p>The meanings recorded in the most dialects, by theme. Open one to compare it across Iran.</p></div>
+  <div class="gl-themes" id="gl-themes"></div>
+</div>
+</section>
+
+<section class="pe-section" id="dialects">
+<div class="wrap">
+  <div class="pe-section-head"><h2>The dialects</h2><p>Each disc is a dialect, sized by its number of words; the small dots are the towns where it is spoken, as named by Wikipedia. Open a dialect for its own page.</p></div>
+  <p class="gl-mapnote">About the places: this map is a first sketch. Each disc sits at the town or village where the dialect’s book was recorded, or for a few dialects at an approximate point in its area. The small dots are the towns and villages that Wikipedia names for the dialect, placed with coordinates from GeoNames. A dialect is spoken over a wider and less sharply bounded area than these points, and some points are approximate. The size of a disc shows how many words of that dialect are in the glossary, not how many people speak it or how wide its area is. We welcome the help of the community to correct and improve these first results.</p>
+  <div id="gl-map" class="gl-map" role="img" aria-label="Map of the dialects in the glossary"></div>
+  <div class="gl-dcards" id="gl-dcards"></div>
+</div>
+</section>
+
+<section class="pe-section" id="browse">
+<div class="wrap">
+  <div class="pe-section-head"><h2>Browse everything</h2><p>Every meaning in the glossary. Narrow it by letter, theme or dialect, or switch to the table to compare dialects side by side.</p></div>
+  <h3 class="gl-h">By letter</h3>
+  <div class="gl-chips gl-abc" id="gl-abc" lang="fa"></div>
+  <h3 class="gl-h">By theme</h3>
+  <div class="gl-chips" id="gl-cats"></div>
+  <h3 class="gl-h">By dialect</h3>
+  <div class="gl-chips" id="gl-dialects"></div>
+  <div class="gl-bar-top"><p class="gl-count" id="gl-count" aria-live="polite"></p><div class="gl-chips gl-view" id="gl-view"></div></div>
+  <ol class="gl-list" id="gl-list"></ol>
+  <div class="rs-table-wrap gl-tablewrap" id="gl-table" hidden></div>
+  <button type="button" class="gl-more" id="gl-more" hidden></button>
+</div>
+</section>
+
+<section class="pe-section" id="readings">
+<div class="wrap">
+  <div class="pe-section-head"><h2>How the words were read</h2><p>The words come from printed dialect books. Most were read by text recognition, which makes mistakes, so every form carries one of these labels:</p></div>
+  <p class="gl-legend"><span class="gw-check image">read from the page image</span> <span class="gw-check both">OCR, both spellings agree</span> <span class="gw-check fixed">OCR corrected in review, to check</span> <span class="gw-check ocr">OCR, not yet checked</span> <span class="gw-check doubt">doubtful reading</span></p>
+  <p class="gl-small">More books are being read, and readings are checked a batch at a time. See <a href="languages.html">Languages of Iran</a> for the older written languages.</p>
+</div>
+</section>
+</main>
+
+<footer class="wrap" style="padding:2rem 0 3rem;font-size:.88rem;color:var(--muted)">
+  Part of The Iranian Heritage atlas. Every form is cited to its book and page; forms marked as OCR may still hold reading errors.
+</footer>
+
+<script src="js/theme.js?v=1"></script>
+</body>
+</html>
