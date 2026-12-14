@@ -51,11 +51,10 @@
   }
 
   function chart() {
-    var ticks = [-10000, -5000, -3000, -1000, 1, 651, 1000, 1500, NOW];
+    var ticks = [-10000, -5000, -3000, -1000, 1, 1000, 1500, NOW];
     var h = '<div class="bl-axis" aria-hidden="true">' + ticks.map(function (y) {
       return '<span style="--x:' + (tx(y) * 100).toFixed(2) + '%">' + yr(y) + '</span>';
     }).join("") + '</div>';
-    h += '<div class="bl-mark" style="--x:' + (tx(651) * 100).toFixed(2) + '%" title="' + esc(L.conquest) + '"></div>';
     h += '<ol class="bl-bars">' + B.map(function (b) {
       var x0 = tx(b.from), x1 = tx(b.to == null ? NOW : b.to);
       return '<li><a href="#' + esc(b.id) + '" class="bl-bar' + (b.fuzzy ? ' fuzzy' : '') + (b.to == null ? ' alive' : '') + '" style="--x0:' +

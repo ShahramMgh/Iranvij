@@ -886,14 +886,13 @@ html:root[data-frieze="sas"],#fullpage[data-frieze="sas"]{--frieze:url("data:ima
 .bl-note{display:block;width:fit-content;margin:1.8rem 0 .4rem;margin-inline-end:auto;padding:.45rem .9rem;border:1px solid var(--glaze-line);border-radius:var(--r-md);
   font:400 .88rem/1.5 var(--ui);color:var(--on-glaze);background:rgba(255,255,255,.06);max-width:44em}
 /* the time chart: one bar per belief on a scale that squeezes prehistory */
-.bl-chart{margin:2rem 0 .5rem;position:relative;padding-top:1.9rem}
+.bl-chart{margin:2rem 0 0;position:relative;padding:1.9rem 0 2.75rem}
 .bl-chart figcaption{font:400 .82rem/1.5 var(--ui);color:var(--on-glaze-muted);margin-bottom:1rem;max-width:60em}
 .bl-chart figcaption b{color:var(--on-glaze);font-weight:600;margin-inline-end:.4rem}
 .bl-axis{position:relative;height:1.4rem;border-bottom:1px solid var(--glaze-line);margin-bottom:.5rem;direction:ltr}
 .bl-axis span{position:absolute;left:var(--x);bottom:.3rem;transform:translateX(-50%);font:500 .7rem/1 var(--ui);
   color:var(--on-glaze-muted);white-space:nowrap}
 .bl-axis span:first-child{transform:none}.bl-axis span:last-child{transform:translateX(-100%)}
-.bl-mark{position:absolute;left:var(--x);top:calc(1.9rem + 4.6rem);bottom:0;border-left:1px dashed rgba(226,176,74,.55);pointer-events:none}
 .bl-bars{list-style:none;margin:0;padding:0;display:grid;gap:5px;direction:ltr}
 .bl-bars li{position:relative;height:26px}
 .bl-bar{position:absolute;left:var(--x0);width:var(--w);top:0;bottom:0;border-radius:4px;text-decoration:none;
