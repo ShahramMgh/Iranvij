@@ -77,6 +77,8 @@ KASHAN = [('mahallat', 32, 41), ('naraq', 42, 49), ('bijgan', 50, 51), ('nashalj
 def tsv4(book):
     """READING-RULES.md format: latin, persian_script, meaning, printed_page."""
     for p, t in pages(book):
+        if book == "khur" and 111 <= p <= 116:      # conjugated verb forms, not words
+            continue
         for l in t.splitlines():
             c = (l.split("\t") + ["", "", "", ""])[:4]
             if l.startswith("#") or not c[2].strip() or not (c[0].strip() or c[1].strip()):
@@ -89,7 +91,7 @@ def tsv4(book):
             yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
 def main(books):
     for b in books:
