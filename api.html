@@ -17,10 +17,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
-<link rel="stylesheet" href="css/tile.css?v=66">
-<script src="js/i18n.js?v=25"></script>
+<link rel="stylesheet" href="css/tile.css?v=67">
+<script src="js/i18n.js?v=26"></script>
+<script>if (window.HV_LANG === "fa") document.documentElement.classList.add("fa-paged");   /* the page is written in both languages */</script>
 </head>
-<body>
+<body class="ap-page">
 
 <header class="masthead">
   <div class="wrap masthead-in">
@@ -34,9 +35,10 @@
       <span class="brand-text"><b>The Iranian Heritage</b><em>Atlas of 100,000 years</em></span><span class="brand-fa" lang="fa" aria-hidden="true">یادگار ایران</span>
     </a>
     <nav class="masthead-nav" aria-label="Sections">
-      <a href="index.html">Home</a>
       <a href="explore.html">Atlas</a>
       <a href="beliefs.html">Beliefs</a>
+      <a href="glossary.html">Dialect glossary</a>
+      <a href="api.html" aria-current="page">Open data</a>
     </nav>
     <div class="masthead-tools">
       <a class="iconbtn ghost2" href="explore.html">Enter the atlas →</a>
@@ -47,189 +49,273 @@
 <header class="el-hero ap-hero" data-fa-note="1">
   <div class="wrap no-i18n">
     <div class="ap-en">
-      <h1 class="el-title">Open data<span>The atlas as JSON, free to use</span></h1>
-      <p class="el-lead">Everything in the atlas can be read by programs too: 838 entries with their articles, sources and pictures, 47 dynasties with their rulers, 14 beliefs and 56 peoples, in English and Persian, and the dialect glossary: 32,000 meanings in 42 dialects, each word with its book and page. No key or sign-up is needed, and any website may call it.</p>
+      <h1 class="el-title">Open data API</h1>
+      <p class="el-lead">The atlas and the dialect glossary as JSON: 838 entries, 47 dynasties, 14 beliefs, 56 peoples, and 32,000 meanings in 42 dialects, in English and Persian. Free, with no key or sign-up, and callable from any website.</p>
     </div>
     <div class="ap-fa" lang="fa" dir="rtl">
-      <h1 class="el-title">دادهٔ باز<span>اطلس به زبان رایانه، رایگان</span></h1>
-      <p class="el-lead">همهٔ آنچه در اطلس است برای برنامه‌ها نیز خواندنی است: ۸۳۸ نوشتار با متن، سرچشمه‌ها و تصویرهایشان، ۴۷ دودمان با فرمانروایانشان، ۱۴ باور و ۵۶ مردم، به فارسی و انگلیسی، و واژه‌نامهٔ گویش‌ها: ۳۲٬۰۰۰ معنا در ۴۲ گویش، هر واژه با کتاب و برگش. کلید یا نام‌نویسی نمی‌خواهد و هر تارنمایی می‌تواند آن را به کار گیرد.</p>
+      <h1 class="el-title">دادهٔ باز</h1>
+      <p class="el-lead">اطلس و واژه‌نامهٔ گویش‌ها به زبان JSON: ۸۳۸ نوشتار، ۴۷ دودمان، ۱۴ باور، ۵۶ مردم، و بیش از ۳۲ هزار معنا در ۴۲ گویش، به فارسی و انگلیسی. رایگان، بی کلید و نام‌نویسی، و از هر تارنمایی در دسترس.</p>
     </div>
+    <p class="ap-base" dir="ltr"><span>Base URL</span><code>https://iranvij.satrap.cloud/api/v1</code></p>
   </div>
 </header>
 
-<main class="wrap ap-main no-i18n">
+<div class="wrap ap-layout no-i18n">
+  <nav class="ap-toc" aria-label="On this page">
+    <p class="ap-toc-h"><span class="ap-en">On this page</span><span class="ap-fa" lang="fa">در این برگه</span></p>
+    <ul>
+<li><a href="#overview"><span class="ap-en">Overview</span><span class="ap-fa" lang="fa">نگاه کلی</span></a></li>
+<li><a href="#start"><span class="ap-en">Quick start</span><span class="ap-fa" lang="fa">آغاز تند</span></a></li>
+<li><a href="#console"><span class="ap-en">Console</span><span class="ap-fa" lang="fa">آزمایشگاه</span></a></li>
+<li><a href="#entries"><span class="ap-en">Entries</span><span class="ap-fa" lang="fa">نوشتارها</span></a><ul><li><a href="#entries-list" dir="ltr"><code>/entries.json</code></a></li><li><a href="#entries-geojson" dir="ltr"><code>/entries.geojson</code></a></li><li><a href="#entries-one" dir="ltr"><code>/entries/{id}.json</code></a></li><li><a href="#entries-filter" dir="ltr"><code>/entries</code></a></li><li><a href="#search" dir="ltr"><code>/search</code></a></li><li><a href="#year" dir="ltr"><code>/year/{year}</code></a></li><li><a href="#random" dir="ltr"><code>/random</code></a></li></ul></li>
+<li><a href="#topics"><span class="ap-en">Topics</span><span class="ap-fa" lang="fa">موضوع‌ها</span></a><ul><li><a href="#dynasties" dir="ltr"><code>/dynasties.json</code></a></li><li><a href="#beliefs" dir="ltr"><code>/beliefs.json</code></a></li><li><a href="#peoples" dir="ltr"><code>/peoples.json</code></a></li><li><a href="#eras" dir="ltr"><code>/eras.json</code></a></li><li><a href="#index" dir="ltr"><code>/</code></a></li></ul></li>
+<li><a href="#glossary"><span class="ap-en">Dialect glossary</span><span class="ap-fa" lang="fa">واژه‌نامهٔ گویش‌ها</span></a><ul><li><a href="#glossary-index" dir="ltr"><code>/</code></a></li><li><a href="#glossary-dialects" dir="ltr"><code>/dialects.json</code></a></li><li><a href="#glossary-dialect" dir="ltr"><code>/dialects/{id}.json</code></a></li><li><a href="#glossary-meanings" dir="ltr"><code>/meanings.json</code></a></li><li><a href="#glossary-meaning" dir="ltr"><code>/meanings/{id}.json</code></a></li><li><a href="#glossary-search" dir="ltr"><code>/search</code></a></li></ul></li>
+<li><a href="#persian"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></a></li>
+<li><a href="#terms"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></a></li>
+    </ul>
+  </nav>
 
-  <!-- try it -->
-  <section class="ap-try" aria-labelledby="apTryH">
-    <h2 class="section-title" id="apTryH"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></h2>
-    <p class="ap-en">Pick an example or type an address, then press <b>Send</b>. The answer appears below, as a program would receive it.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">نمونه‌ای برگزینید یا نشانی‌ای بنویسید و <b>بفرست</b> را بزنید. پاسخ همان‌گونه که برنامه‌ای آن را می‌گیرد در زیر می‌آید.</p>
-    <div class="ap-examples" id="apExamples" dir="ltr">
-      <button type="button" data-q="/api/v1/search?q=persepolis" data-fa="جست‌وجو: تخت جمشید">search: Persepolis</button>
-      <button type="button" data-q="/api/v1/search?q=%D8%AE%D8%B3%D8%B1%D9%88&amp;lang=fa" data-fa="جست‌وجو: خسرو">search: خسرو</button>
-      <button type="button" data-q="/api/v1/year/-330" data-fa="سال ۳۳۰ پ.م.">the year 330 BCE</button>
-      <button type="button" data-q="/api/v1/entries?near=32.19,48.25&amp;km=40" data-fa="پیرامون شوش">near Susa</button>
-      <button type="button" data-q="/api/v1/entries?category=sage&amp;from=900&amp;to=1100" data-fa="دانشمندان ۹۰۰ تا ۱۱۰۰">scholars 900–1100</button>
-      <button type="button" data-q="/api/v1/entries/e262.json" data-fa="یک نوشتار">one entry</button>
-      <button type="button" data-q="/api/v1/dynasties/sasanian.json" data-fa="یک دودمان">a dynasty</button>
-      <button type="button" data-q="/api/v1/random" data-fa="یکی به تصادف">at random</button>
-      <button type="button" data-q="/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=1" data-fa="واژه‌نامه: خواهر">glossary: خواهر (sister)</button>
-      <button type="button" data-q="/api/v1/glossary/dialects.json" data-fa="گویش‌ها">the dialects</button>
-    </div>
-    <form class="ap-form" id="apForm" dir="ltr">
-      <label for="apUrl" class="ap-sr">Address</label>
-      <span class="ap-host">iranvij.satrap.cloud</span>
-      <input id="apUrl" type="text" value="/api/v1/search?q=persepolis" spellcheck="false" autocomplete="off">
-      <button type="submit" class="cta primary"><span class="ap-en">Send</span><span class="ap-fa" lang="fa">بفرست</span></button>
-    </form>
-    <div class="ap-out" dir="ltr"><div class="ap-status" id="apStatus" aria-live="polite"></div><pre id="apOut" tabindex="0"></pre></div>
-  </section>
+  <main class="ap-main">
 
-  <!-- endpoints -->
-  <section aria-labelledby="apEndH">
-    <h2 class="section-title" id="apEndH"><span class="ap-en">Addresses</span><span class="ap-fa" lang="fa">نشانی‌ها</span></h2>
-    <p class="ap-en">All addresses start with <code>https://iranvij.satrap.cloud/api/v1/</code>. Those ending in <code>.json</code> are ready-made files and are fastest; the others search and filter as you ask.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">همهٔ نشانی‌ها با <code>https://iranvij.satrap.cloud/api/v1/</code> آغاز می‌شوند. آن‌هایی که به <code>.json</code> می‌انجامند پرونده‌های آماده و تندترین‌اند؛ دیگران به خواست شما جست‌وجو و گزینش می‌کنند.</p>
-    <div class="ap-table" dir="ltr">
-      <table>
-        <thead><tr><th>Address</th><th>What it gives</th></tr></thead>
-        <tbody>
-          <tr class="ap-group"><th colspan="2">Entries · <span lang="fa">نوشتارها</span></th></tr>
-          <tr><td><code>entries.json</code></td><td>Every entry, short form: title, date, year, place, coordinates, period, category, dynasty, summary, picture</td></tr>
-          <tr><td><code>entries.geojson</code></td><td>The same as GeoJSON points, ready for a map</td></tr>
-          <tr><td><code>entries/{id}.json</code></td><td>One entry with its full article, sources, related entries and gallery</td></tr>
-          <tr><td><code>entries?…</code></td><td>Entries filtered: see the options below</td></tr>
-          <tr><td><code>search?q=…</code></td><td>Entries, dynasties, beliefs and peoples whose names or texts match, in any spelling (Shush, Susa, شوش)</td></tr>
-          <tr><td><code>year/{year}</code></td><td>What was going on in a year: the period, the ruling dynasties, the beliefs then attested and the entries nearest in time. BCE years are negative: <code>year/-330</code></td></tr>
-          <tr><td><code>random</code></td><td>One entry in full, at random; <code>?category=</code> narrows it</td></tr>
-          <tr class="ap-group"><th colspan="2">Topics · <span lang="fa">موضوع‌ها</span></th></tr>
-          <tr><td><code>dynasties.json</code>, <code>dynasties/{id}.json</code></td><td>Dynasties with their years, capitals, rulers, history, map, coins and picture</td></tr>
-          <tr><td><code>beliefs.json</code>, <code>beliefs/{id}.json</code></td><td>Beliefs with their span, what we know them from, what is debated, and sources</td></tr>
-          <tr><td><code>peoples.json</code>, <code>peoples/{id}.json</code></td><td>Peoples and languages, with their history and homeland outline</td></tr>
-          <tr><td><code>eras.json</code>, <code>categories.json</code></td><td>The periods and the kinds of entry, with their ids for filtering</td></tr>
-          <tr><td><code>/api/v1/</code></td><td>The list of addresses and how many records there are</td></tr>
-          <tr class="ap-group"><th colspan="2">Dialect glossary · <span lang="fa">واژه‌نامهٔ گویش‌ها</span></th></tr>
-          <tr><td><code>glossary/</code></td><td>How many dialects, meanings and words there are, the categories, and what each reading label means</td></tr>
-          <tr><td><code>glossary/dialects.json</code></td><td>Every dialect: its book (title, author, year), the place it is pinned to, its group, and how many words it has</td></tr>
-          <tr><td><code>glossary/dialects.geojson</code></td><td>The dialects as GeoJSON points, ready for a map</td></tr>
-          <tr><td><code>glossary/dialects/{id}.json</code></td><td>One dialect with all its words, and how many meanings it shares with each other dialect. Ids are made from the name: <code>taleshi-khoshabar</code></td></tr>
-          <tr><td><code>glossary/meanings.json</code></td><td>Every meaning, in Persian, with its category and the dialects that have a word for it; those found in most dialects come first</td></tr>
-          <tr><td><code>glossary/meanings/{id}.json</code></td><td>One meaning with its word in each dialect: the spelling as the book prints it, in Latin and Persian script where given, the book, the page and how it was read</td></tr>
-          <tr><td><code>glossary/search?q=…</code></td><td>Meanings whose Persian matches, or whose words match in Latin or Persian script: see the options below</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <section class="ap-sec" id="overview" aria-labelledby="overview-h">
+      <h2 class="ap-h2" id="overview-h"><span class="ap-en">Overview</span><span class="ap-fa" lang="fa">نگاه کلی</span></h2>
+      <dl class="ap-facts">
+        <div><dt><span class="ap-en">Requests</span><span class="ap-fa" lang="fa">درخواست‌ها</span></dt>
+          <dd><span class="ap-en">Plain <code>GET</code> over HTTPS. No key, no sign-up; any website may call it (CORS is open).</span><span class="ap-fa" lang="fa">تنها <code>GET</code> روی HTTPS. بی کلید و نام‌نویسی؛ هر تارنمایی می‌تواند آن را بخواند.</span></dd></div>
+        <div><dt><span class="ap-en">Two kinds of address</span><span class="ap-fa" lang="fa">دو گونه نشانی</span></dt>
+          <dd><span class="ap-en"><b>Ready-made files</b> end in <code>.json</code> or <code>.geojson</code>; they are fastest and may be cached for an hour. <b>Live</b> addresses search and filter as you ask.</span><span class="ap-fa" lang="fa"><b>پرونده‌های آماده</b> به <code>.json</code> یا <code>.geojson</code> می‌انجامند و تندترین‌اند. نشانی‌های <b>زنده</b> به خواست شما جست‌وجو و گزینش می‌کنند.</span></dd></div>
+        <div><dt><span class="ap-en">Answers</span><span class="ap-fa" lang="fa">پاسخ‌ها</span></dt>
+          <dd><span class="ap-en">JSON with two parts: <code>meta</code> (language, licence, counts and the options you gave) and <code>data</code> (the records).</span><span class="ap-fa" lang="fa">JSON با دو بخش: <code>meta</code> (زبان، پروانه، شمارش‌ها و گزینه‌های شما) و <code>data</code> (خود داده‌ها).</span></dd></div>
+        <div><dt><span class="ap-en">Errors</span><span class="ap-fa" lang="fa">خطاها</span></dt>
+          <dd><span class="ap-en">A plain sentence in <code>error</code> saying what to change. <code>400</code> a wrong option, <code>404</code> no such address, <code>429</code> too many calls, <code>503</code> the live part is restarting.</span><span class="ap-fa" lang="fa">جمله‌ای ساده در <code>error</code> که می‌گوید چه را دگرگون کنید. <code>400</code> گزینهٔ نادرست، <code>404</code> نشانی ناموجود، <code>429</code> درخواست بیش از اندازه، <code>503</code> بخش زنده در حال راه‌اندازی است.</span></dd></div>
+        <div><dt><span class="ap-en">Limits</span><span class="ap-fa" lang="fa">اندازه</span></dt>
+          <dd><span class="ap-en">About five live calls a second from one address. For bulk work, take a ready-made file once.</span><span class="ap-fa" lang="fa">نزدیک پنج درخواست زنده در ثانیه از هر نشانی. برای کار انبوه، پرونده‌ای آماده را یک بار بگیرید.</span></dd></div>
+        <div><dt><span class="ap-en">Languages</span><span class="ap-fa" lang="fa">زبان‌ها</span></dt>
+          <dd><span class="ap-en">English by default; see <a href="#persian">In Persian</a>.</span><span class="ap-fa" lang="fa">انگلیسی به‌طور پیش‌فرض؛ <a href="#persian">به فارسی</a> را ببینید.</span></dd></div>
+      </dl>
+    </section>
 
-    <h3 class="ap-h3"><span class="ap-en">Filtering entries</span><span class="ap-fa" lang="fa">گزینش نوشتارها</span></h3>
-    <div class="ap-table" dir="ltr">
-      <table>
-        <thead><tr><th>Option</th><th>Meaning</th><th>Example</th></tr></thead>
-        <tbody>
-          <tr><td><code>year</code></td><td>Entries around that year (±50 years in historical times, more in prehistory), nearest first</td><td><code>year=-500</code></td></tr>
-          <tr><td><code>from</code>, <code>to</code></td><td>Between two years</td><td><code>from=224&amp;to=651</code></td></tr>
-          <tr><td><code>era</code></td><td>A period id from <code>eras.json</code></td><td><code>era=par</code></td></tr>
-          <tr><td><code>category</code></td><td>A category id from <code>categories.json</code></td><td><code>category=writing</code></td></tr>
-          <tr><td><code>dynasty</code></td><td>A dynasty id: its rulers</td><td><code>dynasty=safavid</code></td></tr>
-          <tr><td><code>near</code>, <code>km</code></td><td>Within <code>km</code> (default 100) of a point, nearest first, with the distance</td><td><code>near=29.93,52.89&amp;km=30</code></td></tr>
-          <tr><td><code>debated</code></td><td>Only entries whose date or reading is debated (<code>true</code>) or not (<code>false</code>)</td><td><code>debated=true</code></td></tr>
-          <tr><td><code>limit</code>, <code>offset</code></td><td>Page through long answers (100 at a time unless you say otherwise; 1,000 at most)</td><td><code>limit=20&amp;offset=40</code></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 class="ap-h3"><span class="ap-en">Searching the glossary</span><span class="ap-fa" lang="fa">جست‌وجو در واژه‌نامه</span></h3>
-    <div class="ap-table" dir="ltr">
-      <table>
-        <thead><tr><th>Option</th><th>Meaning</th><th>Example</th></tr></thead>
-        <tbody>
-          <tr><td><code>q</code></td><td>A Persian meaning or a word. Matching meanings come first, then words; length marks, accents and the two shapes of ی and ک do not count</td><td><code>q=خواهر</code>, <code>q=xuar</code></td></tr>
-          <tr><td><code>dialect</code></td><td>Only meanings this dialect has a word for, with only its words. An id from <code>glossary/dialects.json</code></td><td><code>dialect=kelardashti</code></td></tr>
-          <tr><td><code>category</code></td><td>A category id from <code>glossary/categories.json</code></td><td><code>category=body</code></td></tr>
-          <tr><td><code>min</code></td><td>Only meanings found in at least this many dialects</td><td><code>min=10</code></td></tr>
-          <tr><td><code>limit</code>, <code>offset</code></td><td>Page through long answers (20 at a time unless you say otherwise; 200 at most)</td><td><code>limit=50&amp;offset=50</code></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="ap-en">Each word carries a <code>reading</code> label: <code>image</code> read from the page image of the book, <code>both</code> read by OCR with the Latin and Persian-script spellings agreeing, <code>ocr</code> read by OCR only and not checked, <code>fixed</code> an OCR misreading corrected on review, <code>doubt</code> a reading the review could not settle. Please keep the label, the book and the page with any word you use.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">هر واژه نشان <code>reading</code> دارد: <code>image</code> از تصویر برگ کتاب خوانده شده، <code>both</code> با OCR خوانده شده و نوشتار لاتین و فارسی‌اش با هم می‌خوانند، <code>ocr</code> تنها با OCR و نیازموده، <code>fixed</code> خوانش نادرست OCR که در بازبینی درست شده، <code>doubt</code> خوانشی که بازبینی نتوانست روشنش کند. هر واژه‌ای را که به کار می‌برید با همین نشان، کتاب و برگش بیاورید.</p>
-  </section>
-
-  <!-- Persian -->
-  <section aria-labelledby="apFaH">
-    <h2 class="section-title" id="apFaH"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></h2>
-    <p class="ap-en">Every answer exists in Persian. For the ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for searches and filters add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written either way. The glossary has one set of addresses for both languages: its meanings are in Persian, as the books give them.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخی به فارسی نیز هست. برای پرونده‌های آماده <code>fa/</code> را پس از <code>/api/v1/</code> بگذارید، مانند <code>/api/v1/fa/entries.json</code>؛ برای جست‌وجو و گزینش <code>lang=fa</code> را بیفزایید، مانند <code>/api/v1/year/1501?lang=fa</code>. جست‌وجو نام‌ها را به هر دو خط می‌یابد. واژه‌نامه برای هر دو زبان یک دسته نشانی دارد: معناهایش همان‌گونه که کتاب‌ها آورده‌اند به فارسی است.</p>
-  </section>
-
-  <!-- code -->
-  <section aria-labelledby="apCodeH">
-    <h2 class="section-title" id="apCodeH"><span class="ap-en">From your own code</span><span class="ap-fa" lang="fa">از برنامهٔ خودتان</span></h2>
-    <div class="ap-code" dir="ltr">
-<pre><code># the command line
-curl "https://iranvij.satrap.cloud/api/v1/search?q=ferdowsi"</code></pre>
-<pre><code>// JavaScript, in a browser or Node
+    <section class="ap-sec" id="start" aria-labelledby="start-h">
+      <h2 class="ap-h2" id="start-h"><span class="ap-en">Quick start</span><span class="ap-fa" lang="fa">آغاز تند</span></h2>
+      <div class="ap-tabs" dir="ltr">
+        <div class="ap-tablist" role="tablist" aria-label="Language">
+          <button type="button" role="tab" id="t-curl" aria-controls="p-curl" aria-selected="true">curl</button>
+          <button type="button" role="tab" id="t-js" aria-controls="p-js" aria-selected="false" tabindex="-1">JavaScript</button>
+          <button type="button" role="tab" id="t-py" aria-controls="p-py" aria-selected="false" tabindex="-1">Python</button>
+        </div>
+<pre role="tabpanel" id="p-curl" aria-labelledby="t-curl" tabindex="0"><code>curl "https://iranvij.satrap.cloud/api/v1/search?q=ferdowsi"
+curl "https://iranvij.satrap.cloud/api/v1/glossary/search?q=xuar"</code></pre>
+<pre role="tabpanel" id="p-js" aria-labelledby="t-js" tabindex="0" hidden><code>// in a browser or Node
 const r = await fetch("https://iranvij.satrap.cloud/api/v1/year/-330");
 const { data } = await r.json();
 console.log(data.era.name, data.dynasties.map(d =&gt; d.name));</code></pre>
-<pre><code># Python
-import requests
+<pre role="tabpanel" id="p-py" aria-labelledby="t-py" tabindex="0" hidden><code>import requests
 entries = requests.get("https://iranvij.satrap.cloud/api/v1/entries.json").json()["data"]
 print(len(entries), entries[0]["title"])</code></pre>
-    </div>
-    <p class="ap-en">Every answer has the same two parts: <code>meta</code> (language, licence, counts, and the options you gave) and <code>data</code> (the records). A mistake in the address gets a plain answer in <code>error</code> saying what to change.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخ دو بخش دارد: <code>meta</code> (زبان، پروانه، شمارش‌ها و گزینه‌هایی که داده‌اید) و <code>data</code> (خود داده‌ها). اگر نشانی نادرست باشد، پاسخی ساده در <code>error</code> می‌آید که می‌گوید چه را دگرگون کنید.</p>
-  </section>
+      </div>
+    </section>
 
-  <!-- terms -->
-  <section aria-labelledby="apUseH">
-    <h2 class="section-title" id="apUseH"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></h2>
-    <ul class="ap-en ap-list">
-      <li><b>Texts and data</b> are under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>: use and adapt them for non-commercial work, name <em>IranVij — The Iranian Heritage</em> with a link, and share what you make under the same licence.</li>
-      <li><b>Pictures</b> come from Wikimedia Commons and keep their own licences. Each picture in an answer carries its author, licence and source page; show them wherever you show the picture.</li>
-      <li><b>Sources:</b> articles carry numbered citations like <code>[2]</code> that point into their <code>sources</code> list. Dates marked <code>debated</code> are not agreed among scholars; please keep that mark.</li>
-      <li><b>Fair use of the server:</b> searches and filters allow about five calls a second from one address. For bulk work, take the ready-made files (<code>entries.json</code>, <code>entries.geojson</code>) once instead of calling entry by entry.</li>
-      <li><b>Corrections</b> are welcome as an <a href="https://github.com/ShahramMgh/Iranvij/issues">issue on GitHub</a>, with the entry, the problem and a source.</li>
-    </ul>
-    <ul class="ap-fa ap-list" lang="fa" dir="rtl">
-      <li><b>نوشته‌ها و داده‌ها</b> با پروانهٔ <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fa" rel="license">CC BY-NC-SA 4.0</a> هستند: آن‌ها را در کارهای ناسوداگرانه به کار ببرید و دگرگون کنید، نام <em>یادگار ایران</em> را با پیوند بیاورید و آنچه می‌سازید را با همین پروانه پخش کنید.</li>
-      <li><b>تصویرها</b> از ویکی‌انبارند و پروانهٔ خودشان را دارند. هر تصویر در پاسخ، نام سازنده، پروانه و برگهٔ سرچشمه‌اش را دارد؛ هر جا تصویر را نشان می‌دهید این‌ها را هم بیاورید.</li>
-      <li><b>سرچشمه‌ها:</b> نوشتارها شماره‌هایی مانند <code>[2]</code> دارند که به فهرست <code>sources</code> اشاره می‌کنند. تاریخ‌هایی که نشان <code>debated</code> دارند میان دانشمندان یکسان نیستند؛ لطفاً این نشان را نگه دارید.</li>
-      <li><b>به‌اندازه به کار بردن:</b> جست‌وجو و گزینش از هر نشانی نزدیک پنج درخواست در ثانیه را می‌پذیرد. برای کار انبوه، پرونده‌های آماده (<code>entries.json</code>، <code>entries.geojson</code>) را یک بار بگیرید.</li>
-      <li><b>درست‌کردن‌ها</b> را در <a href="https://github.com/ShahramMgh/Iranvij/issues">گیت‌هاب</a> بفرستید، با نام نوشتار، نادرستی و یک سرچشمه.</li>
-    </ul>
-  </section>
-</main>
+    <section class="ap-sec" id="console" aria-labelledby="console-h">
+      <h2 class="ap-h2" id="console-h"><span class="ap-en">Console</span><span class="ap-fa" lang="fa">آزمایشگاه</span></h2>
+      <p class="ap-en">Type any address and press <b>Send</b>; the answer appears as a program would receive it. Each address below also has its own <b>Try it</b> button.</p>
+      <p class="ap-fa" lang="fa" dir="rtl">هر نشانی‌ای را بنویسید و <b>بفرست</b> را بزنید؛ پاسخ همان‌گونه که برنامه‌ای می‌گیرد می‌آید. هر نشانی در زیر نیز دکمهٔ <b>بیازمایید</b> خودش را دارد.</p>
+      <form class="ap-form" id="apForm" dir="ltr">
+        <label for="apUrl" class="ap-sr">Address</label>
+        <span class="ap-host">iranvij.satrap.cloud</span>
+        <input id="apUrl" type="text" value="/api/v1/search?q=persepolis" spellcheck="false" autocomplete="off">
+        <button type="submit" class="cta primary"><span class="ap-en">Send</span><span class="ap-fa" lang="fa">بفرست</span></button>
+      </form>
+      <div class="ap-out" id="apConsole" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+    </section>
 
-<footer class="wrap ap-foot">
-  <span class="ap-en">Part of The Iranian Heritage atlas project. The code that builds this API is in the <a href="https://github.com/ShahramMgh/Iranvij">GitHub repository</a> (<code>tools/build-api.js</code>, <code>tools/api-server.js</code>, <code>tools/lib/glossary.js</code>).</span>
-  <span class="ap-fa" lang="fa" dir="rtl">بخشی از طرح اطلس یادگار ایران. کد این دادهٔ باز در <a href="https://github.com/ShahramMgh/Iranvij">گیت‌هاب</a> است.</span>
-</footer>
+<section class="ap-sec" id="entries" aria-labelledby="entries-h"><h2 class="ap-h2" id="entries-h"><span class="ap-en">Entries</span><span class="ap-fa" lang="fa">نوشتارها</span></h2>
+<article class="ap-ep" id="entries-list" aria-labelledby="entries-list-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="entries-list-h"><code class="ap-path">/entries.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every entry in short form: title, date, year, place, coordinates, period, category, dynasty, summary and picture.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ نوشتارها به کوتاهی: نام، تاریخ، سال، جا، مختصات، دوره، گونه، دودمان، چکیده و تصویر.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/entries.json</code><button type="button" class="ap-run" data-q="/api/v1/entries.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="entries-geojson" aria-labelledby="entries-geojson-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="entries-geojson-h"><code class="ap-path">/entries.geojson</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">The same entries as GeoJSON points, ready for a map.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همین نوشتارها به‌صورت نقطه‌های GeoJSON، آمادهٔ نقشه.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/entries.geojson</code><button type="button" class="ap-run" data-q="/api/v1/entries.geojson" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="entries-one" aria-labelledby="entries-one-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="entries-one-h"><code class="ap-path">/entries/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One entry with its full article, numbered sources, related entries and gallery.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک نوشتار با متن کامل، سرچشمه‌های شماره‌دار، نوشتارهای وابسته و تصویرها.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/entries/e262.json</code><button type="button" class="ap-run" data-q="/api/v1/entries/e262.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="entries-filter" aria-labelledby="entries-filter-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="entries-filter-h"><code class="ap-path">/entries</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">Entries filtered by time, place, period, category or dynasty. Options can be combined.</p>
+<p class="ap-fa" lang="fa" dir="rtl">نوشتارها گزیده بر پایهٔ زمان، جا، دوره، گونه یا دودمان. گزینه‌ها را می‌توان با هم به کار برد.</p>
+<div class="ap-table"><table><thead><tr><th><span class="ap-en">Option</span><span class="ap-fa" lang="fa">گزینه</span></th><th><span class="ap-en">What it does</span><span class="ap-fa" lang="fa">کارش</span></th><th><span class="ap-en">Example</span><span class="ap-fa" lang="fa">نمونه</span></th></tr></thead><tbody><tr><td><code>year</code></td><td><span class="ap-en">Entries around that year (±50 years in historical times, more in prehistory), nearest first. BCE years are negative</span><span class="ap-fa" lang="fa">نوشتارهای پیرامون آن سال، نزدیک‌ترین نخست. سال‌های پیش از میلاد منفی‌اند</span></td><td><code>year=-500</code></td></tr><tr><td><code>from, to</code></td><td><span class="ap-en">Between two years</span><span class="ap-fa" lang="fa">میان دو سال</span></td><td><code>from=224&amp;to=651</code></td></tr><tr><td><code>era</code></td><td><span class="ap-en">A period id from <code>eras.json</code></span><span class="ap-fa" lang="fa">شناسهٔ دوره از <code>eras.json</code></span></td><td><code>era=par</code></td></tr><tr><td><code>category</code></td><td><span class="ap-en">A category id from <code>categories.json</code></span><span class="ap-fa" lang="fa">شناسهٔ گونه از <code>categories.json</code></span></td><td><code>category=writing</code></td></tr><tr><td><code>dynasty</code></td><td><span class="ap-en">A dynasty id: its rulers</span><span class="ap-fa" lang="fa">شناسهٔ دودمان: فرمانروایانش</span></td><td><code>dynasty=safavid</code></td></tr><tr><td><code>near, km</code></td><td><span class="ap-en">Within <code>km</code> (default 100) of a point, nearest first, with the distance</span><span class="ap-fa" lang="fa">در شعاع <code>km</code> (پیش‌فرض ۱۰۰) از یک نقطه، نزدیک‌ترین نخست، با فاصله</span></td><td><code>near=29.93,52.89&amp;km=30</code></td></tr><tr><td><code>debated</code></td><td><span class="ap-en">Only entries whose date or reading is debated (<code>true</code>) or not (<code>false</code>)</span><span class="ap-fa" lang="fa">تنها نوشتارهایی که تاریخ یا خوانششان بر سرش گفت‌وگوست (<code>true</code>) یا نیست (<code>false</code>)</span></td><td><code>debated=true</code></td></tr><tr><td><code>limit, offset</code></td><td><span class="ap-en">Page through long answers: 100 at a time by default, 1,000 at most</span><span class="ap-fa" lang="fa">ورق زدن پاسخ‌های بلند: ۱۰۰ تا در هر بار، بیشینه ۱۰۰۰</span></td><td><code>limit=20&amp;offset=40</code></td></tr></tbody></table></div>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/entries?category=sage&amp;from=900&amp;to=1100</code><button type="button" class="ap-run" data-q="/api/v1/entries?category=sage&amp;from=900&amp;to=1100" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="search" aria-labelledby="search-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="search-h"><code class="ap-path">/search</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">Entries, dynasties, beliefs and peoples whose names or texts match, in any spelling: Shush, Susa and شوش find the same place.</p>
+<p class="ap-fa" lang="fa" dir="rtl">نوشتارها، دودمان‌ها، باورها و مردمانی که نام یا متنشان می‌خواند، به هر نوشتاری: Shush، Susa و شوش یک جا را می‌یابند.</p>
+<div class="ap-table"><table><thead><tr><th><span class="ap-en">Option</span><span class="ap-fa" lang="fa">گزینه</span></th><th><span class="ap-en">What it does</span><span class="ap-fa" lang="fa">کارش</span></th><th><span class="ap-en">Example</span><span class="ap-fa" lang="fa">نمونه</span></th></tr></thead><tbody><tr><td><code>q</code></td><td><span class="ap-en">What to look for, up to 100 characters</span><span class="ap-fa" lang="fa">آنچه می‌جویید، تا ۱۰۰ نویسه</span></td><td><code>q=persepolis</code></td></tr><tr><td><code>limit</code></td><td><span class="ap-en">How many entries, 1 to 100 (default 20)</span><span class="ap-fa" lang="fa">شمار نوشتارها، ۱ تا ۱۰۰ (پیش‌فرض ۲۰)</span></td><td><code>limit=5</code></td></tr></tbody></table></div>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/search?q=persepolis</code><button type="button" class="ap-run" data-q="/api/v1/search?q=persepolis" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="year" aria-labelledby="year-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="year-h"><code class="ap-path">/year/{year}</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">What was going on in a year: the period, the ruling dynasties, the beliefs then attested and the entries nearest in time. BCE years are negative.</p>
+<p class="ap-fa" lang="fa" dir="rtl">آنچه در یک سال می‌گذشت: دوره، دودمان‌های فرمانروا، باورهای آن روزگار و نزدیک‌ترین نوشتارها. سال‌های پیش از میلاد منفی‌اند.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/year/-330</code><button type="button" class="ap-run" data-q="/api/v1/year/-330" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="random" aria-labelledby="random-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="random-h"><code class="ap-path">/random</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">One entry in full, at random.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک نوشتار کامل، به تصادف.</p>
+<div class="ap-table"><table><thead><tr><th><span class="ap-en">Option</span><span class="ap-fa" lang="fa">گزینه</span></th><th><span class="ap-en">What it does</span><span class="ap-fa" lang="fa">کارش</span></th><th><span class="ap-en">Example</span><span class="ap-fa" lang="fa">نمونه</span></th></tr></thead><tbody><tr><td><code>category</code></td><td><span class="ap-en">Pick only from this category</span><span class="ap-fa" lang="fa">تنها از این گونه</span></td><td><code>category=site</code></td></tr></tbody></table></div>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/random</code><button type="button" class="ap-run" data-q="/api/v1/random" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+</section>
+<section class="ap-sec" id="topics" aria-labelledby="topics-h"><h2 class="ap-h2" id="topics-h"><span class="ap-en">Topics</span><span class="ap-fa" lang="fa">موضوع‌ها</span></h2>
+<article class="ap-ep" id="dynasties" aria-labelledby="dynasties-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="dynasties-h"><code class="ap-path">/dynasties.json</code><code class="ap-path">/dynasties/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Dynasties with their years, capitals and rulers; one dynasty adds its history, map, coins and pictures.</p>
+<p class="ap-fa" lang="fa" dir="rtl">دودمان‌ها با سال‌ها، پایتخت‌ها و فرمانروایانشان؛ یک دودمان، تاریخچه، نقشه، سکه‌ها و تصویرهایش را هم دارد.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/dynasties/sasanian.json</code><button type="button" class="ap-run" data-q="/api/v1/dynasties/sasanian.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="beliefs" aria-labelledby="beliefs-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="beliefs-h"><code class="ap-path">/beliefs.json</code><code class="ap-path">/beliefs/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Beliefs with their span and summary; one belief adds what we know it from, what is debated, and its sources.</p>
+<p class="ap-fa" lang="fa" dir="rtl">باورها با دوره و چکیده‌شان؛ یک باور، آنچه از آن می‌دانیم، آنچه بر سرش گفت‌وگوست و سرچشمه‌هایش را هم دارد.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/beliefs/mithra.json</code><button type="button" class="ap-run" data-q="/api/v1/beliefs/mithra.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="peoples" aria-labelledby="peoples-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="peoples-h"><code class="ap-path">/peoples.json</code><code class="ap-path">/peoples/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Peoples and their languages; one people adds its history and the outline of its homeland.</p>
+<p class="ap-fa" lang="fa" dir="rtl">مردمان و زبان‌هایشان؛ یک مردم، تاریخچه و مرز سرزمینش را هم دارد.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/peoples/talysh.json</code><button type="button" class="ap-run" data-q="/api/v1/peoples/talysh.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="eras" aria-labelledby="eras-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="eras-h"><code class="ap-path">/eras.json</code><code class="ap-path">/categories.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">The periods and the kinds of entry, with the ids used for filtering.</p>
+<p class="ap-fa" lang="fa" dir="rtl">دوره‌ها و گونه‌های نوشتار، با شناسه‌هایی که در گزینش به کار می‌روند.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/eras.json</code><button type="button" class="ap-run" data-q="/api/v1/eras.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="index" aria-labelledby="index-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="index-h"><code class="ap-path">/</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">The list of addresses and how many records there are.</p>
+<p class="ap-fa" lang="fa" dir="rtl">فهرست نشانی‌ها و شمار داده‌ها.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/</code><button type="button" class="ap-run" data-q="/api/v1/" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+</section>
+<section class="ap-sec" id="glossary" aria-labelledby="glossary-h"><h2 class="ap-h2" id="glossary-h"><span class="ap-en">Dialect glossary</span><span class="ap-fa" lang="fa">واژه‌نامهٔ گویش‌ها</span></h2>
+<p class="ap-en">Words collected from published dialect books, 42 dialects in all. Meanings are in Persian, as the books give them, so the glossary has one set of addresses for both languages. Each word carries a <code>reading</code> label: <code>image</code> read from the page image, <code>both</code> read by OCR with its Latin and Persian spellings agreeing, <code>ocr</code> read by OCR only, <code>fixed</code> an OCR misreading corrected on review (the OCR reading is kept as <code>ocrForm</code>), <code>doubt</code> a reading the review could not settle. Keep the label, the book and the page with any word you use.</p>
+<p class="ap-fa" lang="fa" dir="rtl">واژه‌هایی گردآمده از کتاب‌های چاپ‌شدهٔ گویش‌ها، روی‌هم ۴۲ گویش. معناها همان‌گونه که کتاب‌ها آورده‌اند به فارسی‌اند، پس واژه‌نامه برای هر دو زبان یک دسته نشانی دارد. هر واژه نشان <code>reading</code> دارد: <code>image</code> از تصویر برگ کتاب، <code>both</code> با OCR و نوشتار لاتین و فارسی‌اش هم‌خوان، <code>ocr</code> تنها با OCR، <code>fixed</code> خوانش نادرست OCR که در بازبینی درست شده (خوانش OCR در <code>ocrForm</code> می‌ماند)، <code>doubt</code> خوانشی که بازبینی روشنش نکرد. هر واژه را با همین نشان، کتاب و برگش بیاورید.</p>
+<article class="ap-ep" id="glossary-index" aria-labelledby="glossary-index-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-index-h"><code class="ap-path">/glossary/</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Counts, the categories of meaning, and what each reading label means.</p>
+<p class="ap-fa" lang="fa" dir="rtl">شمارش‌ها، دسته‌های معنا و معنای هر نشان خوانش.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/</code><button type="button" class="ap-run" data-q="/api/v1/glossary/" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="glossary-dialects" aria-labelledby="glossary-dialects-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-dialects-h"><code class="ap-path">/glossary/dialects.json</code><code class="ap-path">/glossary/dialects.geojson</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every dialect: its book (title, author, year), the place it is pinned to, its group and how many words it has. The GeoJSON is the same as map points.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ گویش‌ها: کتابشان (نام، نویسنده، سال)، جایی که بر نقشه نشانده شده‌اند، گروه و شمار واژه‌هایشان. GeoJSON همین است به‌صورت نقطه‌های نقشه.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/dialects.json</code><button type="button" class="ap-run" data-q="/api/v1/glossary/dialects.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="glossary-dialect" aria-labelledby="glossary-dialect-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-dialect-h"><code class="ap-path">/glossary/dialects/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One dialect with all its words, and how many meanings it shares with each other dialect. Ids are made from the name, as in <code>taleshi-khoshabar</code>.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک گویش با همهٔ واژه‌هایش و شمار معناهایی که با هر گویش دیگر هم‌بهره است. شناسه‌ها از نام ساخته شده‌اند، مانند <code>taleshi-khoshabar</code>.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/dialects/taleshi-asalem.json</code><button type="button" class="ap-run" data-q="/api/v1/glossary/dialects/taleshi-asalem.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="glossary-meanings" aria-labelledby="glossary-meanings-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-meanings-h"><code class="ap-path">/glossary/meanings.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every meaning, in Persian, with its category and the dialects that have a word for it; those found in most dialects come first. About 6 MB: take it once for bulk work.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ معناها به فارسی، با دسته و گویش‌هایی که برایش واژه دارند؛ آن‌هایی که در بیشترین گویش‌ها هستند نخست می‌آیند. نزدیک ۶ مگابایت: برای کار انبوه یک بار بگیرید.</p>
+</article>
+<article class="ap-ep" id="glossary-meaning" aria-labelledby="glossary-meaning-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-meaning-h"><code class="ap-path">/glossary/meanings/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One meaning with its word in each dialect: the spelling as the book prints it, in Latin and Persian script where given, the book, the printed page and how it was read.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک معنا با واژه‌اش در هر گویش: نوشتار همان‌گونه که کتاب آورده، به لاتین و فارسی اگر داده شده، کتاب، شمارهٔ برگ و چگونگی خوانش.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/meanings/af3401fece.json</code><button type="button" class="ap-run" data-q="/api/v1/glossary/meanings/af3401fece.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="glossary-search" aria-labelledby="glossary-search-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="glossary-search-h"><code class="ap-path">/glossary/search</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">Meanings whose Persian matches, then meanings whose words match in Latin or Persian script. Length marks, accents and the two shapes of ی and ک do not count.</p>
+<p class="ap-fa" lang="fa" dir="rtl">معناهایی که فارسی‌شان می‌خواند، سپس آن‌هایی که واژه‌شان به لاتین یا فارسی می‌خواند. نشان‌های کشش، زیر و زبر و دو ریخت ی و ک به شمار نمی‌آیند.</p>
+<div class="ap-table"><table><thead><tr><th><span class="ap-en">Option</span><span class="ap-fa" lang="fa">گزینه</span></th><th><span class="ap-en">What it does</span><span class="ap-fa" lang="fa">کارش</span></th><th><span class="ap-en">Example</span><span class="ap-fa" lang="fa">نمونه</span></th></tr></thead><tbody><tr><td><code>q</code></td><td><span class="ap-en">A Persian meaning or a word</span><span class="ap-fa" lang="fa">یک معنای فارسی یا یک واژه</span></td><td><code>q=خواهر, q=xuar</code></td></tr><tr><td><code>dialect</code></td><td><span class="ap-en">Only meanings this dialect has a word for, with only its words. An id from <code>glossary/dialects.json</code></span><span class="ap-fa" lang="fa">تنها معناهایی که این گویش برایشان واژه دارد، با واژه‌های همین گویش. شناسه از <code>glossary/dialects.json</code></span></td><td><code>dialect=kelardashti</code></td></tr><tr><td><code>category</code></td><td><span class="ap-en">A category id from <code>glossary/</code></span><span class="ap-fa" lang="fa">شناسهٔ دسته از <code>glossary/</code></span></td><td><code>category=body</code></td></tr><tr><td><code>min</code></td><td><span class="ap-en">Only meanings found in at least this many dialects</span><span class="ap-fa" lang="fa">تنها معناهایی که دست‌کم در این شمار گویش هستند</span></td><td><code>min=10</code></td></tr><tr><td><code>limit, offset</code></td><td><span class="ap-en">Page through long answers: 20 at a time by default, 200 at most</span><span class="ap-fa" lang="fa">ورق زدن پاسخ‌های بلند: ۲۰ تا در هر بار، بیشینه ۲۰۰</span></td><td><code>limit=50&amp;offset=50</code></td></tr></tbody></table></div>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=2</code><button type="button" class="ap-run" data-q="/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=2" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+</section>
+
+    <section class="ap-sec" id="persian" aria-labelledby="persian-h">
+      <h2 class="ap-h2" id="persian-h"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></h2>
+      <p class="ap-en">Every atlas answer exists in Persian. For ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for live addresses add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written in either script. The glossary has one set of addresses for both languages.</p>
+      <p class="ap-fa" lang="fa" dir="rtl">هر پاسخ اطلس به فارسی نیز هست. برای پرونده‌های آماده <code>fa/</code> را پس از <code>/api/v1/</code> بگذارید، مانند <code>/api/v1/fa/entries.json</code>؛ برای نشانی‌های زنده <code>lang=fa</code> را بیفزایید، مانند <code>/api/v1/year/1501?lang=fa</code>. جست‌وجو نام‌ها را به هر دو خط می‌یابد. واژه‌نامه برای هر دو زبان یک دسته نشانی دارد.</p>
+    </section>
+
+    <section class="ap-sec" id="terms" aria-labelledby="terms-h">
+      <h2 class="ap-h2" id="terms-h"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></h2>
+      <ul class="ap-en ap-list">
+        <li><b>Texts and data</b> are under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>: use and adapt them for non-commercial work, name <em>IranVij — The Iranian Heritage</em> with a link, and share what you make under the same licence.</li>
+        <li><b>Pictures</b> come from Wikimedia Commons and keep their own licences. Each picture carries its author, licence and source page; show them wherever you show the picture.</li>
+        <li><b>Sources:</b> articles carry numbered citations like <code>[2]</code> that point into their <code>sources</code> list. Dates marked <code>debated</code> are not agreed among scholars; please keep that mark.</li>
+        <li><b>Glossary words</b> are as printed in the books named with them; cite the book and page.</li>
+        <li><b>Corrections</b> are welcome as an <a href="https://github.com/ShahramMgh/Iranvij/issues">issue on GitHub</a>, with the record, the problem and a source.</li>
+      </ul>
+      <ul class="ap-fa ap-list" lang="fa" dir="rtl">
+        <li><b>نوشته‌ها و داده‌ها</b> با پروانهٔ <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fa" rel="license">CC BY-NC-SA 4.0</a> هستند: آن‌ها را در کارهای ناسوداگرانه به کار ببرید و دگرگون کنید، نام <em>یادگار ایران</em> را با پیوند بیاورید و آنچه می‌سازید را با همین پروانه پخش کنید.</li>
+        <li><b>تصویرها</b> از ویکی‌انبارند و پروانهٔ خودشان را دارند. هر تصویر نام سازنده، پروانه و برگهٔ سرچشمه‌اش را دارد؛ هر جا تصویر را نشان می‌دهید این‌ها را هم بیاورید.</li>
+        <li><b>سرچشمه‌ها:</b> نوشتارها شماره‌هایی مانند <code>[2]</code> دارند که به فهرست <code>sources</code> اشاره می‌کنند. تاریخ‌هایی که نشان <code>debated</code> دارند میان دانشمندان یکسان نیستند؛ لطفاً این نشان را نگه دارید.</li>
+        <li><b>واژه‌های واژه‌نامه</b> همان‌گونه‌اند که در کتاب‌های نام‌برده چاپ شده‌اند؛ کتاب و برگ را بیاورید.</li>
+        <li><b>درست‌کردن‌ها</b> را در <a href="https://github.com/ShahramMgh/Iranvij/issues">گیت‌هاب</a> بفرستید، با نام داده، نادرستی و یک سرچشمه.</li>
+      </ul>
+    </section>
+
+    <footer class="ap-foot">
+      <span class="ap-en">The code that builds this API is in the <a href="https://github.com/ShahramMgh/Iranvij">GitHub repository</a>: <code>tools/build-api.js</code>, <code>tools/api-server.js</code>, <code>tools/lib/glossary.js</code>.</span>
+      <span class="ap-fa" lang="fa" dir="rtl">کد این دادهٔ باز در <a href="https://github.com/ShahramMgh/Iranvij">گیت‌هاب</a> است.</span>
+    </footer>
+  </main>
+</div>
 
 <script>
 (function () {
   "use strict";
-  var form = document.getElementById("apForm"), input = document.getElementById("apUrl"),
-      out = document.getElementById("apOut"), status = document.getElementById("apStatus");
   var fa = window.HV_LANG === "fa";
-  // Persian labels on the examples; in Persian the examples ask for Persian answers
-  if (fa) document.querySelectorAll("#apExamples button").forEach(function (b) {
-    b.textContent = b.getAttribute("data-fa"); b.dir = "rtl";
-    var q = b.getAttribute("data-q"); if (!/lang=fa|\/glossary\//.test(q)) b.setAttribute("data-q", /\.json$/.test(q) ? q.replace("/api/v1/", "/api/v1/fa/") : q + (q.indexOf("?") < 0 ? "?" : "&") + "lang=fa");
-  });
-  if (fa) input.value = "/api/v1/search?q=%D8%AA%D8%AE%D8%AA%20%D8%AC%D9%85%D8%B4%DB%8C%D8%AF&lang=fa";
-  function send(q) {
-    q = String(q || "").trim(); if (!q) return;
-    if (q.charAt(0) !== "/") q = "/" + q;
-    if (!/^\/api\//.test(q)) q = "/api/v1/" + q.replace(/^\/+/, "");
-    input.value = q;
-    status.textContent = fa ? "در راه…" : "Asking…"; out.textContent = "";
+  // in Persian the atlas examples ask for Persian answers (the glossary has one set of files)
+  function local(q) {
+    if (!fa || /lang=fa|\/glossary/.test(q)) return q;
+    return /\.(geo)?json$|\/v1\/$/.test(q) ? q.replace("/api/v1/", "/api/v1/fa/") : q + (q.indexOf("?") < 0 ? "?" : "&") + "lang=fa";
+  }
+  function show(box, q) {
+    var status = box.querySelector(".ap-status"), out = box.querySelector("pre");
+    box.hidden = false;
+    status.textContent = fa ? "در راه…" : "Asking…"; status.className = "ap-status"; out.textContent = "";
     var t = performance.now();
     fetch(q).then(function (r) {
       return r.text().then(function (s) {
         var ms = Math.round(performance.now() - t), shown = s;
         try { shown = JSON.stringify(JSON.parse(s), null, 2); } catch (e) {}
         if (shown.length > 60000) shown = shown.slice(0, 60000) + "\n…";
-        status.textContent = r.status + " " + (r.ok ? "OK" : r.statusText) + " · " + ms + " ms · " + (s.length / 1024).toFixed(1) + " KB";
+        status.textContent = r.status + " " + (r.ok ? "OK" : r.statusText) + "  ·  " + ms + " ms  ·  " + (s.length / 1024).toFixed(1) + " KB  ·  " + q;
         status.className = "ap-status " + (r.ok ? "ok" : "bad");
         out.textContent = shown;
       });
@@ -238,11 +324,49 @@ print(len(entries), entries[0]["title"])</code></pre>
       status.className = "ap-status bad";
     });
   }
-  form.addEventListener("submit", function (e) { e.preventDefault(); send(input.value); });
-  document.getElementById("apExamples").addEventListener("click", function (e) {
-    var b = e.target.closest("button[data-q]"); if (b) send(b.getAttribute("data-q"));
+  // the console
+  var form = document.getElementById("apForm"), input = document.getElementById("apUrl");
+  if (fa) input.value = "/api/v1/search?q=تخت جمشید&lang=fa";
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = String(input.value || "").trim(); if (!q) return;
+    if (q.charAt(0) !== "/") q = "/" + q;
+    if (!/^\/api\//.test(q)) q = "/api/v1/" + q.replace(/^\/+/, "");
+    input.value = q; show(document.getElementById("apConsole"), q);
   });
-  send(input.value);
+  // Try it, under each address: opens and closes its answer
+  document.querySelectorAll(".ap-run").forEach(function (b) {
+    var q = local(b.getAttribute("data-q")), url = b.parentNode.querySelector(".ap-ex-url");
+    url.textContent = decodeURIComponent(q);
+    b.addEventListener("click", function () {
+      var box = b.parentNode.nextElementSibling, open = b.getAttribute("aria-expanded") === "true";
+      b.setAttribute("aria-expanded", open ? "false" : "true");
+      if (open) box.hidden = true; else show(box, q);
+    });
+  });
+  // code tabs
+  var tabs = [].slice.call(document.querySelectorAll(".ap-tablist [role=tab]"));
+  function pick(t) {
+    tabs.forEach(function (x) { var on = x === t; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute("aria-controls")).hidden = !on; });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { pick(t); });
+    t.addEventListener("keydown", function (e) {
+      var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return;
+      var n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); e.preventDefault();
+    });
+  });
+  // contents: mark the section in view
+  var links = {}; document.querySelectorAll(".ap-toc a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (!e.isIntersecting) return;
+        document.querySelectorAll(".ap-toc a.on").forEach(function (a) { a.classList.remove("on"); });
+        var a = links[e.target.id]; if (a) a.classList.add("on"); });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll(".ap-sec, .ap-ep").forEach(function (s) { io.observe(s); });
+  }
 })();
 </script>
 <script src="js/theme.js?v=1"></script>
