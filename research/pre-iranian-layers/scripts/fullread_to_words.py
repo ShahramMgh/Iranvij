@@ -103,7 +103,7 @@ def main(books):
                      printed_page=r.get("printed_page") or (p - off if off else ""))
             r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
             if b in FIRST_VARIANT:                 # 'a/b', 'a, b', 'a→b': show the first form (all stay in latin)
-                r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*")
+                r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*").rstrip(":;").strip()
             if b == "sabzevar":                    # the book prints the glottal stop as a plain '?'
                 r["form"] = r["form"].replace("?", "ʔ")
             if b == "raji" and "." in r["latin"]:   # '..-x' repeats the headword: show the script form
