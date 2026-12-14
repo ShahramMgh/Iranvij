@@ -106,7 +106,7 @@ def main(books):
                 r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*")
             if b == "sabzevar":                    # the book prints the glottal stop as a plain '?'
                 r["form"] = r["form"].replace("?", "ʔ")
-            if b == "raji" and r["latin"].startswith(".."):   # '..-x' repeats the headword: show the script form
+            if b == "raji" and "." in r["latin"]:   # '..-x' repeats the headword: show the script form
                 r["form"] = r["persian_form"]
             if b in FIRST_VARIANT and re.match(r"^\s*(←|نک\b|نگ\b|نگاه کنید)", r["gloss"]):   # only a pointer to another entry
                 continue
