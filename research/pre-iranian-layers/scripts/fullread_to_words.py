@@ -72,6 +72,8 @@ def liravi(book):
                     if lat:
                         yield p, dict(latin_printed=lat, persian_form=fa, gloss=c[1].strip(), form_on_line=on)
 
+KASHAN = [('mahallat', 32, 41), ('naraq', 42, 49), ('bijgan', 50, 51), ('nashalj', 53, 56), ('qalhar', 58, 63), ('delijan', 66, 72), ('varan', 74, 75), ('zar', 76, 76), ('meymeh', 78, 81)]   # (variety, first pdf page, last pdf page): one titled list per village in the book
+
 def tsv4(book):
     """READING-RULES.md format: latin, persian_script, meaning, printed_page."""
     for p, t in pages(book):
@@ -83,10 +85,11 @@ def tsv4(book):
             m = re.match(r"^\[([^\]]+)\][.،:]?\s*(.*)$", g)        # '[standard Persian]. gloss'
             if m:
                 g = m.group(2).strip() or m.group(1).strip()
-            yield p, dict(latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
+            var = next((v for v, a, b in KASHAN if a <= p <= b), "") if book == "kashan-mahallat" else ""
+            yield p, dict(form_on_line=var, latin_printed=c[0].strip(), persian_form=c[1].strip(), gloss=g,
                           printed_page=c[3].strip())
 
-READERS = {"kazeruni": kazeruni, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+READERS = {"kazeruni": kazeruni, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
 
 def main(books):
     for b in books:
