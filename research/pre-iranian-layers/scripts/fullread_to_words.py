@@ -103,7 +103,9 @@ def main(books):
                      printed_page=r.get("printed_page") or (p - off if off else ""))
             r["form"] = re.sub(r"\s*\(.*?\)", "", r["latin"] or r["persian_form"]).strip()   # variants in () dropped           # the form shown: Latin if printed, else the script
             if b in FIRST_VARIANT:                 # 'a/b', 'a, b', 'a→b': show the first form (all stay in latin)
-                r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip()
+                r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*")
+            if b == "qasran":                      # two readers wrote the book's open a as Greek α and as IPA ɑ
+                r["form"], r["latin"] = r["form"].replace("α", "ɑ"), r["latin"].replace("α", "ɑ")
             rows.append(r)
         cols = ["form", "latin", "latin_printed", "persian_form", "gloss", "form_on_line", "pdf_page", "printed_page"]
         with open("raw/dialects/words-%s-opus.csv" % b, "w", newline="", encoding="utf8") as f:
