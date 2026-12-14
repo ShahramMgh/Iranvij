@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Open data API — The Iranian Heritage</title>
-<meta name="description" content="A free JSON API for the IranVij atlas: 838 entries on the history of the Iranian plateau, its dynasties, beliefs and peoples, in English and Persian, with search and filters.">
+<meta name="description" content="A free JSON API for the IranVij atlas: 838 entries on the history of the Iranian plateau, its dynasties, beliefs and peoples, in English and Persian, and a glossary of 42 Iranian dialects, with search and filters.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IranVij — The Iranian Heritage">
 <meta property="og:title" content="Open data API — IranVij">
-<meta property="og:description" content="A free JSON API for the IranVij atlas: entries, dynasties, beliefs and peoples of the Iranian plateau, in English and Persian, with search and filters.">
+<meta property="og:description" content="A free JSON API for the IranVij atlas: entries, dynasties, beliefs and peoples of the Iranian plateau, in English and Persian, and a glossary of 42 Iranian dialects, with search and filters.">
 <meta property="og:url" content="https://iranvij.satrap.cloud/api.html">
 <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg?width=1200">
 <meta name="twitter:card" content="summary_large_image">
@@ -48,11 +48,11 @@
   <div class="wrap no-i18n">
     <div class="ap-en">
       <h1 class="el-title">Open data<span>The atlas as JSON, free to use</span></h1>
-      <p class="el-lead">Everything in the atlas can be read by programs too: 838 entries with their articles, sources and pictures, 47 dynasties with their rulers, 14 beliefs and 56 peoples, in English and Persian. No key or sign-up is needed, and any website may call it.</p>
+      <p class="el-lead">Everything in the atlas can be read by programs too: 838 entries with their articles, sources and pictures, 47 dynasties with their rulers, 14 beliefs and 56 peoples, in English and Persian, and the dialect glossary: 32,000 meanings in 42 dialects, each word with its book and page. No key or sign-up is needed, and any website may call it.</p>
     </div>
     <div class="ap-fa" lang="fa" dir="rtl">
       <h1 class="el-title">دادهٔ باز<span>اطلس به زبان رایانه، رایگان</span></h1>
-      <p class="el-lead">همهٔ آنچه در اطلس است برای برنامه‌ها نیز خواندنی است: ۸۳۸ نوشتار با متن، سرچشمه‌ها و تصویرهایشان، ۴۷ دودمان با فرمانروایانشان، ۱۴ باور و ۵۶ مردم، به فارسی و انگلیسی. کلید یا نام‌نویسی نمی‌خواهد و هر تارنمایی می‌تواند آن را به کار گیرد.</p>
+      <p class="el-lead">همهٔ آنچه در اطلس است برای برنامه‌ها نیز خواندنی است: ۸۳۸ نوشتار با متن، سرچشمه‌ها و تصویرهایشان، ۴۷ دودمان با فرمانروایانشان، ۱۴ باور و ۵۶ مردم، به فارسی و انگلیسی، و واژه‌نامهٔ گویش‌ها: ۳۲٬۰۰۰ معنا در ۴۲ گویش، هر واژه با کتاب و برگش. کلید یا نام‌نویسی نمی‌خواهد و هر تارنمایی می‌تواند آن را به کار گیرد.</p>
     </div>
   </div>
 </header>
@@ -73,6 +73,8 @@
       <button type="button" data-q="/api/v1/entries/e262.json" data-fa="یک نوشتار">one entry</button>
       <button type="button" data-q="/api/v1/dynasties/sasanian.json" data-fa="یک دودمان">a dynasty</button>
       <button type="button" data-q="/api/v1/random" data-fa="یکی به تصادف">at random</button>
+      <button type="button" data-q="/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=1" data-fa="واژه‌نامه: خواهر">glossary: خواهر (sister)</button>
+      <button type="button" data-q="/api/v1/glossary/dialects.json" data-fa="گویش‌ها">the dialects</button>
     </div>
     <form class="ap-form" id="apForm" dir="ltr">
       <label for="apUrl" class="ap-sr">Address</label>
@@ -106,6 +108,14 @@
           <tr><td><code>peoples.json</code>, <code>peoples/{id}.json</code></td><td>Peoples and languages, with their history and homeland outline</td></tr>
           <tr><td><code>eras.json</code>, <code>categories.json</code></td><td>The periods and the kinds of entry, with their ids for filtering</td></tr>
           <tr><td><code>/api/v1/</code></td><td>The list of addresses and how many records there are</td></tr>
+          <tr class="ap-group"><th colspan="2">Dialect glossary · <span lang="fa">واژه‌نامهٔ گویش‌ها</span></th></tr>
+          <tr><td><code>glossary/</code></td><td>How many dialects, meanings and words there are, the categories, and what each reading label means</td></tr>
+          <tr><td><code>glossary/dialects.json</code></td><td>Every dialect: its book (title, author, year), the place it is pinned to, its group, and how many words it has</td></tr>
+          <tr><td><code>glossary/dialects.geojson</code></td><td>The dialects as GeoJSON points, ready for a map</td></tr>
+          <tr><td><code>glossary/dialects/{id}.json</code></td><td>One dialect with all its words, and how many meanings it shares with each other dialect. Ids are made from the name: <code>taleshi-khoshabar</code></td></tr>
+          <tr><td><code>glossary/meanings.json</code></td><td>Every meaning, in Persian, with its category and the dialects that have a word for it; those found in most dialects come first</td></tr>
+          <tr><td><code>glossary/meanings/{id}.json</code></td><td>One meaning with its word in each dialect: the spelling as the book prints it, in Latin and Persian script where given, the book, the page and how it was read</td></tr>
+          <tr><td><code>glossary/search?q=…</code></td><td>Meanings whose Persian matches, or whose words match in Latin or Persian script: see the options below</td></tr>
         </tbody>
       </table>
     </div>
@@ -126,13 +136,29 @@
         </tbody>
       </table>
     </div>
+
+    <h3 class="ap-h3"><span class="ap-en">Searching the glossary</span><span class="ap-fa" lang="fa">جست‌وجو در واژه‌نامه</span></h3>
+    <div class="ap-table" dir="ltr">
+      <table>
+        <thead><tr><th>Option</th><th>Meaning</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td><code>q</code></td><td>A Persian meaning or a word. Matching meanings come first, then words; length marks, accents and the two shapes of ی and ک do not count</td><td><code>q=خواهر</code>, <code>q=xuar</code></td></tr>
+          <tr><td><code>dialect</code></td><td>Only meanings this dialect has a word for, with only its words. An id from <code>glossary/dialects.json</code></td><td><code>dialect=kelardashti</code></td></tr>
+          <tr><td><code>category</code></td><td>A category id from <code>glossary/categories.json</code></td><td><code>category=body</code></td></tr>
+          <tr><td><code>min</code></td><td>Only meanings found in at least this many dialects</td><td><code>min=10</code></td></tr>
+          <tr><td><code>limit</code>, <code>offset</code></td><td>Page through long answers (20 at a time unless you say otherwise; 200 at most)</td><td><code>limit=50&amp;offset=50</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="ap-en">Each word carries a <code>reading</code> label: <code>image</code> read from the page image of the book, <code>both</code> read by OCR with the Latin and Persian-script spellings agreeing, <code>ocr</code> read by OCR only and not checked, <code>fixed</code> an OCR misreading corrected on review, <code>doubt</code> a reading the review could not settle. Please keep the label, the book and the page with any word you use.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">هر واژه نشان <code>reading</code> دارد: <code>image</code> از تصویر برگ کتاب خوانده شده، <code>both</code> با OCR خوانده شده و نوشتار لاتین و فارسی‌اش با هم می‌خوانند، <code>ocr</code> تنها با OCR و نیازموده، <code>fixed</code> خوانش نادرست OCR که در بازبینی درست شده، <code>doubt</code> خوانشی که بازبینی نتوانست روشنش کند. هر واژه‌ای را که به کار می‌برید با همین نشان، کتاب و برگش بیاورید.</p>
   </section>
 
   <!-- Persian -->
   <section aria-labelledby="apFaH">
     <h2 class="section-title" id="apFaH"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></h2>
-    <p class="ap-en">Every answer exists in Persian. For the ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for searches and filters add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written either way.</p>
-    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخی به فارسی نیز هست. برای پرونده‌های آماده <code>fa/</code> را پس از <code>/api/v1/</code> بگذارید، مانند <code>/api/v1/fa/entries.json</code>؛ برای جست‌وجو و گزینش <code>lang=fa</code> را بیفزایید، مانند <code>/api/v1/year/1501?lang=fa</code>. جست‌وجو نام‌ها را به هر دو خط می‌یابد.</p>
+    <p class="ap-en">Every answer exists in Persian. For the ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for searches and filters add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written either way. The glossary has one set of addresses for both languages: its meanings are in Persian, as the books give them.</p>
+    <p class="ap-fa" lang="fa" dir="rtl">هر پاسخی به فارسی نیز هست. برای پرونده‌های آماده <code>fa/</code> را پس از <code>/api/v1/</code> بگذارید، مانند <code>/api/v1/fa/entries.json</code>؛ برای جست‌وجو و گزینش <code>lang=fa</code> را بیفزایید، مانند <code>/api/v1/year/1501?lang=fa</code>. جست‌وجو نام‌ها را به هر دو خط می‌یابد. واژه‌نامه برای هر دو زبان یک دسته نشانی دارد: معناهایش همان‌گونه که کتاب‌ها آورده‌اند به فارسی است.</p>
   </section>
 
   <!-- code -->
@@ -175,7 +201,7 @@ print(len(entries), entries[0]["title"])</code></pre>
 </main>
 
 <footer class="wrap ap-foot">
-  <span class="ap-en">Part of The Iranian Heritage atlas project. The code that builds this API is in the <a href="https://github.com/ShahramMgh/Iranvij">GitHub repository</a> (<code>tools/build-api.js</code>, <code>tools/api-server.js</code>).</span>
+  <span class="ap-en">Part of The Iranian Heritage atlas project. The code that builds this API is in the <a href="https://github.com/ShahramMgh/Iranvij">GitHub repository</a> (<code>tools/build-api.js</code>, <code>tools/api-server.js</code>, <code>tools/lib/glossary.js</code>).</span>
   <span class="ap-fa" lang="fa" dir="rtl">بخشی از طرح اطلس یادگار ایران. کد این دادهٔ باز در <a href="https://github.com/ShahramMgh/Iranvij">گیت‌هاب</a> است.</span>
 </footer>
 
@@ -188,7 +214,7 @@ print(len(entries), entries[0]["title"])</code></pre>
   // Persian labels on the examples; in Persian the examples ask for Persian answers
   if (fa) document.querySelectorAll("#apExamples button").forEach(function (b) {
     b.textContent = b.getAttribute("data-fa"); b.dir = "rtl";
-    var q = b.getAttribute("data-q"); if (!/lang=fa/.test(q)) b.setAttribute("data-q", /\.json$/.test(q) ? q.replace("/api/v1/", "/api/v1/fa/") : q + (q.indexOf("?") < 0 ? "?" : "&") + "lang=fa");
+    var q = b.getAttribute("data-q"); if (!/lang=fa|\/glossary\//.test(q)) b.setAttribute("data-q", /\.json$/.test(q) ? q.replace("/api/v1/", "/api/v1/fa/") : q + (q.indexOf("?") < 0 ? "?" : "&") + "lang=fa");
   });
   if (fa) input.value = "/api/v1/search?q=%D8%AA%D8%AE%D8%AA%20%D8%AC%D9%85%D8%B4%DB%8C%D8%AF&lang=fa";
   function send(q) {

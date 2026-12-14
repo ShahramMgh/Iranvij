@@ -70,7 +70,7 @@ born in modern Iran. For each it says first what we know it from, and then what 
   ancient Iran — Proto-Elamite, Elamite, Old Persian, Avestan, Parthian, Middle Persian, Bactrian, Sogdian, Khwarezmian
   and Saka — with its script letter by letter, grammar, main texts and photographs of the objects that carry it.
 - **Print or save any article as PDF.**
-- **[Open data API](https://iranvij.satrap.cloud/api.html)**: the whole atlas as JSON, with search and filters (see below).
+- **[Open data API](https://iranvij.satrap.cloud/api.html)**: the whole atlas and the dialect glossary as JSON, with search and filters (see below).
 
 ## به فارسی
 
@@ -95,10 +95,12 @@ curl "https://iranvij.satrap.cloud/api/v1/search?q=persepolis"        # any spel
 curl "https://iranvij.satrap.cloud/api/v1/year/-330"                  # what was going on in 330 BCE
 curl "https://iranvij.satrap.cloud/api/v1/entries?near=32.19,48.25&km=40"
 curl "https://iranvij.satrap.cloud/api/v1/fa/entries.geojson"         # every entry as a map point, in Persian
+curl "https://iranvij.satrap.cloud/api/v1/glossary/search?q=xuar"     # the dialect glossary, by word or Persian meaning
+curl "https://iranvij.satrap.cloud/api/v1/glossary/dialects/kelardashti.json"   # one dialect with all its words
 ```
 
 The ready-made files are built on each deploy by `tools/build-api.js`; search and filters are answered by
-`tools/api-server.js`, a small dependency-free Node service. Both read the data through `tools/lib/atlas.js`.
+`tools/api-server.js`, a small dependency-free Node service. Both read the data through `tools/lib/atlas.js`, and the glossary through `tools/lib/glossary.js`.
 The data keeps its licence (CC BY-NC-SA 4.0, see below).
 
 ## How the content is written

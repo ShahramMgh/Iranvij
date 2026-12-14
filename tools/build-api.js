@@ -12,13 +12,17 @@
      beliefs.json, beliefs/<id>.json
      peoples.json, peoples/<id>.json
      eras.json, categories.json
-   Search and filters (/api/v1/search, /api/v1/entries?year=…) are answered by tools/api-server.js.
+   and the dialect glossary, once (its meanings are in Persian in both languages), under api/v1/glossary/:
+     index.json, categories.json, dialects.json, dialects.geojson, dialects/<id>.json,
+     meanings.json, meanings/<id>.json
+   Search and filters (/api/v1/search, /api/v1/entries?year=…, /api/v1/glossary/search) are answered by tools/api-server.js.
    The server builds these files on each deploy (deploy/deploy.sh); they are not kept in git.
    The page that documents all of it is api.html.
    ============================================================ */
 "use strict";
 const fs = require("fs"), path = require("path");
 const atlas = require("./lib/atlas");
+const glossary = require("./lib/glossary");
 const OUT = path.resolve(process.argv[2] || atlas.ROOT);
 const { SITE, LICENCE } = atlas;
 const A = atlas.load();
@@ -41,6 +45,13 @@ const ENDPOINTS = [
   ["GET /api/v1/peoples/{id}.json", "One people in full, with its homeland outline"],
   ["GET /api/v1/eras.json", "The periods"],
   ["GET /api/v1/categories.json", "The categories of entries"],
+  ["GET /api/v1/glossary/", "The dialect glossary: counts, categories, what the reading labels mean"],
+  ["GET /api/v1/glossary/dialects.json", "Every dialect, with its book and map point"],
+  ["GET /api/v1/glossary/dialects.geojson", "Every dialect as a GeoJSON point"],
+  ["GET /api/v1/glossary/dialects/{id}.json", "One dialect with all its words"],
+  ["GET /api/v1/glossary/meanings.json", "Every meaning (in Persian), with the dialects that have a word for it"],
+  ["GET /api/v1/glossary/meanings/{id}.json", "One meaning with its word in each dialect, book and page"],
+  ["GET /api/v1/glossary/search?q=&dialect=&category=&min=&limit=&offset=", "Search the glossary by Persian meaning or by word, in Latin or Persian script (live)"],
   ["Persian", "Put fa/ after /api/v1/ for the ready-made files (e.g. /api/v1/fa/entries.json); add ?lang=fa to the live ones"]
 ].map(([path, what]) => ({ path, what }));
 
@@ -48,7 +59,7 @@ let files = 0;
 function write(rel, data, lang, extra) {
   const meta = Object.assign({ lang, licence: LICENCE, source: SITE, docs: SITE + "/api.html", built }, extra || {});
   const body = JSON.stringify(Object.assign({ meta }, { data }));
-  const p = path.join(OUT, "api", "v1", lang === "fa" ? "fa" : "", rel);
+  const p = path.join(OUT, "api", "v1", lang === "fa" && !rel.startsWith("glossary/") ? "fa" : "", rel);   // the glossary has one set of files
   fs.mkdirSync(path.dirname(p), { recursive: true });
   fs.writeFileSync(p, body);
   files++;
@@ -88,4 +99,21 @@ for (const lang of ["en", "fa"]) {
   write("peoples.json", S.peoples.map(p => pick(p, ["id", "name", "nameFa", "family", "branch", "status", "language", "languageStatus", "span", "since", "color", "labelAt", "summary", "picture", "atlas"])), lang, { count: S.peoples.length });
   S.peoples.forEach(p => write("peoples/" + p.id + ".json", p, lang));
 }
+/* ---------- the dialect glossary: one set of files, the same in both languages ---------- */
+const G = glossary.load();
+const GNOTE = "Meanings are in Persian. Words are as printed in the book named in each record; cite the book and page. " +
+  "What the reading labels mean: /api/v1/glossary/";
+const gw = (rel, data, extra) => write("glossary/" + rel, data, "fa", Object.assign({ note: GNOTE }, extra || {}));
+write("glossary/index.json", { name: "IranVij dialect glossary", counts: G.counts, categories: G.categories, readings: G.readings,
+  endpoints: ENDPOINTS.filter(e => /glossary/.test(e.path)) }, "fa");
+gw("categories.json", G.categories, { count: G.categories.length });
+const dShort = d => pick(d, ["id", "name", "book", "place", "lat", "lng", "precision", "geonames", "group", "wordCount", "checked", "page"]);
+gw("dialects.json", G.dialects.map(dShort), { count: G.dialects.length });
+gw("dialects.geojson", { type: "FeatureCollection", features: G.dialects.filter(d => d.lat != null).map(d => ({ type: "Feature", id: d.id,
+  geometry: { type: "Point", coordinates: [d.lng, d.lat] }, properties: pick(d, ["id", "name", "place", "precision", "group", "wordCount", "page"]) })) },
+  { count: G.dialects.length });
+G.dialects.forEach(d => gw("dialects/" + d.id + ".json", Object.assign({}, d, { words: G.words.get(d.id) }), { count: d.wordCount }));
+gw("meanings.json", G.list, { count: G.list.length });
+G.meanings.forEach(m => gw("meanings/" + m.id + ".json", m));
+
 console.log("api: " + files + " files in " + path.join(OUT, "api", "v1"));
