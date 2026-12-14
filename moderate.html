@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Moderate comments — The Iranian Heritage</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=1">
+<link rel="stylesheet" href="css/tile.css?v=72">
+<style>
+  .md{max-width:860px;margin:0 auto;padding:2.5rem 1.2rem 4rem;font-family:var(--ui)}
+  .md h1{font-size:1.6rem;margin:0 0 .4rem}
+  .md p.lead{color:var(--muted);margin:0 0 1.4rem}
+  .md form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .md input{flex:1 1 18rem;font:inherit;padding:.5rem .7rem;border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--ink)}
+  .md button{font:inherit;padding:.45rem .9rem;border-radius:8px;border:1px solid var(--rule);background:var(--surface2);color:var(--ink);cursor:pointer}
+  .md button.del{border-color:#B4483C;color:#B4483C}
+  .md ol{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+  .md li{border:1px solid var(--rule);border-radius:10px;padding:.7rem .9rem;background:var(--surface2)}
+  .md .meta{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+  .md .meta a{color:var(--lapis)}
+  .md .meta button{margin-inline-start:auto}
+  .md .body{margin:.4rem 0 0;white-space:pre-wrap;font-family:var(--read)}
+  .md .msg{color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="md">
+  <h1>Moderate comments</h1>
+  <p class="lead">The latest posts from every page, newest first. Paste the moderator key once; this browser keeps it, and then also shows a Delete button on every post of the site’s Discussion boxes.</p>
+  <form id="f"><input id="k" type="password" autocomplete="off" placeholder="Moderator key"><button type="submit">Save key</button><button type="button" id="forget">Forget key</button></form>
+  <p class="msg" id="msg"></p>
+  <ol id="list"></ol>
+</main>
+<script>
+(function () {
+  "use strict";
+  var KEY = "hv-comments-admin", API = "/api/v1/comments";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var key = function () { try { return localStorage.getItem(KEY) || ""; } catch (e) { return ""; } };
+  /* where a post was written: the page key made by js/discuss.js */
+  function where(k) {
+    var m = /^page:([^:]+)(?::(.+))?$/.exec(k);
+    if (m) return m[2] ? m[1] + ".html?id=" + encodeURIComponent(m[2]) : (m[1] === "index" ? "./" : m[1] + ".html");
+    m = /^(full|kingdom|topic|people|year):(.+)$/.exec(k);
+    return m ? "explore.html#" + m[1] + "=" + encodeURIComponent(m[2]) : "./";
+  }
+  function load() {
+    var k = key(); $("list").innerHTML = "";
+    if (!k) { $("msg").textContent = "No key saved in this browser."; return; }
+    $("msg").textContent = "Loading…";
+    fetch(API + "/recent?limit=300", { headers: { Authorization: "Bearer " + k }, cache: "no-store" }).then(function (r) {
+      if (r.status === 401) throw new Error("This key is not the moderator key.");
+      if (!r.ok) throw new Error("The comments service did not answer (" + r.status + ").");
+      return r.json();
+    }).then(function (d) {
+      $("msg").textContent = d.total + (d.total === 1 ? " post" : " posts") + " in all.";
+      $("list").innerHTML = d.posts.map(function (p) {
+        return '<li><div class="meta"><b>' + esc(p.author || "Guest") + '</b><span>' + new Date(p.t).toLocaleString("en-GB") + '</span>' +
+          '<a href="' + esc(where(p.page)) + '" target="_blank" rel="noopener">' + esc(p.page) + '</a>' +
+          '<button type="button" class="del" data-id="' + esc(p.id) + '">Delete</button></div><p class="body" dir="auto">' + esc(p.text) + '</p></li>';
+      }).join("");
+    }).catch(function (e) { $("msg").textContent = e.message; });
+  }
+  $("f").addEventListener("submit", function (e) {
+    e.preventDefault(); var v = $("k").value.trim(); if (!v) return;
+    try { localStorage.setItem(KEY, v); } catch (e2) {} $("k").value = ""; load();
+  });
+  $("forget").addEventListener("click", function () { try { localStorage.removeItem(KEY); } catch (e) {} load(); });
+  $("list").addEventListener("click", function (e) {
+    var b = e.target.closest(".del"); if (!b) return;
+    b.disabled = true;
+    fetch(API + "/" + encodeURIComponent(b.dataset.id), { method: "DELETE", headers: { Authorization: "Bearer " + key() } })
+      .then(function (r) { if (r.ok || r.status === 404) b.closest("li").remove(); else b.disabled = false; });
+  });
+  load();
+})();
+</script>
+</body>
+</html>
