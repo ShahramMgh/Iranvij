@@ -94,8 +94,10 @@ def tsv4(book):
                           printed_page=c[3].strip())
 
 READERS = {"kazeruni": kazeruni, "qaen": tsv4, "khur": tsv4, "isfahan": tsv4, "kashan-mahallat": tsv4, "gughar": tsv4, "rabor": tsv4, "baft": tsv4, "sari": tsv4, "mazandarani-wordlist": tsv4, "qasran": tsv4, "kurdish-mahabad": tsv4, "raji": tsv4, "sabzevar": tsv4, "khansari": tsv4, "kelardasht": tsv4, "taleshi-khoshabar": tsv4, "esfarayen": tsv4, "kavir": tsv4, "hazaragi": tsv4, "gavkoshk": gavkoshk, "liravi-deylam": liravi}
+REREAD = ("gurkani", "davani", "zarqan", "bakhtiari-chaharlang", "borujerdi", "boyerahmad", "kalhori", "jiroft-kahnuj", "aligudarz")
+READERS.update({b: tsv4 for b in REREAD})   # first read by OCR; read again from the images in Dec 2026 (BOOK-NOTES-2026-12.md)
 
-FIRST_VARIANT = {"hazaragi", "khansari", "kelardasht", "taleshi-khoshabar", "esfarayen", "kavir", "sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
+FIRST_VARIANT = set(REREAD) | {"hazaragi", "khansari", "kelardasht", "taleshi-khoshabar", "esfarayen", "kavir", "sari", "mazandarani-wordlist", "qasran", "kurdish-mahabad", "raji", "sabzevar"}
 
 def main(books):
     for b in books:
@@ -108,10 +110,28 @@ def main(books):
                 r["form"] = re.split(r"\s*(?:/|,|→|،)\s*", r["form"])[0].strip().lstrip("*").rstrip(":;").strip()
             if b == "khansari" and r["gloss"].startswith("کنایه") and len(r["form"].split()) >= 4:
                 continue                           # a proverb (the rules skip them; one reader kept some)
-            if b == "khansari":                    # underlined digraphs (k̲h̲) written plain by some readers: drop the underline
-                r["form"], r["latin"] = r["form"].replace("\u0332", ""), r["latin"].replace("\u0332", "")
+            if b in ("khansari", "davani"):        # underlined digraphs (k̲h̲) written plain by some readers: drop the underline
+                r["form"], r["latin"] = re.sub("[\u0332\u035f]", "", r["form"]), re.sub("[\u0332\u035f]", "", r["latin"])
             if b == "kelardasht":                  # 'ba - xen - ess - an' -> 'ba-xen-ess-an'; the book prints the glottal stop as '?'
                 r["form"] = re.sub(r"\s*-\s*", "-", r["form"]).replace("?", "ʔ")
+            if b in REREAD and re.search(r"\[?\s*(نک|نگ)\b", r["form"]):   # a cross-reference row, no dialect word
+                continue
+            if b in REREAD and re.match(r"^\s*(مت|مع)\s*[:：]|^\s*(←|→|\(?تصویر\)?|نک\b|نگ\b)", r["gloss"] + " "):
+                continue                           # only a pointer to another dialect word ('مت:' / 'مع:' / ←)
+            if b in REREAD and LAT.search(r["gloss"]) and len(r["gloss"].split()) <= 3:
+                continue                           # 'بادُحْ bâdoh': a pointer to a variant, no meaning
+            if b in REREAD:                        # a printed question mark or full stop after the word ('ha:ri?' = هری؟)
+                r["form"] = re.sub(r"[?.]+$", "", r["form"]).strip() if not r["form"].endswith("[?]") else r["form"]
+            if b == "bakhtiari-chaharlang":        # the book's (ز)/(م) labels after a headword, kept by one reader
+                r["persian_form"] = re.sub(r"\s*\((ز|م)\)", "", r["persian_form"]).strip()
+            if b == "kalhori" and r["form"][:1].isupper():   # some sections print every headword with a capital
+                r["form"] = r["form"][0].lower() + r["form"][1:]
+            if b == "zarqan":                      # the g with a mark above (for ق): readers wrote ǧ or ğ
+                r["form"], r["latin"] = r["form"].replace("ğ", "ǧ"), r["latin"].replace("ğ", "ǧ")
+            if b == "davani":                      # one reader wrote the book's ð as Greek δ
+                r["form"], r["latin"] = r["form"].replace("δ", "ð"), r["latin"].replace("δ", "ð")
+            if b == "jiroft-kahnuj":                # the book prints the Latin between slashes
+                r["form"] = r["form"].strip("/ ")
             if b in ("sabzevar", "esfarayen"):     # these books print the glottal stop as a plain "?"
                 r["form"] = r["form"].replace("?", "ʔ")
             if b == "raji" and "." in r["latin"]:   # '..-x' repeats the headword: show the script form

@@ -65,6 +65,12 @@ BOOKS["esfarayen-opus"] = ("Esfarayeni", None, "form", "gloss", "exact", "persia
 BOOKS["kavir-opus"] = ("Arani-Bidgoli", None, "form", "gloss", "exact", "persian_form")
 BOOKS["hazaragi-opus"] = ("Hazaragi", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
+# books first read by OCR, read again from the page images in Dec 2026: same dialect names, same order
+REREAD = ("gurkani", "davani", "zarqan", "bakhtiari-chaharlang", "borujerdi", "boyerahmad", "kalhori", "jiroft-kahnuj", "aligudarz")
+def _reread(k):
+    return k in REREAD and os.path.exists("raw/dialects/words-%s-opus.csv" % k)
+BOOKS = {(k + "-opus" if _reread(k) else k): ((v[0], None, "form", "gloss", "exact", "persian_form") if _reread(k) else v)
+         for k, v in BOOKS.items()}
 
 CATS = [  # (id, English, Persian, keywords: a meaning goes to the first category with a keyword in it)
     ("body", "Body", "تن", "سر چشم گوش دهان دندان زبان لب بینی دماغ دست پا انگشت ناخن مو گیس ریش سبیل پوست خون استخوان دل قلب شکم کمر پشت گردن گلو سینه زانو پاشنه شانه بازو آرنج ران ساق صورت پیشانی ابرو مژه چانه گونه فک آرواره ناف جگر کبد کلیه روده معده مغز رگ عرق اشک آب‌دهان تف"),
