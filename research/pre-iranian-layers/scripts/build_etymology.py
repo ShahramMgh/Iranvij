@@ -71,6 +71,11 @@ def slug(s):
     s = re.sub(r"[^\w؀-ۿ]+", "-", s.lower()).strip("-")
     return s or "x"
 
+def gbare(t):
+    t = unicodedata.normalize("NFC", t or "")
+    t = re.sub(r"[\u064b-\u065f\u0670\u200c\u200d۰-۹0-9.\-ـ\s]", "", t)
+    return t.replace("ي", "ی").replace("ك", "ک")
+
 def main():
     words, missing, roots = [], [], collections.defaultdict(list)
     langs = collections.Counter()
@@ -126,6 +131,103 @@ def main():
     for f in sorted(glob.glob(os.path.join(RAW, "read", "p*.json"))):
         for x in json.load(open(f)).get("xrefs", []) or []:
             if x.get("head") and x.get("see"): xrefs.append({"head": nfc(x["head"]), "see": nfc(x["see"])})
+    # living forms: the dialect glossary's meanings whose Persian word is this headword
+    gl = {}
+    try:
+        G = "data/glossary"
+        names = {d["id"]: d for d in json.load(open(os.path.join(G, "index.json")))["dialects"]}
+        for f in sorted(glob.glob(os.path.join(G, "m", "*.json"))):
+            for mid, m in json.load(open(f)).items():
+                k = gbare(m.get("fa", ""))
+                if k: gl.setdefault(k, []).append((mid, m["forms"]))
+    except FileNotFoundError:
+        pass
+    for w in words:
+        if re.search(r"[۰-۹0-9]", w["head"]): continue   # a numbered homonym: the glossary cannot tell which one it means
+        hit = gl.get(gbare(w["head"]))
+        if not hit: continue
+        mid, gforms = max(hit, key=lambda h: len(h[1]))
+        seen, fs = set(), []
+        for fm in gforms:
+            if fm["d"] in seen or not (fm.get("f") or fm.get("s")): continue
+            sp = fm.get("s") or ""
+            if not re.search(r"[\u0600-\u06ff]{2}", sp): sp = ""
+            seen.add(fm["d"]); fs.append([fm["d"], fm.get("f") or "", sp])
+        w["dl"] = {"m": mid, "n": len(seen), "f": fs[:8]}
+    # a second reading: Shakibi vol. 1, matched by transliteration (see shakibi_parse.py)
+    SH = "raw/etymology/shakibi/entries.json"
+    nsk = 0
+    if os.path.exists(SH):
+        import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from shakibi_parse import key as skey
+        by = collections.defaultdict(list)
+        for e in json.load(open(SH)):
+            if e["forms"]: by[e["key"]].append(e)
+        tok = lambda s: set(skey(x) for x in re.split(r"[,;\s]+", s) if len(skey(x)) > 2)
+        for w in words:
+            cand = [e for k in dict.fromkeys(skey(t) for t in w["tr"].split(",") if t.strip()) for e in by.get(k, [])]
+            if not cand: continue
+            if len(cand) > 1:   # homonyms: the one whose old forms meet Nourai's
+                mine = set().union(*[tok(f["t"]) for b in w["boxes"] for f in b["forms"]])
+                sc = [(len(mine & set().union(*[tok(f["t"]) for f in e["forms"]])), i) for i, e in enumerate(cand)]
+                best = max(sc)
+                if best[0] == 0 or [x[0] for x in sc].count(best[0]) > 1: continue
+                cand = [cand[best[1]]]
+            e = cand[0]
+            def show(f):
+                t = f["t"]
+                if f["lang"] in ("Pahlavi", "Avestan", "Old Persian", "Sanskrit", "Parthian", "Sogdian", "Dialects", "Kurdish", "Baluchi", "Khotanese"):
+                    t = t.replace("w", "š").replace("ź", "ž")   # the book's w is š, ź is ž
+                o = {"lang": f["lang"], "t": t, "g": f["g"]}
+                if f.get("d"): o["d"] = f["d"]
+                return o
+            fs = [show(f) for f in e["forms"]]
+            for f, f0 in zip(fs, e["forms"]):   # does Nourai give a form in the same language, and is it the same?
+                mine = [b for b in w["boxes"] if f["lang"] in b["lang"].split(" / ") or (f["lang"] == "Old Persian" and b["lang"] == "Avestan / Old Persian")]
+                if f["lang"] in ("Dialects",) or not mine: continue
+                a1 = set().union(*[tok(x["t"]) for b in mine for x in b["forms"]]); a2 = tok(f0["t"])
+                f["same"] = bool(a1 & a2)
+            w["sk"] = {"head": e["head"], "page": e["page"], "gloss": e["gloss"], "forms": fs, "src": e["src"]}
+            nsk += 1
+    print("Shakibi readings attached:", nsk)
+    sk_src = {}
+    F = "raw/etymology/shakibi/front.txt"
+    if os.path.exists(F):
+        t = open(F).read()
+        num = {m.group(1).split(",")[0].strip(): int(m.group(2)) for m in re.finditer(r"^([A-Z][A-Z ,0-9]*?)\s+stands for reference number (\d+)", t, re.M)}
+        body = t[t.index("LIST OF REFERENCES"):t.index("KEY TO THE SIGNS")]
+        body = re.sub(r"\n(X[IV]+|=== p\d+)(?=\n)", "", body)
+        body = re.sub(r"\*All the Sanskrit words.*", "", body, flags=re.S)
+        refs = {int(m.group(1)): re.sub(r"\s+", " ", m.group(2)).strip() for m in re.finditer(r"^(\d+)-?\s+(.*?)(?=^\d+-?\s|\Z)", body, re.M | re.S)}
+        for code, n in num.items():
+            if n in refs: sk_src[code] = re.sub(r"\s*\(Abbreviation[^)]*\)\.?|\*", "", refs[n]).strip()
+        if 25 in refs: sk_src["WP"] = re.sub(r"\s*\(Abbreviation[^)]*\)\.?|\*", "", refs[25]).strip()
+        # PD and MM name several works each; the readings cite only the author
+        sk_src["PD"] = "Pur Davud: his editions of the Avesta and related works (Gathas, Yasna, Yashts, Visparad, Khorde Avesta, Farhang-e Iran-e Bastan, Hormazdname), Tehran"
+        sk_src["MM"] = "Mohammad Moqadam: Dastan-e Jam; Sorud-e Bonyad-e Din-e Zartosht; Chand nemune az matn-e neveshteha-ye Farsi-ye Bastan (IranKude series, Faravahar, 1363)"
+    # English relatives, as printed after «هم:»
+    eng = collections.defaultdict(set)
+    for w in words:
+        for e in re.split(r"[,;/]| or ", w["cog"]):
+            e = re.sub(r"[\"“”()]", "", e).strip().lower()
+            if 1 < len(e) < 30 and re.match(r"^[a-z][a-z \-']*$", e): eng[e].add(w["id"])
+    # Persian words the book follows on into other languages
+    out = []
+    for w in words:
+        ids = {b["id"]: b for b in w["boxes"]}
+        for a2, b2 in w["edges"]:
+            A, B = ids.get(a2), ids.get(b2)
+            if A and B and A["lang"] == "Persian" and B["lang"] not in ("Persian",) and B["forms"]:
+                # does the way come back into Persian after the other language?
+                seen, todo, back = set(), [b2], False
+                while todo:
+                    x = todo.pop()
+                    if x in seen: continue
+                    seen.add(x)
+                    if x != b2 and ids.get(x, {}).get("lang") == "Persian": back = True; break
+                    todo += [e[1] for e in w["edges"] if e[0] == x]
+                out.append({"w": w["id"], "lang": B["lang"], "t": B["forms"][0]["t"], "g": B["forms"][0]["g"], "back": back})
+    noie = [w["id"] for w in words if not any(b["group"] == 0 for b in w["boxes"])]
     bib = bibliography()
     used = collections.Counter(c for w in words for b in w["boxes"] for c in re.findall(r"\b([A-Z]{3})\b", b["src"]))
     os.makedirs(OUT, exist_ok=True)
@@ -133,6 +235,8 @@ def main():
     rl = sorted(({"root": k, "words": sorted(set(v))} for k, v in roots.items()), key=lambda r: (-len(r["words"]), r["root"].lower()))
     json.dump({"book": BOOK, "counts": {"words": len(words), "roots": len(rl), "languages": len(langs), "xrefs": len(xrefs)},
                "languages": langs.most_common(), "roots": rl,
+               "sk_sources": sk_src, "sk_book": {"author": "Jami Gilani Shakibi", "title": "A Concise Etymologic Dictionary of the Persian Language, vol. 1 (A–I)", "title_fa": "شناسنامهٔ واژگان پارسی"},
+               "english": sorted([[k, sorted(v)] for k, v in eng.items()]), "out": out, "noie": noie,
                "sources": {k: v for k, v in sorted(bib.items()) if k in used}},
               open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     print("%d words, %d roots, %d languages, %d cross-references, %d sources; pages not read yet: %d"
