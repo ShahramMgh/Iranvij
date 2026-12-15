@@ -18,13 +18,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <link rel="stylesheet" href="css/tile.css?v=79">
+<link rel="stylesheet" href="css/home.css?v=1">
 <script src="js/i18n.js?v=27"></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/pages.js?v=13"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/pages.js?v=15"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
 <script src="js/news.js?v=1" defer></script>
 <script src="js/updates.js?v=4" defer></script>
 <script src="js/home.js?v=1" defer></script>
 <script src="js/home-word.js?v=1" defer></script>
-<script src="js/home-map.js?v=4" defer></script>
+<script src="js/home-map.js?v=5" defer></script>
+<script src="js/credits-ui.js?v=3" defer></script>
+<script src="js/home-ways.js?v=1" defer></script>
 <script src="js/hero-map.js?v=4" defer></script>
 <script src="js/discuss.js?v=4" defer></script>
 <script src="js/to-top.js?v=1" defer></script>
@@ -90,7 +93,122 @@
       <div class="hm-foot"><p class="hm-note"></p><button type="button" class="hm-replay"></button></div>
     </figure>
   </div>
+  <!-- the eras of the atlas, each a way in (js/home-ways.js, from js/home-map.js) -->
+  <div class="wrap hv-eras-wrap">
+    <h2 class="hv-eras-h">Eleven eras, one plateau</h2>
+    <p class="hv-eras-lead">Open any era in the atlas. The bar under each one shows how many entries it holds.</p>
+    <ol class="hv-eras no-i18n" id="hvEras"></ol>
+  </div>
 </header>
+
+<!-- ============================ Ways in ============================ -->
+<section class="hv-ways" id="about">
+  <div class="wrap">
+    <div class="hv-head">
+      <p class="eyebrow">What’s inside</p>
+      <h2 class="section-title">Seven ways into Iran’s past</h2>
+      <p class="hv-head-lead">Places and kingdoms, faiths and scripts, the words people still speak and where those words come from. Every page names its sources.</p>
+    </div>
+
+    <div class="hv-bento">
+      <article class="hv-way hv-photo hv-w-atlas">
+        <img class="hv-way-img" data-commons="2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg" data-w="1100" alt="The Tachara at Persepolis" width="1100" height="733" loading="lazy">
+        <div class="hv-way-body">
+          <p class="hv-way-k">The atlas</p>
+          <h3>Timeline and map, side by side</h3>
+          <p>More than 800 sites, rulers and events, from Palaeolithic caves to the present. A year slider redraws the borders of the whole region, and every entry opens a page with its story, pictures and sources.</p>
+          <a class="hv-way-go" href="explore.html">Enter the atlas →</a>
+        </div>
+        <small class="hv-way-cr">Tachara, Persepolis · <a href="https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg" target="_blank" rel="noopener">Laurens R. Krol</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a></small>
+      </article>
+
+      <article class="hv-way hv-glazed hv-w-gloss">
+        <div class="hv-way-body">
+          <p class="hv-way-k">Dialect glossary</p>
+          <h3>Glossary of Iran's dialects</h3>
+          <p class="hv-stat"><b>79,768</b> words · <b>44</b> dialects</p>
+          <p>Thousands of words from the local dialects of Iran, read from dialect books and grouped by meaning. Each word has its own page: the form in every dialect, the Persian word, a map, and the book and page it comes from.</p>
+          <a class="cta primary" href="glossary.html">Open the glossary</a>
+        </div>
+        <aside class="hv-word no-i18n" id="hvWord" hidden></aside>
+      </article>
+
+      <article class="hv-way hv-photo hv-w-beliefs">
+        <img class="hv-way-img" data-commons="Faravahar on Fire Temple, Yazd.jpg" data-w="800" alt="The winged figure on the fire temple of Yazd" width="800" height="600" loading="lazy">
+        <div class="hv-way-body">
+          <p class="hv-way-k">Beliefs</p>
+          <h3>Beliefs of Iran</h3>
+          <p>From prehistoric ritual and the gods of Elam to Zoroastrianism, Mani, Mazdak and the faiths born in modern Iran: what the evidence shows and what is still debated, with sources.</p>
+          <a class="hv-way-go" href="beliefs.html">Read about the beliefs →</a>
+        </div>
+        <small class="hv-way-cr">Fire temple, Yazd · <a href="https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a></small>
+      </article>
+
+      <article class="hv-way hv-photo hv-w-langs">
+        <img class="hv-way-img" data-commons="Bisotun_Iran_Relief_Achamenid_Period.JPG" data-w="800" alt="The relief of Darius I at Bisotun" width="800" height="600" loading="lazy">
+        <div class="hv-way-body">
+          <p class="hv-way-k">Languages</p>
+          <h3>Languages of Iran</h3>
+          <p>One reference page for each written language of ancient Iran — Proto-Elamite, Elamite, Old Persian, Avestan, Parthian, Middle Persian, Bactrian, Sogdian, Khwarezmian and Saka — with its script, grammar, main texts and photographs of the objects that carry it.</p>
+          <a class="hv-way-go" href="languages.html">See the ten languages →</a>
+        </div>
+        <small class="hv-way-cr">Bisotun · <a href="https://commons.wikimedia.org/wiki/File:Bisotun_Iran_Relief_Achamenid_Period.JPG" target="_blank" rel="noopener">Wikimedia Commons</a> · Public domain</small>
+      </article>
+
+      <article class="hv-way hv-plain hv-w-ety">
+        <span class="hv-way-orn" lang="fa" aria-hidden="true">ریشه</span>
+        <div class="hv-way-body">
+          <p class="hv-way-k">Word origins</p>
+          <h3>Where Persian words come from</h3>
+          <p>The way of each word from its Indo-European root through Avestan, Old Persian and Pahlavi to Persian, with its relatives in other languages.</p>
+          <ol class="hv-chain" aria-label="The stages a word passes through">
+            <li><span>Indo-European</span></li><li><span>Avestan · Old Persian</span></li><li><span>Pahlavi</span></li><li><span>Persian</span></li>
+          </ol>
+          <a class="hv-way-go" href="etymology.html">Trace a word →</a>
+        </div>
+      </article>
+
+      <article class="hv-way hv-plain hv-w-research">
+        <span class="hv-way-orn" lang="fa" aria-hidden="true">پژوهش</span>
+        <div class="hv-way-body">
+          <p class="hv-way-k">Research</p>
+          <h3>Before the Iranian languages</h3>
+          <p>Open questions studied in the open. The first project, still in progress, searches for words and place names older than the Iranian languages in western and south-western Iran, and counts nothing as found unless it beats chance.</p>
+          <a class="hv-way-go" href="research.html">Follow the research →</a>
+        </div>
+      </article>
+
+      <article class="hv-way hv-plain hv-w-script">
+        <span class="hv-way-orn hv-way-orn-peo" lang="peo" aria-hidden="true">𐎠𐎭𐎶</span>
+        <div class="hv-way-body">
+          <p class="hv-way-k">The oldest writing</p>
+          <h3>Proto-Elamite and Elamite</h3>
+          <ul class="hv-sublinks">
+            <li><a href="proto-elamite.html">Proto-Elamite writing</a> c. 3100–2900 BCE: signs, tablets and counting systems, with the <a href="proto-elamite-signlist.html">sign catalogue</a> and the <a href="proto-elamite-tablets.html">tablet corpus</a>.</li>
+            <li><a href="elamite.html">The Elamite language</a> c. 2400–330 BCE: a language with no known relatives, its three scripts, its grammar and the Persepolis archive.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ Call for dialect sources ============================ -->
+<section class="hv-call" id="contribute">
+  <div class="wrap hv-call-in">
+    <div class="hv-call-head">
+      <p class="eyebrow">Take part</p>
+      <h2 class="section-title">Help us collect the words of Iran's dialects</h2>
+      <p class="hv-call-fa" lang="fa" aria-hidden="true">گویش‌ها</p>
+    </div>
+    <div class="hv-call-text">
+    <p>The dialect glossary already brings together more than 79,000 words from over 40 local dialects, read from published dialect books. Many dialects are still missing, and some are disappearing with their last speakers.</p>
+    <p>We are looking for any source on the local languages and dialects of the Iranian world: dictionaries and word lists, books, theses and articles, scans or photos of pages, PDFs, typed or handwritten notes. We read the pages with AI and add the words to the glossary, each with its source and page, so anyone can check it against the original. We publish the words only, never the full text of a book.</p>
+    <p>The glossary and the whole atlas are free for everyone, and will stay free forever.</p>
+    <p><a class="cta primary" href="https://github.com/ShahramMgh/Iranvij/issues/new?title=Dialect%20source%3A%20">Send a source on GitHub</a> <a class="cta ghost" href="glossary.html">Open the glossary</a></p>
+    </div>
+  </div>
+</section>
 
 <!-- ============================ News & latest updates (js/home.js) ============================ -->
 <section class="reference notes hv-home-live" id="news">
@@ -111,115 +229,42 @@
   </div>
 </section>
 
-<!-- ============================ Call for dialect sources ============================ -->
-<section class="reference notes" id="contribute">
-  <div class="wrap">
-    <h2 class="section-title">Help us collect the words of Iran's dialects</h2>
-    <div class="hv-word-grid">
-    <div>
-    <p>The dialect glossary already brings together more than 79,000 words from over 40 local dialects, read from published dialect books. Many dialects are still missing, and some are disappearing with their last speakers.</p>
-    <p>We are looking for any source on the local languages and dialects of the Iranian world: dictionaries and word lists, books, theses and articles, scans or photos of pages, PDFs, typed or handwritten notes. We read the pages with AI and add the words to the glossary, each with its source and page, so anyone can check it against the original. We publish the words only, never the full text of a book.</p>
-    <p>The glossary and the whole atlas are free for everyone, and will stay free forever.</p>
-    <p><a class="cta ghost" href="https://github.com/ShahramMgh/Iranvij/issues/new?title=Dialect%20source%3A%20">Send a source on GitHub</a> <a class="cta ghost" href="glossary.html">Open the glossary</a></p>
-    </div>
-    <aside class="hv-word no-i18n" id="hvWord" hidden></aside>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ About / highlights ============================ -->
-<section class="reference notes" id="about">
-  <div class="wrap">
-    <p class="eyebrow">What’s inside</p>
-    <h2 class="section-title">One interactive atlas of the Iranian plateau</h2>
-
-    <div class="ref-grid">
-      <article class="ref-card">
-        <h3><a href="glossary.html" style="color:inherit;text-decoration:none">Glossary of Iran's dialects →</a></h3>
-        <p>Thousands of words from the local dialects of Iran, read from dialect books and grouped by meaning. Each word has its own page: the form in every dialect, the Persian word, a map, and the book and page it comes from.</p>
-      </article>
-      <article class="ref-card">
-        <h3>Timeline &amp; map, side by side</h3>
-        <p>A horizontal timeline of 200+ moments — from Palaeolithic caves to the 20th century — linked to a map of the plateau. Pick an era to move both at once, or filter by theme, UNESCO status and more.</p>
-      </article>
-      <article class="ref-card">
-        <h3>The region through time</h3>
-        <p>A year slider redraws the political map of the whole region from real historical borders — Elam, Assyria, the Achaemenids, Parthia, the Sasanians, the caliphates and the dynasties that followed — kingdom by kingdom.</p>
-      </article>
-      <article class="ref-card">
-        <h3>A page for everything</h3>
-        <p>Every site, ruler, poet, philosopher and kingdom opens a dedicated page with a detailed article, references, and a photo archive drawn from Wikimedia Commons.</p>
-      </article>
-      <article class="ref-card">
-        <h3><a href="beliefs.html" style="color:inherit;text-decoration:none">Beliefs of Iran →</a></h3>
-        <p>From prehistoric ritual and the gods of Elam to Zoroastrianism, Mani, Mazdak and the faiths born in modern Iran: what the evidence shows and what is still debated, with sources.</p>
-      </article>
-      <article class="ref-card">
-        <h3><a href="languages.html" style="color:inherit;text-decoration:none">Languages of Iran →</a></h3>
-        <p>One reference page for each written language of ancient Iran — Proto-Elamite, Elamite, Old Persian, Avestan, Parthian, Middle Persian, Bactrian, Sogdian, Khwarezmian and Saka — with its script, grammar, main texts and photographs of the objects that carry it.</p>
-      </article>
-      <article class="ref-card">
-        <h3><a href="research.html" style="color:inherit;text-decoration:none">Research →</a></h3>
-        <p>Open questions studied in the open. The first project, still in progress, searches for words and place names older than the Iranian languages in western and south-western Iran, and counts nothing as found unless it beats chance.</p>
-      </article>
-      <article class="ref-card">
-        <h3><a href="proto-elamite.html" style="color:inherit;text-decoration:none">Proto-Elamite writing →</a></h3>
-        <p>A dedicated encyclopedia for Iran's oldest script (c. 3100–2900 BCE): sign shapes, tablet anatomy, counting systems, and ATF transcription workshop. Includes the <a href="proto-elamite-signlist.html">complete sign catalogue</a> and <a href="proto-elamite-tablets.html">tablet corpus</a>.</p>
-      </article>
-      <article class="ref-card">
-        <h3><a href="elamite.html" style="color:inherit;text-decoration:none">The Elamite language →</a></h3>
-        <p>Iran's oldest attested language (c. 2400–330 BCE) and a language isolate with no known relatives. Covers all three writing systems, grammar, vocabulary, the Persepolis Fortification archive, and the 2022 Linear Elamite decipherment.</p>
-      </article>
-    </div>
-
-    <div class="hero-cta" style="margin-top:1.6rem">
-      <a class="cta primary" href="explore.html">Open the atlas →</a>
-      <a class="cta ghost" href="#reference">How to read the dates</a>
-    </div>
-  </div>
-</section>
-
 <!-- ============================ Reference (texts) ============================ -->
-<section class="reference notes" id="reference">
+<section class="reference notes hv-ref" id="reference">
   <div class="wrap">
     <p class="eyebrow">Reference</p>
     <h2 class="section-title">Reading the archive</h2>
 
-    <div class="ref-grid">
-      <article class="ref-card">
+    <div class="hv-notes">
+      <article>
         <h3>Reading the dates</h3>
         <p><strong>Years ago / BP</strong> is used for deep prehistory (“before present”, conventionally 1950). Subtract about 2,000 to convert to BCE: 12,000 years ago ≈ 10,000 BCE. <strong>cal</strong> means a radiocarbon date calibrated to calendar years. Palaeolithic dates often carry wide error ranges and sometimes conflict between methods, as at Kaldar Cave.</p>
       </article>
-      <article class="ref-card">
+      <article>
         <h3>What counts as “Iran” here</h3>
         <p>The atlas follows the lands and peoples of the Iranian plateau and its borderlands across the ages. Events from neighbouring Mesopotamia and Anatolia appear as <em>Wider Southwest Asia</em> where they shaped Iran. Map pins mark the best-known site for each entry; empire-wide or climatic events are pinned to a representative location, and the trade-route overlays are illustrative and approximate.</p>
       </article>
-      <article class="ref-card">
+      <article>
         <h3>Sources &amp; caveats</h3>
         <p>For the Median and early Achaemenid periods much of the narrative comes from Greek writers, especially Herodotus, writing a century or more later. Where royal inscriptions and Greek accounts disagree, the entry is marked <em>debated</em>. New excavations regularly revise prehistoric dates.</p>
       </article>
     </div>
 
     <h3 class="ref-subhead">UNESCO World Heritage sites from this period in Iran</h3>
-    <div class="table-scroll">
-    <table>
-      <thead><tr><th>Site</th><th>Period represented</th><th>Inscribed</th></tr></thead>
-      <tbody>
-        <tr><td>Tchogha Zanbil</td><td>Middle Elamite, c. 1250 BCE</td><td>1979</td></tr>
-        <tr><td>Persepolis</td><td>Achaemenid</td><td>1979</td></tr>
-        <tr><td>Takht-e Soleyman</td><td>Sasanian (and later)</td><td>2003</td></tr>
-        <tr><td>Pasargadae</td><td>Achaemenid (Cyrus II)</td><td>2004</td></tr>
-        <tr><td>Bisotun</td><td>Prehistoric to Sasanian; Darius I inscription</td><td>2006</td></tr>
-        <tr><td>Shushtar Historical Hydraulic System</td><td>Achaemenid origins, Sasanian works</td><td>2009</td></tr>
-        <tr><td>The Persian Garden</td><td>From Pasargadae onward</td><td>2011</td></tr>
-        <tr><td>Shahr-i Sokhta</td><td>Bronze Age</td><td>2014</td></tr>
-        <tr><td>Susa</td><td>c. 4200 BCE onward</td><td>2015</td></tr>
-        <tr><td>The Persian Qanat</td><td>Ancient water engineering</td><td>2016</td></tr>
-        <tr><td>Sasanian Archaeological Landscape of Fars</td><td>Firuzabad, Bishapur, Sarvestan</td><td>2018</td></tr>
-        <tr><td>Prehistoric Sites of the Khorramabad Valley</td><td>Middle and Upper Palaeolithic</td><td>2025</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <ol class="hv-unesco">
+      <li><span class="hv-u-y">1979</span><b>Tchogha Zanbil</b><span class="hv-u-p">Middle Elamite, c. 1250 BCE</span></li>
+      <li><span class="hv-u-y">1979</span><b>Persepolis</b><span class="hv-u-p">Achaemenid</span></li>
+      <li><span class="hv-u-y">2003</span><b>Takht-e Soleyman</b><span class="hv-u-p">Sasanian (and later)</span></li>
+      <li><span class="hv-u-y">2004</span><b>Pasargadae</b><span class="hv-u-p">Achaemenid (Cyrus II)</span></li>
+      <li><span class="hv-u-y">2006</span><b>Bisotun</b><span class="hv-u-p">Prehistoric to Sasanian; Darius I inscription</span></li>
+      <li><span class="hv-u-y">2009</span><b>Shushtar Historical Hydraulic System</b><span class="hv-u-p">Achaemenid origins, Sasanian works</span></li>
+      <li><span class="hv-u-y">2011</span><b>The Persian Garden</b><span class="hv-u-p">From Pasargadae onward</span></li>
+      <li><span class="hv-u-y">2014</span><b>Shahr-i Sokhta</b><span class="hv-u-p">Bronze Age</span></li>
+      <li><span class="hv-u-y">2015</span><b>Susa</b><span class="hv-u-p">c. 4200 BCE onward</span></li>
+      <li><span class="hv-u-y">2016</span><b>The Persian Qanat</b><span class="hv-u-p">Ancient water engineering</span></li>
+      <li><span class="hv-u-y">2018</span><b>Sasanian Archaeological Landscape of Fars</b><span class="hv-u-p">Firuzabad, Bishapur, Sarvestan</span></li>
+      <li><span class="hv-u-y">2025</span><b>Prehistoric Sites of the Khorramabad Valley</b><span class="hv-u-p">Middle and Upper Palaeolithic</span></li>
+    </ol>
 
     <h3 class="ref-subhead">Further reading</h3>
     <ul class="reading-list">
@@ -232,7 +277,8 @@
       <li>Elamite language (c. 2400–330 BCE): <a href="elamite.html">Iranian Heritage encyclopedia</a> — grammar, cuneiform signs, Persepolis archive, Linear Elamite 2022 decipherment</li>
     </ul>
 
-    <div class="hero-cta" style="margin-top:1.8rem">
+    <div class="hv-end">
+      <p class="hv-end-fa" lang="fa" aria-hidden="true">یادگار ایران</p>
       <a class="cta primary" href="explore.html">Enter the atlas →</a>
     </div>
   </div>
