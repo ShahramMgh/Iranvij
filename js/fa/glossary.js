@@ -5,11 +5,12 @@ window.FA_PAGES = window.FA_PAGES || {};
     "The Iranian Heritage": "یادگار ایران", "Atlas of 100,000 years": "اطلس صد هزار سال",
     "Glossary": "واژه‌نامه", "Dialects": "گویش‌ها", "Research": "پژوهش", "Languages": "زبان‌ها", "Word origins": "ریشهٔ واژه‌ها", "Home": "خانه",
     "Enter the atlas →": "ورود به اطلس ←", "Try:": "بیازمایید:",
-    "Part of the research project Dialects of Iran of The Iranian Heritage atlas. Every form is cited to its book and page; forms marked as OCR may still hold reading errors.":
+    "Part of the research project Dialects of Iran of The Iranian Heritage atlas. Every form is cited to its book and page. Every page was read from its scanned image; a reading can still be wrong, so please report any mistake you find.":
       "بخشی از پروژهٔ پژوهشی <a href=\"dialects.html\">گویش‌های ایران</a> در اطلس یادگار ایران. هر واژه با کتاب و صفحه‌اش آمده است. همهٔ صفحه‌ها از روی تصویر اسکن‌شده خوانده شده‌اند؛ باز هم ممکن است خوانشی نادرست باشد، پس اگر خطایی دیدید به ما بگویید.",
     "Glossary of Iran's dialects — The Iranian Heritage": "واژه‌نامهٔ گویش‌های ایران — یادگار ایران",
     "read from the page image": "خوانده از تصویر صفحه", "OCR, both spellings agree": "OCR، دو نوشتار هم‌خوان", "OCR corrected in review, to check": "خطای OCR در بازبینی درست شد، بررسی شود", "corrected in review": "در بازبینی درست شد",
-    "OCR, not yet checked": "OCR، هنوز بررسی نشده", "doubtful reading": "خوانش نامطمئن"
+    "OCR, not yet checked": "OCR، هنوز بررسی نشده", "doubtful reading": "خوانش نامطمئن",
+    "In the Latin spellings, ʼ marks the catch in the throat (ء) before or after a vowel, as in ʼu (آب) in Kelardashti.": "در نوشتار لاتین، ʼ نشانهٔ گرفتگی گلو (ء) پیش یا پس از واکه است، مانند ʼu (آب) در گویش کلاردشتی."
   };
   Object.assign(common, {
  "About the places: this map is a first sketch. Each disc sits at the town or village where the dialect’s book was recorded, or for a few dialects at an approximate point in its area. The small dots are the towns and villages that Wikipedia names for the dialect, placed with coordinates from GeoNames. A dialect is spoken over a wider and less sharply bounded area than these points, and some points are approximate. The size of a disc shows how many words of that dialect are in the glossary, not how many people speak it or how wide its area is. We welcome the help of the community to correct and improve these first results.": "دربارهٔ جاها: این نقشه نخستین طرح است. هر دایره در شهر یا روستایی نشسته که کتابِ آن گویش در آن‌جا گرد آمده، یا برای چند گویش در نقطه‌ای تقریبی از پهنهٔ آن. نقطه‌های کوچک شهرها و روستاهایی‌اند که ویکی‌پدیا برای آن گویش نام می‌برد و جایشان از GeoNames گرفته شده است. هر گویش در پهنه‌ای گسترده‌تر و با مرزی ناروشن‌تر از این نقطه‌ها گفته می‌شود و برخی نقطه‌ها تقریبی‌اند. اندازهٔ هر دایره شمار واژه‌های آن گویش در این واژه‌نامه را نشان می‌دهد، نه شمار گویشوران یا پهنای گویش را. از یاری همگان برای درست‌کردن و بهترکردن این نتیجه‌های نخستین سپاسگزاریم.",

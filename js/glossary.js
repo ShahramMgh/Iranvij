@@ -39,7 +39,8 @@
   };
   function t(k) { return T[k][FA ? 1 : 0]; }
   function num(n) { var s = String(n); return FA ? s.replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; }) : s.replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
-  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  // the glottal stop ʔ is shown as ʼ (the data keeps ʔ)
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }).replace(/ʔ/g, "ʼ"); }
   var cache = {};
   function get(u) { return cache[u] || (cache[u] = fetch(BASE + u).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); })); }
   function catName(c) { return c ? (FA ? c.fa : c.en) : ""; }
@@ -51,7 +52,7 @@
   // search normalisation: Arabic letters as Persian, no vowel marks, Latin without diacritics
   function fold(s) {
     return String(s || "").toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[ً-ْٰ‌‎‏]/g, "")
-      .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ː:]/g, "").replace(/ʔ/g, "?");
+      .normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ː:]/g, "").replace(/[ʔʼ']/g, "?");
   }
   var LETTERS = "ا ب پ ت ث ج چ ح خ د ذ ر ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن و ه ی".split(" ");
   function first(s) { var c = (s || "").trim().charAt(0); return c === "آ" ? "ا" : c; }
