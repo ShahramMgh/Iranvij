@@ -5,7 +5,8 @@ Input : data/dialect-areas.csv (where each dialect is spoken, per Wikipedia; pla
         raw/dialects/words-BOOK.csv (readers; BOOK-opus = image readings), the book table of
         scripts/dialect_concepts.py, data/dialect-places.csv (+ raw/geonames-IR.zip for coordinates),
         data/dialect-books.csv (titles, page offsets).
-Output: data/glossary/index.json   dialects (with map points), categories, meanings
+Output: data/glossary/wotd.json    the 200 words of the day (home page)
+        data/glossary/index.json   dialects (with map points), categories, meanings
                                     [id, Persian meaning, category, dialects, forms, [dialect numbers]]
         data/glossary/m/XX.json     the forms of each meaning, sharded by the first two hex digits
                                     of the meaning id (md5 of the Persian meaning: stable across builds,
@@ -250,6 +251,13 @@ def main():
                                                               dict(id="other", en="Other", fa="دیگر")]
     json.dump(dict(dialects=dialects, categories=cats, meanings=index), open("data/glossary/index.json", "w", encoding="utf8"),
               ensure_ascii=False, separators=(",", ":"))
+    # word of the day for the home page (js/home-word.js): the same 200 meanings, in the same order, as the
+    # glossary home (js/glossary.js), so both pages show the same word on the same day
+    cat = {c["id"]: c for c in cats}
+    wotd = [[x[0], x[1], cat[x[2]]["en"], cat[x[2]]["fa"], x[3],
+             [[dialects[int(i)]["id"], f] for i, f in table.get(x[0], {}).items()][:10]]
+            for x in [x for x in index if x[3] >= 3][:200]]
+    json.dump(wotd, open("data/glossary/wotd.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     with open("data/glossary.steps.tsv", "w", encoding="utf8") as f:
         f.write("dialect\tbook\trows_read\tforms_kept\n")
         for s in steps:
