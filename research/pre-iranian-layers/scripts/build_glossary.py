@@ -65,6 +65,7 @@ BOOKS["taleshi-khoshabar-opus/asalem"] = ("Taleshi (Asalem)", "asalem", "form", 
 BOOKS["esfarayen-opus"] = ("Esfarayeni", None, "form", "gloss", "exact", "persian_form")
 BOOKS["kavir-opus"] = ("Arani-Bidgoli", None, "form", "gloss", "exact", "persian_form")
 BOOKS["hazaragi-opus"] = ("Hazaragi", None, "form", "gloss", "exact", "persian_form")
+BOOKS["birjand-opus"] = ("Birjandi", None, "form", "gloss", "exact", "persian_form")
 BOOKS.pop("bakhtiari-nab", None)          # columns misaligned in the source
 # books first read by OCR, read again from the page images in Dec 2026: same dialect names, same order
 REREAD = ("gurkani", "davani", "zarqan", "bakhtiari-chaharlang", "borujerdi", "boyerahmad", "kalhori", "jiroft-kahnuj", "aligudarz")
