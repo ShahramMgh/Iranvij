@@ -3,7 +3,7 @@ window.FA_PAGES = window.FA_PAGES || {};
 (function () {
   var common = {
     "The Iranian Heritage": "یادگار ایران", "Atlas of 100,000 years": "اطلس صد هزار سال",
-    "Glossary": "واژه‌نامه", "Dialects": "گویش‌ها", "Research": "پژوهش", "Languages": "زبان‌ها", "Home": "خانه",
+    "Glossary": "واژه‌نامه", "Dialects": "گویش‌ها", "Research": "پژوهش", "Languages": "زبان‌ها", "Word origins": "ریشهٔ واژه‌ها", "Home": "خانه",
     "Enter the atlas →": "ورود به اطلس ←", "Try:": "بیازمایید:",
     "Part of the research project Dialects of Iran of The Iranian Heritage atlas. Every form is cited to its book and page; forms marked as OCR may still hold reading errors.":
       "بخشی از پروژهٔ پژوهشی <a href=\"dialects.html\">گویش‌های ایران</a> در اطلس یادگار ایران. هر واژه با کتاب و صفحه‌اش آمده است؛ واژه‌هایی که با OCR خوانده شده‌اند ممکن است هنوز خطای خوانش داشته باشند.",

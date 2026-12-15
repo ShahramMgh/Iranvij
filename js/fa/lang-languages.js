@@ -88,6 +88,7 @@
 "Languages":"زبان‌ها",
 "Family":"خانواده",
 "Other languages":"زبان‌های دیگر",
+"Word origins":"ریشهٔ واژه‌ها",
 "Home":"خانه",
 "Atlas":"اطلس",
 "Enter the atlas →":"ورود به اطلس ←",
