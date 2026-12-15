@@ -12,7 +12,8 @@
   var BASE = "research/pre-iranian-layers/data/etymology/";
   var fa = window.HV_LANG === "fa";
   var qs = new URLSearchParams(location.search), lang = qs.get("lang");
-  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  // the glottal stop ʔ is shown as ʼ (the data keeps ʔ)
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }).replace(/ʔ/g, "ʼ"); };
   var num = function (n) { return fa ? Number(n).toLocaleString("fa-IR") : Number(n).toLocaleString("en-GB"); };
   var withLang = function (u) { return lang ? u + (u.indexOf("?") < 0 ? "?" : "&") + "lang=" + lang : u; };
   var wordHref = function (id) { return withLang("etymology-word.html?w=" + encodeURIComponent(id)); };
