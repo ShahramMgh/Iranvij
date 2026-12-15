@@ -1687,3 +1687,8 @@ ffb4d95899	Kalhori Kurdish	da	keep		plausible dialect form
 ffb4d95899	Kalhori Kurdish	daleg	keep		plausible dialect form
 ffcc853082	Gurkani	ta	doubt		possibly truncated
 ffcc853082	Boyer-Ahmadi Luri	tast	keep		plausible dialect form
+6edc9ff44a	Gavkoshki	Murak ۱	fix	Murak	printed digit ۱ after the word is a homonym number, not part of it (checked on the image)
+d707433bc1	Liravi	ald) اباد abâd	fix	ald	cell holds two words: الد (ald) = سالم and اباد abâd = آباد (checked on the image)
+e64b886ec7	Isfahani	gha´yem or ghA´yem	fix	gha´yem	book prints two forms joined by "or"; first shown
+eb3d58a331	Isfahani	tol یا toli	fix	tol	book prints two forms joined by یا; first shown
+f71b773ad5	Gavkoshki	borgın ۱	fix	borgın	printed digit ۱ after the word is a homonym number (checked on the image)

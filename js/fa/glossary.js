@@ -6,9 +6,9 @@ window.FA_PAGES = window.FA_PAGES || {};
     "Glossary": "واژه‌نامه", "Dialects": "گویش‌ها", "Research": "پژوهش", "Languages": "زبان‌ها", "Word origins": "ریشهٔ واژه‌ها", "Home": "خانه",
     "Enter the atlas →": "ورود به اطلس ←", "Try:": "بیازمایید:",
     "Part of the research project Dialects of Iran of The Iranian Heritage atlas. Every form is cited to its book and page; forms marked as OCR may still hold reading errors.":
-      "بخشی از پروژهٔ پژوهشی <a href=\"dialects.html\">گویش‌های ایران</a> در اطلس یادگار ایران. هر واژه با کتاب و صفحه‌اش آمده است؛ واژه‌هایی که با OCR خوانده شده‌اند ممکن است هنوز خطای خوانش داشته باشند.",
+      "بخشی از پروژهٔ پژوهشی <a href=\"dialects.html\">گویش‌های ایران</a> در اطلس یادگار ایران. هر واژه با کتاب و صفحه‌اش آمده است. همهٔ صفحه‌ها از روی تصویر اسکن‌شده خوانده شده‌اند؛ باز هم ممکن است خوانشی نادرست باشد، پس اگر خطایی دیدید به ما بگویید.",
     "Glossary of Iran's dialects — The Iranian Heritage": "واژه‌نامهٔ گویش‌های ایران — یادگار ایران",
-    "read from the page image": "خوانده از تصویر صفحه", "OCR, both spellings agree": "OCR، دو نوشتار هم‌خوان", "OCR corrected in review, to check": "خطای OCR در بازبینی درست شد، بررسی شود",
+    "read from the page image": "خوانده از تصویر صفحه", "OCR, both spellings agree": "OCR، دو نوشتار هم‌خوان", "OCR corrected in review, to check": "خطای OCR در بازبینی درست شد، بررسی شود", "corrected in review": "در بازبینی درست شد",
     "OCR, not yet checked": "OCR، هنوز بررسی نشده", "doubtful reading": "خوانش نامطمئن"
   };
   Object.assign(common, {
@@ -37,7 +37,7 @@ window.FA_PAGES = window.FA_PAGES || {};
       "هر دایره یک گویش است و اندازه‌اش شمار واژه‌هایش را نشان می‌دهد؛ نقطه‌های کوچک شهرهایی‌اند که ویکی‌پدیا آن گویش را در آن‌ها نام می‌برد. هر گویش را برای برگهٔ خودش بگشایید.",
     "Every meaning in the glossary. Narrow it by letter, theme or dialect, or switch to the table to compare dialects side by side.": "همهٔ معناهای واژه‌نامه. آن‌ها را بر پایهٔ حرف، دسته یا گویش تنگ‌تر کنید، یا به جدول بروید تا گویش‌ها را کنار هم بسنجید.",
     "By letter": "بر پایهٔ حرف", "By theme": "بر پایهٔ دسته", "By dialect": "بر پایهٔ گویش",
-    "The words come from printed dialect books. Most were read by text recognition, which makes mistakes, so every form carries one of these labels:": "واژه‌ها از کتاب‌های چاپی گویشی آمده‌اند. بیشترشان با بازشناسی نوشتار (OCR) خوانده شده‌اند که خطا دارد، پس هر واژه یکی از این برچسب‌ها را دارد:",
+    "The words come from printed dialect books. Every page was read from its scanned image, not by text recognition, and every form is cited to its book and page. A few forms carry a label:": "واژه‌ها از کتاب‌های چاپی گویشی آمده‌اند. همهٔ صفحه‌ها از روی تصویر اسکن‌شده خوانده شده‌اند، نه با بازشناسی خودکار نوشتار، و هر واژه با کتاب و صفحه‌اش آمده است. چند واژه برچسب دارند:",
     "More books are being read, and readings are checked a batch at a time. See the research project Dialects of Iran for the method, or Languages of Iran for the older written languages.":
       "کتاب‌های بیشتری در حال خوانده شدن‌اند و خوانش‌ها دسته به دسته بررسی می‌شوند. برای روش کار، پروژهٔ پژوهشی <a href=\"dialects.html\">گویش‌های ایران</a> و برای زبان‌های نوشتاری کهن‌تر، <a href=\"languages.html\">زبان‌های ایران</a> را ببینید."
   });
