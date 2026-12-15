@@ -27,7 +27,8 @@ function lift(hex) {
   return "#" + [R, G, B].map(v => Math.round((v + m) * 255).toString(16).padStart(2, "0")).join("");
 }
 const FA_ERA = vm.runInNewContext("(" + /var ERA = (\{[\s\S]*?\});/.exec(fs.readFileSync("js/i18n.js", "utf8"))[1] + ")");
-const ERAS = W.ERAS.map(e => ({ id: e.id, start: e.start, en: e.name, fa: FA_ERA[e.id] || "", c: lift(e.color) }));
+/* s: the era's span as the atlas writes it; n: how many atlas entries it holds (all, not only those in the frame) */
+const ERAS = W.ERAS.map(e => ({ id: e.id, start: e.start, en: e.name, fa: FA_ERA[e.id] || "", c: lift(e.color), s: e.span, n: W.EV.filter(v => v.e === e.id).length }));
 const EI = Object.fromEntries(ERAS.map((e, i) => [e.id, i]));
 
 const pts = W.EV.filter(v => v.lng > LNG0 && v.lng < LNG1 && v.lat > LAT0 && v.lat < LAT1 && v.e in EI)
