@@ -13,3 +13,8 @@ node_modules/
 
 # data fetched for our own analysis only (no right to republish): kept on this machine, never pushed
 /research/private-data/
+
+# large downloads, fetched again with tools/fetch-sources.sh (see each SOURCE.txt)
+/research/sources/kaikki/*.jsonl
+/research/sources/invisible-east/*.json
+/research/sources/iecor/*.zip

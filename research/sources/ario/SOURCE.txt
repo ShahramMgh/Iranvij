@@ -1,0 +1,1 @@
+ARIo — Achaemenid Royal Inscriptions online (Oracc), https://oracc.museum.upenn.edu/ario/ ; JSON from https://oracc.museum.upenn.edu/json/ario.zip, fetched 17 Dec 2026. Licence: CC BY-SA 3.0 (Oracc). Old Persian (with Elamite, Akkadian versions), lemmatised with glossaries.

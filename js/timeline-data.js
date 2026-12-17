@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"4c64d91","d":"2026-12-17","t":"Ignore research/private-data/: data kept for our own analysis only","b":"","i":[],"more":0,"p":[]},
 {"h":"6153805","d":"2026-12-17","t":"Sources: PARME parallel sentences in eight Iranian varieties (MIT), indexed by variety and county; SIGIRANIC candidates listed","b":"","i":[],"more":0,"p":[]},
 {"h":"daa066b","d":"2026-12-17","t":"Language pages, collapsible language chart, source form, and a timeline of updates","b":"","i":[],"more":0,"p":[]},
 {"h":"bc5fa87","d":"2026-12-17","t":"Language tree: labels and dots keep a readable size when zooming; sources: books only","b":"","i":[],"more":0,"p":[]},

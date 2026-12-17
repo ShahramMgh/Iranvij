@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Fetch again the large open datasets that are kept out of git (see .gitignore and each SOURCE.txt).
+# Usage: tools/fetch-sources.sh   (from the repository root; needs curl, gunzip, node)
+set -euo pipefail
+S=research/sources
+curl -sfL -o $S/iecor/iecor.zip https://codeload.github.com/lexibank/iecor/zip/refs/heads/master
+curl -sfL -o $S/invisible-east/IEDC.json "https://zenodo.org/api/records/20490171/files/IEDC_01.06.2026.json/content"
+# Wiktionary: the Iranian-language entries of the kaikki.org raw extract (about 2.5 GB compressed, streamed)
+curl -sfL https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz | gunzip | node -e '
+const fs=require("fs"),rl=require("readline").createInterface({input:process.stdin}),out={},n={};
+const IR=/^(fa|fa-cls|fa-ira|prs|tg|ps|ku|kmr|ckb|sdh|lki|hac|zza|diq|kiu|bal|bgp|bcc|os|glk|mzn|tly|ttt|jdt|tks|lrc|luz|bqi|haz|aiq|wbl|sgh|srh|yah|isk|sgl|mnj|ydg|yai|prc|oru|peo|ae|ave|pal|xpr|sog|xbc|kho|xco|xsc|xln|txh|jpr|vaf|gbz|zum|lrl|bsg|smy|nyq|iir-pro|ku-pro|ira-.*|xme-.*)$/;
+rl.on("line",l=>{if(l.indexOf("\"lang_code\"")<0)return;let d;try{d=JSON.parse(l)}catch(e){return}const c=d.lang_code;if(!IR.test(c))return;
+(out[c]=out[c]||fs.createWriteStream(process.argv[1]+"/"+c+".jsonl")).write(l+"\n");n[c]=(n[c]||0)+1});
+rl.on("close",()=>{Object.values(out).forEach(f=>f.end());fs.writeFileSync(process.argv[1]+"/counts.json",JSON.stringify(n,null,1))});' $S/kaikki
+echo done
