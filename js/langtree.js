@@ -93,7 +93,7 @@
   var hero = document.getElementById("ltHero");
   document.title = T.title + " — " + (fa ? "یادگار ایران" : "The Iranian Heritage");
   hero.innerHTML = '<p class="eyebrow"><a href="languages.html">' + (fa ? "زبان‌های ایران" : "Languages of Iran") + '</a></p>' +
-    '<h1 class="el-title">' + T.title + '<span>' + T.sub + '</span></h1><p class="el-lead">' + T.lead + '</p>' +
+    '<h1 class="el-title">' + T.title + '<span>' + T.sub + '</span></h1><p class="el-lead">' + T.lead + '</p><p class="el-lead"><a href="language-map.html' + (fa ? '?lang=fa' : '') + '">' + (fa ? "نقشهٔ زبان‌ها: جای فهرست‌های واژه ←" : "Map of the languages: where the word lists were recorded →") + '</a></p>' +
     '<div class="el-stats">' + [["language family", T.families], ["language", T.languages], ["dialect group", T.groups], ["dialect", T.dialects]].map(function (x) {
       return '<div class="el-stat"><b>' + num(cnt(x[0])) + '</b><span>' + x[1] + '</span></div>'; }).join("") + '</div>';
 
