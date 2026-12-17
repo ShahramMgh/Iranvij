@@ -1,0 +1,1 @@
+DEZD Dictionary Kirmancki (Zonê Ma), https://huggingface.co/datasets/Manidar/DEZD-Dictionary-Kirmancki , fetched 17 Dec 2026. Licence: CC BY 4.0. Zazaki (Kirmancki) dictionary with regional forms.

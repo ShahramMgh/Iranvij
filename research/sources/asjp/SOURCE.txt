@@ -1,0 +1,1 @@
+ASJP database (Wichmann et al.), CLDF, https://github.com/lexibank/asjp , fetched 17 Dec 2026. Licence: CC BY 4.0. 40-item lists incl. Sorkhei, Lasgerdi, Sangsari, Sari Mazandarani, Wakhi, Munji, Parachi.

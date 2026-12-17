@@ -18,3 +18,7 @@ node_modules/
 /research/sources/kaikki/*.jsonl
 /research/sources/invisible-east/*.json
 /research/sources/iecor/*.zip
+/research/sources/panlex/*.csv
+/research/sources/wowa/*.zip
+/research/sources/zaza-gorani/*.zip
+/research/sources/asjp/*.zip

@@ -1,0 +1,1 @@
+Zaza-Gorani corpus (Sina Ahmadi), https://github.com/sinaahmadi/ZazaGoraniCorpus , fetched 17 Dec 2026. Licence: CC BY-SA 4.0. Zazaki and Gorani texts, with Southern Kurdish (Feyli).

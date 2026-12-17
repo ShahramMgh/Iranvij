@@ -1,0 +1,1 @@
+BalDataset (Balochi), https://huggingface.co/datasets/shah-bakhsh/BalDataset , fetched 17 Dec 2026: the ASJP list, GATITOS lexicon, recommended prose and UD reference only (not the OCR images). Licence: each part keeps its source licence, see LICENSES.md.
