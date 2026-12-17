@@ -173,6 +173,46 @@ if os.path.exists(PI):
             if len(pick) >= 40: break
         data[tid]["sentences"] = {"src": "PARME", "n": meta["sentences"], "rows": pick}
 
+
+# ------------------------------------------------------------------ Tatoeba sentences, for varieties without PARME sentences
+TA = os.path.join(S, "tatoeba")
+ENG = os.path.join(TA, "eng_sentences.tsv.bz2")
+if os.path.exists(ENG):
+    import bz2
+    sent, links = {}, collections.defaultdict(lambda: {"eng": [], "pes": []})
+    for f in os.listdir(TA):
+        m = re.fullmatch(r"([a-z]{3})-(eng|pes)_links\.tsv", f)
+        if not m: continue
+        for l in open(os.path.join(TA, f), encoding="utf-8"):
+            a = l.rstrip("\n").split("\t")
+            if len(a) >= 2: links[(m.group(1), a[0])][m.group(2)].append(a[1])
+    need = {x for v in links.values() for x in v["eng"] + v["pes"]}
+    for l in bz2.open(ENG, "rt", encoding="utf-8"):
+        a = l.rstrip("\n").split("\t")
+        if a[0] in need: sent[a[0]] = a[2]
+    for l in open(os.path.join(TA, "pes_sentences.tsv"), encoding="utf-8"):
+        a = l.rstrip("\n").split("\t")
+        if len(a) >= 3 and a[0] in need: sent[a[0]] = a[2]
+    for f in sorted(os.listdir(TA)):
+        m = re.fullmatch(r"([a-z]{3})_sentences\.tsv", f)
+        if not m or m.group(1) in ("pes", "pal"): continue
+        iso = m.group(1); ids = match(None, {"diq": "zza", "kiu": "zza"}.get(iso, iso)) or match(None, iso)
+        if not ids: continue
+        rows = []
+        for l in open(os.path.join(TA, f), encoding="utf-8"):
+            a = l.rstrip("\n").split("\t")
+            if len(a) < 3: continue
+            lk = links.get((iso, a[0]))
+            en = next((sent[x] for x in (lk or {}).get("eng", []) if x in sent), "")
+            if not en or not (3 <= len(a[2].split()) <= 14): continue
+            pe = next((sent[x] for x in lk.get("pes", []) if x in sent), "")
+            rows.append([a[2], pe, en, "Tatoeba", "#" + a[0]])
+        random.Random(iso).shuffle(rows)
+        for i in ids:
+            if (data[i].get("sentences") or {}).get("src") == "PARME" or not rows: continue
+            old = (data[i].get("sentences") or {}).get("rows", [])
+            data[i]["sentences"] = {"src": "Tatoeba", "n": len(rows) + len(old), "rows": (old + rows)[:40]}
+
 # ------------------------------------------------------------------ write
 os.makedirs(OUT, exist_ok=True)
 for f in os.listdir(OUT):

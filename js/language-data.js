@@ -15,7 +15,7 @@
     iecor: "IE-CoR (پایگاه هم‌ریشه‌های هندواروپایی، مؤسسهٔ ماکس پلانک، CC BY 4.0)", asjp: "ASJP (فهرست‌های ۴۰ واژه‌ای، CC BY 4.0) — خوانش به خط آوانگاری ساده",
     parme: "PARME (احمدی و همکاران ۲۰۲۵، پروانهٔ MIT) — جمله‌های انگلیسی که گویشوران به گویش خود برگردانده‌اند",
     mapSrc: "جای هر فهرست همان است که گردآورندگانش نوشته‌اند؛ برخی تنها نشانی تقریبی یک شهر یا منطقه‌اند.",
-    county: "شهرستان"
+    county: "شهرستان", tatoeba: "Tatoeba (پروانهٔ CC BY 2.0 FR) — جمله‌هایی که کاربران با ترجمه افزوده‌اند"
   } : {
     words: "Basic words", sents: "Example sentences", map: "Where it was recorded", list: "List", meaning: "Meaning", word: "Word", say: "Pronunciation",
     same: "same origin as the Persian word", diff: "a different origin from the Persian word", loan: "loanword", filter: "Search a meaning or a word…", more: "All the words",
@@ -24,7 +24,7 @@
     iecor: "IE-CoR (Indo-European Cognate Relationships, Max Planck Institute, CC BY 4.0)", asjp: "ASJP (40-word lists, CC BY 4.0) — pronunciation in a simplified phonetic spelling",
     parme: "PARME (Ahmadi et al. 2025, MIT licence) — English sentences translated by speakers into their own dialect",
     mapSrc: "Each list is placed where its compilers placed it; some points only mark a town or a region roughly.",
-    county: "county"
+    county: "county", tatoeba: "Tatoeba (CC BY 2.0 FR) — sentences added by its users, with translations"
   };
   var sec = function (h, body, cls) { return '<section class="lg-sec ' + (cls || "") + '"><h2>' + h + '</h2>' + body + '</section>'; };
   var put = function (el, html, tries) {
@@ -82,11 +82,11 @@
     var S = d.sentences; if (!S || !S.rows.length) return;
     var n = 8;
     function draw() {
-      var body = '<p class="ld-lead">' + T.sentsN(S.n, "PARME") + '</p><ol class="ld-sents">' + S.rows.slice(0, n).map(function (r) {
-        return '<li><p class="ld-s" dir="auto">' + esc(r[0]) + '</p>' + (fa ? '<p class="ld-t" dir="rtl">' + esc(r[1]) + '</p><p class="ld-t2" dir="ltr">' + esc(r[2]) + '</p>'
-          : '<p class="ld-t" dir="ltr">' + esc(r[2]) + '</p><p class="ld-t2" dir="rtl" lang="fa">' + esc(r[1]) + '</p>') +
-          '<span class="ld-where">' + esc([r[3], r[4]].filter(Boolean).join(" · ")) + '</span></li>';
-      }).join("") + '</ol>' + (n < S.rows.length ? '<button class="ld-more" id="ldMoreS" type="button">' + T.moreS + '</button>' : '') + '<p class="ld-src">' + T.parme + '</p>';
+      var body = '<p class="ld-lead">' + T.sentsN(S.n, S.src) + '</p><ol class="ld-sents">' + S.rows.slice(0, n).map(function (r) {
+        return '<li><p class="ld-s" dir="auto">' + esc(r[0]) + '</p>' + (fa && r[1] ? '<p class="ld-t" dir="rtl">' + esc(r[1]) + '</p><p class="ld-t2" dir="ltr">' + esc(r[2]) + '</p>'
+          : '<p class="ld-t" dir="ltr">' + esc(r[2]) + '</p>' + (r[1] ? '<p class="ld-t2" dir="rtl" lang="fa">' + esc(r[1]) + '</p>' : '')) +
+          (r[3] === "Tatoeba" ? '<a class="ld-where" href="https://tatoeba.org/en/sentences/show/' + esc(r[4].slice(1)) + '" target="_blank" rel="noopener">Tatoeba ' + esc(r[4]) + '</a>' : '<span class="ld-where">' + esc([r[3], r[4]].filter(Boolean).join(" · ")) + '</span>') + '</li>';
+      }).join("") + '</ol>' + (n < S.rows.length ? '<button class="ld-more" id="ldMoreS" type="button">' + T.moreS + '</button>' : '') + '<p class="ld-src">' + (S.src === "Tatoeba" ? T.tatoeba : T.parme) + '</p>';
       put("lgSents", sec(T.sents, body));
       setTimeout(function () { var b = document.getElementById("ldMoreS"); if (b) b.onclick = function () { n += 8; draw(); }; }, 60);
     }
