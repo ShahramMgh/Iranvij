@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"8eb0dc3","d":"2026-12-17","t":"Sources: WOWA annotations, ASJP, Zaza-Gorani corpus, DEZD Zazaki dictionary, BalDataset lexicons, Tatoeba and PanLex for the Iranian languages","b":"","i":[],"more":0,"p":[]},
 {"h":"dab5174","d":"2026-12-17","t":"Sources: Old and Middle Iranian open data (ARIo, IE-CoR, ŠKZ alignment, Invisible East, Khotanese BL records, UD Avestan, ParsiPy) and the Iranian entries of Wiktionary; large files fetched by tools/fetch-sources.sh","b":"","i":[],"more":0,"p":[]},
 {"h":"4c64d91","d":"2026-12-17","t":"Ignore research/private-data/: data kept for our own analysis only","b":"","i":[],"more":0,"p":[]},
 {"h":"6153805","d":"2026-12-17","t":"Sources: PARME parallel sentences in eight Iranian varieties (MIT), indexed by variety and county; SIGIRANIC candidates listed","b":"","i":[],"more":0,"p":[]},

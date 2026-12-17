@@ -1,0 +1,1 @@
+sigiranic/underserved-translation-lexicons (Hugging Face), Gilaki and Mazandarani files only, fetched 17 Dec 2026. Licence: CC BY-SA 4.0.
