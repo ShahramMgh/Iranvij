@@ -40,6 +40,29 @@
     if (!d) return;
     words(d, M); sents(d); map(d);
   }).catch(function () {});
+  grammar();
+
+  // ---------------------------------------------------------------- word order, measured in a treebank (data/study/word-order.json, tools/ud-grammar.py)
+  function grammar() {
+    fetch("data/study/word-order.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (W) {
+      if (!W) return;
+      var me = W.banks.filter(function (b) { return b.link === id; })[0]; if (!me) return;
+      var G = fa ? { h: "ترتیب واژه‌ها", p: function (n, s) { return "اندازه‌گیری‌شده در " + num(s) + " جملهٔ «" + n + "» در درخت‌بانک‌های Universal Dependencies، کنار زبان‌های ایرانی دیگر. هر عدد درصد نمونه‌هاست؛ شمار نمونه‌ها در پرانتز."; },
+          obj_before: "مفعول پیش از فعل", subj_before: "نهاد پیش از فعل", adp_before: "حرف اضافه پیش از اسم", adj_after: "صفت پس از اسم", poss_after: "وابستهٔ اسمی پس از اسم",
+          lang: "زبان", src: "داده‌ها: درخت‌بانک‌های Universal Dependencies (CC BY-SA 4.0). نمونه‌های کمتر از ۲۰ نشان داده نشده‌اند (—)." }
+        : { h: "Word order", p: function (n, s) { return "Measured in " + num(s) + " sentences of “" + n + "” in the Universal Dependencies treebanks, beside the other Iranian languages. Each figure is a percentage of the cases; the number of cases is in brackets."; },
+          obj_before: "object before verb", subj_before: "subject before verb", adp_before: "adposition before noun", adj_after: "adjective after noun", poss_after: "noun modifier after noun",
+          lang: "Language", src: "Data: Universal Dependencies treebanks (CC BY-SA 4.0). Fewer than 20 cases are not shown (—)." };
+      var K = ["obj_before", "subj_before", "adp_before", "adj_after", "poss_after"];
+      var cell = function (v) { return v[0] == null ? '<td class="wo-na">—</td>' : '<td><span class="wo-b" style="--v:' + v[0] + '%"></span>' + num(v[0]) + (fa ? "٪" : "%") + ' <i>(' + num(v[1]) + ')</i></td>'; };
+      var body = '<p class="ld-lead">' + G.p(me.name, me.sentences) + '</p><div class="wo-w"><table class="wo"><thead><tr><th>' + G.lang + '</th>' + K.map(function (k) { return '<th>' + G[k] + '</th>'; }).join("") + '</tr></thead><tbody>' +
+        W.banks.map(function (b) {
+          var u = /\.html$/.test(b.link) ? b.link : "language.html?v=" + b.link;
+          return '<tr' + (b === me ? ' class="is-me"' : '') + '><th><a href="' + u + (fa ? (u.indexOf("?") < 0 ? "?" : "&") + "lang=fa" : "") + '">' + esc(b.name) + '</a></th>' + K.map(function (k) { return cell(b.m[k]); }).join("") + '</tr>';
+        }).join("") + '</tbody></table></div><p class="ld-src">' + G.src + '</p>';
+      put("lgGram", sec(G.h, body));
+    }).catch(function () {});
+  }
 
   // ---------------------------------------------------------------- basic words
   function words(d, M) {

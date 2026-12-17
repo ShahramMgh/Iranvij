@@ -109,10 +109,13 @@
 
   main.innerHTML = '<div class="lg-grid"><div class="lg-col">' +
     sec(T.where, crumbs) + sec(T.about, about, "lg-about") + sec(T.inside + (size ? ' <i>' + num(kids[id].length) + '</i>' : ''), inside) +
-    '<div id="lgListen"></div><div id="lgWords"></div><div id="lgSents"></div><div id="lgGloss"></div>' + '</div><aside class="lg-side">' + '<div id="lgMap"></div>' +
+    '<div id="lgListen"></div><div id="lgWords"></div><div id="lgSents"></div><div id="lgGram"></div><div id="lgGloss"></div>' + '</div><aside class="lg-side">' + '<div id="lgMap"></div>' +
     sec(T.names, names.length ? '<p class="lg-names">' + names.map(function (s) { return '<span dir="auto">' + esc(s) + '</span>'; }).join("") + '</p>' : "") +
     sec(T.related, rel.length ? '<ul class="lg-rel">' + rel.join("") + '</ul>' : "") +
     sec(T.read, '<ul class="lg-read">' + reads.join("") + '</ul>') + '</aside></div>' + pn;
+
+  // recordings of this variety (js/listen.js)
+  if (window.HV_LISTEN_MINI) window.HV_LISTEN_MINI(document.getElementById("lgListen"), id, fa ? "بشنوید" : "Listen");
 
   // glossary dialects placed under this variety or one of its branches
   fetch("research/sources/glossary-tree.tsv").then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {

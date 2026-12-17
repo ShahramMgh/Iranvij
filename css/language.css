@@ -61,3 +61,13 @@
 .ld-t2{margin:.1rem 0 0;font:400 .85rem/1.5 var(--ui);color:var(--muted)}
 .ld-where{display:block;margin-top:.35rem;font:500 .72rem/1.3 var(--ui);color:var(--turq)}
 .ld-map{height:16rem;border-radius:var(--r-sm);overflow:hidden;border:1px solid var(--rule)}
+.wo-w{overflow-x:auto}
+.wo{border-collapse:collapse;width:100%;font:400 .82rem/1.3 var(--ui)}
+.wo th{font-weight:600;text-align:start;padding:.4rem .5rem;border-bottom:1px solid var(--rule);vertical-align:bottom}
+.wo thead th{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.wo tbody th a{color:var(--lapis)}
+.wo td{padding:.4rem .5rem;border-bottom:1px dashed var(--rule);white-space:nowrap;position:relative}
+.wo td i{font-style:normal;color:var(--muted);font-size:.7rem}
+.wo-b{display:block;height:.25rem;width:var(--v);background:var(--turq);border-radius:2px;margin-bottom:.2rem;max-width:4rem}
+.wo tr.is-me{background:color-mix(in srgb,var(--gold) 18%,transparent)}
+.wo-na{color:var(--muted)}
