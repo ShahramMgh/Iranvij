@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"e221a95","d":"2026-12-17","t":"Language pages: word order measured in the Universal Dependencies treebanks of eight Iranian languages, side by side","b":"","i":[],"more":0,"p":[]},
 {"h":"f32d70d","d":"2026-12-17","t":"Atlas people pages: links to their languages in the language tree","b":"","i":[],"more":0,"p":[]},
 {"h":"6667a19","d":"2026-12-17","t":"Language pages: Tatoeba sentences with English (and Persian where given) for seven more languages","b":"","i":[],"more":0,"p":[]},
 {"h":"4b9385f","d":"2026-12-17","t":"Glossary: each basic meaning also shown in 26 Iranian languages old and new from IE-CoR, with shared-origin marks","b":"","i":[],"more":0,"p":[]},

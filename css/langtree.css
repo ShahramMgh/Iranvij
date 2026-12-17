@@ -109,3 +109,22 @@
 .lt-t:hover{fill:var(--lapis)}
 .lt-i-page{margin:.8rem 0 0}.lt-i-page .cta{font-size:.85rem;padding:.45rem .8rem}
 a.lt-n{color:inherit;text-decoration:none}a.lt-n:hover{color:var(--lapis);text-decoration:underline}
+/* three ages chart on languages.html (js/lang-ages.js) */
+.ag-box{margin:2rem auto}
+.ag-box h2{margin:0 0 .4rem;font:600 1.4rem/1.3 var(--title)}
+.ag-p{max-width:52rem;color:var(--muted);font:400 .95rem/1.6 var(--read);margin:0 0 1rem}
+.ag-cols{display:grid;grid-template-columns:1fr 1fr 2.4fr;gap:.9rem;align-items:start}
+@media (max-width:980px){.ag-cols{grid-template-columns:1fr}}
+.ag-age{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:.9rem;border-top:4px solid var(--lapis)}
+.ag-age:nth-child(2){border-top-color:var(--turq)}.ag-age:nth-child(3){border-top-color:var(--gold)}
+.ag-age h3{margin:0 0 .6rem;font:600 1.15rem/1.2 var(--title)}
+.ag-g{margin:.4rem 0 .7rem}.ag-g .ag-g{margin-inline-start:.7rem;padding-inline-start:.6rem;border-inline-start:2px solid var(--rule)}
+.ag-g h4{margin:0 0 .35rem;font:600 .72rem/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ag-items{display:flex;flex-wrap:wrap;gap:.3rem}
+.ag-i{display:inline-flex;flex-wrap:wrap;gap:.2rem;align-items:center}
+.ag-c{display:inline-block;padding:.22rem .55rem;border-radius:999px;background:var(--surface2);border:1px solid var(--rule);font:500 .82rem/1.3 var(--ui);color:var(--ink);text-decoration:none}
+a.ag-c:hover{border-color:var(--turq);color:var(--turq)}
+.ag-c.is-x{font-style:italic;color:var(--muted)}
+.ag-c.is-s{font-size:.72rem;padding:.12rem .45rem;background:transparent}
+.ag-k{display:inline-flex;flex-wrap:wrap;gap:.2rem}
+.ag-src{margin:.8rem 0 0;font:400 .78rem/1.5 var(--ui);color:var(--muted)}
