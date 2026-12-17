@@ -1,0 +1,1 @@
+Universal Dependencies treebanks of Iranian dialects (github.com/UniversalDependencies/UD_*: Northern Kurdish-Bezeyni, Central Kurdish-Mukri, Southern Kurdish-Garrusi, Northern Luri-Khorramabadi, Balochi-Kessah, Gilaki-GileDaar, Zazaki-ZSD), dev branch, fetched 17 Dec 2026. Licence: CC BY-SA 4.0 (each LICENSE.txt).

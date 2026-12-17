@@ -17,4 +17,7 @@ curl -sL "https://huggingface.co/datasets/lbourdois/panlex/resolve/main/panlex.c
 curl -sfL -o $S/wowa/wowa__annotations.zip https://fd-repo.uni-bamberg.de/api/records/gyws0-g4218/files/wowa__annotations.zip/content
 curl -sfL -o $S/asjp/asjp.zip https://codeload.github.com/lexibank/asjp/zip/HEAD
 curl -sfL -o $S/zaza-gorani/ZazaGoraniCorpus.zip https://codeload.github.com/sinaahmadi/ZazaGoraniCorpus/zip/HEAD
+curl -sfL -o $S/hindukush/hindukush.zip https://codeload.github.com/cldf-datasets/liljegrenhindukush/zip/HEAD
+curl -sfL -o $S/ali-borealis/CB-Feyzollah-Taheri-raw.mp3 https://borealisdata.ca/api/access/datafile/133707
+curl -sfL -o $S/ali-borealis/Khuzestan-Bahman-Alaeddin-Shaw-Chardah.mp3 https://borealisdata.ca/api/access/datafile/142424
 echo done

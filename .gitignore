@@ -22,3 +22,5 @@ node_modules/
 /research/sources/wowa/*.zip
 /research/sources/zaza-gorani/*.zip
 /research/sources/asjp/*.zip
+/research/sources/hindukush/*.zip
+/research/sources/**/*.mp3

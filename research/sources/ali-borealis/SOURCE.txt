@@ -1,0 +1,5 @@
+Atlas of the Languages of Iran (ALI) datasets on Borealis, fetched 17 Dec 2026. Licence: CC BY 4.0.
+- Chahar Mahal va Bakhtiari linguistic data, doi:10.5683/SP2/FVLDLZ (open table and recording; the versions with researcher notes and the permission forms are restricted)
+- Khuzestan Province linguistic data, doi:10.5683/SP2/MHNFSE (recording)
+- ALI questionnaire, EN and FA, with instructions, doi:10.5683/SP2/SDJ5N4
+- Hamadan Province data, doi:10.5683/SP3/VJOSUY: restricted, request access from the ALI team
