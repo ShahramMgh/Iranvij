@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"6fb29fb","d":"2026-12-17","t":"Research: shared words, the share of basic vocabulary of the same origin among 27 Iranian languages, from IE-CoR","b":"","i":[],"more":0,"p":[{"u":"study-shared-words.html","t":"Shared words: how close the Iranian languages are","tf":""}]},
 {"h":"8cc4df5","d":"2026-12-17","t":"Language tree: link to the map of the languages","b":"","i":[],"more":0,"p":[]},
 {"h":"e70ee2e","d":"2026-12-17","t":"Map of the languages: every place a word list was recorded, coloured by branch, each point leading to its variety's page","b":"","i":[],"more":0,"p":[{"u":"language-map.html","t":"Map of the languages","tf":""}]},
 {"h":"3ce9470","d":"2026-12-17","t":"Inscription readers: 140 Old Persian royal inscriptions word by word (ARIo), and Shapur's trilingual inscription at the Kaʿba-ye Zardosht with aligned Greek, Parthian and Middle Persian","b":"","i":[],"more":0,"p":[{"u":"readers.html","t":"Inscription readers","tf":""}]},
