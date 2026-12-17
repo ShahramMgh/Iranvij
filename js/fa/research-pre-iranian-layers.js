@@ -693,7 +693,11 @@ Object.assign(window.FA_PAGES["research"], {
 "Dialects of Iran": "گویش‌های ایران",
 "The words of Iran's local dialects, read by computer from about seventy dialect books and compared across regions: a library of the books, a map of distances between dialects, the sound boundaries between them, the old words they keep and the loanwords they took.": "واژه‌های گویش‌های بومی ایران، خوانده با رایانه از نزدیک به هفتاد کتاب گویشی و سنجیده میان سرزمین‌ها: کتابخانه‌ای از کتاب‌ها، نقشهٔ فاصلهٔ گویش‌ها، مرزهای آوایی میانشان، واژه‌های کهنی که نگه داشته‌اند و وام‌واژه‌هایی که گرفته‌اند.",
 "Started December 2026 · last update 10 Dec 2026": "آغاز آذر ۱۴۰۵ · آخرین به‌روزرسانی ۱۹ آذر ۱۴۰۵",
-"Ongoing · set-up": "در جریان · راه‌اندازی"
+"Ongoing · set-up": "در جریان · راه‌اندازی",
+"Finished · first result": "پایان‌یافته · نخستین یافته",
+"Shared words": "واژه‌های هم‌ریشه",
+"How close are the Iranian languages? For 170 basic meanings, the share of words of the same origin between every pair of 27 Iranian languages, ancient and modern, from the IE-CoR cognate database.": "زبان‌های ایرانی چه اندازه به هم نزدیک‌اند؟ برای ۱۷۰ معنای پایه، درصد واژه‌های هم‌ریشه میان هر دو زبان از ۲۷ زبان ایرانی کهن و امروزی، از پایگاه هم‌ریشه‌های IE-CoR.",
+"December 2026": "آذر ۱۴۰۵"
 });
 window.FA_PAGES["dialects"] = {
 "Next": "بعدی",
