@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"2f05b9b","d":"2026-12-17","t":"Language pages: basic words (IE-CoR, ASJP) with shared-origin marks, PARME example sentences, and a map of where each list was recorded","b":"","i":[],"more":0,"p":[]},
 {"h":"275ac3b","d":"2026-12-17","t":"Audio of Iranian varieties: tools/fetch-audio.sh (DOLMA speech, Hawrami, Zazaki, CORDI, WOWA), kept out of git","b":"","i":[],"more":0,"p":[]},
 {"h":"907782f","d":"2026-12-17","t":"Sources: Pamir corpora (Shughni, Bartangi, Wakhi), LSI and Northern Pakistan wordlists, IMTVault, Hawrami in context, Kurdish dialect mapping, UniMorph; catalogue with the GitHub results","b":"","i":[],"more":0,"p":[]},
 {"h":"75ffaa1","d":"2026-12-17","t":"Sources: catalogue of 2,853 open datasets for Iranian languages (GitHub, Hugging Face, Kaggle, academic archives, the web)","b":"","i":[],"more":0,"p":[]},
