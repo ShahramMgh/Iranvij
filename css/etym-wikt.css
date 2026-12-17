@@ -17,3 +17,13 @@
 .ew-bars i{display:block;height:.7rem;border-radius:999px;background:var(--ochre)}
 .ew-bars li.is-ir i{background:var(--turq)}
 .ew-bars b{font-weight:600;text-align:end}
+/* glossary-word.html: the meaning in the IE-CoR languages (js/gloss-iecor.js) */
+.gi-sec{margin:1.6rem 0}.gi-sec h2{margin:0 0 .3rem}.gi-sec>p{color:var(--muted);font-size:.9rem;max-width:50rem}
+.gi-list{list-style:none;margin:.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:6px}
+.gi-list li{display:flex;flex-direction:column;gap:.1rem;padding:.5rem .7rem .5rem 1.5rem;position:relative;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface)}
+.lang-fa .gi-list li{padding:.5rem 1.5rem .5rem .7rem}
+.gi-dot{position:absolute;inset-inline-start:.6rem;top:.85rem;width:.5rem;height:.5rem;border-radius:50%}
+.gi-dot.is-same{background:var(--turq)}.gi-dot.is-diff{background:var(--ochre)}
+.gi-list b{font:600 1rem/1.3 var(--read)}.gi-list em{font:400 .78rem/1.3 var(--read);color:var(--muted)}
+.gi-l{font:500 .74rem/1.3 var(--ui);color:var(--muted)}.gi-l a{color:var(--lapis)}
+.gi-src{font-size:.78rem!important}
