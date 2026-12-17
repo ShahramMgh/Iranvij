@@ -44,7 +44,7 @@ window.FA_PAGES = window.FA_PAGES || {};
   });
   window.FA_PAGES["glossary-dialect"] = Object.assign({}, common, {
     "Words": "واژه‌ها", "Every word of this dialect in the glossary, by Persian meaning. A number shows how many dialects share the meaning; the dot shows how the word was read.":
-      "همهٔ واژه‌های این گویش در واژه‌نامه، بر پایهٔ معنای فارسی. عدد نشان می‌دهد چند گویش این معنا را دارند و نقطه نشان می‌دهد واژه چگونه خوانده شده است."
+      "همهٔ واژه‌های این گویش در واژه‌نامه، بر پایهٔ معنای پارسی. عدد نشان می‌دهد چند گویش این معنا را دارند و نقطه نشان می‌دهد واژه چگونه خوانده شده است."
   });
   window.FA_PAGES["glossary-word"] = Object.assign({}, common, {
     "Look up another word": "واژهٔ دیگری بجویید", "Comments": "دیدگاه‌ها",

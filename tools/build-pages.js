@@ -85,10 +85,10 @@ function entry(v0, fa) {
 }
 const T = {
   en: { site: "IranVij — The Iranian Heritage", open: "Open in the interactive atlas", refs: "Sources", related: "Related entries",
-        all: "All entries", period: "Period", where: "Where", when: "When", kingdom: "Kingdom", other: "فارسی", note: "" },
+        all: "All entries", period: "Period", where: "Where", when: "When", kingdom: "Kingdom", other: "پارسی", note: "" },
   fa: { site: "یادگار ایران", open: "گشودن در اطلس میان‌کنشی", refs: "سرچشمه‌ها", related: "مدخل‌های پیوسته",
         all: "همهٔ مدخل‌ها", period: "روزگار", where: "کجا", when: "کی", kingdom: "پادشاهی", other: "English",
-        note: "متن فارسی این مدخل هنوز آماده نیست؛ متن انگلیسی آمده است." }
+        note: "متن پارسی این مدخل هنوز آماده نیست؛ متن انگلیسی آمده است." }
 };
 function shell(o) {
   const fa = o.fa, L = fa ? T.fa : T.en;

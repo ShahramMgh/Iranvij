@@ -67,6 +67,9 @@ function docLines(html) {
     const a = node(s), b = node(t), f = { is_genetic_parent_to: "p", is_contact_parent_to: "c", is_ethnic_parent_to: "e" }[l.verb];
     if (f && b[f].indexOf(a.id) < 0) b[f].push(a.id);
   });
+  // the site writes «پارسی» for the Persian language; the atlas's «فارسی …» names stay findable as other names
+  const parsi = t => (t || "").replace(/فارسی/g, "پارسی");
+  ids.forEach(i => { const n = N[i]; if (/فارسی/.test(n.fa || "")) { n.altFa = (n.altFa || []).concat(n.fa); n.fa = parsi(n.fa); } if (n.altFa) n.altFa = n.altFa.concat(n.altFa.filter(a => /فارسی/.test(a)).map(parsi)).filter((a, k, A) => A.indexOf(a) === k); });
   const list = ids.map(i => N[i]).sort((a, b) => a.o - b.o || a.en.localeCompare(b.en));
   list.forEach(n => { delete n.o; ["p", "c", "e", "alt", "altFa"].forEach(k => { if (!n[k].length) delete n[k]; }); ["glotto", "iso"].forEach(k => { if (!n[k]) delete n[k]; }); });
   const short = new Set(), dup = list.filter(n => short.has(n.id) || !short.add(n.id));

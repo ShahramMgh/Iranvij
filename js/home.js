@@ -9,9 +9,9 @@
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var num = function (n) { return fa ? n.toLocaleString("fa-IR") : n.toLocaleString("en-GB"); };
   var day = function (d) { return new Date(d + "T12:00:00").toLocaleDateString(fa ? "fa-IR" : "en-GB", { year: "numeric", month: "long", day: "numeric" }); };
-  var K = fa ? { added: "افزوده", edited: "ویرایش", verified: "سنجیده و درست‌شده", translated: "برگردان فارسی" }
+  var K = fa ? { added: "افزوده", edited: "ویرایش", verified: "سنجیده و درست‌شده", translated: "برگردان پارسی" }
              : { added: "added", edited: "edited", verified: "checked and corrected", translated: "translated" };
-  var SUM = fa ? function (k, n) { return num(n) + " برگه " + { added: "افزوده شد", edited: "ویرایش شد", verified: "سنجیده و درست شد", translated: "به فارسی برگردانده شد" }[k]; }
+  var SUM = fa ? function (k, n) { return num(n) + " برگه " + { added: "افزوده شد", edited: "ویرایش شد", verified: "سنجیده و درست شد", translated: "به پارسی برگردانده شد" }[k]; }
                : function (k, n) { return num(n) + (n === 1 ? " page " : " pages ") + K[k]; };
   var SHOW = 6;
 

@@ -10,12 +10,12 @@
   var pick = function (a, salt) { return a && a.length ? a[(day * 7 + salt) % a.length] : null; };
   var go = fa ? " ←" : " →";
   var LANG = { "Indo-European": "هندواروپایی", "Avestan": "اوستایی", "Old Persian": "پارسی باستان", "Avestan / Old Persian": "اوستایی / پارسی باستان",
-    "Avestan / Sanskrit": "اوستایی / سنسکریت", "Pahlavi": "پهلوی", "Persian": "فارسی", "Sanskrit": "سنسکریت", "Sogdian": "سغدی", "Iranian": "ایرانی", "Old Iranian": "ایرانی باستان" };
+    "Avestan / Sanskrit": "اوستایی / سنسکریت", "Pahlavi": "پهلوی", "Persian": "پارسی", "Sanskrit": "سنسکریت", "Sogdian": "سغدی", "Iranian": "ایرانی", "Old Iranian": "ایرانی باستان" };
   var KING = { "Ariaramnes": "آریارمنه", "Arsames": "آرشام", "Artaxerxes I": "اردشیر یکم", "Artaxerxes II": "اردشیر دوم", "Darius I": "داریوش یکم", "Xerxes I": "خشایارشا" };
   var PLACE = { "Bisutun": "بیستون", "Ecbatana": "هگمتانه", "Elvend": "الوند", "Naqsh-I Rustam": "نقش رستم", "Persepolis": "تخت جمشید", "Persia": "پارس", "Suez": "سوئز", "Susa": "شوش" };
   var T = fa ? { atlas: "از اطلس", atlasGo: "رفتن به اطلس", lang: "زبان روز", langGo: "برگهٔ این زبان", langAll: "درخت زبان‌ها", etym: "ریشهٔ روز", etymGo: "راه کامل این واژه",
       ins: "از سنگ‌نبشته‌ها", insGo: "خواندن همهٔ سنگ‌نبشته", bel: "باوری از ایران", belGo: "خواندن دربارهٔ این باور", sh: "واژه‌های هم‌ریشه", shGo: "سنجش همهٔ زبان‌ها",
-      shTxt: function (n, p) { return n + " و فارسی در <b>" + num(p) + "٪</b> از معناهای پایه واژه‌ای هم‌ریشه دارند."; }, old: "زبان کهن" }
+      shTxt: function (n, p) { return n + " و پارسی در <b>" + num(p) + "٪</b> از معناهای پایه واژه‌ای هم‌ریشه دارند."; }, old: "زبان کهن" }
     : { atlas: "From the atlas", atlasGo: "Open in the atlas", lang: "Language of the day", langGo: "This language’s page", langAll: "Language tree", etym: "Word origin of the day", etymGo: "The whole path of this word",
       ins: "From the inscriptions", insGo: "Read the whole inscription", bel: "A belief of Iran", belGo: "Read about this belief", sh: "Shared words", shGo: "Compare all the languages",
       shTxt: function (n, p) { return n + " and Persian use words of the same origin for <b>" + num(p, 1) + "%</b> of basic meanings."; }, old: "ancient language" };

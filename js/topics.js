@@ -205,13 +205,13 @@ window.TOPICS=[
        "Written in a Persian deliberately sparing of Arabic words, the Shahnameh helped fix the New Persian language and kept the memory of pre-Islamic Iran at the centre of Iranian identity. Kings commissioned splendid illustrated copies, such as the Shahnameh of Shah Tahmasp, and storytellers still perform it in teahouses.[1]"],
  refs:[W("Shahnameh"),W("Ferdowsi")]},
 
-{id:"persianlanguage",kind:"theme",name:"The Persian language",fa:"زبان فارسی",sub:"From Darius's cuneiform to Hafez",
+{id:"persianlanguage",kind:"theme",name:"The Persian language",fa:"زبان پارسی",sub:"From Darius's cuneiform to Hafez",
  kw:"Persian language|Old Persian|Middle Persian|New Persian|Pahlavi script|\\bDari\\b|Rudaki|Farsi",color:"#1F4E79",
  facts:[["Old Persian","Achaemenid royal inscriptions, 6th–4th c. BCE"],["Middle Persian","language of the Sasanian state and Zoroastrian books"],["New Persian","from the 9th century, in Arabic script"],["Today","Iran, Afghanistan (Dari), Tajikistan (Tajik)"]],
  img:{file:"Reza Abbasi Museum (Calligraphy of Mir Emad Hassani) (6223578423).jpg",credit:"Nastaliq calligraphy by Mir Emad, Reza Abbasi Museum, Tehran"},
  body:["Persian has been written for two and a half thousand years. Old Persian survives in the cuneiform inscriptions of Darius I and his successors, above all at Bisotun. Its descendant, Middle Persian, was the language of the Sasanian court and of the Zoroastrian translations of the scriptures, their commentaries and religious books, written in the Pahlavi scripts.[1,2,3]",
        "After the Arab conquest Persian re-emerged in the 9th and 10th centuries as New Persian, written in an adapted Arabic alphabet. Under the Samanids of Bukhara poets such as Rudaki made it a language of high literature, and Ferdowsi's Shahnameh gave it its epic.[1]",
-       "For centuries Persian was the language of culture and government from Ottoman Anatolia to Mughal India and Central Asia — the tongue of Rumi, Saadi and Hafez. Today it is spoken as Farsi in Iran, Dari in Afghanistan and Tajik in Tajikistan.[1]"],
+       "For centuries Persian was the language of culture and government from Ottoman Anatolia to Mughal India and Central Asia — the tongue of Rumi, Saadi and Hafez. Today it is spoken as Parsi in Iran, Dari in Afghanistan and Tajik in Tajikistan.[1]"],
  refs:[W("Persian language"),W("Old Persian"),W("Middle Persian")]},
 
 /* ---------------- Inscriptions ---------------- */

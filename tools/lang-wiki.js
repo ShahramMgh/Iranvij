@@ -157,6 +157,9 @@ function parseNav(t) {
   const w = {}; Object.entries(W).forEach(([id, x]) => { w[id] = facts(x.q); w[id].by = x.by; });
   const q2n = {}; Object.entries(W).forEach(([id, x]) => { q2n[x.q] = id; });
   items.forEach(i => { const r = t2q[i.t]; if (r) { i.q = r.q; if (q2n[r.q]) i.n = q2n[r.q]; const f = facts(r.q); if (f.en) i.en = f.en; if (f.l) i.l = f.l; } if (!i.t) delete i.t; if (!i.kids.length) delete i.kids; });
+  // the navbox's labels in the site's wording, «پارسی» for the Persian language (titles of the articles, in t, stay as they are)
+  const parsi = g => { (function w(is) { (is || []).forEach(i => { i.fa = (i.fa || "").replace(/فارسی/g, "پارسی"); w(i.kids); }); })(g.items); (g.kids || []).forEach(parsi); };
+  ages.forEach(parsi);
   const strip = g => { if (!g.kids.length) delete g.kids; else g.kids.forEach(strip); if (!g.items.length) delete g.items; };
   ages.forEach(strip);
 

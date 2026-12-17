@@ -54,7 +54,7 @@ G = {
     "wowa--kurdish_northern_ankara": ("Northern Kurdish (Ankara)", "کردی شمالی (آنکارا)", "kmr", "f99b5521", "Ankara", "آنکارا"),
     "wowa--kurdish_northern_mus": ("Northern Kurdish (Muş)", "کردی شمالی (موش)", "kmr", "f99b5521", "Muş", "موش"),
     "wowa--kurdish_southern_bijar": ("Southern Kurdish (Bijār)", "کردی جنوبی (بیجار)", "sdh", "f99ebb15", "Bijār", "بیجار"),
-    "wowa--persian_new": ("Persian (spoken)", "فارسی گفتاری", "pes", "f963ccef", None, None),
+    "wowa--persian_new": ("Persian (spoken)", "پارسی گفتاری", "pes", "f963ccef", None, None),
     "wowa--tati_hazarrudi": ("Tati (Hazārrud)", "تاتی هزاررود", None, "f9a6ae70", "Hazārrud", "هزاررود"),
     "wowa--vafsi_gurchani": ("Vafsi (Gurchani)", "وفسی (گورچانی)", "vaf", "f9ad74b5", None, None),
     "wowa--zazaki_cewlig": ("Zazaki (Çewlîg)", "زازاکی (چولیگ)", "zza", "f99e8d10", "Çewlîg (Bingöl)", "چولیگ (بینگول)"),

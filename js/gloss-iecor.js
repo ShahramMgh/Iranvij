@@ -10,7 +10,7 @@
     "Kurdish S.: Elami": "کردی جنوبی (ایلامی)", "Khwarazmian": "خوارزمی", "Raji: Barzoki": "راجی (برزکی)", "Pashto": "پشتو", "Sarikoli": "سریکلی", "Kurdish S.: Qorveh": "کردی جنوبی (قروه)",
     "Old Persian": "پارسی باستان", "Bactrian": "بلخی" };
   var ANC = { "Avestan: Younger": "avestan.html", "Middle Persian": "middle-persian.html", "Parthian": "parthian.html", "Sogdian": "sogdian.html", "Khwarazmian": "khwarezmian.html", "Khotanese": "saka.html", "Old Persian": "old-persian.html", "Bactrian": "bactrian.html" };
-  var T = fa ? { h: "همین معنا در زبان‌های ایرانی", p: function (en) { return "واژهٔ پایه برای «" + esc(en) + "» در زبان‌های ایرانی کهن و امروز، از پایگاه IE-CoR. نقطهٔ فیروزه‌ای: هم‌ریشه با واژهٔ فارسی؛ نقطهٔ اُخرایی: از ریشه‌ای دیگر."; },
+  var T = fa ? { h: "همین معنا در زبان‌های ایرانی", p: function (en) { return "واژهٔ پایه برای «" + esc(en) + "» در زبان‌های ایرانی کهن و امروز، از پایگاه IE-CoR. نقطهٔ فیروزه‌ای: هم‌ریشه با واژهٔ پارسی؛ نقطهٔ اُخرایی: از ریشه‌ای دیگر."; },
       anc: "کهن", src: "داده‌ها: IE-CoR (هگارتی و همکاران ۲۰۲۳، CC BY 4.0). این زبان‌ها جدا از گویش‌های واژه‌نامه‌اند.", study: "پژوهش: واژه‌های هم‌ریشه" }
     : { h: "This meaning in the Iranian languages", p: function (en) { return "The basic word for “" + esc(en) + "” in Iranian languages old and new, from IE-CoR. Turquoise dot: same origin as the Persian word; ochre dot: another origin."; },
       anc: "ancient", src: "Data: IE-CoR (Heggarty et al. 2023, CC BY 4.0). These languages are separate from the glossary's dialects.", study: "Study: shared words" };
