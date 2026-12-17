@@ -1,0 +1,47 @@
+/* histoviz — inscription readers (readers.html, js/readers.js). Loads after tile.css. */
+.rd-main{padding:1.6rem 1.25rem 3rem}
+.rd-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.rd-tabs a{display:flex;flex-direction:column;padding:.6rem 1rem;border-radius:var(--r-md);border:1px solid rgba(255,255,255,.25);color:var(--on-glaze);text-decoration:none;min-width:13rem}
+.rd-tabs a b{font:600 1rem/1.3 var(--ui)}.rd-tabs a span{font:400 .78rem/1.3 var(--ui);opacity:.75}
+.rd-tabs a[aria-current]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.rd-grid{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:1.4rem;align-items:start}
+@media (max-width:900px){.rd-grid{grid-template-columns:1fr}}
+.rd-side{position:sticky;top:5rem;max-height:calc(100vh - 6rem);overflow:auto;background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:.8rem}
+@media (max-width:900px){.rd-side{position:static;max-height:22rem}}
+.rd-find{width:100%;font:500 .88rem/1.3 var(--ui);padding:.45rem .6rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2);color:var(--ink);margin-bottom:.5rem}
+.rd-king summary{cursor:pointer;font:600 .92rem/1.4 var(--ui);padding:.35rem .2rem}
+.rd-king summary i{font-style:normal;color:var(--muted);font-weight:400;font-size:.8rem}
+.rd-king ul{list-style:none;margin:0 0 .4rem;padding:0}
+.rd-king a{display:flex;justify-content:space-between;gap:.5rem;padding:.3rem .5rem;border-radius:var(--r-sm);color:var(--ink);text-decoration:none;font:400 .82rem/1.3 var(--ui)}
+.rd-king a span{color:var(--muted);font-size:.75rem;text-align:end}
+.rd-king a:hover{background:var(--surface2)}
+.rd-king a[aria-current]{background:var(--turq);color:#fff}.rd-king a[aria-current] span{color:#e6f4f2}
+.rd-text{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:1.1rem 1.3rem}
+.rd-head h2{margin:0;font:600 1.4rem/1.3 var(--title)}.rd-head h2 span{color:var(--turq)}
+.rd-head p{margin:.3rem 0;color:var(--muted);font:400 .88rem/1.5 var(--ui)}.rd-head a{color:var(--lapis)}
+.rd-mode{margin:.5rem 0;font:500 .82rem/1 var(--ui);color:var(--muted);display:flex;gap:.4rem;align-items:center}
+.rd-mode button{font:600 .8rem/1 var(--ui);padding:.4rem .7rem;border-radius:999px;border:1px solid var(--rule);background:var(--surface2);color:var(--ink);cursor:pointer}
+.rd-mode button[aria-pressed]{background:var(--lapis);border-color:var(--lapis);color:#fff}
+.rd-hint{font-size:.82rem!important;color:var(--turq)!important}
+.rd-body{margin-top:.8rem}
+.rd-line{display:grid;grid-template-columns:3.6rem 1fr;gap:.6rem;padding:.45rem 0;border-top:1px dashed var(--rule)}
+.rd-n{font:500 .72rem/1.6 var(--ui);color:var(--muted);text-align:start}
+.rd-line p{margin:0;display:flex;flex-wrap:wrap;gap:.35rem .3rem}
+.rd-w{display:inline-flex;flex-direction:column;padding:.2rem .4rem;border-radius:var(--r-sm);cursor:pointer;border:1px solid transparent}
+.rd-w:hover{border-color:var(--rule);background:var(--surface2)}
+.rd-w b{font:italic 500 1rem/1.3 var(--read)}
+.rd-w i{font:400 .7rem/1.25 var(--ui);font-style:normal;color:var(--muted);max-width:11rem}
+.rd-w.is-name b{color:var(--ochre)}
+.rd-w.is-on{background:var(--gold);border-color:var(--gold)}.rd-w.is-on b,.rd-w.is-on i{color:var(--ink)}
+.rd-src{margin:1rem 0 0;font:400 .8rem/1.5 var(--ui);color:var(--muted)}
+.rd-skzlead{max-width:52rem;font:400 .98rem/1.65 var(--read);margin:0 0 1rem}
+.rd-skz-h,.rd-skz{display:grid;grid-template-columns:4.5rem repeat(3,minmax(0,1fr));gap:1rem}
+.rd-skz-h{position:sticky;top:4.2rem;z-index:2;background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-sm);padding:.5rem .8rem;font:600 .78rem/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--turq)}
+.rd-skz{padding:.8rem;border-bottom:1px dashed var(--rule)}
+.rd-skz:hover{background:var(--surface)}
+.rd-skz p{margin:0;font:400 .98rem/1.65 var(--read)}
+.rd-skz small{display:block;margin-top:.35rem;font:400 .76rem/1.5 var(--read);color:var(--muted)}
+.rd-a{border-bottom:2px solid color-mix(in srgb,var(--turq) 45%,transparent);cursor:pointer;border-radius:2px}
+.rd-a.is-on{background:var(--gold);border-bottom-color:var(--ochre)}
+@media (max-width:800px){.rd-skz-h{display:none}.rd-skz{grid-template-columns:1fr;gap:.4rem}.rd-skz p::before{display:block;font:600 .7rem/1.4 var(--ui);color:var(--turq);text-transform:uppercase}
+.rd-skz p:nth-of-type(1)::before{content:"Greek"}.rd-skz p:nth-of-type(2)::before{content:"Parthian"}.rd-skz p:nth-of-type(3)::before{content:"Middle Persian"}}
