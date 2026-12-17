@@ -202,7 +202,8 @@ function renderPeopleIntro(){
      '<span class="ppl-badge st-endang">Endangered</span>'+
      '<span class="ppl-badge st-extinct">Extinct language</span>'+
      '<span class="ppl-badge st-anc">Historical people</span></div>'+
-     '<p class="fp-muted">Open any people to read its story, its language status, and the main cities and districts where it is found.</p>';
+     '<p class="fp-muted">Open any people to read its story, its language status, and the main cities and districts where it is found.</p>'+
+     '<p class="fp-muted fp-branch-note no-i18n">'+(window.HV_LANG==="fa"?'نام گروه‌ها نام شاخه‌های خانوادهٔ زبان‌هاست، نه جایی بر نقشهٔ امروز: «شمال غربی» و «جنوب غربی» زبان‌ها را بر پایهٔ پیشینه‌شان دسته‌بندی می‌کنند، نه بر پایهٔ جایی که گویندگانشان امروز در آن زندگی می‌کنند. بلوچی در جنوب خاوری گفته می‌شود، اما از شاخهٔ شمال غربی است (ویکی‌پدیا و گلاتولاگ)؛ ویکی‌پدیا به نقل از الفنباین در دانشنامهٔ ایرانیکا می‌نویسد که خاستگاه نخستین آن را پیرامون بخش میانی کرانهٔ کاسپین دانسته‌اند.':'The group names are branches of the language family, not places on today’s map: “North-Western” and “South-Western” sort languages by their history, not by where their speakers live now. Balochi is spoken in the south-east yet belongs to the North-Western branch (Wikipedia and Glottolog); Wikipedia, citing Elfenbein in Encyclopaedia Iranica, notes that its original homeland is suggested to be around the central Caspian region.')+'</p>';
   groups.forEach(g=>{
     const ppls=(g.ids||[]).map(id=>HV.peopleById(id)).filter(Boolean); if(!ppls.length)return;
     h+='<h3 class="fp-h">'+esc(g.label)+' <span class="fp-hcount">'+ppls.length+'</span></h3>'+
