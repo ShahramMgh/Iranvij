@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=1">
 <link rel="stylesheet" href="css/tile.css?v=78">
-<script src="js/i18n.js?v=28"></script>
+<script src="js/i18n.js?v=31"></script>
 <script>if (window.HV_LANG === "fa") document.documentElement.classList.add("fa-paged");   /* the page is written in both languages */</script>
 <script src="js/to-top.js?v=1" defer></script>
 </head>
@@ -71,6 +71,7 @@
 <li><a href="#entries"><span class="ap-en">Entries</span><span class="ap-fa" lang="fa">نوشتارها</span></a><ul><li><a href="#entries-list" dir="ltr"><code>/entries.json</code></a></li><li><a href="#entries-geojson" dir="ltr"><code>/entries.geojson</code></a></li><li><a href="#entries-one" dir="ltr"><code>/entries/{id}.json</code></a></li><li><a href="#entries-filter" dir="ltr"><code>/entries</code></a></li><li><a href="#search" dir="ltr"><code>/search</code></a></li><li><a href="#year" dir="ltr"><code>/year/{year}</code></a></li><li><a href="#random" dir="ltr"><code>/random</code></a></li></ul></li>
 <li><a href="#topics"><span class="ap-en">Topics</span><span class="ap-fa" lang="fa">موضوع‌ها</span></a><ul><li><a href="#dynasties" dir="ltr"><code>/dynasties.json</code></a></li><li><a href="#beliefs" dir="ltr"><code>/beliefs.json</code></a></li><li><a href="#peoples" dir="ltr"><code>/peoples.json</code></a></li><li><a href="#eras" dir="ltr"><code>/eras.json</code></a></li><li><a href="#index" dir="ltr"><code>/</code></a></li></ul></li>
 <li><a href="#glossary"><span class="ap-en">Dialect glossary</span><span class="ap-fa" lang="fa">واژه‌نامهٔ گویش‌ها</span></a><ul><li><a href="#glossary-index" dir="ltr"><code>/</code></a></li><li><a href="#glossary-dialects" dir="ltr"><code>/dialects.json</code></a></li><li><a href="#glossary-dialect" dir="ltr"><code>/dialects/{id}.json</code></a></li><li><a href="#glossary-meanings" dir="ltr"><code>/meanings.json</code></a></li><li><a href="#glossary-meaning" dir="ltr"><code>/meanings/{id}.json</code></a></li><li><a href="#glossary-search" dir="ltr"><code>/search</code></a></li></ul></li>
+<li><a href="#festivals"><span class="ap-en">Festivals and facts</span><span class="ap-fa" lang="fa">جشن‌ها و دانستنی‌ها</span></a><ul><li><a href="#fe-list" dir="ltr"><code>/festivals.json</code></a></li><li><a href="#fe-one" dir="ltr"><code>/festivals/{id}.json</code></a></li><li><a href="#fe-cal" dir="ltr"><code>/calendar.json</code></a></li><li><a href="#fe-year" dir="ltr"><code>/calendar/{year}</code></a></li><li><a href="#fc-list" dir="ltr"><code>/facts.json</code></a></li><li><a href="#fc-one" dir="ltr"><code>/facts/{id}.json</code></a></li><li><a href="#fc-today" dir="ltr"><code>/facts/today</code></a></li></ul></li>
 <li><a href="#langdata"><span class="ap-en">Language data</span><span class="ap-fa" lang="fa">دادهٔ زبان‌ها</span></a><ul><li><a href="#ld-index" dir="ltr"><code>/lang/index.json</code></a></li><li><a href="#ld-one" dir="ltr"><code>/lang/{id}.json</code></a></li><li><a href="#ld-meaning" dir="ltr"><code>/lang/by-meaning.json</code></a></li><li><a href="#ld-etym" dir="ltr"><code>/etym/wikt-index.json</code></a></li><li><a href="#ld-op" dir="ltr"><code>/readers/op-index.json</code></a></li><li><a href="#ld-skz" dir="ltr"><code>/readers/skz.json</code></a></li><li><a href="#ld-order" dir="ltr"><code>/study/word-order.json</code></a></li><li><a href="#ld-shared" dir="ltr"><code>/study/shared-words.json</code></a></li><li><a href="#ld-audio" dir="ltr"><code>/audio/index.json</code></a></li><li><a href="#ld-open" dir="ltr"><code>/opendata.json</code></a></li></ul></li>
 <li><a href="#persian"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به پارسی</span></a></li>
 <li><a href="#terms"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></a></li>
@@ -263,6 +264,60 @@ print(len(entries), entries[0]["title"])</code></pre>
 <p class="ap-fa" lang="fa" dir="rtl">معناهایی که پارسی‌شان می‌خواند، سپس آن‌هایی که واژه‌شان به لاتین یا پارسی می‌خواند. نشان‌های کشش، زیر و زبر و دو ریخت ی و ک به شمار نمی‌آیند.</p>
 <div class="ap-table"><table><thead><tr><th><span class="ap-en">Option</span><span class="ap-fa" lang="fa">گزینه</span></th><th><span class="ap-en">What it does</span><span class="ap-fa" lang="fa">کارش</span></th><th><span class="ap-en">Example</span><span class="ap-fa" lang="fa">نمونه</span></th></tr></thead><tbody><tr><td><code>q</code></td><td><span class="ap-en">A Persian meaning or a word</span><span class="ap-fa" lang="fa">یک معنای پارسی یا یک واژه</span></td><td><code>q=خواهر, q=xuar</code></td></tr><tr><td><code>dialect</code></td><td><span class="ap-en">Only meanings this dialect has a word for, with only its words. An id from <code>glossary/dialects.json</code></span><span class="ap-fa" lang="fa">تنها معناهایی که این گویش برایشان واژه دارد، با واژه‌های همین گویش. شناسه از <code>glossary/dialects.json</code></span></td><td><code>dialect=kelardashti</code></td></tr><tr><td><code>category</code></td><td><span class="ap-en">A category id from <code>glossary/</code></span><span class="ap-fa" lang="fa">شناسهٔ دسته از <code>glossary/</code></span></td><td><code>category=body</code></td></tr><tr><td><code>min</code></td><td><span class="ap-en">Only meanings found in at least this many dialects</span><span class="ap-fa" lang="fa">تنها معناهایی که دست‌کم در این شمار گویش هستند</span></td><td><code>min=10</code></td></tr><tr><td><code>limit, offset</code></td><td><span class="ap-en">Page through long answers: 20 at a time by default, 200 at most</span><span class="ap-fa" lang="fa">ورق زدن پاسخ‌های بلند: ۲۰ تا در هر بار، بیشینه ۲۰۰</span></td><td><code>limit=50&amp;offset=50</code></td></tr></tbody></table></div>
 <div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=2</code><button type="button" class="ap-run" data-q="/api/v1/glossary/search?q=%D8%AE%D9%88%D8%A7%D9%87%D8%B1&amp;limit=2" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+</section>
+
+<section class="ap-sec" id="festivals" aria-labelledby="festivals-h"><h2 class="ap-h2" id="festivals-h"><span class="ap-en">Festivals and facts</span><span class="ap-fa" lang="fa">جشن‌ها و دانستنی‌ها</span></h2>
+<p class="ap-en">The ancient festivals of the Iranian year, with a calendar that gives their Gregorian dates in any year, and the sourced facts about Iran shown one a day on the home page.</p>
+<p class="ap-fa" lang="fa" dir="rtl">جشن‌های کهن سال ایرانی، با گاه‌شماری که تاریخ میلادی‌شان را در هر سال می‌دهد، و دانستنی‌های سرچشمه‌دار ایران که هر روز یکی در خانهٔ تارنما می‌آید.</p>
+<article class="ap-ep" id="fe-list" aria-labelledby="fe-list-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fe-list-h"><code class="ap-path">/festivals.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every festival of the Iranian year, short form: its day and month, its kind, a summary, its picture and its page. Persian under <code>/api/v1/fa/</code>.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ جشن‌های سال ایرانی به کوتاهی: روز و ماه، گونه، چکیده، تصویر و برگه‌اش. پارسی زیر <code>/api/v1/fa/</code>.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/festivals.json</code><button type="button" class="ap-run" data-q="/api/v1/festivals.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fe-one" aria-labelledby="fe-one-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fe-one-h"><code class="ap-path">/festivals/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One festival in full: its origins, customs and what is debated, its pictures, its sources and the related atlas entries, beliefs and word origins.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک جشن به تمامی: سرچشمه‌ها، آیین‌ها و آنچه بر سرش گفت‌وگوست، تصویرها، سرچشمه‌ها و درآیندهای اطلس، باورها و ریشهٔ واژه‌های پیوسته به آن.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/festivals/yalda.json</code><button type="button" class="ap-run" data-q="/api/v1/festivals/yalda.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fe-cal" aria-labelledby="fe-cal-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fe-cal-h"><code class="ap-path">/calendar.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every festival with its Gregorian date in this Iranian year and the next.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ جشن‌ها با تاریخ میلادی‌شان در امسال و سال آیندهٔ خورشیدی.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/calendar.json</code><button type="button" class="ap-run" data-q="/api/v1/calendar.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fe-year" aria-labelledby="fe-year-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fe-year-h"><code class="ap-path">/calendar/{year}</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">The same for any Iranian (Solar Hijri) year from 1300 to 1500, worked out from the Persian calendar of the server. Add <code>?lang=fa</code> for Persian names.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همین برای هر سال خورشیدی از ۱۳۰۰ تا ۱۵۰۰، که از گاه‌شمار خورشیدی سرور به دست می‌آید. برای نام‌های پارسی <code>?lang=fa</code> را بیفزایید.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/calendar/1406</code><button type="button" class="ap-run" data-q="/api/v1/calendar/1406" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fc-list" aria-labelledby="fc-list-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fc-list-h"><code class="ap-path">/facts.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Every fact about Iran, each with its topic, its sources and the page of the site it relates to; <code>careful: true</code> marks a popular claim rewritten from the sources, with a note.</p>
+<p class="ap-fa" lang="fa" dir="rtl">همهٔ دانستنی‌های ایران، هر یک با موضوع، سرچشمه‌ها و برگه‌ای از تارنما که به آن پیوسته است؛ <code>careful: true</code> گفته‌ای رایج را نشان می‌دهد که از روی سرچشمه‌ها بازنوشته شده، با یادداشتی.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/facts.json</code><button type="button" class="ap-run" data-q="/api/v1/facts.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fc-one" aria-labelledby="fc-one-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fc-one-h"><code class="ap-path">/facts/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One fact.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک دانستنی.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/facts/khwarizmi-algebra.json</code><button type="button" class="ap-run" data-q="/api/v1/facts/khwarizmi-algebra.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="fc-today" aria-labelledby="fc-today-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="fc-today-h"><code class="ap-path">/facts/today</code></h3><span class="ap-kind ap-kind-live"><span class="ap-en">Live</span><span class="ap-fa" lang="fa">زنده</span></span></header>
+<p class="ap-en">The fact of the day, the same one the home page shows. Add <code>?lang=fa</code> for Persian.</p>
+<p class="ap-fa" lang="fa" dir="rtl">دانستنی روز، همان که خانهٔ تارنما نشان می‌دهد. برای پارسی <code>?lang=fa</code> را بیفزایید.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/api/v1/facts/today</code><button type="button" class="ap-run" data-q="/api/v1/facts/today" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
 <div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
 </article>
 </section>

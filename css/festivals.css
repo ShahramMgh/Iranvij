@@ -1,0 +1,107 @@
+/* histoviz — festivals.html and festival.html (js/festivals-page.js) */
+.fe-k-new-year{--fk:#2f9e6b}.fe-k-season{--fk:#c28a1e}.fe-k-name-day{--fk:#1f5bb5}.fe-k-fire{--fk:#c8502c}.fe-k-water{--fk:#178a99}.fe-k-ancestors{--fk:#7b5ea7}
+.fe-s0{--fs:#2f9e6b}.fe-s1{--fs:#c28a1e}.fe-s2{--fs:#b5562f}.fe-s3{--fs:#2f5fa8}
+
+/* the next festival, in the hero */
+.fe-next{display:inline-flex;flex-direction:column;gap:.15rem;margin-top:1.2rem;padding:.8rem 1.1rem;border-radius:var(--r-md);border:1px solid var(--glaze-line,rgba(255,255,255,.18));background:rgba(255,255,255,.06);color:inherit;text-decoration:none;min-width:16rem}
+.fe-next:hover{background:rgba(255,255,255,.12);border-color:var(--ochre)}
+.fe-next span{font:600 .72rem/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.lang-fa .fe-next span{letter-spacing:0;font-size:.8rem}
+.fe-next b{font:600 1.5rem/1.2 var(--title);color:var(--ochre)}
+.lang-fa .fe-next b{font-family:var(--ui)}
+.fe-next em{font:400 .85rem/1.3 var(--ui);font-style:normal;opacity:.85}
+
+/* the year */
+.fe-year,.fe-all{margin:2.4rem 0}
+.fe-year h2,.fe-all h2,.fe-method h2{font:600 1.6rem/1.2 var(--title);margin:0 0 .4rem}
+.lang-fa .fe-year h2,.lang-fa .fe-all h2,.lang-fa .fe-method h2{font-family:var(--ui)}
+.fe-p{color:var(--muted);font:400 .95rem/1.6 var(--read);max-width:48rem;margin:0 0 .8rem}
+.fe-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:0 0 1rem;font:500 .8rem/1.2 var(--ui);color:var(--muted)}
+.fe-legend span{display:inline-flex;align-items:center;gap:.35rem}
+.fe-legend i{width:.8rem;height:.8rem;border-radius:3px;background:var(--fk)}
+.fe-lg-today i{background:none;border:2px solid var(--ink);border-radius:50%}
+.fe-season{margin:1.6rem 0 .6rem;font:600 1.05rem/1.2 var(--ui);color:var(--fs);display:flex;align-items:center;gap:.6rem}
+.fe-season::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--fs),transparent)}
+.lang-fa .fe-season::after{background:linear-gradient(270deg,var(--fs),transparent)}
+.fe-months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+@media (max-width:900px){.fe-months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fe-months{grid-template-columns:1fr}}
+
+/* one month */
+.fe-m{background:var(--surface2);border:1px solid var(--rule);border-top:4px solid var(--fs);border-radius:var(--r-md);padding:.8rem .8rem .7rem;box-shadow:var(--shadow-1)}
+.fe-m header{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin-bottom:.5rem}
+.fe-m h3{margin:0;font:600 1.1rem/1.2 var(--ui)}
+.fe-m h3 i{font:400 .95rem/1 var(--fa);font-style:normal;color:var(--muted);margin-inline-start:.3rem}
+.fe-m header span{font:400 .74rem/1.2 var(--ui);color:var(--muted);white-space:nowrap}
+.fe-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.fe-wd{font:600 .64rem/1.6 var(--ui);color:var(--muted);text-align:center}
+.fe-d{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;border-radius:6px;font:500 .78rem/1 var(--ui);color:var(--ink);background:var(--surface);text-decoration:none}
+.fe-pad{aspect-ratio:1/1}
+.fe-d.is-f{background:var(--fk);color:#fff;font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+a.fe-d.is-f:hover{transform:scale(1.12);transition:transform .12s}
+.fe-d.is-today{outline:2px solid var(--ink);outline-offset:1px}
+.fe-d.is-focus{outline:3px solid var(--ochre);outline-offset:1px}
+.fe-ml{list-style:none;margin:.6rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.fe-ml a{display:block;padding:.25rem .45rem;border-inline-start:3px solid var(--fk);border-radius:0 4px 4px 0;font:500 .82rem/1.35 var(--ui);color:var(--ink);text-decoration:none;background:var(--surface)}
+.lang-fa .fe-ml a{border-radius:4px 0 0 4px}
+.fe-ml a:hover{color:var(--fk)}
+.fe-ml b{font-weight:600;color:var(--muted);margin-inline-end:.3rem}
+
+/* cards */
+.fe-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem;margin-top:1rem}
+.fe-card{display:flex;flex-direction:column;background:var(--surface2);border:1px solid var(--rule);border-top:4px solid var(--fk);border-radius:var(--r-md);overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:var(--shadow-1);transition:transform .15s,box-shadow .15s}
+.fe-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.fe-card-img{aspect-ratio:16/9;background:var(--surface);overflow:hidden}
+.fe-card-img img{width:100%;height:100%;object-fit:cover;display:block}
+.fe-card-b{display:flex;flex-direction:column;gap:.2rem;padding:.75rem .9rem .9rem}
+.fe-card-d{font:600 .75rem/1.2 var(--ui);color:var(--fk)}
+.fe-card b{font:600 1.15rem/1.25 var(--ui)}
+.fe-card i{font:400 1rem/1.2 var(--fa);font-style:normal;color:var(--muted)}
+.fe-card-s{font:400 .88rem/1.45 var(--read);color:var(--muted)}
+.fe-method{margin:2rem 0 3rem;padding:1rem 1.2rem;border-inline-start:4px solid var(--turq);background:var(--surface);border-radius:var(--r-sm);max-width:52rem}
+.fe-method p{margin:.3rem 0 0;font:400 .95rem/1.6 var(--read)}
+
+/* one festival */
+.fe-crumb{margin:0 0 .4rem;font:500 .85rem/1.2 var(--ui)}.fe-crumb a{color:inherit;opacity:.8}
+.fe-h-fa{font:400 .8em/1 var(--fa);font-style:normal;opacity:.75;margin-inline-start:.3rem}
+.fe-when{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;margin:1rem 0 0;font:400 .95rem/1.3 var(--ui)}
+.fe-when b{font:600 1.15rem/1.2 var(--ui);color:var(--ochre)}
+.fe-kind{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .6rem;border-radius:999px;background:rgba(255,255,255,.1);font-size:.8rem}
+.fe-kind i{width:.6rem;height:.6rem;border-radius:50%;background:var(--fk)}
+.fe-one{display:grid;grid-template-columns:minmax(0,1fr) 20rem;gap:2rem;margin:2rem 0}
+@media (max-width:960px){.fe-one{grid-template-columns:1fr}}
+.fe-art h2{font:600 1.35rem/1.25 var(--title);margin:1.8rem 0 .5rem}
+.lang-fa .fe-art h2{font-family:var(--ui)}
+.fe-art p{font:400 1.02rem/1.75 var(--read);margin:0 0 .8rem;max-width:44rem}
+.fe-sum{font-size:1.1rem!important;color:var(--ink)}
+.fe-fig{margin:0 0 1.2rem}
+.fe-fig img{width:100%;height:auto;max-height:30rem;object-fit:cover;border-radius:var(--r-md);display:block}
+.fe-fig figcaption,.fe-gal figcaption{font:400 .76rem/1.45 var(--ui);color:var(--muted);margin-top:.35rem}
+.fe-fig figcaption a{color:inherit}
+.fe-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:.8rem}
+.fe-gal figure{margin:0}.fe-gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-sm);display:block}
+.fe-parts{width:100%;border-collapse:collapse;font:400 .9rem/1.4 var(--ui)}
+.fe-parts th,.fe-parts td{padding:.45rem .5rem;border-bottom:1px solid var(--rule);text-align:start;vertical-align:top}
+.fe-parts td:last-child{color:var(--muted)}
+.fe-refs{font:400 .88rem/1.6 var(--ui);padding-inline-start:1.2rem}
+.fe-side{display:flex;flex-direction:column;gap:1rem}
+.fe-box{background:var(--surface2);border:1px solid var(--rule);border-radius:var(--r-md);padding:.9rem 1rem}
+.fe-box .fe-m{border:0;box-shadow:none;padding:0;background:none}
+.fe-box h3{margin:0 0 .5rem;font:600 1rem/1.2 var(--ui)}
+.fe-box h4{margin:.8rem 0 .3rem;font:600 .74rem/1.2 var(--ui);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.lang-fa .fe-box h4{letter-spacing:0;font-size:.82rem}
+.fe-facts{margin:0;font:400 .86rem/1.45 var(--ui)}
+.fe-facts dt{font-weight:600;color:var(--muted);margin-top:.5rem}.fe-facts dd{margin:.1rem 0 0}
+.fe-rel{list-style:none;margin:0;padding:0;font:400 .86rem/1.4 var(--ui)}
+.fe-rel li{padding:.2rem 0;border-bottom:1px dashed var(--rule)}
+.fe-rel a{color:var(--ink)}.fe-rel a:hover{color:var(--turq)}
+.fe-words{display:flex;flex-wrap:wrap;gap:.3rem;margin:0}
+.fe-words a{padding:.2rem .55rem;border-radius:999px;background:var(--surface);border:1px solid var(--rule);font:500 1rem/1.3 var(--ui);color:var(--ink);text-decoration:none}
+.fe-pn{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;margin:2rem 0 3rem;padding-top:1rem;border-top:1px solid var(--rule);font:600 .95rem/1.3 var(--ui)}
+.fe-pn a{color:var(--ink);text-decoration:none}.fe-pn a:last-child{text-align:end}
+.fe-pn span{display:block;font:500 .72rem/1.2 var(--ui);color:var(--muted)}
+.fe-pn a:nth-child(2){color:var(--turq)}
+.fe-hero,.fc-hero{display:flow-root}
+.fe-hero .el-title,.fc-hero .el-title{margin-top:2.2rem}
+/* a day of two festivals: both colours */
+.fe-d.is-two{background:linear-gradient(135deg,var(--fk) 50%,var(--fk2) 50%)}

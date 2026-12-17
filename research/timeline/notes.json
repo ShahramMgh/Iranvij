@@ -195,7 +195,10 @@
   "listen.html": "بشنوید",
   "readers.html": "خوانش سنگ‌نبشته‌ها",
   "language-map.html": "نقشهٔ زبان‌ها",
-  "study-shared-words.html": "واژه‌های هم‌ریشه"
+  "study-shared-words.html": "واژه‌های هم‌ریشه",
+  "festivals.html": "جشن‌های ایران",
+  "festival.html": "یک جشن",
+  "facts.html": "دانستنی‌های ایران"
  },
  "skip": [
   "moderate.html",

@@ -60,4 +60,39 @@
       '<span class="hd-s-bar"><i style="width:' + s.pct + '%"></i></span>', "study-shared-words.html", T.shGo, SEC.sh);
     box.insertAdjacentHTML("beforeend", h);
   }).catch(function () {});
+
+  // the fact of the day (the same as on facts.html), first among the cards
+  var TF = fa ? { k: "دانستنی روز", go: "بیشتر بخوانید", sec: ["facts.html", "همهٔ دانستنی‌ها"], src: "سرچشمه" } : { k: "Fact of the day", go: "Read more", sec: ["facts.html", "All the facts"], src: "Sources" };
+  fetch("data/facts.json").then(function (r) { return r.json(); }).then(function (D) {
+    var f = pick(D, 8); if (!f) return;
+    var src = (f.refs || []).map(function (r, i) { return '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" title="' + esc(r.label) + '">' + (fa ? "۱۲۳"[i] : i + 1) + '</a>'; }).join(" ");
+    box.insertAdjacentHTML("afterbegin", card("hd-s-fact", TF.k, (f.img ? img2(f.img.file, f.img.author + " · " + f.img.licence) : "") + '<h4>' + esc(fa ? f.title_fa : f.title) + '</h4><p>' + esc(fa ? f.text_fa : f.text) + '</p>' +
+      '<p class="hd-s-src">' + TF.src + ': ' + src + '</p>', "facts.html#" + encodeURIComponent(f.id), TF.go, TF.sec));
+  }).catch(function () {});
+  var img2 = function (file, credit) { return file && window.hvImg ? '<figure class="hd-s-img"><img src="' + esc(window.hvImg(file, 640)) + '" alt="" loading="lazy"><figcaption>' + esc(credit) + '</figcaption></figure>' : ""; };
+
+  // the next festival, from today, in this year's Iranian calendar
+  var TE = fa ? { k: "جشن پیش رو", go: "برگهٔ این جشن", sec: ["festivals.html", "گاه‌شمار جشن‌ها"], today: "امروز", tom: "فردا", inD: function (n) { return n + " روز دیگر"; } }
+    : { k: "Next festival", go: "About this festival", sec: ["festivals.html", "Calendar of festivals"], today: "today", tom: "tomorrow", inD: function (n) { return "in " + n + " days"; } };
+  var MON = fa ? ["فروردین", "اردیبهشت", "خرداد", "تیر", "امرداد", "شهریور", "مهر", "آبان", "آذر", "دی", "بهمن", "اسفند"]
+    : ["Farvardin", "Ordibehesht", "Khordad", "Tir", "Amordad", "Shahrivar", "Mehr", "Aban", "Azar", "Dey", "Bahman", "Esfand"];
+  fetch("data/festivals.json").then(function (r) { return r.json(); }).then(function (F) {
+    var P = new Intl.DateTimeFormat("en-u-ca-persian", { month: "numeric", day: "numeric", timeZone: "UTC" });
+    var t = new Date(), d0 = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()), at = {};
+    for (var i = 0; i < 370; i++) { var d = new Date(d0 + i * 864e5), o = {}; P.formatToParts(d).forEach(function (x) { o[x.type] = x.value; }); var k = +o.month + "-" + +o.day; if (!(k in at)) at[k] = [i, d]; }
+    var best = null, wed = 0;   // Chaharshanbe Suri (day null): the Tuesday evening before the last Wednesday of Esfand; "31 Esfand": the last day of the year
+    for (var e = 30; e > 0 && !wed; e--) if (at["12-" + e] && at["12-" + e][1].getUTCDay() === 3) wed = e - 1;
+    var esf = at["12-30"] ? 30 : 29;
+    F.forEach(function (f) { (f.parts && f.parts.length ? f.parts : [f]).forEach(function (p) {
+      var day = p.day == null && p.month === 12 ? wed : p.month === 12 && p.day > esf ? Math.max(1, esf - (p.days || 1) + 1) : p.day;
+      var a = at[p.month + "-" + day]; if (a && (!best || a[0] < best.n)) best = { f: f, p: p, day: day, n: a[0], d: a[1] }; }); });
+    if (!best) return;
+    var f = best.f, p = best.p, nm = p === f ? (fa ? f.fa : f.name) : (fa ? p.fa || p.name : p.name);
+    var g = new Intl.DateTimeFormat(fa ? "fa-IR-u-ca-gregory" : "en-GB", { day: "numeric", month: "long", timeZone: "UTC" }).format(best.d);
+    var when = best.n === 0 ? TE.today : best.n === 1 ? TE.tom : TE.inD(num(best.n));
+    var html = card("hd-s-fest", TE.k, (f.img ? img2(f.img.file, f.img.author + " · " + f.img.licence) : "") + '<p class="hd-s-big"><a href="festival.html?id=' + f.id + '">' + esc(nm) + '</a></p>' +
+      '<p class="hd-s-sub">' + num(best.day) + " " + MON[p.month - 1] + " · " + g + " · " + when + '</p><p class="hd-s-x">' + esc(fa ? f.sub_fa || f.sub : f.sub) + '</p>', "festival.html?id=" + f.id, TE.go, TE.sec);
+    var fact = box.querySelector(".hd-s-fact");
+    if (fact) fact.insertAdjacentHTML("afterend", html); else box.insertAdjacentHTML("afterbegin", html);
+  }).catch(function () {});
 })();

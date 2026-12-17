@@ -12,6 +12,8 @@
      /api/v1/random                            one entry at random
      /api/v1/glossary/search?q=خواهر           the dialect glossary, by Persian meaning or by word (dialect, category,
                                                min = found in at least that many dialects, limit, offset)
+     /api/v1/calendar/1406                     the festivals with their Gregorian dates in an Iranian year
+     /api/v1/facts/today                       the fact of the day, as on the home page
      /api/v1/health
    Every answer takes ?lang=fa for Persian. No dependencies: plain Node. It reads the data from the
    repository it runs in and reloads it when a deploy changes the files. On the server it runs in the
@@ -22,6 +24,7 @@
 const http = require("http"), fs = require("fs");
 const atlas = require("./lib/atlas");
 const glossary = require("./lib/glossary");
+const fest = require("./lib/festivals");
 const PORT = +(process.argv[2] || process.env.PORT || 8080);
 const { SITE, LICENCE } = atlas;
 
@@ -209,6 +212,12 @@ const server = http.createServer((req, res) => {
     else if (/^\/api\/v1\/year\/-?\d+$/.test(path)) out = year(S, path.split("/").pop());
     else if (path === "/api/v1/random") out = random(S, p), cache = 0;
     else if (path === "/api/v1/glossary/search") out = gsearch(p);
+    else if (/^\/api\/v1\/calendar\/\d{3,4}$/.test(path)) {
+      const y = +path.split("/").pop();
+      if (y < 1300 || y > 1500) throw new Bad("year: an Iranian (Solar Hijri) year from 1300 to 1500", 400);
+      out = { data: fest.calendar(fest.load().festivals, y, lang) }; cache = 86400;
+    }
+    else if (path === "/api/v1/facts/today") { const F = fest.load().facts, f = fest.factOfDay(F); out = { data: f ? Object.assign(fest.local(f, lang), { page: SITE + "/facts.html#" + f.id }) : null }; cache = 600; }
     else if (path === "/api/v1/glossary") { const G = data().glossary;   // nginx has no file for the bare folder
       out = { data: { name: "IranVij dialect glossary", counts: G.counts, categories: G.categories, readings: G.readings } }; }
     else throw new Bad("no such endpoint; see " + SITE + "/api.html", 404);

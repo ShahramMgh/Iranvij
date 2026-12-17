@@ -330,3 +330,43 @@
 .hd-s-sec::before{content:"▸ ";color:var(--turq)}.lang-fa .hd-s-sec::before{content:"◂ "}
 .hd-s-sec:hover{color:var(--ink);border-color:var(--turq)}
 .hv-word .hd-s-foot{margin-top:.8rem!important}
+/* the fact of the day and the next festival (js/home-samples.js) */
+.hd-s-fact{border-top:4px solid var(--turq)}
+.hd-s-fact h4{margin:.2rem 0 .35rem;font:600 1.1rem/1.3 var(--ui);color:var(--ink)}
+.hd-s-src{font:500 .75rem/1.2 var(--ui)!important;color:var(--muted)}.hd-s-src a{color:var(--muted);margin-inline-start:.15rem}
+.hd-s-fest{border-top:4px solid var(--ochre)}
+/* the note on the data, above "Everything in the Iranian Heritage" */
+.hd-note{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem 1.3rem;align-items:center;margin:0 0 2.6rem;padding:1.2rem 1.4rem;
+  background:linear-gradient(135deg,var(--surface2),var(--surface));border:1px solid var(--rule);border-inline-start:5px solid var(--ochre);border-radius:var(--r-lg);box-shadow:var(--shadow-1)}
+.hd-note-ic{display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--glaze);color:var(--ochre)}
+.hd-note h3{margin:0 0 .3rem;font:600 1.12rem/1.3 var(--title);color:var(--ink)}
+.lang-fa .hd-note h3{font-family:var(--ui)}
+.hd-note p{margin:0 0 .3rem;font:400 .92rem/1.6 var(--read);color:var(--muted);max-width:52rem}
+.hd-note p:last-child{margin:0}
+.hd-note-go{padding:.55rem 1.1rem;border-radius:999px;background:var(--glaze);color:var(--on-glaze);font:600 .88rem/1 var(--ui);text-decoration:none;white-space:nowrap}
+.hd-note-go:hover{background:var(--turq);color:#fff}
+@media (max-width:700px){.hd-note{grid-template-columns:auto minmax(0,1fr)}.hd-note-go{grid-column:1/-1;justify-self:start}}
+/* the support banner (js/home-support.js) and the support section */
+.hd-give{background:linear-gradient(90deg,var(--glaze),#1d3f78);color:var(--on-glaze);border-bottom:2px solid var(--ochre)}
+.lang-fa .hd-give{background:linear-gradient(270deg,var(--glaze),#1d3f78)}
+.hd-give-in{display:flex;align-items:center;gap:.9rem;padding-top:.55rem;padding-bottom:.55rem}
+.hd-give-ic{display:grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:rgba(255,255,255,.1);color:var(--ochre)}
+.hd-give p{margin:0;flex:1;font:400 .88rem/1.45 var(--ui);color:var(--on-glaze-muted)}
+.hd-give b{color:var(--on-glaze);font-weight:600;margin-inline-end:.25rem}
+.hd-give-go{flex:none;padding:.42rem .95rem;border-radius:999px;background:var(--ochre);color:#1b1404;font:600 .84rem/1 var(--ui);text-decoration:none;white-space:nowrap}
+.hd-give-go:hover{filter:brightness(1.1)}
+.hd-give-x{flex:none;width:1.8rem;height:1.8rem;border:0;border-radius:50%;background:transparent;color:var(--on-glaze-muted);font-size:1.25rem;line-height:1;cursor:pointer}
+.hd-give-x:hover{background:rgba(255,255,255,.12);color:var(--on-glaze)}
+@media (max-width:700px){.hd-give-in{flex-wrap:wrap}.hd-give p{flex-basis:calc(100% - 5rem)}.hd-give-go{margin-inline-start:2.9rem}}
+.hd-support{padding:3.2rem 0;background:var(--surface)}
+.hd-support-in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.4rem;align-items:start}
+@media (max-width:860px){.hd-support-in{grid-template-columns:1fr}}
+.hd-support-t p{font:400 1rem/1.7 var(--read);margin:0 0 .8rem;max-width:42rem}
+.hd-support-box{background:var(--surface2);border:1px solid var(--rule);border-top:4px solid var(--ochre);border-radius:var(--r-lg);padding:1.3rem 1.4rem;box-shadow:var(--shadow-1)}
+.hd-support-box h3{margin:0 0 .4rem;font:600 1.15rem/1.3 var(--ui)}
+.hd-support-soon{margin:0 0 .9rem;font:400 .9rem/1.5 var(--ui);color:var(--muted)}
+.hd-support-ways{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.hd-support-ways li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem .8rem;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--surface);font:500 .95rem/1.2 var(--ui)}
+.hd-support-ways button{padding:.4rem .8rem;border-radius:999px;border:1px dashed var(--rule);background:none;color:var(--muted);font:500 .8rem/1 var(--ui);cursor:not-allowed}
+.hd-support-alt{margin:0;padding-top:.8rem;border-top:1px solid var(--rule);font:400 .86rem/1.55 var(--ui);color:var(--muted)}
+.hd-support-alt a{color:var(--turq);font-weight:600}

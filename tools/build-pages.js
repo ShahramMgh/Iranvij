@@ -174,6 +174,7 @@ const urls = ["/", "/explore.html", "/beliefs.html", "/proto-elamite.html", "/pr
   .concat(["/etymology.html"]).concat(ETYM_IDS.map(id => "/etymology-word.html?w=" + encodeURIComponent(id)))
   .concat(["/glossary.html", "/language-tree.html", "/language-map.html", "/sources.html", "/readers.html", "/readers.html?t=skz", "/study-shared-words.html", "/listen.html"])
   .concat(LANG_IDS.map(id => "/language.html?v=" + id))
+  .concat(["/festivals.html", "/facts.html"]).concat((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "festivals.json"), "utf8")).map(f => "/festival.html?id=" + f.id); } catch (e) { return []; } })())
   .concat(EV.flatMap(v => ["/a/" + v.id + ".html", "/a/" + v.id + "-fa.html"]));
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");
