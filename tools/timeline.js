@@ -17,9 +17,11 @@ const NOTES = JSON.parse(fs.readFileSync(path.join(ROOT, "research/timeline/note
 const SEP = "\u001e", FS = "\u001f";
 const LOGFMT = SEP + "%h" + FS + "%ad" + FS + "%P" + FS + "%s" + FS + "%b" + FS;
 const git = a => execSync("git " + a, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20, stdio: ["ignore", "pipe", "ignore"] });
+// the live site's history: main as published (origin/main), else the local main, so a branch never shows its own commits
+const MAIN = ["origin/main", "main"].find(r => { try { git("rev-parse --verify -q " + r); return true; } catch (e) { return false; } }) || "HEAD";
 // the log: first-parent commits of main with their added files; for a merge, the commit subjects it brought in
 let raw = process.argv[3] ? fs.readFileSync(process.argv[3], "utf8")
-  : git('log --first-parent --since=' + SINCE + ' --date=short --name-status -m --format="' + LOGFMT + '"');
+  : git('log ' + MAIN + ' --first-parent --since=' + SINCE + ' --date=short --name-status -m --format="' + LOGFMT + '"');
 // the commits each merge brought in: from git, or from the file deploy.sh writes
 const MERGES = {};
 if (process.argv[4]) fs.readFileSync(process.argv[4], "utf8").split("\n").forEach(l => { const x = l.split("\t"); if (x[0]) MERGES[x[0]] = { h: x[1].trim().split(/\s+/).filter(Boolean), s: (x[2] || "").split(FS).filter(Boolean) }; });

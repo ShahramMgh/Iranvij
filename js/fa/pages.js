@@ -1,6 +1,9 @@
 /* histoviz — Persian translation: the home page and the Elamite reference pages (English text → Persian HTML). Edit the Persian here; keys and array positions mirror the English data. */
 window.FA_PAGES = {
 "index":{
+"Today on the site":"امروز در تارنما",
+"A sample from each part, new every day. Follow any of them to its section.":"نمونه‌ای از هر بخش، هر روز تازه. از هر کدام به بخش خودش بروید.",
+"What has been added to the site, and where to see it.":"آنچه به تارنما افزوده شده و جایی که می‌توان آن را دید.",
 "The dialect glossary":"<a href=\"glossary.html\">واژه‌نامهٔ گویش‌ها</a>",
 "Listen to the dialects":"<a href=\"listen.html\">گویش‌ها را بشنوید</a>",
 "Our sources":"<a href=\"sources.html\">سرچشمه‌های ما</a>",
