@@ -10,3 +10,6 @@ node_modules/
 
 # built by tools/build-api.js (on the server at deploy)
 /api/
+
+# data fetched for our own analysis only (no right to republish): kept on this machine, never pushed
+/research/private-data/
