@@ -1,6 +1,6 @@
 {
-"about": "Open datasets for Iranian languages found 17 Dec 2026 (GitHub, Hugging Face, Kaggle, academic archives, the web). use: open = may be republished with credit; open-nc = non-commercial use. Licences as stated by each source; check again before publishing anything from them. Restricted and unlicensed finds are kept privately.",
-"count": 2853,
+"about": "Open datasets for Iranian languages found 17 Dec 2026 (GitHub, GitLab, Hugging Face, Kaggle, academic archives, the web). use: open = may be republished with credit; open-nc = non-commercial use. Licences as stated by each source; check again before publishing anything from them. Restricted and unlicensed finds are kept privately.",
+"count": 2842,
 "items": [
 {
 "name": "lexibank/asjp",
@@ -6151,6 +6151,62 @@
 "use": "open"
 },
 {
+"name": "semnan-university-ai/persianwordjson",
+"url": "https://github.com/semnan-university-ai/persianwordjson",
+"languages": [
+"Persian"
+],
+"kind": "Persian words with meanings (JSON)",
+"size": "37 KB repo",
+"licence": "Apache-2.0",
+"updated": "2022-08",
+"note": "",
+"found_by": "github",
+"use": "open"
+},
+{
+"name": "spinzar/pashto-stopwords",
+"url": "https://github.com/spinzar/pashto-stopwords",
+"languages": [
+"Pashto"
+],
+"kind": "stop words",
+"size": "small; 8 KB repo",
+"licence": "MIT",
+"updated": "2025-11",
+"note": "",
+"found_by": "github",
+"use": "open"
+},
+{
+"name": "spinzar/PalwashaDictionary",
+"url": "https://github.com/spinzar/PalwashaDictionary",
+"languages": [
+"Pashto"
+],
+"kind": "Pashto word lists by category (text files)",
+"size": "816 KB; 816 KB repo",
+"licence": "MIT",
+"updated": "2026-04",
+"note": "",
+"found_by": "github",
+"use": "open"
+},
+{
+"name": "taesiri/Persian-Profanity-Words",
+"url": "https://github.com/taesiri/Persian-Profanity-Words",
+"languages": [
+"Persian"
+],
+"kind": "profanity word list",
+"size": "tiny; 3 KB repo",
+"licence": "MIT",
+"updated": "2020-02",
+"note": "",
+"found_by": "github",
+"use": "open"
+},
+{
 "name": "shenasa/persian-colloquial-spontaneous-test",
 "url": "https://huggingface.co/datasets/shenasa/persian-colloquial-spontaneous-test",
 "platform": "huggingface",
@@ -6477,21 +6533,6 @@
 "licence": "apache-2.0",
 "updated": "2023-04-04",
 "note": "1 langs; via fulltext:persian,lang:fa,name:persian",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "PersianRonin/I",
-"url": "https://huggingface.co/datasets/PersianRonin/I",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: persian)"
-],
-"kind": "text",
-"size": "",
-"licence": "openrail",
-"updated": "2023-02-25",
-"note": "0 langs; via name:persian",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -8026,21 +8067,6 @@
 "use": "open"
 },
 {
-"name": "MJ360/PersianClouthing",
-"url": "https://huggingface.co/datasets/MJ360/PersianClouthing",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: persian)"
-],
-"kind": "text",
-"size": "",
-"licence": "openrail",
-"updated": "2025-05-26",
-"note": "0 langs; via name:persian",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
 "name": "MJ360/persian-clothing-recommendation-ner",
 "url": "https://huggingface.co/datasets/MJ360/persian-clothing-recommendation-ner",
 "platform": "huggingface",
@@ -9480,21 +9506,6 @@
 "size": "1M<n<10M",
 "licence": "cc-by-sa-3.0,gfdl",
 "updated": "2026-07-19",
-"note": "1 langs; via fulltext:persian,lang:fa,name:persian",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "Reza2kn/persian-ocr-community-dataset-layout",
-"url": "https://huggingface.co/datasets/Reza2kn/persian-ocr-community-dataset-layout",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "text",
-"size": "10K<n<100K",
-"licence": "openrail",
-"updated": "2026-07-23",
 "note": "1 langs; via fulltext:persian,lang:fa,name:persian",
 "found_by": "hf-kaggle",
 "use": "open"
@@ -19015,21 +19026,6 @@
 "use": "open"
 },
 {
-"name": "KaraKaraWitch/Kurdish-Underwater-Basketweaving-Forum",
-"url": "https://huggingface.co/datasets/KaraKaraWitch/Kurdish-Underwater-Basketweaving-Forum",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: kurdish)"
-],
-"kind": "text",
-"size": "100K<n<1M",
-"licence": "wtfpl",
-"updated": "2025-02-28",
-"note": "0 langs; via fulltext:kurdish,name:kurdish",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
 "name": "bayandorian/kurdish-train-small",
 "url": "https://huggingface.co/datasets/bayandorian/kurdish-train-small",
 "platform": "huggingface",
@@ -19116,36 +19112,6 @@
 "licence": "mit",
 "updated": "2024-10-04",
 "note": "1 langs; via fulltext:kurdish,lang:ku,name:kurdish",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "KaraKaraWitch/Kurdish-Asian-Underwater-Basketweaving-Forum",
-"url": "https://huggingface.co/datasets/KaraKaraWitch/Kurdish-Asian-Underwater-Basketweaving-Forum",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: kurdish)"
-],
-"kind": "text",
-"size": "10K<n<100K",
-"licence": "wtfpl",
-"updated": "2025-03-10",
-"note": "0 langs; via fulltext:kurdish,name:kurdish",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "KaraKaraWitch/Legacy-Kurdish-Asian-Underwater-Basketweaving-Forum",
-"url": "https://huggingface.co/datasets/KaraKaraWitch/Legacy-Kurdish-Asian-Underwater-Basketweaving-Forum",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: kurdish)"
-],
-"kind": "text",
-"size": "",
-"licence": "wtfpl",
-"updated": "2025-03-20",
-"note": "0 langs; via fulltext:kurdish,name:kurdish",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -20833,21 +20799,6 @@
 "licence": "mit",
 "updated": "2025-06-12",
 "note": "23 langs; via fulltext:baloch,fulltext:balochi,lang:bal,lang:ps",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "moonscape-software/macro_prosody_sample_set",
-"url": "https://huggingface.co/datasets/moonscape-software/macro_prosody_sample_set",
-"platform": "huggingface",
-"languages": [
-"(no language tag; matched in name/README: baloch, balochi, indo-iranian)"
-],
-"kind": "speech",
-"size": "10K<n<100K",
-"licence": "openrail",
-"updated": "2026-03-28",
-"note": "7 langs; via fulltext:baloch,fulltext:balochi,fulltext:indo-iranian",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -23335,21 +23286,6 @@
 "use": "open"
 },
 {
-"name": "pooyaphoenix/hystoclass",
-"url": "https://huggingface.co/datasets/pooyaphoenix/hystoclass",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "annotated text",
-"size": "1K<n<10K",
-"licence": "openrail",
-"updated": "2023-02-10",
-"note": "1 langs; via lang:fa",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
 "name": "djstrong/oscar-small",
 "url": "https://huggingface.co/datasets/djstrong/oscar-small",
 "platform": "huggingface",
@@ -23406,21 +23342,6 @@
 "licence": "cc-by-2.0",
 "updated": "2023-05-07",
 "note": "93 langs; via lang:fa,lang:ku",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "imhidayat/firstDataSet",
-"url": "https://huggingface.co/datasets/imhidayat/firstDataSet",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "annotated text",
-"size": "",
-"licence": "openrail",
-"updated": "2023-05-11",
-"note": "5 langs; via lang:fa",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -24653,21 +24574,6 @@
 "licence": "cc-by-sa-3.0,gfdl",
 "updated": "2024-07-10",
 "note": "316 langs; via lang:ckb,lang:diq,lang:fa,lang:glk,lang:ku,lang:lrc,lang:mzn,lang:os",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "tum-nlp/neural-news-benchmark",
-"url": "https://huggingface.co/datasets/tum-nlp/neural-news-benchmark",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "annotated text",
-"size": "10K<n<100K",
-"licence": "openrail++",
-"updated": "2025-02-05",
-"note": "4 langs; via lang:fa",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -27836,21 +27742,6 @@
 "use": "open"
 },
 {
-"name": "Menoviar28/menov65",
-"url": "https://huggingface.co/datasets/Menoviar28/menov65",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "text",
-"size": "100K<n<1M",
-"licence": "openrail",
-"updated": "2026-01-26",
-"note": "3 langs; via lang:fa",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
 "name": "Menoviar28/menov72",
 "url": "https://huggingface.co/datasets/Menoviar28/menov72",
 "platform": "huggingface",
@@ -27860,21 +27751,6 @@
 "kind": "text",
 "size": "100B<n<1T",
 "licence": "apache-2.0",
-"updated": "2026-01-28",
-"note": "3 langs; via lang:fa",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "Menoviar28/menov75",
-"url": "https://huggingface.co/datasets/Menoviar28/menov75",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "text",
-"size": "100K<n<1M",
-"licence": "bigcode-openrail-m",
 "updated": "2026-01-28",
 "note": "3 langs; via lang:fa",
 "found_by": "hf-kaggle",
@@ -27901,36 +27777,6 @@
 "licence": "cc-by-sa-3.0,gfdl",
 "updated": "2026-01-29",
 "note": "322 langs; via lang:ckb,lang:diq,lang:fa,lang:glk,lang:ku,lang:mzn,lang:os,lang:ps",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "Menoviar28/menov89",
-"url": "https://huggingface.co/datasets/Menoviar28/menov89",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "annotated text",
-"size": "100M<n<1B",
-"licence": "bigscience-openrail-m",
-"updated": "2026-02-01",
-"note": "4 langs; via lang:fa",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "Menoviar28/menov95",
-"url": "https://huggingface.co/datasets/Menoviar28/menov95",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "text",
-"size": "1B<n<10B",
-"licence": "openrail",
-"updated": "2026-02-02",
-"note": "2 langs; via lang:fa",
 "found_by": "hf-kaggle",
 "use": "open"
 },
@@ -28313,21 +28159,6 @@
 "licence": "cc-by-4.0",
 "updated": "2026-05-05",
 "note": "25 langs; via lang:fa; gated",
-"found_by": "hf-kaggle",
-"use": "open"
-},
-{
-"name": "Kabeer9997/Mix.AI-Data",
-"url": "https://huggingface.co/datasets/Kabeer9997/Mix.AI-Data",
-"platform": "huggingface",
-"languages": [
-"fa"
-],
-"kind": "multilingual speech",
-"size": "100M<n<1B",
-"licence": "openrail",
-"updated": "2026-03-15",
-"note": "47 langs; via lang:fa",
 "found_by": "hf-kaggle",
 "use": "open"
 },

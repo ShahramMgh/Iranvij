@@ -20,4 +20,30 @@ curl -sfL -o $S/zaza-gorani/ZazaGoraniCorpus.zip https://codeload.github.com/sin
 curl -sfL -o $S/hindukush/hindukush.zip https://codeload.github.com/cldf-datasets/liljegrenhindukush/zip/HEAD
 curl -sfL -o $S/ali-borealis/CB-Feyzollah-Taheri-raw.mp3 https://borealisdata.ca/api/access/datafile/133707
 curl -sfL -o $S/ali-borealis/Khuzestan-Bahman-Alaeddin-Shaw-Chardah.mp3 https://borealisdata.ca/api/access/datafile/142424
+# repositories fetched as zip files
+curl -sfL -o research/sources/wakhicorpus/repo.zip https://codeload.github.com/edsorokina/wakhicorpus/zip/HEAD
+curl -sfL -o research/sources/tsakorpus-bartangi/repo.zip https://codeload.github.com/Novokshanov/tsakorpus_bartangi/zip/HEAD
+curl -sfL -o research/sources/backstrom-northern-pakistan/repo.zip https://codeload.github.com/lexibank/backstromnorthernpakistan/zip/HEAD
+curl -sfL -o research/sources/hawrami-in-context/repo.zip https://codeload.github.com/hawrami/hawrami-in-context/zip/HEAD
+curl -sfL -o research/sources/tsakorpus-shughni/repo.zip https://codeload.github.com/maxmerben/tsakorpus-shughni/zip/HEAD
+curl -sfL -o research/sources/dialect-mapping/repo.zip https://codeload.github.com/Low-ResourceDialectology/DialectMapping/zip/HEAD
+curl -sfL -o research/sources/imtvault/repo.zip https://codeload.github.com/cldf-datasets/imtvault/zip/HEAD
+curl -sfL -o research/sources/unimorph/kmr/repo.zip https://codeload.github.com/unimorph/kmr/zip/HEAD
+curl -sfL -o research/sources/unimorph/sdh/repo.zip https://codeload.github.com/unimorph/sdh/zip/HEAD
+curl -sfL -o research/sources/unimorph/pus/repo.zip https://codeload.github.com/unimorph/pus/zip/HEAD
+curl -sfL -o research/sources/unimorph/ckb/repo.zip https://codeload.github.com/unimorph/ckb/zip/HEAD
+curl -sfL -o research/sources/unimorph/oss/repo.zip https://codeload.github.com/unimorph/oss/zip/HEAD
+curl -sfL -o research/sources/unimorph/fas/repo.zip https://codeload.github.com/unimorph/fas/zip/HEAD
+curl -sfL -o research/sources/unimorph/tgk/repo.zip https://codeload.github.com/unimorph/tgk/zip/HEAD
+curl -sfL -o research/sources/lsi/repo.zip https://codeload.github.com/lexibank/lsi/zip/HEAD
+curl -sfL -o research/sources/diacl/diacl.zip https://codeload.github.com/lexibank/diacl/zip/HEAD
+curl -sfL -o research/sources/datsemshift/datsemshift.zip https://codeload.github.com/lexibank/datsemshift/zip/HEAD
+curl -sfL -o research/sources/cals/cals.zip https://codeload.github.com/lexibank/cals/zip/HEAD
+curl -sfL -o research/sources/ud-dialects/Northern_Kurdish-Bezeyni.zip https://codeload.github.com/UniversalDependencies/UD_Northern_Kurdish-Bezeyni/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Central_Kurdish-Mukri.zip https://codeload.github.com/UniversalDependencies/UD_Central_Kurdish-Mukri/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Southern_Kurdish-Garrusi.zip https://codeload.github.com/UniversalDependencies/UD_Southern_Kurdish-Garrusi/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Northern_Luri-Khorramabadi.zip https://codeload.github.com/UniversalDependencies/UD_Northern_Luri-Khorramabadi/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Balochi-Kessah.zip https://codeload.github.com/UniversalDependencies/UD_Balochi-Kessah/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Gilaki-GileDaar.zip https://codeload.github.com/UniversalDependencies/UD_Gilaki-GileDaar/zip/refs/heads/dev
+curl -sfL -o research/sources/ud-dialects/Zazaki-ZSD.zip https://codeload.github.com/UniversalDependencies/UD_Zazaki-ZSD/zip/refs/heads/dev
 echo done

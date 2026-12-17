@@ -24,3 +24,8 @@ node_modules/
 /research/sources/asjp/*.zip
 /research/sources/hindukush/*.zip
 /research/sources/**/*.mp3
+/research/sources/**/repo.zip
+/research/sources/ud-dialects/*.zip
+/research/sources/diacl/*.zip
+/research/sources/datsemshift/*.zip
+/research/sources/cals/*.zip
