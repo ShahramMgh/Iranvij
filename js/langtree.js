@@ -183,12 +183,13 @@
     var all = roots.filter(function (r) { return r !== "_none"; });
     var leaves = []; (function walk(ids) { ids.forEach(function (id) { if (kids[id].length) walk(kids[id]); else leaves.push(id); }); })(all);
     var maxD = 0; Object.keys(depth).forEach(function (k) { if (depth[k] > maxD) maxD = depth[k]; });
-    R = 520; var ring = R / (maxD + 1), gap = 0.02;
+    R = 760; var ring = R / (maxD + 1), gap = 0.02;
     // leaves spread over the circle with a small gap between top families
     var slot = (Math.PI * 2 - gap * all.length) / leaves.length, a = 0, lastRoot = null;
     var rootOf = function (id) { var x = by[id]; while (x.up && x.up !== "_none") x = by[x.up]; return x.id; };
+    svg.style.setProperty("--lfs", Math.min(8, slot * (maxD + .6) * ring * .82).toFixed(2));
     leaves.forEach(function (id) { var r = rootOf(id); if (lastRoot && r !== lastRoot) a += gap; lastRoot = r; P[id] = { a: a + slot / 2 }; a += slot; });
-    (function place(ids) { ids.forEach(function (id) { if (kids[id].length) { place(kids[id]); var s = kids[id].map(function (k) { return P[k].a; }); P[id] = { a: (Math.min.apply(null, s) + Math.max.apply(null, s)) / 2 }; } P[id].r = depth[id] === 0 ? 0 : (depth[id] + .6) * ring; }); })(all);
+    (function place(ids) { ids.forEach(function (id) { if (kids[id].length) { place(kids[id]); var s = kids[id].map(function (k) { return P[k].a; }); P[id] = { a: (Math.min.apply(null, s) + Math.max.apply(null, s)) / 2 }; } P[id].r = depth[id] === 0 ? 0 : kids[id].length ? (depth[id] + .6) * ring : (maxD + .6) * ring; }); })(all);
     var xy = function (p) { return [Math.sin(p.a) * p.r, -Math.cos(p.a) * p.r]; };
     var g = document.createElementNS(NS, "g"), gl = document.createElementNS(NS, "g"), gx = document.createElementNS(NS, "g"), gn = document.createElementNS(NS, "g"), gt = document.createElementNS(NS, "g");
     gl.setAttribute("class", "lt-ls"); gx.setAttribute("class", "lt-xs"); gn.setAttribute("class", "lt-ns"); gt.setAttribute("class", "lt-ts");
@@ -219,12 +220,12 @@
     gx.innerHTML = html; html = ""; var th = "";
     Object.keys(P).forEach(function (id) {
       var n = by[id], p = xy(P[id]), leaf = !kids[id].length, big = depth[id] <= 2;
-      html += '<circle data-id="' + id + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (depth[id] === 0 ? 7 : big ? 4.5 : leaf ? 2.2 : 3.2) + '" style="--c:' + colourOf(id) + '" class="lt-c' + (leaf ? '' : ' lt-c-in') + (n.x ? ' lt-c-x' : '') + '"/>';
+      html += '<circle data-id="' + id + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (depth[id] === 0 ? 7 : big ? 4.5 : leaf ? 2.2 : 3.2) + '" style="--r:' + (depth[id] === 0 ? 7 : big ? 4.5 : leaf ? 2.2 : 3.2) + ';--c:' + colourOf(id) + '" class="lt-c' + (leaf ? '' : ' lt-c-in') + (n.x ? ' lt-c-x' : '') + '"/>';
       if (leaf && !placeholder(n)) {
         var deg = P[id].a * 180 / Math.PI - 90, flip = P[id].a > Math.PI, L = xy({ a: P[id].a, r: P[id].r + 6 });
         th += '<text data-id="' + id + '" class="lt-t" x="' + L[0].toFixed(1) + '" y="' + L[1].toFixed(1) + '" transform="rotate(' + (flip ? deg + 180 : deg).toFixed(1) + ' ' + L[0].toFixed(1) + ' ' + L[1].toFixed(1) + ')" text-anchor="' + (flip ? "end" : "start") + '" dy=".32em">' + esc(name(n)) + '</text>';
       } else if (!leaf && depth[id] >= 1 && depth[id] <= 3 && desc[id] >= 6) {
-        th += '<text data-id="' + id + '" class="lt-t lt-t-in lt-t-d' + depth[id] + '" x="' + p[0].toFixed(1) + '" y="' + (p[1] - 7).toFixed(1) + '" text-anchor="middle">' + esc(name(n)) + '</text>';
+        th += '<text data-id="' + id + '" class="lt-t lt-t-in lt-t-d' + depth[id] + '" x="' + p[0].toFixed(1) + '" y="' + p[1].toFixed(1) + '" dy="-.7em" text-anchor="middle">' + esc(name(n)) + '</text>';
       }
     });
     gn.innerHTML = html; gt.innerHTML = th;
@@ -232,7 +233,7 @@
     var E = R + 190; view = { x: -E, y: -E, w: 2 * E, h: 2 * E }; home = { x: view.x, y: view.y, w: view.w, h: view.h }; setVB();
   }
   var home = null;
-  function setVB() { svg.setAttribute("viewBox", view.x + " " + view.y + " " + view.w + " " + view.h); svg.classList.toggle("lt-near", view.w < 900); }
+  function setVB() { var k = view.w / home.w; svg.setAttribute("viewBox", view.x + " " + view.y + " " + view.w + " " + view.h); svg.style.setProperty("--k", k.toFixed(4)); svg.style.setProperty("--px", (view.w / (svg.clientWidth || 700)).toFixed(4)); svg.classList.toggle("lt-near", k < .55); }
   // zoom and pan
   svg.addEventListener("wheel", function (e) {
     e.preventDefault(); var r = svg.getBoundingClientRect(), k = Math.exp(e.deltaY * .0015);

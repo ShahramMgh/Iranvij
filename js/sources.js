@@ -15,7 +15,7 @@
   var num = function (n) { return fa ? Number(n).toLocaleString("fa-IR", { useGrouping: false }) : String(n); };
   var cnt = function (n) { return fa ? n.toLocaleString("fa-IR") : n.toLocaleString("en-GB"); };
   var T = fa ? {
-    title: "سرچشمه‌ها", sub: "کتاب‌ها، نقشه‌ها و داده‌هایی که می‌خواهیم کم‌کم به دست آوریم",
+    title: "سرچشمه‌ها", sub: "کتاب‌هایی که می‌خواهیم کم‌کم به دست آوریم",
     lead: "فهرست کار ما: هر سرچشمه‌ای که برای درخت زبان‌ها، واژه‌نامهٔ گویش‌ها و پژوهش‌های ریشه‌ها به کار می‌آید. هر کدام را که به دست آوریم یا بخوانیم، نشانش را اینجا عوض می‌کنیم. اگر یکی از این کتاب‌ها را دارید، ما را آگاه کنید.",
     st: { have: "در دست", partial: "بخشی در دست", wanted: "در جست‌وجو", recreate: "برای بازسازی" },
     kind: { map: "نقشه", atlas: "اطلس", article: "مقاله", book: "کتاب", data: "داده", list: "فهرست" },
@@ -24,7 +24,7 @@
     inLib: "در کتابخانهٔ ما", maybe: "شاید ویراست دیگری در کتابخانهٔ ما", twice: "دو بار در جدول",
     books: "کتاب", have: "در دست", licence: "پروانه", open: "دیدن", none: "چیزی یافت نشد."
   } : {
-    title: "Sources", sub: "Books, maps and data we want to gather, little by little",
+    title: "Sources", sub: "The books we want to gather, little by little",
     lead: "Our working list: every source that serves the language tree, the dialect glossary and the studies of word roots. When we get or read one, its mark changes here. If you hold one of these books, tell us.",
     st: { have: "in hand", partial: "partly in hand", wanted: "wanted", recreate: "to recreate" },
     kind: { map: "map", atlas: "atlas", article: "article", book: "book", data: "data", list: "list" },
@@ -38,7 +38,7 @@
   var hero = document.getElementById("srHero");
   document.title = T.title + " — " + (fa ? "یادگار ایران" : "The Iranian Heritage");
   hero.innerHTML = '<h1 class="el-title">' + T.title + '<span>' + T.sub + '</span></h1><p class="el-lead">' + T.lead + '</p>' +
-    '<div class="el-stats"><div class="el-stat"><b>' + cnt(S.items.length) + '</b><span>' + T.main + '</span></div>' +
+    '<div class="el-stats">' +
     '<div class="el-stat"><b>' + cnt(B.length) + '</b><span>' + T.dict + '</span></div>' +
     '<div class="el-stat"><b>' + cnt(have) + '</b><span>' + T.have + '</span></div></div>';
 
@@ -52,8 +52,7 @@
   };
   var gk = []; B.forEach(function (b) { if (gk.indexOf(b.g) < 0) gk.push(b.g); });
   gk.sort(function (a, b) { return B.filter(function (x) { return x.g === b; }).length - B.filter(function (x) { return x.g === a; }).length; });
-  main.innerHTML = '<h2 class="sr-h">' + T.main + '</h2><ul class="sr-items">' + S.items.map(item).join("") + '</ul>' +
-    '<h2 class="sr-h" id="dictionaries">' + T.dict + '</h2><p class="sr-lead">' + T.dictLead + '</p>' +
+  main.innerHTML = '<h2 class="sr-h" id="dictionaries">' + T.dict + '</h2><p class="sr-lead">' + T.dictLead + '</p>' +
     '<div class="sr-bar"><input type="search" id="srQ" placeholder="' + esc(T.search) + '" aria-label="' + esc(T.search) + '" autocomplete="off">' +
     '<label class="sr-only"><input type="checkbox" id="srOnly"> ' + T.only + '</label><span id="srFound" class="sr-found" aria-live="polite"></span></div>' +
     '<div class="sr-chips" id="srChips"><button type="button" data-g="" aria-pressed="true">' + T.all + ' <i>' + cnt(B.length) + '</i></button>' +
