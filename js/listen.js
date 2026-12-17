@@ -25,7 +25,7 @@
     dl: "بارگیری", text: "متن", trans: "ترجمه", ipa: "آوانگاری", story: "جمله‌هایی از داستان، با ترجمه", full: "همهٔ متن داستان", lang: "صفحهٔ این زبان", list: "فهرست ضبط‌ها",
     capped: "تنها بهترین ضبط‌های این گروه آورده شده‌اند.", src: "سرچشمه", lic: "پروانه", hum: function (h) { return "هوم " + num(h) + " هرتز کاسته شد"; },
     snr: function (a, b) { return "نسبت صدا به نویز: " + num(a, 1) + " ← " + num(b, 1) + " دسی‌بل"; }, keys: "کلیدها: فاصله برای پخش و درنگ، ← و → برای جابه‌جایی، N و P برای ضبط بعد و قبل.",
-    none: "ضبط‌ها هنوز آماده نیستند.", find: "جست‌وجو در متن‌ها…", listen: "بشنوید", more: "همهٔ ضبط‌های این گونه", foot: "بخشی از پروژهٔ اطلس یادگار ایران. هر ضبط با پروانهٔ سرچشمه‌اش (CC BY، CC BY-SA یا CC0) آمده است."
+    none: "ضبط‌ها هنوز آماده نیستند.", find: "جست‌وجو در متن‌ها…", listen: "بشنوید", more: "همهٔ ضبط‌های این گونه", all: "همهٔ گویش‌ها برای شنیدن", foot: "بخشی از پروژهٔ اطلس یادگار ایران. هر ضبط با پروانهٔ سرچشمه‌اش (CC BY، CC BY-SA یا CC0) آمده است."
   } : {
     site: "The Iranian Heritage", title: "Listen", sub: "Voices of the Iranian languages and dialects",
     lead: "Recordings of Iranian languages and dialects, with their transcripts and translations. Mains hum and background noise have been gently reduced and the loudness evened out; the original recordings are unchanged at their sources.",
@@ -33,7 +33,7 @@
     dl: "Download", text: "Text", trans: "Translation", ipa: "IPA", story: "Sentences of the story, with translations", full: "The whole transcript", lang: "Page of this language", list: "Recordings",
     capped: "Only the best recordings of this group are given.", src: "Source", lic: "Licence", hum: function (h) { return h + " Hz hum removed"; },
     snr: function (a, b) { return "signal to noise " + num(a, 1) + " → " + num(b, 1) + " dB"; }, keys: "Keys: space to play and pause, ← and → to seek, N and P for the next and previous recording.",
-    none: "The recordings are not ready yet.", find: "Search the transcripts…", listen: "Listen", more: "All recordings of this variety", foot: "Part of The Iranian Heritage atlas project. Each recording is given under its source's licence (CC BY, CC BY-SA or CC0)."
+    none: "The recordings are not ready yet.", find: "Search the transcripts…", listen: "Listen", more: "All recordings of this variety", all: "Listen to all the dialects", foot: "Part of The Iranian Heritage atlas project. Each recording is given under its source's licence (CC BY, CC BY-SA or CC0)."
   };
   var withLang = function (u) { return fa ? u + (u.indexOf("?") < 0 ? "?" : "&") + "lang=fa" : u; };
 
@@ -128,7 +128,8 @@
         var a = G.clips, o = day ? day % a.length : 0, clips = a.slice(o).concat(a.slice(0, o)).slice(0, 12);
         if (typeof heading === "function") heading = heading(lab(g.label));
         el.innerHTML = '<section class="lg-sec ls-mini"><h2>' + (heading || T.listen) + ' <i>' + num(gs.reduce(function (s, x) { return s + x.clips; }, 0)) + '</i></h2><div class="ls-box"></div>' +
-          '<p class="ls-credit">' + esc(lab(g.label)) + (g.place ? ' · ' + esc(lab(g.place)) : '') + ' · ' + esc(g.credit || "") + '</p><p><a class="ls-more" href="' + withLang("listen.html?g=" + encodeURIComponent(g.key)) + '">' + T.more + (fa ? " ←" : " →") + '</a></p></section>';
+          '<p class="ls-credit">' + esc(lab(g.label)) + (g.place ? ' · ' + esc(lab(g.place)) : '') + ' · ' + esc(g.credit || "") + '</p><p class="hd-s-foot"><a class="ls-more hd-s-go" href="' + withLang("listen.html?g=" + encodeURIComponent(g.key)) + '">' + T.more + (fa ? " ←" : " →") + '</a>' +
+          '<a class="hd-s-sec" href="' + withLang("listen.html") + '">' + T.all + '</a></p></section>';
         Player(el.querySelector(".ls-box"), clips, { mini: true });
         el.hidden = false;
       });

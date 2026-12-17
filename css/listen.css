@@ -51,3 +51,4 @@
 .ls-credit{margin:.6rem 0 0;font:400 .75rem/1.5 var(--ui);color:var(--muted)}
 .ls-more{font:600 .85rem/1 var(--ui);color:var(--turq)}
 .ls-full{font:400 1rem/1.8 var(--read);margin:.5rem 0 0;max-height:24rem;overflow:auto}
+.ls-mini .hd-s-foot{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center}
