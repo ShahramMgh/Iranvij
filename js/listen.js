@@ -67,7 +67,7 @@
       var h = '';
       var long = c.segments && c.segments.length && (c.text || "").length > 400;
       if (c.text && !long) h += '<p class="ls-t" dir="auto">' + esc(c.text) + '</p>';
-      if (c.trans) h += '<p class="ls-tr" dir="auto"><b>' + (c.ipa === c.trans ? T.ipa : T.trans) + '</b> ' + esc(c.trans) + '</p>';
+      if (c.trans && !long) h += '<p class="ls-tr" dir="auto"><b>' + (c.ipa === c.trans ? T.ipa : T.trans) + '</b> ' + esc(c.trans) + '</p>';
       if (c.ipa && c.ipa !== c.trans) h += '<p class="ls-tr" dir="ltr"><b>' + T.ipa + '</b> ' + esc(c.ipa) + '</p>';
       if (c.segments && c.segments.length) h += '<details class="ls-seg"' + (opts.mini ? '' : ' open') + '><summary>' + T.story + ' (' + num(c.segments.length) + ')</summary><ol>' +
         c.segments.map(function (s) { return '<li><p dir="auto">' + esc(s.text) + '</p>' + (s.trans ? '<p class="ls-tr" dir="ltr">' + esc(s.trans) + '</p>' : '') + '</li>'; }).join("") + '</ol></details>';
