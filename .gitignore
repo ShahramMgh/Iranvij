@@ -29,3 +29,6 @@ node_modules/
 /research/sources/diacl/*.zip
 /research/sources/datsemshift/*.zip
 /research/sources/cals/*.zip
+
+# audio collections (large; fetched by tools/fetch-audio.sh)
+/research/audio/
