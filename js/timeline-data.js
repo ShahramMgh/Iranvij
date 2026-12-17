@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"3ce9470","d":"2026-12-17","t":"Inscription readers: 140 Old Persian royal inscriptions word by word (ARIo), and Shapur's trilingual inscription at the Kaʿba-ye Zardosht with aligned Greek, Parthian and Middle Persian","b":"","i":[],"more":0,"p":[{"u":"readers.html","t":"Inscription readers","tf":""}]},
 {"h":"96bdff4","d":"2026-12-17","t":"Word origins: older forms of 4,725 Persian words from Wiktionary's etymologies, as a third reading on word pages and a look-up on the index","b":"","i":[],"more":0,"p":[]},
 {"h":"2f05b9b","d":"2026-12-17","t":"Language pages: basic words (IE-CoR, ASJP) with shared-origin marks, PARME example sentences, and a map of where each list was recorded","b":"","i":[],"more":0,"p":[]},
 {"h":"275ac3b","d":"2026-12-17","t":"Audio of Iranian varieties: tools/fetch-audio.sh (DOLMA speech, Hawrami, Zazaki, CORDI, WOWA), kept out of git","b":"","i":[],"more":0,"p":[]},

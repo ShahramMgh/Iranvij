@@ -191,3 +191,10 @@ json.dump(index, open(os.path.join(OUT, "index.json"), "w"), separators=(",", ":
 json.dump(meanings, open(os.path.join(OUT, "meanings.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(index), "varieties with data;", sum(1 for v in index.values() if v["w"]), "with words,",
       sum(1 for v in index.values() if v["s"]), "with sentences,", sum(1 for v in index.values() if v["p"]), "with places")
+
+# ------------------------------------------------------------------ all places, for the language map (language-map.html)
+pts = []
+for i, d in data.items():
+    for p in d["places"]: pts.append([p[0], p[1], i, p[2], p[3]])
+json.dump(pts, open(os.path.join(OUT, "places.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+print(len(pts), "points for the language map")
