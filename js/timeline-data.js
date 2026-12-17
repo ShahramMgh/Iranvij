@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"918aaf1","d":"2026-12-17","t":"Sources: ALI data on Borealis (Chahar Mahal va Bakhtiari village data, questionnaire EN/FA), DiACL, DatSemShift, CALS, Hindu Kush, UD dialect treebanks","b":"","i":[],"more":0,"p":[]},
 {"h":"7392b8d","d":"2026-12-17","t":"Sources: Gilaki and Mazandarani lexicons, the Vendidad with English, Persepolis catalogue tables","b":"","i":[],"more":0,"p":[]},
 {"h":"8eb0dc3","d":"2026-12-17","t":"Sources: WOWA annotations, ASJP, Zaza-Gorani corpus, DEZD Zazaki dictionary, BalDataset lexicons, Tatoeba and PanLex for the Iranian languages","b":"","i":[],"more":0,"p":[]},
 {"h":"dab5174","d":"2026-12-17","t":"Sources: Old and Middle Iranian open data (ARIo, IE-CoR, ŠKZ alignment, Invisible East, Khotanese BL records, UD Avestan, ParsiPy) and the Iranian entries of Wiktionary; large files fetched by tools/fetch-sources.sh","b":"","i":[],"more":0,"p":[]},
