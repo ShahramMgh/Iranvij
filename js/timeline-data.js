@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"14f4514","d":"2026-12-17","t":"Listen: a player for the cleaned recordings of 30 Iranian varieties, with waveform, transcripts and translations; a small player on language pages","b":"","i":[],"more":0,"p":[{"u":"listen.html","t":"Listen: voices of the Iranian languages","tf":""}]},
 {"h":"eeaf6c1","d":"2026-12-17","t":"Audio: cleaned recordings of Iranian varieties, index and transcripts for the player","b":"","i":[],"more":0,"p":[]},
 {"h":"41a2ea0","d":"2026-12-17","t":"Sitemap: the language pages, the readers, the map, the study and the listening page","b":"","i":[],"more":0,"p":[]},
 {"h":"91d883d","d":"2026-12-17","t":"Languages: the Iranian languages in three ages (Old, Middle, New) after Oransky, each linked to its page","b":"","i":[],"more":0,"p":[]},

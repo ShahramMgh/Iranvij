@@ -71,6 +71,7 @@
 <li><a href="#entries"><span class="ap-en">Entries</span><span class="ap-fa" lang="fa">نوشتارها</span></a><ul><li><a href="#entries-list" dir="ltr"><code>/entries.json</code></a></li><li><a href="#entries-geojson" dir="ltr"><code>/entries.geojson</code></a></li><li><a href="#entries-one" dir="ltr"><code>/entries/{id}.json</code></a></li><li><a href="#entries-filter" dir="ltr"><code>/entries</code></a></li><li><a href="#search" dir="ltr"><code>/search</code></a></li><li><a href="#year" dir="ltr"><code>/year/{year}</code></a></li><li><a href="#random" dir="ltr"><code>/random</code></a></li></ul></li>
 <li><a href="#topics"><span class="ap-en">Topics</span><span class="ap-fa" lang="fa">موضوع‌ها</span></a><ul><li><a href="#dynasties" dir="ltr"><code>/dynasties.json</code></a></li><li><a href="#beliefs" dir="ltr"><code>/beliefs.json</code></a></li><li><a href="#peoples" dir="ltr"><code>/peoples.json</code></a></li><li><a href="#eras" dir="ltr"><code>/eras.json</code></a></li><li><a href="#index" dir="ltr"><code>/</code></a></li></ul></li>
 <li><a href="#glossary"><span class="ap-en">Dialect glossary</span><span class="ap-fa" lang="fa">واژه‌نامهٔ گویش‌ها</span></a><ul><li><a href="#glossary-index" dir="ltr"><code>/</code></a></li><li><a href="#glossary-dialects" dir="ltr"><code>/dialects.json</code></a></li><li><a href="#glossary-dialect" dir="ltr"><code>/dialects/{id}.json</code></a></li><li><a href="#glossary-meanings" dir="ltr"><code>/meanings.json</code></a></li><li><a href="#glossary-meaning" dir="ltr"><code>/meanings/{id}.json</code></a></li><li><a href="#glossary-search" dir="ltr"><code>/search</code></a></li></ul></li>
+<li><a href="#langdata"><span class="ap-en">Language data</span><span class="ap-fa" lang="fa">دادهٔ زبان‌ها</span></a><ul><li><a href="#ld-index" dir="ltr"><code>/lang/index.json</code></a></li><li><a href="#ld-one" dir="ltr"><code>/lang/{id}.json</code></a></li><li><a href="#ld-meaning" dir="ltr"><code>/lang/by-meaning.json</code></a></li><li><a href="#ld-etym" dir="ltr"><code>/etym/wikt-index.json</code></a></li><li><a href="#ld-op" dir="ltr"><code>/readers/op-index.json</code></a></li><li><a href="#ld-skz" dir="ltr"><code>/readers/skz.json</code></a></li><li><a href="#ld-order" dir="ltr"><code>/study/word-order.json</code></a></li><li><a href="#ld-shared" dir="ltr"><code>/study/shared-words.json</code></a></li><li><a href="#ld-audio" dir="ltr"><code>/audio/index.json</code></a></li><li><a href="#ld-open" dir="ltr"><code>/opendata.json</code></a></li></ul></li>
 <li><a href="#persian"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></a></li>
 <li><a href="#terms"><span class="ap-en">Using the data</span><span class="ap-fa" lang="fa">به کار بردن داده‌ها</span></a></li>
     </ul>
@@ -266,6 +267,80 @@ print(len(entries), entries[0]["title"])</code></pre>
 </article>
 </section>
 
+<section class="ap-sec" id="langdata" aria-labelledby="langdata-h"><h2 class="ap-h2" id="langdata-h"><span class="ap-en">Language data</span><span class="ap-fa" lang="fa">دادهٔ زبان‌ها</span></h2>
+<p class="ap-en">The files behind the language pages, the readers, the studies and the listening page. They are plain files under <code>/data/</code>, not under <code>/api/v1/</code>, and each keeps the licence of its source, named in the file.</p>
+<p class="ap-fa" lang="fa" dir="rtl">پرونده‌های پشت صفحه‌های زبان، خوانشگرها، پژوهش‌ها و صفحهٔ شنیدن. این‌ها پرونده‌های ساده زیر <code>/data/</code>اند، نه زیر <code>/api/v1/</code>، و هر یک پروانهٔ سرچشمهٔ خود را دارد که در خود پرونده آمده است.</p>
+<article class="ap-ep" id="ld-index" aria-labelledby="ld-index-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-index-h"><code class="ap-path">/data/lang/index.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">The language varieties that have data, keyed by their id in the language tree, with what each has (word lists, sentences).</p>
+<p class="ap-fa" lang="fa" dir="rtl">گونه‌های زبانی که داده دارند، با شناسه‌شان در درخت زبان‌ها و آنچه هر یک دارد (فهرست واژه‌ها، جمله‌ها).</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/lang/index.json</code><button type="button" class="ap-run" data-q="/data/lang/index.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-one" aria-labelledby="ld-one-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-one-h"><code class="ap-path">/data/lang/{id}.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">One variety: basic words from IE-CoR (CC BY 4.0) and ASJP (CC BY 4.0) with shared-origin sets, sample sentences from PARME (MIT) or Tatoeba (CC BY 2.0 FR), and the places where the lists were recorded. Ids are those of <code>language.html?v=</code>.</p>
+<p class="ap-fa" lang="fa" dir="rtl">یک گونه: واژه‌های پایه از IE-CoR و ASJP با دسته‌های هم‌ریشه، جمله‌های نمونه از PARME یا Tatoeba، و جاهایی که فهرست‌ها در آن‌ها گردآوری شده‌اند. شناسه‌ها همان‌های <code>language.html?v=</code> هستند.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/lang/f99f6907.json</code><button type="button" class="ap-run" data-q="/data/lang/f99f6907.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-meaning" aria-labelledby="ld-meaning-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-meaning-h"><code class="ap-path">/data/lang/by-meaning.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">162 basic meanings, keyed by their Persian word, each with its forms in the Iranian languages of IE-CoR.</p>
+<p class="ap-fa" lang="fa" dir="rtl">۱۶۲ معنای پایه، با واژهٔ فارسی‌شان، هر یک با ریخت‌هایش در زبان‌های ایرانی IE-CoR.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/lang/by-meaning.json</code><button type="button" class="ap-run" data-q="/data/lang/by-meaning.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-etym" aria-labelledby="ld-etym-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-etym-h"><code class="ap-path">/data/etym/wikt-index.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">4,725 Persian words with the origin Wiktionary gives them; the older forms of each word are in <code>/data/etym/wikt-{codepoint}.json</code>, split by first letter. Wiktionary text is CC BY-SA 4.0.</p>
+<p class="ap-fa" lang="fa" dir="rtl">۴٬۷۲۵ واژهٔ فارسی با ریشه‌ای که ویکی‌واژه برایشان آورده؛ ریخت‌های کهن‌تر هر واژه در <code>/data/etym/wikt-{codepoint}.json</code> است، بخش‌شده بر پایهٔ نخستین حرف.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/etym/wikt-index.json</code><button type="button" class="ap-run" data-q="/data/etym/wikt-index.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-op" aria-labelledby="ld-op-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-op-h"><code class="ap-path">/data/readers/op-index.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">140 Old Persian inscriptions from the ARIo corpus of Oracc (CC0). Each one, word by word with reading and meaning, is in <code>/data/readers/op-{Q}.json</code>.</p>
+<p class="ap-fa" lang="fa" dir="rtl">۱۴۰ سنگ‌نبشتهٔ پارسی باستان از پیکرهٔ ARIo در Oracc. هر یک، واژه به واژه با خوانش و معنا، در <code>/data/readers/op-{Q}.json</code> است.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/readers/op-index.json</code><button type="button" class="ap-run" data-q="/data/readers/op-index.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-skz" aria-labelledby="ld-skz-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-skz-h"><code class="ap-path">/data/readers/skz.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Shapur I's inscription at the Kaʿba-ye Zardosht: 51 lines in Greek, Parthian and Middle Persian, with 1,013 aligned word pairs (Zenodo 15050878, CC BY 4.0).</p>
+<p class="ap-fa" lang="fa" dir="rtl">سنگ‌نبشتهٔ شاپور یکم بر کعبهٔ زرتشت: ۵۱ سطر به یونانی، پارتی و پارسی میانه، با ۱٬۰۱۳ جفت واژهٔ هم‌تراز.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/readers/skz.json</code><button type="button" class="ap-run" data-q="/data/readers/skz.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-order" aria-labelledby="ld-order-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-order-h"><code class="ap-path">/data/study/word-order.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">Word order measured in the Universal Dependencies treebanks of eight Iranian languages (CC BY-SA 4.0): object before verb, adposition before noun and more, with the number of cases behind each figure.</p>
+<p class="ap-fa" lang="fa" dir="rtl">ترتیب واژه‌ها، سنجیده در درخت‌بانک‌های Universal Dependencies هشت زبان ایرانی: مفعول پیش از فعل، حرف اضافه پیش از اسم و جز آن، با شمار نمونه‌های پشت هر رقم.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/study/word-order.json</code><button type="button" class="ap-run" data-q="/data/study/word-order.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-shared" aria-labelledby="ld-shared-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-shared-h"><code class="ap-path">/data/study/shared-words.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">The share of basic meanings that each pair of 27 languages expresses with words of one origin (IE-CoR).</p>
+<p class="ap-fa" lang="fa" dir="rtl">درصد معناهای پایه‌ای که هر جفت از ۲۷ زبان با واژه‌هایی از یک ریشه بیان می‌کنند.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/study/shared-words.json</code><button type="button" class="ap-run" data-q="/data/study/shared-words.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-audio" aria-labelledby="ld-audio-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-audio-h"><code class="ap-path">/data/audio/index.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">30 groups of recordings with place, language, licence and credit. The clips of a group, with transcript, translation and waveform, are in <code>/data/audio/{key}.json</code>; the sound files are under <code>/audio/</code>. They are cleaned copies; the originals are at their sources.</p>
+<p class="ap-fa" lang="fa" dir="rtl">۳۰ دسته ضبط با جا، زبان، پروانه و نام سازندگان. ضبط‌های هر دسته، با متن، ترجمه و نقش موج، در <code>/data/audio/{key}.json</code> است و پرونده‌های صدا زیر <code>/audio/</code>. این‌ها نسخه‌های پاک‌شده‌اند؛ اصل آن‌ها نزد سرچشمه‌هایشان است.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/audio/index.json</code><button type="button" class="ap-run" data-q="/data/audio/index.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+<article class="ap-ep" id="ld-open" aria-labelledby="ld-open-h">
+<header class="ap-ep-head" dir="ltr"><span class="ap-get">GET</span><h3 id="ld-open-h"><code class="ap-path">/data/opendata.json</code></h3><span class="ap-kind ap-kind-file"><span class="ap-en">Ready-made file</span><span class="ap-fa" lang="fa">پروندهٔ آماده</span></span></header>
+<p class="ap-en">A directory of 2,842 open datasets about the Iranian languages, with links and language tags.</p>
+<p class="ap-fa" lang="fa" dir="rtl">فهرست ۲٬۸۴۲ مجموعه‌دادهٔ باز دربارهٔ زبان‌های ایرانی، با پیوند و برچسب زبان.</p>
+<div class="ap-ex" dir="ltr"><code class="ap-ex-url">/data/opendata.json</code><button type="button" class="ap-run" data-q="/data/opendata.json" aria-expanded="false"><span class="ap-en">Try it</span><span class="ap-fa" lang="fa">بیازمایید</span></button></div>
+<div class="ap-out" dir="ltr" hidden><div class="ap-status" aria-live="polite"></div><pre tabindex="0"></pre></div>
+</article>
+</section>
     <section class="ap-sec" id="persian" aria-labelledby="persian-h">
       <h2 class="ap-h2" id="persian-h"><span class="ap-en">In Persian</span><span class="ap-fa" lang="fa">به فارسی</span></h2>
       <p class="ap-en">Every atlas answer exists in Persian. For ready-made files put <code>fa/</code> after <code>/api/v1/</code>, as in <code>/api/v1/fa/entries.json</code>; for live addresses add <code>lang=fa</code>, as in <code>/api/v1/year/1501?lang=fa</code>. Searching finds names written in either script. The glossary has one set of addresses for both languages.</p>
