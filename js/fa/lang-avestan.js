@@ -1,5 +1,11 @@
 /* IranVij — Persian text for avestan.html: English text → Persian HTML (see js/fa-pages.js). */
 (window.FA_PAGES = window.FA_PAGES || {})["avestan"] = {
+"The Atash Behram of Yazd":"آتش بهرام یزد",
+"A Zoroastrian fire temple, built in 1934, that keeps one of the nine fires of the highest grade, the Atash Behram. The prayers said before the fire are in Avestan.":"آتشکده‌ای زرتشتی، ساخته‌شده در ۱۹۳۴، که یکی از نُه آتشِ برترین پایه، آتش بهرام، را نگاه می‌دارد. نیایش‌هایی که در برابر آتش خوانده می‌شوند به زبان اوستایی‌اند.",
+"Yazd, Iran · 2016":"یزد، ایران · ۲۰۱۶",
+"The sacred fire":"آتش ورجاوند",
+"The fire of the Yazd temple burns in a metal vase behind glass, where visitors can see it without coming near.":"آتش آتشکدهٔ یزد در آتشدانی فلزی پشت شیشه می‌سوزد، جایی که دیدارکنندگان می‌توانند بی‌آنکه نزدیک شوند آن را ببینند.",
+"Atash Behram of Yazd · 2019":"آتش بهرام یزد · ۲۰۱۹",
 "Avestan — The Iranian Heritage":"اوستایی — یادگار ایران",
 "Language · eastern Iranian lands · composed in the 2nd and 1st millennia BCE":"زبان · سرزمین‌های خاوری ایران · سروده در هزاره‌های دوم و یکم پ.م.",
 "Avestan The language of the Zoroastrian scriptures, recited for many centuries before it was written down":"اوستایی <span>زبان نوشته‌های سپند زرتشتی، که سده‌ها پیش از نوشته شدن، سینه به سینه خوانده می‌شد</span>",
