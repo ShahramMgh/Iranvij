@@ -1,7 +1,8 @@
 /* histoviz — listen.html: the recordings of Iranian languages, cleaned (tools/clean-audio.py), with their transcripts.
    listen.html: every collection and village/dialect; listen.html?g=<coll>--<group>: the player for one group, ?c=<clip id> to start at a clip.
    Data: data/audio/index.json and data/audio/<key>.json; audio files under audio/<coll>/<group>/<id>.mp3.
-   window.HV_LISTEN_MINI(el, treeId) draws a small player on language pages. */
+   window.HV_LISTEN_MINI(el, treeId) draws a small player on language pages; with a group key and a day it plays that group,
+   starting at the day's clip (the home page's "voice of the day"). */
 (function () {
   "use strict";
   var fa = window.HV_LANG === "fa";
@@ -118,16 +119,18 @@
   }
 
   // ---------------------------------------------------------------- mini player on language pages
-  window.HV_LISTEN_MINI = function (el, treeId, heading) {
+  window.HV_LISTEN_MINI = function (el, treeId, heading, key, day) {
     fetch("data/audio/index.json").then(function (r) { return r.ok ? r.json() : { groups: [] }; }).then(function (I) {
-      var gs = (I.groups || []).filter(function (g) { return g.tree_id === treeId; });
+      var gs = (I.groups || []).filter(function (g) { return key ? g.key === key : g.tree_id === treeId; });
       if (!gs.length) return;
       var g = gs.sort(function (x, y) { return y.clips - x.clips; })[0];
       return fetch("data/audio/" + g.key + ".json").then(function (r) { return r.json(); }).then(function (G) {
-        var clips = G.clips.slice(0, 12);
+        var a = G.clips, o = day ? day % a.length : 0, clips = a.slice(o).concat(a.slice(0, o)).slice(0, 12);
+        if (typeof heading === "function") heading = heading(lab(g.label));
         el.innerHTML = '<section class="lg-sec ls-mini"><h2>' + (heading || T.listen) + ' <i>' + num(gs.reduce(function (s, x) { return s + x.clips; }, 0)) + '</i></h2><div class="ls-box"></div>' +
           '<p class="ls-credit">' + esc(lab(g.label)) + (g.place ? ' · ' + esc(lab(g.place)) : '') + ' · ' + esc(g.credit || "") + '</p><p><a class="ls-more" href="' + withLang("listen.html?g=" + encodeURIComponent(g.key)) + '">' + T.more + (fa ? " ←" : " →") + '</a></p></section>';
         Player(el.querySelector(".ls-box"), clips, { mini: true });
+        el.hidden = false;
       });
     }).catch(function () {});
   };

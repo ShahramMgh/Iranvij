@@ -141,17 +141,13 @@
   },
   "6a2dbf0": {
    "en": {
-    "t": "A family tree of Iran's languages, a page for each, and the sources we seek",
-    "b": "An interactive family tree of the 646 languages and dialects of Iran, after the Atlas of the Languages of Iran, with branches that open and close; a page for each variety with its other names, codes and Wikipedia articles; a list of the 351 dialect dictionaries we want to gather; and a form to send us a source."
+    "t": "The languages of Iran: a family tree, a page for each, recordings, inscriptions and open data",
+    "b": "A family tree of the 646 languages and dialects of Iran, each with a page of basic words, sample sentences, word order and a map; 2,602 cleaned recordings of 30 varieties with transcripts; Old Persian inscriptions and Shapur's trilingual inscription word by word; a map of the languages; the older forms of 4,725 Persian words; a study of shared words; a directory of 2,842 open datasets; and a new home page."
    },
    "fa": {
-    "t": "درخت زبان‌های ایران، برگه‌ای برای هر یک و سرچشمه‌هایی که در پی آنیم",
-    "b": "درخت پویای ۶۴۶ زبان و گویش ایران، بر پایهٔ «اطلس زبان‌های ایران»، با شاخه‌هایی که باز و بسته می‌شوند؛ برگه‌ای برای هر گونه با نام‌های دیگر، کدها و جستارهای ویکی‌پدیا؛ فهرست ۳۵۱ فرهنگ گویشی که می‌خواهیم گرد آوریم؛ و فرمی برای فرستادن سرچشمه."
-   },
-   "pages": [
-    "language-tree.html",
-    "sources.html"
-   ]
+    "t": "زبان‌های ایران: درخت زبان‌ها، برگه‌ای برای هر یک، ضبط صدا، سنگ‌نبشته‌ها و دادهٔ باز",
+    "b": "درخت ۶۴۶ زبان و گویش ایران، هر یک با برگه‌ای از واژه‌های پایه، جمله‌های نمونه، ترتیب واژه‌ها و نقشه؛ ۲٬۶۰۲ ضبط پاک‌شده از ۳۰ گونه با متن؛ سنگ‌نبشته‌های پارسی باستان و سنگ‌نبشتهٔ سه‌زبانهٔ شاپور واژه به واژه؛ نقشهٔ زبان‌ها؛ ریخت‌های کهن‌تر ۴٬۷۲۵ واژهٔ فارسی؛ پژوهشی دربارهٔ واژه‌های هم‌ریشه؛ فهرست ۲٬۸۴۲ مجموعه‌دادهٔ باز؛ و خانه‌ای نو."
+   }
   }
  },
  "pages": {
@@ -183,7 +179,11 @@
   "sogdian.html": "سغدی",
   "sources.html": "سرچشمه‌ها",
   "index.html": "خانه",
-  "explore.html": "اطلس"
+  "explore.html": "اطلس",
+  "listen.html": "بشنوید",
+  "readers.html": "خوانش سنگ‌نبشته‌ها",
+  "language-map.html": "نقشهٔ زبان‌ها",
+  "study-shared-words.html": "واژه‌های هم‌ریشه"
  },
  "skip": [
   "moderate.html",
