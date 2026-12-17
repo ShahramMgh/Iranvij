@@ -1,107 +1,152 @@
 {
-  "_about": "Sources to find, read or recreate, apart from the dialect dictionaries (dialect-dictionaries-*.tsv). Edit by hand, then run node tools/sources.js. status: have | partial | wanted | recreate. Only facts shown on the source itself or on its publisher's page.",
-  "items": [
-    {
-      "id": "stone-anonby-2019-map",
-      "kind": "map",
-      "title": "Geographic overview of the Iranian language family",
-      "author": "Adam Stone, Erik Anonby",
-      "year": "2019",
-      "published": "Map version 2019/09/23; labels set by the editors of the host volume, Advances in Iranian Linguistics",
-      "licence": "CC BY (attribution only); may be reproduced in its complete form with the source named",
-      "status": "recreate",
-      "note_en": "Where 21 Iranian languages and groups are spoken, from Ossetic to Yaghnobi and the Pamir languages. Its own sources: ALI, TAVO (Orywal 1988), Windfuhr 2009 and Izady 2019. Plan: redraw it as our own map, linked to the family tree.",
-      "note_fa": "پراکندگی ۲۱ زبان و گروه ایرانی، از آسی تا یغنابی و زبان‌های پامیری. سرچشمه‌های خود نقشه: اطلس زبان‌های ایران، اطلس توبینگن (اوریوال ۱۹۸۸)، ویندفور ۲۰۰۹ و ایزدی ۲۰۱۹. برنامه: بازکشیدن آن به‌صورت نقشهٔ خودمان، پیوسته به درخت زبان‌ها."
-    },
-    {
-      "id": "ali-classification",
-      "kind": "atlas",
-      "title": "Atlas of the Languages of Iran: a working classification, and language relation web",
-      "author": "Erik Anonby, Mortaza Taheri-Ardali et al. (Carleton University)",
-      "year": "2015–",
-      "url": "https://iranatlas.net/index.html?module=module.classification",
-      "licence": "No data licence stated; credited and linked",
-      "status": "partial",
-      "note_en": "The base of our language tree (language-tree.html). To ask the editors: licence for the data and the 130-item word lists.",
-      "note_fa": "پایهٔ درخت زبان‌های ما. از ویراستاران بپرسیم: پروانهٔ داده‌ها و فهرست‌های ۱۳۰ واژه‌ای."
-    },
-    {
-      "id": "anonby-2019-iranian-studies",
-      "kind": "article",
-      "title": "The Atlas of the Languages of Iran (ALI): a research overview",
-      "author": "Erik Anonby et al.",
-      "year": "2019",
-      "published": "Iranian Studies",
-      "url": "https://doi.org/10.1080/00210862.2019.1573135",
-      "status": "wanted",
-      "note_en": "How the atlas was made; names the earlier maps of Iran's languages.",
-      "note_fa": "روش ساخت اطلس و نقشه‌های پیشین زبان‌های ایران."
-    },
-    {
-      "id": "tavo-orywal-1988",
-      "kind": "map",
-      "title": "Tübinger Atlas des Vorderen Orients (TAVO): language map of Iran",
-      "author": "Erwin Orywal (ed.)",
-      "year": "1988",
-      "status": "wanted",
-      "note_en": "Named as a source of the Stone and Anonby map.",
-      "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
-    },
-    {
-      "id": "windfuhr-2009",
-      "kind": "book",
-      "title": "The Iranian Languages",
-      "author": "Gernot Windfuhr (ed.)",
-      "year": "2009",
-      "status": "wanted",
-      "note_en": "Named as a source of the Stone and Anonby map.",
-      "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
-    },
-    {
-      "id": "izady-2019",
-      "kind": "map",
-      "title": "Linguistic Composition of Iran; Languages of the Middle East",
-      "author": "Michael Mehrdad Izady",
-      "year": "2019",
-      "status": "wanted",
-      "note_en": "Named as a source of the Stone and Anonby map.",
-      "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
-    },
-    {
-      "id": "rostambeik-shiraj-2025",
-      "kind": "article",
-      "title": "Dialect dictionaries of Iran: diversity and scope (فرهنگ‌های گویشی ایران: تنوع و گستره)",
-      "author": "Atoosa Rostambeik Tafreshi, Mahdiyeh Shiraj",
-      "year": "2025 (1404)",
-      "published": "Language Studies (زبان‌شناخت), IHCS, vol. 16, no. 1, pp. 257–304",
-      "url": "https://www.doi.org/10.30465/ls.2026.53543.2226",
-      "status": "have",
-      "note_en": "Its table 1 lists the dialect dictionaries held by the National Library of Iran: the list below.",
-      "note_fa": "جدول ۱ آن فهرست فرهنگ‌های گویشی ثبت‌شده در کتابخانهٔ ملی است: همان فهرست زیر."
-    },
-    {
-      "id": "aparsin",
-      "kind": "data",
-      "title": "APARSIN: parallel sentences in Iranic varieties",
-      "author": "SilkRoadAparsin",
-      "year": "2026",
-      "url": "https://github.com/SilkRoadAparsin",
-      "licence": "None stated: not to be republished without permission",
-      "status": "wanted",
-      "note_en": "100 sentences in Persian and English with about 13 varieties, among them Dezfuli, Bakhtiari, Chaharmahali, Southern Kurdish (Kalhori), Semnani and Zoroastrian Yazdi. Many rows come from blogs and Telegram channels: a cross-check for the glossary only.",
-      "note_fa": "۱۰۰ جمله به فارسی و انگلیسی با نزدیک به ۱۳ گونه، از جمله دزفولی، بختیاری، چهارمحالی، کردی جنوبی (کلهری)، سمنانی و دری زرتشتیان یزد. بسیاری از ردیف‌ها از وبلاگ‌ها و کانال‌های تلگرام است: تنها برای سنجش واژه‌نامه."
-    },
-    {
-      "id": "silkroadnlp",
-      "kind": "list",
-      "title": "Awesome SilkRoadNLP: tools and papers for Iranian languages",
-      "author": "SilkRoadNLP",
-      "year": "2026",
-      "url": "https://github.com/SilkRoadNLP/awesome-SilkRoadNLP",
-      "licence": "CC0 1.0 (the list only, not what it links to)",
-      "status": "wanted",
-      "note_en": "Leads for word origins: ParsiPy (Middle Persian toolkit), PahGen (360 English–Pahlavi texts), and a study of loanwords in Persian (Basirat et al., SilkRoadNLP 2026). Its pages are not to be cited as fact: one calls Gilaki and Mazandarani Indo-Aryan.",
-      "note_fa": "سرنخ‌هایی برای ریشهٔ واژه‌ها: ParsiPy (ابزار پارسی میانه)، PahGen (۳۶۰ متن انگلیسی-پهلوی) و پژوهشی دربارهٔ واژه‌های وام‌گرفته در فارسی (بصیرت و همکاران، ۲۰۲۶). نوشته‌هایش را نباید سند گرفت: یکی گیلکی و مازندرانی را هندوآریایی خوانده است."
-    }
-  ]
+ "_about": "Sources to find, read or recreate, apart from the dialect dictionaries (dialect-dictionaries-*.tsv). Edit by hand, then run node tools/sources.js. status: have | partial | wanted | recreate. Only facts shown on the source itself or on its publisher's page.",
+ "items": [
+  {
+   "id": "stone-anonby-2019-map",
+   "kind": "map",
+   "title": "Geographic overview of the Iranian language family",
+   "author": "Adam Stone, Erik Anonby",
+   "year": "2019",
+   "published": "Map version 2019/09/23; labels set by the editors of the host volume, Advances in Iranian Linguistics",
+   "licence": "CC BY (attribution only); may be reproduced in its complete form with the source named",
+   "status": "recreate",
+   "note_en": "Where 21 Iranian languages and groups are spoken, from Ossetic to Yaghnobi and the Pamir languages. Its own sources: ALI, TAVO (Orywal 1988), Windfuhr 2009 and Izady 2019. Plan: redraw it as our own map, linked to the family tree.",
+   "note_fa": "پراکندگی ۲۱ زبان و گروه ایرانی، از آسی تا یغنابی و زبان‌های پامیری. سرچشمه‌های خود نقشه: اطلس زبان‌های ایران، اطلس توبینگن (اوریوال ۱۹۸۸)، ویندفور ۲۰۰۹ و ایزدی ۲۰۱۹. برنامه: بازکشیدن آن به‌صورت نقشهٔ خودمان، پیوسته به درخت زبان‌ها."
+  },
+  {
+   "id": "ali-classification",
+   "kind": "atlas",
+   "title": "Atlas of the Languages of Iran: a working classification, and language relation web",
+   "author": "Erik Anonby, Mortaza Taheri-Ardali et al. (Carleton University)",
+   "year": "2015–",
+   "url": "https://iranatlas.net/index.html?module=module.classification",
+   "licence": "No data licence stated; credited and linked",
+   "status": "partial",
+   "note_en": "The base of our language tree (language-tree.html). To ask the editors: licence for the data and the 130-item word lists.",
+   "note_fa": "پایهٔ درخت زبان‌های ما. از ویراستاران بپرسیم: پروانهٔ داده‌ها و فهرست‌های ۱۳۰ واژه‌ای."
+  },
+  {
+   "id": "anonby-2019-iranian-studies",
+   "kind": "article",
+   "title": "The Atlas of the Languages of Iran (ALI): a research overview",
+   "author": "Erik Anonby et al.",
+   "year": "2019",
+   "published": "Iranian Studies",
+   "url": "https://doi.org/10.1080/00210862.2019.1573135",
+   "status": "wanted",
+   "note_en": "How the atlas was made; names the earlier maps of Iran's languages.",
+   "note_fa": "روش ساخت اطلس و نقشه‌های پیشین زبان‌های ایران."
+  },
+  {
+   "id": "tavo-orywal-1988",
+   "kind": "map",
+   "title": "Tübinger Atlas des Vorderen Orients (TAVO): language map of Iran",
+   "author": "Erwin Orywal (ed.)",
+   "year": "1988",
+   "status": "wanted",
+   "note_en": "Named as a source of the Stone and Anonby map.",
+   "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
+  },
+  {
+   "id": "windfuhr-2009",
+   "kind": "book",
+   "title": "The Iranian Languages",
+   "author": "Gernot Windfuhr (ed.)",
+   "year": "2009",
+   "status": "wanted",
+   "note_en": "Named as a source of the Stone and Anonby map.",
+   "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
+  },
+  {
+   "id": "izady-2019",
+   "kind": "map",
+   "title": "Linguistic Composition of Iran; Languages of the Middle East",
+   "author": "Michael Mehrdad Izady",
+   "year": "2019",
+   "status": "wanted",
+   "note_en": "Named as a source of the Stone and Anonby map.",
+   "note_fa": "از سرچشمه‌های نقشهٔ استون و انبی."
+  },
+  {
+   "id": "rostambeik-shiraj-2025",
+   "kind": "article",
+   "title": "Dialect dictionaries of Iran: diversity and scope (فرهنگ‌های گویشی ایران: تنوع و گستره)",
+   "author": "Atoosa Rostambeik Tafreshi, Mahdiyeh Shiraj",
+   "year": "2025 (1404)",
+   "published": "Language Studies (زبان‌شناخت), IHCS, vol. 16, no. 1, pp. 257–304",
+   "url": "https://www.doi.org/10.30465/ls.2026.53543.2226",
+   "status": "have",
+   "note_en": "Its table 1 lists the dialect dictionaries held by the National Library of Iran: the list below.",
+   "note_fa": "جدول ۱ آن فهرست فرهنگ‌های گویشی ثبت‌شده در کتابخانهٔ ملی است: همان فهرست زیر."
+  },
+  {
+   "id": "aparsin",
+   "kind": "data",
+   "title": "APARSIN: parallel sentences in Iranic varieties",
+   "author": "SilkRoadAparsin",
+   "year": "2026",
+   "url": "https://github.com/SilkRoadAparsin",
+   "licence": "None stated: not to be republished without permission",
+   "status": "wanted",
+   "note_en": "100 sentences in Persian and English with about 13 varieties, among them Dezfuli, Bakhtiari, Chaharmahali, Southern Kurdish (Kalhori), Semnani and Zoroastrian Yazdi. Many rows come from blogs and Telegram channels: a cross-check for the glossary only.",
+   "note_fa": "۱۰۰ جمله به فارسی و انگلیسی با نزدیک به ۱۳ گونه، از جمله دزفولی، بختیاری، چهارمحالی، کردی جنوبی (کلهری)، سمنانی و دری زرتشتیان یزد. بسیاری از ردیف‌ها از وبلاگ‌ها و کانال‌های تلگرام است: تنها برای سنجش واژه‌نامه."
+  },
+  {
+   "id": "silkroadnlp",
+   "kind": "list",
+   "title": "Awesome SilkRoadNLP: tools and papers for Iranian languages",
+   "author": "SilkRoadNLP",
+   "year": "2026",
+   "url": "https://github.com/SilkRoadNLP/awesome-SilkRoadNLP",
+   "licence": "CC0 1.0 (the list only, not what it links to)",
+   "status": "wanted",
+   "note_en": "Leads for word origins: ParsiPy (Middle Persian toolkit), PahGen (360 English–Pahlavi texts), and a study of loanwords in Persian (Basirat et al., SilkRoadNLP 2026). Its pages are not to be cited as fact: one calls Gilaki and Mazandarani Indo-Aryan.",
+   "note_fa": "سرنخ‌هایی برای ریشهٔ واژه‌ها: ParsiPy (ابزار پارسی میانه)، PahGen (۳۶۰ متن انگلیسی-پهلوی) و پژوهشی دربارهٔ واژه‌های وام‌گرفته در فارسی (بصیرت و همکاران، ۲۰۲۶). نوشته‌هایش را نباید سند گرفت: یکی گیلکی و مازندرانی را هندوآریایی خوانده است."
+  },
+  {
+   "id": "parme",
+   "title": "PARME: parallel corpora for low-resourced Middle Eastern languages",
+   "by": "Sina Ahmadi et al.",
+   "year": 2025,
+   "url": "https://github.com/DOLMA-NLP/PARME",
+   "paper": "https://aclanthology.org/2025.acl-long.1451/",
+   "licence": "MIT",
+   "status": "have",
+   "where": "research/sources/parme/",
+   "note": "~38,700 sentences by native speakers in Bakhtiari, Gilaki (W/E), Hawrami, Laki, Mazandarani, Southern Kurdish (5 varieties), Talysh, Zazaki, with Persian and English; variety and county per sentence. Found via sigiranic.github.io/datasets."
+  },
+  {
+   "id": "dolma-bitext",
+   "title": "Bitext mining for low-resourced Middle Eastern languages (IWSLT 2025)",
+   "url": "https://github.com/DOLMA-NLP/bitext-mining",
+   "licence": "CC BY 4.0, with the term that the data must not be used to reconstruct the original literary works",
+   "status": "wanted",
+   "note": "Literary text in Laki and Southern Kurdish (Pahley), Gorani/Gilaki/Laki sentence pairs. Not fetched: sentence level only."
+  },
+  {
+   "id": "smol",
+   "title": "SMOL (SmolSent, SmolDoc)",
+   "by": "Google",
+   "url": "https://huggingface.co/datasets/google/smol",
+   "licence": "CC BY 4.0",
+   "status": "wanted",
+   "note": "863 professionally translated sentences each for Gilaki and Gorani/Hawrami."
+  },
+  {
+   "id": "flores-plus",
+   "title": "FLORES+ (FLORES-200)",
+   "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+   "licence": "CC BY-SA 4.0 (gated: accept terms on Hugging Face)",
+   "status": "wanted",
+   "note": "3,001 sentences in Persian, Dari, Tajik, Sorani, Kurmanji, Pashto; standard languages only."
+  },
+  {
+   "id": "sigiranic",
+   "title": "SIGIRANIC: datasets and tools for Iranian languages",
+   "url": "https://sigiranic.github.io/datasets/",
+   "licence": "list only",
+   "status": "partial",
+   "note": "Index of Iranian-language NLP resources; also tools: Hazm, DadmaTools, Parsivar, KLPT (Kurdish), MaskLID."
+  }
+ ]
 }
