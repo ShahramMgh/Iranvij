@@ -109,7 +109,7 @@
 
   main.innerHTML = '<div class="lg-grid"><div class="lg-col">' +
     sec(T.where, crumbs) + sec(T.about, about, "lg-about") + sec(T.inside + (size ? ' <i>' + num(kids[id].length) + '</i>' : ''), inside) +
-    '<div id="lgGloss"></div>' + '</div><aside class="lg-side">' +
+    '<div id="lgListen"></div><div id="lgWords"></div><div id="lgSents"></div><div id="lgGloss"></div>' + '</div><aside class="lg-side">' + '<div id="lgMap"></div>' +
     sec(T.names, names.length ? '<p class="lg-names">' + names.map(function (s) { return '<span dir="auto">' + esc(s) + '</span>'; }).join("") + '</p>' : "") +
     sec(T.related, rel.length ? '<ul class="lg-rel">' + rel.join("") + '</ul>' : "") +
     sec(T.read, '<ul class="lg-read">' + reads.join("") + '</ul>') + '</aside></div>' + pn;
