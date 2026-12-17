@@ -1294,3 +1294,7 @@ a.et-chip{text-decoration:none}a.et-chip:hover{color:#fff}
 .hv-word-forms li{display:flex;flex-direction:column;padding:.35rem .65rem;border-inline-start:3px solid var(--turq);background:var(--surface2)}
 .hv-word-forms b{font-size:1.02rem;font-weight:600}
 .hv-word-forms a{font-size:.8rem;color:var(--muted)}
+
+/* the beliefs and word-origin heroes do not load lang.css: give them the same foot as every other hero,
+   so their last block never touches the frieze */
+.el-hero.bl-hero{padding-bottom:clamp(1.6rem,3.5vw,3rem)}
