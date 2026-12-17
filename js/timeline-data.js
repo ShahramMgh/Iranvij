@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"6667a19","d":"2026-12-17","t":"Language pages: Tatoeba sentences with English (and Persian where given) for seven more languages","b":"","i":[],"more":0,"p":[]},
 {"h":"4b9385f","d":"2026-12-17","t":"Glossary: each basic meaning also shown in 26 Iranian languages old and new from IE-CoR, with shared-origin marks","b":"","i":[],"more":0,"p":[]},
 {"h":"ad74421","d":"2026-12-17","t":"Sources: a directory of 2,842 open datasets for Iranian languages, filtered by language","b":"","i":[],"more":0,"p":[]},
 {"h":"6fb29fb","d":"2026-12-17","t":"Research: shared words, the share of basic vocabulary of the same origin among 27 Iranian languages, from IE-CoR","b":"","i":[],"more":0,"p":[{"u":"study-shared-words.html","t":"Shared words: how close the Iranian languages are","tf":""}]},

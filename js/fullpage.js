@@ -162,6 +162,12 @@ function renderPeople(){
     h+='<div class="ppl-places"><h3 class="fp-h">'+(fa?"واژه‌ها در واژه‌نامهٔ گویش‌ها":"Words in the dialect glossary")+'</h3><div class="ppl-place-chips">'+
        gd.map(d=>'<a class="ppl-place" href="glossary.html?d='+encodeURIComponent(d)+'">'+esc(d)+'</a>').join("")+'</div></div>';
   }
+  const pl=(window.HV_PEOPLE_LANGS||{})[p.id]||[];
+  if(pl.length&&window.LANG_TREE){
+    const fa=window.HV_LANG==="fa",by={};LANG_TREE.nodes.forEach(n=>by[n.id]=n);
+    h+='<div class="ppl-places"><h3 class="fp-h">'+(fa?"زبان‌ها در درخت زبان‌ها":"Languages in the language tree")+'</h3><div class="ppl-place-chips">'+
+       pl.filter(id=>by[id]).map(id=>'<a class="ppl-place" href="language.html?v='+id+(fa?"&lang=fa":"")+'">'+esc(fa?(by[id].fa||by[id].en):by[id].en)+'</a>').join("")+'</div></div>';
+  }
   if(p.refs&&p.refs.length){
     h+='<h3 class="fp-h">References</h3><ul class="refs">'+p.refs.map(r=>'<li><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.label)+'</a></li>').join("")+'</ul>';
   }
