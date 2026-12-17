@@ -12,9 +12,9 @@ cd "$HOME/iranvij/repo"
 git fetch -q --depth 400 origin main   # enough history for the timeline of updates (tools/timeline.js)
 [ "${1:-}" != "--force" ] && [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] && exit 0
 git reset -q --hard origin/main
-# the built pages and API files (a/, api/, sitemap.xml, robots.txt) are not in git: keep them through the copy
+# the built pages and API files (a/, api/, sitemap.xml, robots.txt) and the recordings (audio/, uploaded by hand) are not in git: keep them through the copy
 rsync -a --delete --delete-excluded \
-  --filter 'P /a/' --filter 'P /api/' --filter 'P /sitemap.xml' --filter 'P /robots.txt' \
+  --filter 'P /a/' --filter 'P /api/' --filter 'P /sitemap.xml' --filter 'P /robots.txt' --filter 'P /audio/' \
   --exclude '.git' --exclude '.github' --exclude 'docs/' --exclude 'tools/' --exclude 'deploy/' --exclude '*.md' \
   ./ "$HOME/iranvij/site/"
 # one static page per entry, for search engines and link previews (tools/build-pages.js), and the API's
