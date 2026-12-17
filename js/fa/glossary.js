@@ -26,7 +26,7 @@ window.FA_PAGES = window.FA_PAGES || {};
     "Scans or photos of pages, PDFs, typed or handwritten notes: any form is welcome.": "اسکن یا عکس برگ‌ها، PDF، یادداشت‌های تایپی یا دست‌نویس: هر گونه‌ای پذیرفته است.",
     "We read the pages with AI and add the words, each with its source and page, so anyone can check it. We publish the words only, never the full text.": "برگ‌ها را با هوش مصنوعی می‌خوانیم و واژه‌ها را با سرچشمه و شمارهٔ برگ می‌افزاییم تا هر کس بتواند آن‌ها را بسنجد. تنها واژه‌ها را منتشر می‌کنیم، نه متن کامل را.",
     "The glossary and the whole atlas are free for everyone, and will stay free forever.": "واژه‌نامه و همهٔ این اطلس برای همه رایگان است و همیشه رایگان خواهد ماند.",
-    "Send a source on GitHub": "‏<a class=\"cta ghost\" href=\"https://github.com/ShahramMgh/Iranvij/issues/new?title=Dialect%20source%3A%20\">فرستادن سرچشمه در گیت‌هاب</a>",
+    "Send a source The sources we are looking for": "‏<a class=\"cta ghost\" href=\"sources.html?lang=fa#send\">فرستادن سرچشمه</a> <a class=\"cta ghost\" href=\"sources.html?lang=fa\">سرچشمه‌هایی که در پی آنیم</a>",
     "Glossary of Iran's dialects Look up a word and see how it is said across Iran": "واژه‌نامهٔ گویش‌های ایران <span>واژه‌ای را بجویید و ببینید در سراسر ایران چگونه گفته می‌شود</span>",
     "Word of the day": "واژهٔ روز", "Themes": "دسته‌ها", "Browse everything": "همهٔ واژه‌ها", "How the words were read": "واژه‌ها چگونه خوانده شده‌اند",
     "What you will find": "در اینجا چه می‌یابید",

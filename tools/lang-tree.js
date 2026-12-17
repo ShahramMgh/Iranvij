@@ -52,6 +52,7 @@ function docLines(html) {
       N[id] = { id: id.slice(-8), en: clean(v.name_roman), fa: clean(v.name_persian), type: v.type || "",
         alt: (v.alternative_names_roman || []).map(clean).filter(Boolean), altFa: (v.alternative_names_persian || []).map(clean).filter(Boolean),
         glotto: /^[a-z]{4}\d{4}$/.test(v.glottolog_code || "") ? v.glottolog_code : "",
+        iso: /^[a-z]{3}$/.test(v.ethnologue_code || "") && v.ethnologue_code !== "non" ? v.ethnologue_code : "",
         p: [], c: [], e: [], o: d ? d.i : 1e6 };
       if (d && d.extinct) N[id].x = 1;
       if (d && d.outside) N[id].out = 1;
@@ -67,13 +68,13 @@ function docLines(html) {
     if (f && b[f].indexOf(a.id) < 0) b[f].push(a.id);
   });
   const list = ids.map(i => N[i]).sort((a, b) => a.o - b.o || a.en.localeCompare(b.en));
-  list.forEach(n => { delete n.o; ["p", "c", "e", "alt", "altFa"].forEach(k => { if (!n[k].length) delete n[k]; }); });
+  list.forEach(n => { delete n.o; ["p", "c", "e", "alt", "altFa"].forEach(k => { if (!n[k].length) delete n[k]; }); ["glotto", "iso"].forEach(k => { if (!n[k]) delete n[k]; }); });
   const short = new Set(), dup = list.filter(n => short.has(n.id) || !short.add(n.id));
   if (dup.length) throw new Error("short ids collide: " + dup.map(n => n.id));
 
   fs.writeFileSync(OUT, "/* histoviz — family tree of Iran's languages. Written by tools/lang-tree.js; do not edit.\n" +
     "   Source: Atlas of the Languages of Iran, working classification and language relation web (E. Anonby, Carleton University), " + ALI + "\n" +
-    "   Fetched " + new Date().toISOString().slice(0, 10) + ". Each node: id, en/fa names, type, alt/altFa other names, glotto (Glottolog),\n" +
+    "   Fetched " + new Date().toISOString().slice(0, 10) + ". Each node: id, en/fa names, type, alt/altFa other names, glotto (Glottolog), iso (ISO 639-3, from the atlas's Ethnologue code),\n" +
     "   p genealogical parents, c contact parents, e ethnic parents (ids), x extinct, out spoken outside Iran. */\n" +
     "window.LANG_TREE = {fetched:\"" + new Date().toISOString().slice(0, 10) + "\",nodes:[\n" + list.map(n => JSON.stringify(n)).join(",\n") + "\n]};\n");
   console.log("lang-tree: " + list.length + " varieties, " + list.filter(n => n.p).length + " with a parent, " +

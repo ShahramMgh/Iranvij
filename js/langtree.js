@@ -30,7 +30,7 @@
     also: "نیز زیرِ", byC: "پیوند همسایگی با", byE: "پیوند قومی با", cOf: "همسایگی:", eOf: "قومی:",
     unplaced: "هنوز جای‌گذاری نشده", none: "چیزی یافت نشد.", found: function (n) { return num(n) + " یافته"; },
     gen: "تبار", con: "همسایگی", eth: "قومی", glotto: "گلوتولوگ", names: "نام‌های دیگر", in: "در",
-    webHint: "روی هر نقطه بروید تا نامش را ببینید؛ با کلیک، شاخه‌اش برجسته می‌شود. با چرخ موشواره بزرگ و کوچک کنید و با کشیدن جابه‌جا شوید.",
+    webHint: "روی هر شاخه کلیک کنید تا باز یا بسته شود؛ عدد کنار نام، شمار گونه‌های درون آن است. با چرخ موشواره بزرگ و کوچک کنید و با کشیدن جابه‌جا شوید.",
     src: "سرچشمه: رده‌بندی کاری و تارنمای پیوندهای زبانی «اطلس زبان‌های ایران» (اریک انبی، دانشگاه کارلتون)",
     fetched: "برداشته‌شده در", reset: "بازگشت"
   } : {
@@ -43,7 +43,7 @@
     also: "also under", byC: "linked by contact to", byE: "linked by ethnicity to", cOf: "contact:", eOf: "ethnic:",
     unplaced: "Not yet placed", none: "Nothing found.", found: function (n) { return num(n) + " found"; },
     gen: "descent", con: "contact", eth: "ethnic", glotto: "Glottolog", names: "Other names", in: "in",
-    webHint: "Point at a dot to see its name; click to light up its branch. Zoom with the wheel or a pinch, drag to move.",
+    webHint: "Click a branch to open or close it; the number beside a name counts the varieties inside. Zoom with the wheel or a pinch, drag to move.",
     src: "Source: working classification and language relation web of the Atlas of the Languages of Iran (Erik Anonby, Carleton University)",
     fetched: "fetched", reset: "Reset"
   };
@@ -82,6 +82,7 @@
   var name = function (n) {
     if (/^\(many varieties\)$/i.test(n.en)) return T.many;
     if (/^\(other varieties\)$/i.test(n.en)) return T.other;
+    if (fa && !n.fa && n.en === "Kartvelian") return "کارتولی";
     return fa ? (n.fa || n.en) : n.en;
   };
   var other = function (n) { if (/^\(/.test(n.en)) return ""; return fa ? (n.fa ? n.en : "") : n.fa; };
@@ -131,7 +132,7 @@
   function row(id, match) {
     var n = by[id], ks = kids[id], isOpen = !!open[id], c = colourOf(id), o = other(n);
     if (match && !match[id]) return "";
-    var label = '<span class="lt-n' + (placeholder(n) ? ' lt-n-ph' : '') + '"' + (n.fa && !fa ? '' : '') + '>' + mark(name(n), match) + '</span>' +
+    var label = (placeholder(n) ? '<span class="lt-n lt-n-ph">' + mark(name(n), match) + '</span>' : '<a class="lt-n" href="language.html?v=' + encodeURIComponent(id) + (fa ? '&lang=fa' : '') + '">' + mark(name(n), match) + '</a>') +
       (o ? '<span class="lt-o" ' + (fa ? 'dir="ltr"' : 'lang="fa" dir="rtl"') + '>' + mark(o, match) + '</span>' : '') +
       (n.type && T.type[n.type] ? '<span class="lt-ty lt-ty-' + n.type.replace(/\s/g, "-") + '">' + T.type[n.type] + '</span>' : '') +
       (ks.length ? '<span class="lt-cn">' + num(desc[id]) + '</span>' : '') + tags(n);
@@ -172,73 +173,160 @@
     if (a.getAttribute("data-a") === "open") N.forEach(function (n) { if (kids[n.id].length) open[n.id] = true; });
     else { open = {}; roots.forEach(function (r) { open[r] = true; }); }
     drawTree();
+    if (built) { if (a.getAttribute("data-a") === "open") N.forEach(function (n) { if (kids[n.id].length) wopen[n.id] = 1; }); else wdefault(); render(); }
   });
 
-  /* ---------- web view: a radial chart ---------- */
+  /* ---------- web view: a radial chart whose branches open and close ---------- */
   var web = document.getElementById("ltWeb"), svg = document.getElementById("ltSvg"), tip = document.getElementById("ltTip"), info = document.getElementById("ltInfo");
-  var built = false, P = {}, R = 0, view = null;
-  var NS = "http://www.w3.org/2000/svg";
-  function buildWeb() {
-    built = true;
-    var all = roots.filter(function (r) { return r !== "_none"; });
-    var leaves = []; (function walk(ids) { ids.forEach(function (id) { if (kids[id].length) walk(kids[id]); else leaves.push(id); }); })(all);
-    var maxD = 0; Object.keys(depth).forEach(function (k) { if (depth[k] > maxD) maxD = depth[k]; });
-    R = 760; var ring = R / (maxD + 1), gap = 0.02;
-    // leaves spread over the circle with a small gap between top families
-    var slot = (Math.PI * 2 - gap * all.length) / leaves.length, a = 0, lastRoot = null;
-    var rootOf = function (id) { var x = by[id]; while (x.up && x.up !== "_none") x = by[x.up]; return x.id; };
-    svg.style.setProperty("--lfs", Math.min(8, slot * (maxD + .6) * ring * .82).toFixed(2));
-    leaves.forEach(function (id) { var r = rootOf(id); if (lastRoot && r !== lastRoot) a += gap; lastRoot = r; P[id] = { a: a + slot / 2 }; a += slot; });
-    (function place(ids) { ids.forEach(function (id) { if (kids[id].length) { place(kids[id]); var s = kids[id].map(function (k) { return P[k].a; }); P[id] = { a: (Math.min.apply(null, s) + Math.max.apply(null, s)) / 2 }; } P[id].r = depth[id] === 0 ? 0 : kids[id].length ? (depth[id] + .6) * ring : (maxD + .6) * ring; }); })(all);
-    var xy = function (p) { return [Math.sin(p.a) * p.r, -Math.cos(p.a) * p.r]; };
-    var g = document.createElementNS(NS, "g"), gl = document.createElementNS(NS, "g"), gx = document.createElementNS(NS, "g"), gn = document.createElementNS(NS, "g"), gt = document.createElementNS(NS, "g");
-    gl.setAttribute("class", "lt-ls"); gx.setAttribute("class", "lt-xs"); gn.setAttribute("class", "lt-ns"); gt.setAttribute("class", "lt-ts");
-    var html = "";
-    Object.keys(P).forEach(function (id) {
-      var n = by[id]; if (!n.up || !P[n.up]) return;
-      var p = P[n.up], q = P[id], r0 = p.r, r1 = q.r, rm = (r0 + r1) / 2;
-      // radial elbow: out from the parent, round the arc, out to the child
-      var A = xy({ a: p.a, r: rm }), B = xy({ a: q.a, r: rm }), S = xy(p), E = xy(q);
-      var large = Math.abs(q.a - p.a) > Math.PI ? 1 : 0, sweep = q.a > p.a ? 1 : 0;
-      html += '<path data-id="' + id + '" class="lt-l' + (n.via ? ' lt-l-' + n.via : '') + '" style="--c:' + colourOf(id) + '" d="M' + S[0].toFixed(1) + ',' + S[1].toFixed(1) + 'L' + A[0].toFixed(1) + ',' + A[1].toFixed(1) +
-        (Math.abs(q.a - p.a) > 1e-4 ? 'A' + rm.toFixed(1) + ',' + rm.toFixed(1) + ' 0 ' + large + ' ' + sweep + ' ' + B[0].toFixed(1) + ',' + B[1].toFixed(1) : '') + 'L' + E[0].toFixed(1) + ',' + E[1].toFixed(1) + '"/>';
+  var built = false, view = null, NS = "http://www.w3.org/2000/svg", R = 640, DUR = 480;
+  var TOP = roots.filter(function (r) { return r !== "_none"; });
+  var rootOf = function (id) { var x = by[id]; while (x.up && x.up !== "_none") x = by[x.up]; return x.id; };
+  var wopen = {};
+  function wdefault() { wopen = {}; TOP.forEach(function (r) { wopen[r] = 1; }); N.forEach(function (n) { if (n.en === "Indo-Iranic" || n.en === "Iranic") wopen[n.id] = 1; }); }
+  wdefault();
+  var layer = {}, els = {}, pos = {}, anim = 0, ring = 0;
+  var xy = function (p) { return [Math.sin(p.a) * p.r, -Math.cos(p.a) * p.r]; };
+  var f1 = function (v) { return v.toFixed(1); };
+  function layout() {
+    var leaves = [], nodes = [];
+    (function walk(ids) { ids.forEach(function (id) { nodes.push(id); if (kids[id].length && wopen[id]) walk(kids[id]); else leaves.push(id); }); })(TOP);
+    var maxD = 0; nodes.forEach(function (id) { if (depth[id] > maxD) maxD = depth[id]; });
+    ring = R / (maxD + 1.3);
+    // a closed branch takes more room than a single variety, so it can show its name and size
+    var wt = function (id) { return kids[id].length && !wopen[id] ? 1.6 + Math.log(1 + desc[id]) * .5 : 1; };
+    var gap = .035, tot = leaves.reduce(function (t, id) { return t + wt(id); }, 0), unit = (Math.PI * 2 - gap * TOP.length) / tot, a = 0, last = null, Q = {};
+    leaves.forEach(function (id) { var r = rootOf(id); if (last && r !== last) a += gap; last = r; var w = wt(id) * unit; Q[id] = { a: a + w / 2, s: w }; a += w; });
+    (function place(ids) { ids.forEach(function (id) {
+      if (kids[id].length && wopen[id]) { place(kids[id]); var s = kids[id].map(function (k) { return Q[k].a; }); var lo = Math.min.apply(null, s), hi = Math.max.apply(null, s); Q[id] = { a: (lo + hi) / 2, s: hi - lo + Q[kids[id][0]].s }; }
+      Q[id].r = (depth[id] + 1) * ring;
+    }); })(TOP);
+    return Q;
+  }
+  function shown(id, Q) { var x = by[id]; while (x) { if (Q[x.id]) return x.id; x = by[x.up]; } return null; }
+  function el(tag, cls, parent) { var e = document.createElementNS(NS, tag); if (cls) e.setAttribute("class", cls); parent.appendChild(e); return e; }
+  function make(id) {
+    var n = by[id], c = colourOf(id), o = { };
+    if (n.up && n.up !== "_none") { o.l = el("path", "lt-l" + (n.via ? " lt-l-" + n.via : ""), layer.l); o.l.style.setProperty("--c", c); o.l.setAttribute("data-id", id); }
+    o.c = el("circle", "lt-c", layer.n); o.c.style.setProperty("--c", c); o.c.setAttribute("data-id", id);
+    o.t = el("text", "lt-t", layer.t); o.t.setAttribute("data-id", id);
+    return (els[id] = o);
+  }
+  function paint(id, p, pp) {
+    var o = els[id], n = by[id], P0 = xy(p);
+    o.c.setAttribute("cx", f1(P0[0])); o.c.setAttribute("cy", f1(P0[1]));
+    if (o.l && pp) {
+      var rm = (pp.r + p.r) / 2, A = xy({ a: pp.a, r: rm }), B = xy({ a: p.a, r: rm }), S = xy(pp), d = Math.abs(p.a - pp.a);
+      o.l.setAttribute("d", "M" + f1(S[0]) + "," + f1(S[1]) + "L" + f1(A[0]) + "," + f1(A[1]) + (d > 1e-4 ? "A" + f1(rm) + "," + f1(rm) + " 0 " + (d > Math.PI ? 1 : 0) + " " + (p.a > pp.a ? 1 : 0) + " " + f1(B[0]) + "," + f1(B[1]) : "") + "L" + f1(P0[0]) + "," + f1(P0[1]));
+    }
+    if (o.t.getAttribute("data-k") === "out") {
+      var deg = p.a * 180 / Math.PI - 90, flip = p.a > Math.PI, L = xy({ a: p.a, r: p.r + 7 });
+      o.t.setAttribute("x", f1(L[0])); o.t.setAttribute("y", f1(L[1])); o.t.setAttribute("text-anchor", flip ? "end" : "start");
+      o.t.setAttribute("transform", "rotate(" + f1(flip ? deg + 180 : deg) + " " + f1(L[0]) + " " + f1(L[1]) + ")");
+    } else { o.t.setAttribute("x", f1(P0[0])); o.t.setAttribute("y", f1(P0[1])); o.t.removeAttribute("transform"); }
+  }
+  function render(instant) {
+    var Q = layout(), from = {}, to = {}, gone = [], fresh = {};
+    Object.keys(Q).forEach(function (id) {
+      var isNew = !els[id]; if (isNew) make(id);
+      var n = by[id], o = els[id], open = kids[id].length && wopen[id], closed = kids[id].length && !wopen[id];
+      var r = depth[id] === 0 ? 6 : closed ? 4.6 : open ? 3.4 : 2.4;
+      o.c.setAttribute("r", r); o.c.style.setProperty("--r", r);
+      o.c.setAttribute("class", "lt-c" + (open ? " lt-c-in" : "") + (closed ? " lt-c-closed" : "") + (n.x ? " lt-c-x" : ""));
+      o.t.setAttribute("data-k", open ? "in" : "out");
+      o.t.setAttribute("class", "lt-t" + (open ? " lt-t-in" : "") + (closed ? " lt-t-closed" : ""));
+      o.t.textContent = placeholder(n) ? "" : name(n) + (closed ? "  " + num(desc[id]) : "");
+      if (!open) o.t.style.setProperty("--fs", Math.min(30, Q[id].s * (Q[id].r + 8) * .8).toFixed(2));
+      o.t.setAttribute("dy", open ? "-.75em" : ".32em");
+      if (open) o.t.setAttribute("text-anchor", "middle");
+            var a = isNew ? (pos[shown(n.up, pos)] || Q[id]) : pos[id];
+      from[id] = { a: a.a, r: a.r }; to[id] = Q[id];
+      if (isNew) { fresh[id] = 1; [o.c, o.t, o.l].forEach(function (e) { if (e) e.style.opacity = 0; }); }
     });
-    gl.innerHTML = html; html = "";
-    // the links that are not the tree: second parents, contact and ethnic links, drawn as curves through the middle
+    Object.keys(els).forEach(function (id) { if (!Q[id]) { gone.push(id); from[id] = pos[id]; var s = shown(id, Q); to[id] = { a: Q[s].a, r: Q[s].r }; } });
+    layer.x.style.opacity = 0;
+    var t0 = performance.now(), dur = instant || matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : DUR;
+    cancelAnimationFrame(anim);
+    (function step(now) {
+      var k = dur ? Math.min(1, (now - t0) / dur) : 1, e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      Object.keys(from).forEach(function (id) {
+        var f = from[id], g = to[id]; if (!f || !g) return;
+        pos[id] = { a: f.a + (g.a - f.a) * e, r: f.r + (g.r - f.r) * e };
+      });
+      Object.keys(from).forEach(function (id) {
+        if (!els[id]) return; var n = by[id];
+        paint(id, pos[id], n.up ? pos[n.up] || pos[shown(n.up, pos)] : null);
+        var op = gone.indexOf(id) >= 0 ? 1 - e : fresh[id] ? e : null;
+        if (op !== null) [els[id].c, els[id].t, els[id].l].forEach(function (x) { if (x) x.style.opacity = op; });
+      });
+      if (k < 1) anim = requestAnimationFrame(step);
+      else {
+        gone.forEach(function (id) { var o = els[id]; [o.c, o.t, o.l].forEach(function (x) { if (x) x.remove(); }); delete els[id]; delete pos[id]; });
+        Object.keys(els).forEach(function (id) { [els[id].c, els[id].t, els[id].l].forEach(function (x) { if (x) x.style.opacity = ""; }); });
+        crossLinks(Q); fitView(); if (selId) select(selId, true);
+      }
+    })(t0);
+  }
+  // the links that are not the tree: second parents, contact and ethnic links, drawn as curves through the middle
+  function crossLinks(Q) {
+    var h = "";
     N.forEach(function (n) {
-      if (!P[n.id]) return;
+      if (!Q[n.id]) return;
       var extra = [];
       (n.p || []).slice(1).forEach(function (q) { extra.push([q, "g"]); });
       (n.c || []).forEach(function (q) { if (!(n.via === "c" && q === n.up)) extra.push([q, "c"]); });
       (n.e || []).forEach(function (q) { if (!(n.via === "e" && q === n.up)) extra.push([q, "e"]); });
       extra.forEach(function (x) {
-        if (!P[x[0]]) return;
-        var S = xy(P[x[0]]), E = xy(P[n.id]);
-        html += '<path class="lt-x lt-x-' + x[1] + '" data-a="' + x[0] + '" data-b="' + n.id + '" d="M' + S[0].toFixed(1) + ',' + S[1].toFixed(1) + 'Q' + ((S[0] + E[0]) * .25).toFixed(1) + ',' + ((S[1] + E[1]) * .25).toFixed(1) + ' ' + E[0].toFixed(1) + ',' + E[1].toFixed(1) + '"/>';
+        if (!Q[x[0]]) return;
+        var S = xy(Q[x[0]]), E = xy(Q[n.id]);
+        h += '<path class="lt-x lt-x-' + x[1] + '" data-a="' + x[0] + '" data-b="' + n.id + '" d="M' + f1(S[0]) + ',' + f1(S[1]) + 'Q' + f1((S[0] + E[0]) * .25) + ',' + f1((S[1] + E[1]) * .25) + ' ' + f1(E[0]) + ',' + f1(E[1]) + '"/>';
       });
     });
-    gx.innerHTML = html; html = ""; var th = "";
-    Object.keys(P).forEach(function (id) {
-      var n = by[id], p = xy(P[id]), leaf = !kids[id].length, big = depth[id] <= 2;
-      html += '<circle data-id="' + id + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (depth[id] === 0 ? 7 : big ? 4.5 : leaf ? 2.2 : 3.2) + '" style="--r:' + (depth[id] === 0 ? 7 : big ? 4.5 : leaf ? 2.2 : 3.2) + ';--c:' + colourOf(id) + '" class="lt-c' + (leaf ? '' : ' lt-c-in') + (n.x ? ' lt-c-x' : '') + '"/>';
-      if (leaf && !placeholder(n)) {
-        var deg = P[id].a * 180 / Math.PI - 90, flip = P[id].a > Math.PI, L = xy({ a: P[id].a, r: P[id].r + 6 });
-        th += '<text data-id="' + id + '" class="lt-t" x="' + L[0].toFixed(1) + '" y="' + L[1].toFixed(1) + '" transform="rotate(' + (flip ? deg + 180 : deg).toFixed(1) + ' ' + L[0].toFixed(1) + ' ' + L[1].toFixed(1) + ')" text-anchor="' + (flip ? "end" : "start") + '" dy=".32em">' + esc(name(n)) + '</text>';
-      } else if (!leaf && depth[id] >= 1 && depth[id] <= 3 && desc[id] >= 6) {
-        th += '<text data-id="' + id + '" class="lt-t lt-t-in lt-t-d' + depth[id] + '" x="' + p[0].toFixed(1) + '" y="' + p[1].toFixed(1) + '" dy="-.7em" text-anchor="middle">' + esc(name(n)) + '</text>';
-      }
-    });
-    gn.innerHTML = html; gt.innerHTML = th;
-    g.appendChild(gl); g.appendChild(gx); g.appendChild(gn); g.appendChild(gt); svg.appendChild(g);
-    var E = R + 190; view = { x: -E, y: -E, w: 2 * E, h: 2 * E }; home = { x: view.x, y: view.y, w: view.w, h: view.h }; setVB();
+    layer.x.innerHTML = h; layer.x.style.opacity = "";
   }
+  // a name inside the circle is shown only where its branch has room for it
+  function fitLabels() {
+    var px = view.w / (svg.clientWidth || 700), fs = 12 * px;
+    Object.keys(els).forEach(function (id) {
+      var t = els[id].t, p = pos[id]; if (!t || !p || t.getAttribute("data-k") !== "in") return;
+      var w = (t.textContent.length * .56 + 1) * fs, room = Math.max(layoutSpan(id) * Math.max(p.r, ring), 0);
+      t.style.display = w <= room ? "" : "none";
+    });
+  }
+  // after each opening or closing, the view glides to frame what is shown
+  var vAnim = 0;
+  function fitView() {
+    var b; try { b = layer.n.parentNode.getBBox(); } catch (e) { return fitLabels(); }
+    var m = Math.max(b.width, b.height) * .06 + 30, w = Math.max(b.width, b.height) + 2 * m;
+    w = Math.max(w, 420);
+    var to = { x: b.x + b.width / 2 - w / 2, y: b.y + b.height / 2 - w / 2, w: w, h: w }, from = { x: view.x, y: view.y, w: view.w, h: view.h }, t0 = performance.now();
+    home = { x: to.x, y: to.y, w: to.w, h: to.h };
+    cancelAnimationFrame(vAnim);
+    (function st(now) {
+      var k = Math.min(1, (now - t0) / 360), e = 1 - Math.pow(1 - k, 3);
+      view = { x: from.x + (to.x - from.x) * e, y: from.y + (to.y - from.y) * e, w: from.w + (to.w - from.w) * e, h: from.h + (to.h - from.h) * e }; setVB();
+      if (k < 1) vAnim = requestAnimationFrame(st); else fitLabels();
+    })(t0);
+  }
+  function layoutSpan(id) { var ks = kids[id].filter(function (k) { return pos[k]; }); if (!ks.length) return 0; var a = ks.map(function (k) { return pos[k].a; }); return Math.max.apply(null, a) - Math.min.apply(null, a) + 2 * Math.PI / 400; }
+  function buildWeb() {
+    built = true;
+    var g = el("g", "", svg); layer.l = el("g", "lt-ls", g); layer.x = el("g", "lt-xs", g); layer.n = el("g", "lt-ns", g); layer.t = el("g", "lt-ts", g);
+    var c = el("circle", "lt-c lt-c-core", layer.n); c.setAttribute("r", 7); c.style.setProperty("--r", 7); c.setAttribute("cx", 0); c.setAttribute("cy", 0);
+    var E = R + 230; view = { x: -E, y: -E, w: 2 * E, h: 2 * E }; home = { x: view.x, y: view.y, w: view.w, h: view.h }; setVB();
+    TOP.forEach(function (r) { pos[r] = { a: 0, r: 0 }; });
+    render();
+  }
+  function toggle(id) { if (!kids[id].length) return; if (wopen[id]) { delete wopen[id]; } else wopen[id] = 1; render(); }
+  function openTo(id) { var x = by[by[id].up]; var ch = false; while (x && x.id !== "_none") { if (!wopen[x.id]) { wopen[x.id] = 1; ch = true; } x = by[x.up]; } return ch; }
+  var selId = null;
   var home = null;
-  function setVB() { var k = view.w / home.w; svg.setAttribute("viewBox", view.x + " " + view.y + " " + view.w + " " + view.h); svg.style.setProperty("--k", k.toFixed(4)); svg.style.setProperty("--px", (view.w / (svg.clientWidth || 700)).toFixed(4)); svg.classList.toggle("lt-near", k < .55); }
+  function setVB() { var k = view.w / home.w; svg.setAttribute("viewBox", view.x + " " + view.y + " " + view.w + " " + view.h); svg.style.setProperty("--k", k.toFixed(4)); svg.style.setProperty("--px", (view.w / (svg.clientWidth || 700)).toFixed(4)); svg.classList.toggle("lt-near", k < .55); if (built && !fitT) fitT = requestAnimationFrame(function () { fitT = 0; fitLabels(); }); }
+  var fitT = 0;
   // zoom and pan
   svg.addEventListener("wheel", function (e) {
     e.preventDefault(); var r = svg.getBoundingClientRect(), k = Math.exp(e.deltaY * .0015);
     var mx = view.x + (e.clientX - r.left) / r.width * view.w, my = view.y + (e.clientY - r.top) / r.height * view.h;
-    var w = Math.min(home.w * 1.2, Math.max(140, view.w * k)), h = w * view.h / view.w;
+    var w = Math.min(2 * (R + 230), Math.max(140, view.w * k)), h = w * view.h / view.w;
     view = { x: mx - (mx - view.x) * w / view.w, y: my - (my - view.y) * h / view.h, w: w, h: h }; setVB();
   }, { passive: false });
   var drag = null, moved = false, pts = {};
@@ -247,23 +335,25 @@
   svg.addEventListener("pointermove", function (e) {
     if (!drag) return hover(e); pts[e.pointerId] = [e.clientX, e.clientY];
     var r = svg.getBoundingClientRect();
-    if (drag.d && pinch()) { var w = Math.min(home.w * 1.2, Math.max(140, drag.v.w * drag.d / pinch())); var cx = drag.v.x + drag.v.w / 2, cy = drag.v.y + drag.v.h / 2; view = { x: cx - w / 2, y: cy - w / 2, w: w, h: w }; setVB(); moved = true; return; }
+    if (drag.d && pinch()) { var w = Math.min(2 * (R + 230), Math.max(140, drag.v.w * drag.d / pinch())); var cx = drag.v.x + drag.v.w / 2, cy = drag.v.y + drag.v.h / 2; view = { x: cx - w / 2, y: cy - w / 2, w: w, h: w }; setVB(); moved = true; return; }
     var dx = (e.clientX - drag.x) / r.width * view.w, dy = (e.clientY - drag.y) / r.height * view.h;
     if (Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 4) moved = true;
     view = { x: drag.v.x - dx, y: drag.v.y - dy, w: view.w, h: view.h }; setVB();
   });
   var end = function (e) { delete pts[e.pointerId]; if (!Object.keys(pts).length) drag = null; };
-  svg.addEventListener("pointerup", function (e) { var wasMoved = moved; end(e); if (!wasMoved) { var t = e.target.closest("[data-id]"); select(t ? t.getAttribute("data-id") : null); } });
+  svg.addEventListener("pointerup", function (e) { var wasMoved = moved; end(e); if (!wasMoved) { var t = e.target.closest("[data-id]"); var id = t ? t.getAttribute("data-id") : null; if (id && kids[id].length && t.tagName !== "path") toggle(id); select(id); } });
   svg.addEventListener("pointercancel", end);
   svg.addEventListener("pointerleave", function () { tip.hidden = true; });
-  document.getElementById("ltReset").addEventListener("click", function () { view = { x: home.x, y: home.y, w: home.w, h: home.h }; setVB(); select(null); });
+  document.getElementById("ltReset").addEventListener("click", function () { view = { x: home.x, y: home.y, w: home.w, h: home.h }; setVB(); select(null); wdefault(); render(); });
   function hover(e) {
     var t = e.target.closest("[data-id]"); if (!t) { tip.hidden = true; return; }
     var n = by[t.getAttribute("data-id")], st = svg.parentNode.getBoundingClientRect(), o = other(n);
     tip.innerHTML = '<b>' + esc(name(n)) + '</b>' + (o ? '<span>' + esc(o) + '</span>' : '') + (n.type ? '<em>' + T.type[n.type] + '</em>' : '');
     tip.style.left = (e.clientX - st.left + 14) + "px"; tip.style.top = (e.clientY - st.top + 12) + "px"; tip.hidden = false;
   }
-  function select(id) {
+  function select(id, quiet) {
+    selId = id || null;
+    if (id && by[id] && !quiet && built && openTo(id)) { render(); return; }
     svg.classList.toggle("lt-sel", !!id);
     svg.querySelectorAll(".on").forEach(function (x) { x.classList.remove("on"); });
     if (!id || !by[id]) { info.hidden = true; return; }
@@ -279,7 +369,8 @@
       (n.type ? '<p class="lt-i-ty">' + T.type[n.type] + (kids[id].length ? ' · ' + num(desc[id]) + ' ' + (fa ? "گونه" : desc[id] === 1 ? "variety" : "varieties") : '') + (n.x ? ' · † ' + T.extinct : '') + (n.out ? ' · ' + T.outside : '') + '</p>' : '') +
       rel(n.p, T.gen, "lt-k-g") + rel(n.c, T.con, "lt-k-c") + rel(n.e, T.eth, "lt-k-e") +
       ((n.alt || n.altFa) ? '<p class="lt-i-alt"><b>' + T.names + '</b> ' + esc((n.alt || []).concat(n.altFa || []).join(" · ")) + '</p>' : '') +
-      (n.glotto ? '<p><a href="https://glottolog.org/resource/languoid/id/' + esc(n.glotto) + '" target="_blank" rel="noopener">' + T.glotto + ' ' + esc(n.glotto) + '</a></p>' : '');
+      (n.glotto ? '<p><a href="https://glottolog.org/resource/languoid/id/' + esc(n.glotto) + '" target="_blank" rel="noopener">' + T.glotto + ' ' + esc(n.glotto) + '</a></p>' : '') +
+      '<p class="lt-i-page"><a class="cta primary" href="language.html?v=' + encodeURIComponent(id) + (fa ? '&lang=fa' : '') + '">' + (fa ? "برگهٔ " + esc(name(n)) + " ←" : "Open the page of " + esc(name(n)) + " →") + '</a></p>';
     info.hidden = false;
   }
   info.addEventListener("click", function (e) { var j = e.target.closest("[data-j]"); if (j) { e.preventDefault(); select(j.getAttribute("data-j")); } });
@@ -288,10 +379,9 @@
     svg.querySelectorAll(".hit").forEach(function (x) { x.classList.remove("hit"); });
     svg.classList.toggle("lt-q-on", q.length >= 2);
     if (q.length < 2) return;
-    N.forEach(function (n) {
-      if (fold([n.en, n.fa].concat(n.alt || [], n.altFa || []).join(" ")).indexOf(q) >= 0)
-        svg.querySelectorAll('[data-id="' + n.id + '"]').forEach(function (el) { el.classList.add("hit"); });
-    });
+    var hits = N.filter(function (n) { return fold([n.en, n.fa].concat(n.alt || [], n.altFa || []).join(" ")).indexOf(q) >= 0; });
+    if (hits.length && hits.length <= 40 && hits.map(function (n) { return openTo(n.id); }).some(Boolean)) { render(); setTimeout(webSearch, DUR + 40); return; }
+    hits.forEach(function (n) { svg.querySelectorAll('[data-id="' + n.id + '"]').forEach(function (el) { el.classList.add("hit"); }); });
   }
 
   /* ---------- switching views ---------- */
@@ -299,7 +389,6 @@
   function setView(v) {
     seg.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-v") === v)); });
     tree.hidden = v !== "tree"; web.hidden = v !== "web";
-    main.querySelector(".lt-acts").hidden = v !== "tree";
     if (v === "web") { if (!built) buildWeb(); webSearch(); }
     try { history.replaceState(null, "", v === "web" ? "#web" : location.pathname + location.search); } catch (e) {}
   }

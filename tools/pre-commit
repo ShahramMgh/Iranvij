@@ -16,4 +16,6 @@ if git diff --cached --name-only --diff-filter=ACM | grep -Eq "$DATA"; then
   git checkout-index --prefix="$tmp/" -a || exit 1
   node "$tmp/tools/check-data.js" || { echo; echo "pre-commit: data check failed; commit stopped."; exit 1; }
 fi
+# the timeline of updates on the home page (js/timeline-data.js); the live site rebuilds it at every publish
+if command -v node >/dev/null 2>&1 && node tools/timeline.js >/dev/null 2>&1; then git add js/timeline-data.js; fi
 exit 0

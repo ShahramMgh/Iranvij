@@ -1,0 +1,196 @@
+{
+ "_about": "Short descriptions for the home-page timeline (tools/timeline.js), keyed by the first 7 characters of the update's commit on main. Optional: without one, the timeline uses the update's commit subjects. fa is the Persian text; pages gives Persian names of the pages.",
+ "updates": {
+  "c36b9ed": {
+   "en": {
+    "t": "The redesigned atlas, in English and Persian",
+    "b": "The atlas moved to its new glazed-tile design, gained a Persian interface written with native Persian words, 83 more coins on the coin walls of 20 dynasties, and data checks that run before every change."
+   },
+   "fa": {
+    "t": "اطلس با چهرهٔ تازه، به انگلیسی و فارسی",
+    "b": "اطلس چهرهٔ تازهٔ کاشی‌گون گرفت، رابط فارسی با واژه‌های فارسی یافت، ۸۳ سکهٔ دیگر بر دیوار سکه‌های ۲۰ دودمان افزوده شد و پیش از هر دگرگونی، داده‌ها سنجیده می‌شوند."
+   },
+   "pages": [
+    "explore.html",
+    "proto-elamite.html"
+   ]
+  },
+  "3785e2a": {
+   "en": {
+    "t": "Articles rewritten from their sources; Beliefs of Iran",
+    "b": "146 early articles were rewritten from their sources, 66 duplicate entries merged and rulers dated by their reign. A new Beliefs of Iran page charts the faiths of Iran through time."
+   },
+   "fa": {
+    "t": "جستارها از نو بر پایهٔ سرچشمه‌ها؛ باورهای ایران",
+    "b": "۱۴۶ جستار کهن از روی سرچشمه‌هایشان بازنویسی شد، ۶۶ درآیهٔ تکراری یکی شد و فرمانروایان با سال‌های فرمانروایی‌شان تاریخ‌گذاری شدند. برگهٔ تازهٔ «باورهای ایران» باورها را در گذر زمان نشان می‌دهد."
+   }
+  },
+  "05ce518": {
+   "en": {
+    "t": "Pictures with credits, locator maps and a phone layout",
+    "b": "281 entries gained pictures, every caption now names the author and licence, each article has a locator map, and the site reads well on phones."
+   },
+   "fa": {
+    "t": "نگاره‌ها با نام پدیدآورنده، نقشهٔ جای و چیدمان گوشی",
+    "b": "۲۸۱ درآیه نگاره گرفت، زیر هر نگاره نام پدیدآورنده و پروانه آمده است، هر جستار نقشهٔ جای خود را دارد و تارنما روی گوشی نیز خوانا است."
+   },
+   "pages": [
+    "explore.html"
+   ]
+  },
+  "dd11363": {
+   "en": {
+    "t": "Languages of Iran, and an open data API",
+    "b": "A page for each written language of ancient Iran, from Old Persian and Avestan to Sogdian and Khotanese, and an open data API that serves the atlas as JSON."
+   },
+   "fa": {
+    "t": "زبان‌های ایران و درگاه دادهٔ باز",
+    "b": "برای هر زبان نوشتاری ایران باستان، از پارسی باستان و اوستایی تا سغدی و ختنی، برگه‌ای ساخته شد؛ و درگاه دادهٔ باز، داده‌های اطلس را به شکل JSON در دسترس می‌گذارد."
+   }
+  },
+  "94e6996": {
+   "en": {
+    "t": "The dialect glossary",
+    "b": "A glossary of Iran's dialects, read from printed dialect books, with a page for each dialect and each word, maps of where they are spoken, and research on the layers before the Iranian languages."
+   },
+   "fa": {
+    "t": "واژه‌نامهٔ گویش‌ها",
+    "b": "واژه‌نامهٔ گویش‌های ایران، خوانده از کتاب‌های گویشی چاپی، با برگه‌ای برای هر گویش و هر واژه، نقشهٔ جای گویش‌ها و پژوهشی دربارهٔ لایه‌های پیش از زبان‌های ایرانی."
+   }
+  },
+  "c76a655": {
+   "en": {
+    "t": "Five more dialects and the glossary API",
+    "b": "Taleshi, Arani-Bidgoli, Esfarayeni, Kelardashti and Khansari joined the glossary, and the glossary can now be read through the open data API."
+   },
+   "fa": {
+    "t": "پنج گویش دیگر و درگاه داده برای واژه‌نامه",
+    "b": "تالشی، آرانی‌بیدگلی، اسفراینی، کلاردشتی و خوانساری به واژه‌نامه پیوستند و واژه‌نامه از راه درگاه دادهٔ باز نیز خواندنی است."
+   },
+   "pages": [
+    "glossary.html",
+    "api.html"
+   ]
+  },
+  "9f9bf9b": {
+   "en": {
+    "t": "A page for each belief; Hazaragi",
+    "b": "Each belief of Iran has its own page, Hazaragi joined the glossary from a handwritten book, and every page gained a back-to-top button."
+   },
+   "fa": {
+    "t": "برگه‌ای برای هر باور؛ هزارگی",
+    "b": "هر باور ایرانی برگهٔ خود را یافت، هزارگی از روی کتابی دست‌نویس به واژه‌نامه افزوده شد و هر برگه دکمهٔ بازگشت به بالا گرفت."
+   },
+   "pages": [
+    "beliefs.html",
+    "glossary.html"
+   ]
+  },
+  "488e034": {
+   "en": {
+    "t": "Word origins and a shared discussion",
+    "b": "A new Word origins section traces Persian words through their derivations, and the discussion at the foot of every page is now shared with all readers."
+   },
+   "fa": {
+    "t": "ریشهٔ واژه‌ها و گفت‌وگوی همگانی",
+    "b": "بخش تازهٔ «ریشهٔ واژه‌ها» راه واژه‌های فارسی را تا ریشه‌شان دنبال می‌کند و گفت‌وگوی پایین هر برگه اکنون برای همهٔ خوانندگان دیدنی است."
+   },
+   "pages": [
+    "etymology.html"
+   ]
+  },
+  "682baac": {
+   "en": {
+    "t": "Nine glossary books read again",
+    "b": "Nine dialect books that had been machine-read were read again from their page images, to correct the words."
+   },
+   "fa": {
+    "t": "بازخوانی نُه کتاب واژه‌نامه",
+    "b": "نُه کتاب گویشی که با ماشین خوانده شده بودند، از روی نگارهٔ برگ‌ها دوباره خوانده شدند تا واژه‌ها درست شوند."
+   },
+   "pages": [
+    "glossary.html"
+   ]
+  },
+  "d5fa39a": {
+   "en": {
+    "t": "The glottal stop written ʼ",
+    "b": "The glottal stop is written ʼ in every dialect, with a note on every glossary page."
+   },
+   "fa": {
+    "t": "همزه با نشانهٔ ʼ",
+    "b": "همزه (بست چاکنایی) در همهٔ گویش‌ها با ʼ نوشته می‌شود و در هر برگهٔ واژه‌نامه یادداشتی دربارهٔ آن آمده است."
+   },
+   "pages": [
+    "glossary.html"
+   ]
+  },
+  "191658e": {
+   "en": {
+    "t": "A new home page; Birjandi",
+    "b": "The home page was rebuilt around the atlas's subjects, with a word of the day from the glossary, and Birjandi joined the glossary with 12,725 words."
+   },
+   "fa": {
+    "t": "خانهٔ تازه؛ بیرجندی",
+    "b": "برگهٔ خانه بر پایهٔ زمینه‌های اطلس از نو ساخته شد و واژهٔ روز از واژه‌نامه را نشان می‌دهد؛ بیرجندی با ۱۲٬۷۲۵ واژه به واژه‌نامه پیوست."
+   },
+   "pages": [
+    "index.html",
+    "glossary.html"
+   ]
+  },
+  "6a2dbf0": {
+   "en": {
+    "t": "A family tree of Iran's languages, a page for each, and the sources we seek",
+    "b": "An interactive family tree of the 646 languages and dialects of Iran, after the Atlas of the Languages of Iran, with branches that open and close; a page for each variety with its other names, codes and Wikipedia articles; a list of the 351 dialect dictionaries we want to gather; and a form to send us a source."
+   },
+   "fa": {
+    "t": "درخت زبان‌های ایران، برگه‌ای برای هر یک و سرچشمه‌هایی که در پی آنیم",
+    "b": "درخت پویای ۶۴۶ زبان و گویش ایران، بر پایهٔ «اطلس زبان‌های ایران»، با شاخه‌هایی که باز و بسته می‌شوند؛ برگه‌ای برای هر گونه با نام‌های دیگر، کدها و جستارهای ویکی‌پدیا؛ فهرست ۳۵۱ فرهنگ گویشی که می‌خواهیم گرد آوریم؛ و فرمی برای فرستادن سرچشمه."
+   },
+   "pages": [
+    "language-tree.html",
+    "sources.html"
+   ]
+  }
+ },
+ "pages": {
+  "api.html": "درگاه دادهٔ باز",
+  "avestan.html": "اوستایی",
+  "bactrian.html": "بلخی",
+  "belief.html": "برگهٔ هر باور",
+  "beliefs.html": "باورهای ایران",
+  "dialects.html": "گویش‌های ایران",
+  "elamite.html": "زبان ایلامی",
+  "etymology-word.html": "برگهٔ هر واژه",
+  "etymology.html": "ریشهٔ واژه‌ها",
+  "glossary-dialect.html": "برگهٔ هر گویش",
+  "glossary-word.html": "برگهٔ هر واژه",
+  "glossary.html": "واژه‌نامهٔ گویش‌ها",
+  "khwarezmian.html": "خوارزمی",
+  "language-tree.html": "درخت زبان‌ها",
+  "language.html": "برگهٔ هر زبان",
+  "languages.html": "زبان‌های ایران",
+  "middle-persian.html": "پارسی میانه (پهلوی)",
+  "old-persian.html": "پارسی باستان",
+  "parthian.html": "پارتی",
+  "pre-iranian-layers.html": "پیش از زبان‌های ایرانی",
+  "proto-elamite-signlist.html": "نشانه‌های ایلامی آغازین",
+  "proto-elamite-tablets.html": "لوح‌های ایلامی آغازین",
+  "proto-elamite.html": "دبیرهٔ ایلامی آغازین",
+  "research.html": "پژوهش",
+  "saka.html": "سکایی و ختنی",
+  "sogdian.html": "سغدی",
+  "sources.html": "سرچشمه‌ها",
+  "index.html": "خانه",
+  "explore.html": "اطلس"
+ },
+ "skip": [
+  "moderate.html",
+  "belief.html",
+  "etymology-word.html",
+  "glossary-word.html",
+  "glossary-dialect.html",
+  "language.html"
+ ]
+}

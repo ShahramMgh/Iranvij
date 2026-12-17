@@ -74,7 +74,8 @@
           '<span class="sr-t"><b>' + esc(b.t) + '</b><span class="sr-a">' + esc(b.a) + (b.p ? ' — ' + esc(b.p) : '') + '</span></span>' +
           '<span class="sr-l">' + esc(b.l) + '</span>' +
           (b.have ? '<span class="sr-mark" dir="' + (fa ? "rtl" : "ltr") + '">' + (b.maybe ? T.maybe : T.inLib) + '</span>' : '') +
-          (b.dup ? '<span class="sr-mark sr-dup" dir="' + (fa ? "rtl" : "ltr") + '">' + T.twice + '</span>' : '') + '</li>';
+          (b.dup ? '<span class="sr-mark sr-dup" dir="' + (fa ? "rtl" : "ltr") + '">' + T.twice + '</span>' : '') +
+          (!b.have || b.maybe ? '<button type="button" class="sr-give" data-b="' + B.indexOf(b) + '" dir="' + (fa ? "rtl" : "ltr") + '">' + (fa ? "این را دارم" : "I have this") + '</button>' : '') + '</li>';
       }).join("") + '</ol></section>';
     }).join("");
   }
@@ -84,5 +85,11 @@
   document.getElementById("srChips").addEventListener("click", function (e) {
     var b = e.target.closest("[data-g]"); if (!b) return; g0 = b.getAttribute("data-g");
     this.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); draw();
+  });
+  // "I have this": fill the form below with the book
+  list.addEventListener("click", function (e) {
+    var g = e.target.closest(".sr-give"); if (!g) return;
+    var b = B[+g.getAttribute("data-b")];
+    document.dispatchEvent(new CustomEvent("hv-send", { detail: { title: b.t, author: b.a, dialect: b.l, year: b.y ? String(b.y) : "", kind: "book", want: String(b.n || "") } }));
   });
 })();
