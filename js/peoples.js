@@ -53,7 +53,7 @@ window.PEOPLES = [
 
 /* ===================== SOUTHWESTERN IRANIAN ===================== */
 {
-  id:"persians", name:"Persians", nameFa:"فارس‌ها / پارسیان",
+  id:"persians", name:"Persians", nameFa:"پارس‌ها / پارسیان",
   family:"Iranian", branch:"Southwestern Iranian", status:"living", langStatus:"national language",
   lang:"Persian (Fārsi / Pārsi)", span:"c. 1000 BCE – present", since:-1000, color:"#2E6FB7",
   region:[[36.2,51.0],[35.0,50.2],[33.4,49.9],[31.6,50.7],[29.7,51.7],[28.5,53.8],[29.4,55.9],[31.2,57.6],[33.6,58.2],[35.4,57.4],[36.4,55.0],[36.2,52.6],[36.4,51.4]],

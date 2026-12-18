@@ -340,7 +340,7 @@ window.LANG_TREE = {fetched:"2026-12-17",nodes:[
 {"id":"f9600e2d","en":"Gerāshi","fa":"گراشی","type":"dialect","p":["f95c77a2"]},
 {"id":"f96003cc","en":"Evazi","fa":"اوزی","type":"dialect","p":["f95c77a2"]},
 {"id":"f95ffae7","en":"Khonji","fa":"خنجی","type":"dialect","p":["f95c77a2"]},
-{"id":"f95ff0b9","en":"Fārs","fa":"فارس","type":"language","alt":["Southwestern Fārs","Tājik (pej.)"],"altFa":["فارس جنوب غربی"],"iso":"fay","p":["77a36fb7"]},
+{"id":"f95ff0b9","en":"Fārs","fa":"پارس","type":"language","alt":["Southwestern Fārs","Tājik (pej.)"],"altFa":["فارس جنوب غربی","فارس","پارس جنوب غربی"],"iso":"fay","p":["77a36fb7"]},
 {"id":"f95fe530","en":"Heshnizi","fa":"هشنیزی","type":"dialect","p":["f95ff0b9"]},
 {"id":"f95fe464","en":"Gāvbandi","fa":"گاوبندی","type":"dialect","p":["f95ff0b9"]},
 {"id":"f95fda06","en":"Dashtini","fa":"دشتینی","type":"dialect","p":["f95ff0b9"]},

@@ -68,8 +68,9 @@ function docLines(html) {
     if (f && b[f].indexOf(a.id) < 0) b[f].push(a.id);
   });
   // the site writes «پارسی» for the Persian language; the atlas's «فارسی …» names stay findable as other names
-  const parsi = t => (t || "").replace(/فارسی/g, "پارسی");
-  ids.forEach(i => { const n = N[i]; if (/فارسی/.test(n.fa || "")) { n.altFa = (n.altFa || []).concat(n.fa); n.fa = parsi(n.fa); } if (n.altFa) n.altFa = n.altFa.concat(n.altFa.filter(a => /فارسی/.test(a)).map(parsi)).filter((a, k, A) => A.indexOf(a) === k); });
+  // and «پارس» for the land (Fārs): the old spellings stay findable too
+  const parsi = t => (t || "").replace(/فارسی/g, "پارسی").replace(/(^|[^\u0600-\u06FF])فارس(?![ی\u0600-\u06FF])/g, "$1پارس");
+  ids.forEach(i => { const n = N[i]; if (/فارس/.test(n.fa || "")) { n.altFa = (n.altFa || []).concat(n.fa); n.fa = parsi(n.fa); } if (n.altFa) n.altFa = n.altFa.concat(n.altFa.filter(a => /فارس/.test(a)).map(parsi)).filter((a, k, A) => A.indexOf(a) === k); });
   const list = ids.map(i => N[i]).sort((a, b) => a.o - b.o || a.en.localeCompare(b.en));
   list.forEach(n => { delete n.o; ["p", "c", "e", "alt", "altFa"].forEach(k => { if (!n[k].length) delete n[k]; }); ["glotto", "iso"].forEach(k => { if (!n[k]) delete n[k]; }); });
   const short = new Set(), dup = list.filter(n => short.has(n.id) || !short.add(n.id));

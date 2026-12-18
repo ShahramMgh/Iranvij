@@ -30,7 +30,7 @@ const GROUPS = [
   ["سیستانی", "sistani", "Sistani", "سیستانی"], ["بلوچی", "balochi", "Balochi", "بلوچی"], ["براهویی", "other", "Other languages", "زبان‌های دیگر"],
   ["پشتو", "other", "Other languages", "زبان‌های دیگر"], ["عربی", "other", "Other languages", "زبان‌های دیگر"],
   ["گرجی", "other", "Other languages", "زبان‌های دیگر"], ["سلماسی", "other", "Other languages", "زبان‌های دیگر"],
-  ["سرزه", "kerman", "Kerman", "کرمان"], ["کرمان", "kerman", "Kerman", "کرمان"], ["فارس", "fars", "Fars", "فارس"],
+  ["سرزه", "kerman", "Kerman", "کرمان"], ["کرمان", "kerman", "Kerman", "کرمان"], ["پارس", "fars", "Fars", "پارس"],
   ["بوشهر", "bushehr", "Bushehr", "بوشهر"], ["خوزستان", "khuzestan", "Khuzestan", "خوزستان"], ["هرمزگان", "hormozgan", "Hormozgan", "هرمزگان"]
 ];
 

@@ -73,7 +73,7 @@
     ctx.fillStyle = "rgba(174,187,218,.55)"; ctx.textAlign = "center"; ctx.direction = fa ? "rtl" : "ltr";
     ctx.font = (fa ? "500 12px Vazirmatn, sans-serif" : "italic 12px Literata, Georgia, serif");
     ctx.fillText(fa ? "دریای کاسپین" : "Caspian Sea", X(50.8) * S, Y(41.3) * S);
-    ctx.fillText(fa ? "خلیج فارس" : "Persian Gulf", X(51.6) * S, Y(26.9) * S);
+    ctx.fillText(fa ? "خلیج پارس" : "Persian Gulf", X(51.6) * S, Y(26.9) * S);
     /* glow, then points */
     var gr = 20 * S, i, r, t, k;
     ctx.globalCompositeOperation = "lighter";
