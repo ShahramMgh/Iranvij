@@ -38,7 +38,7 @@
     season: "فصل", gdate: "میلادی", src: "سرچشمه‌ها",
     erasK: "همین سال در دیگر گاه‌شماری‌های ایرانی", erasMore: "دربارهٔ این گاه‌شماری‌ها",
     erasP: "سال‌شمارهایی که در ایران و جهان ایرانی به کار رفته‌اند یا هنوز به کار می‌روند، هر یک با سرآغاز، کاربرد و سرچشمه‌اش. جایی که سال نوِ آن گاه‌شماری روز دیگری است، دو سالی که امسال با آن‌ها هم‌پوشانی دارد آمده است. گاه‌شماری‌های تاریخی نشان‌دار شده‌اند.",
-    eraName: "گاه‌شماری", eraYear: "امسال", eraFrom: "سرآغاز و کاربرد", eraNote: "یادداشت", hist: "تاریخی"
+    eraName: "گاه‌شماری", eraYear: "امسال", eraFrom: "سرآغاز و کاربرد", eraNote: "یادداشت", hist: "تاریخی", inUse: "هنوز به کار می‌رود", histK: "تاریخی، دیگر به کار نمی‌رود"
   } : {
     title: "Festivals of Iran", sub: "The ancient celebrations of the Iranians in the calendar year, and where they come from",
     lead: "The feasts Iranians have kept through the year since ancient times: Nowruz and the seasonal feasts, the name-day feasts where the name of the day and of the month meet, and the feasts of fire and water. For each one we keep the oldest evidence apart from legend, and give the sources.",
@@ -52,7 +52,7 @@
     season: "Season", gdate: "Gregorian", src: "Sources",
     erasK: "This year in the other Iranian year counts", erasMore: "About these year counts",
     erasP: "The year counts used in Iran and the Iranian world, then and now, each with what it counts from, who uses it and its sources. Where a count’s new year falls on another day, the two years this year overlaps are given. Historical counts are marked.",
-    eraName: "Year count", eraYear: "This year", eraFrom: "Counts from, and use", eraNote: "Note", hist: "historical"
+    eraName: "Year count", eraYear: "This year", eraFrom: "Counts from, and use", eraNote: "Note", hist: "historical", inUse: "still in use", histK: "historical, no longer in use"
   };
 
   /* ---- this Iranian year: the Gregorian date of every day ---- */
@@ -143,10 +143,10 @@
   }
   function eras() {
     if (!ERAS.length) return "";
-    var shown = ERAS.filter(function (e) { return e.id !== "sh"; });
+    var shown = ERAS.filter(function (e) { return e.id !== "sh" && !e.historical; }).concat(ERAS.filter(function (e) { return e.historical; }));   // in use today first
     var yy = function (e) { return eraYears(e).map(pd).join("/"); };
     var chips = shown.map(function (e) {
-      return '<a class="fe-era' + (e.historical ? " is-hist" : "") + '" href="#era-' + e.id + '"><b>' + yy(e) + '</b>' + esc(fa ? e.short_fa : e.short) + '</a>';
+      return '<a class="fe-era" href="#era-' + e.id + '"><b>' + yy(e) + '</b>' + esc(fa ? e.short_fa : e.short) + '</a>';
     }).join("");
     var rows = ERAS.map(function (e) {
       return '<tr id="era-' + e.id + '"><th>' + esc(fa ? e.name_fa : e.name) + (e.historical ? ' <small>' + L.hist + '</small>' : '') + '</th><td class="fe-era-y">' + yy(e) + '</td><td>' +
