@@ -1,0 +1,20 @@
+/* histoviz — how.html */
+.hw-hero .el-title{margin-top:2.2rem}.hw-hero{display:flow-root}
+.hw-sub{display:block;font-size:.42em;line-height:1.35;margin-top:.7rem;color:var(--on-glaze-muted)}
+.hw-main{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:2.5rem;padding-top:2.4rem;padding-bottom:1rem;max-width:1100px}
+@media (max-width:860px){.hw-main{grid-template-columns:1fr}.hw-toc{position:static!important}}
+.hw-toc{position:sticky;top:1.2rem;align-self:start}
+.hw-toc ul{list-style:none;margin:0;padding:0;border-inline-start:2px solid var(--rule)}
+.hw-toc a{display:block;padding:.35rem .9rem;font:500 .9rem/1.3 var(--ui);color:var(--muted);text-decoration:none}
+.hw-toc a:hover{color:var(--turq)}
+.hw-sec{margin:0 0 2.4rem;scroll-margin-top:1rem}
+.hw-sec h2{font:600 1.45rem/1.25 var(--title);margin:0 0 .7rem;color:var(--ink)}
+.lang-fa .hw-sec h2{font-family:var(--ui)}
+.hw-sec p,.hw-sec li{font:400 1.02rem/1.75 var(--read);max-width:44rem}
+.hw-sec p{margin:0 0 .8rem}
+.hw-sec ul{margin:0 0 .8rem;padding-inline-start:1.2rem}
+.hw-sec li{margin:.35rem 0}
+.hw-sec b{color:var(--ink)}
+#privacy{padding:1.2rem 1.4rem;border-radius:var(--r-lg);background:var(--surface2);border:1px solid var(--rule);border-inline-start:5px solid var(--turq)}
+.hw-hero .el-title b{font-weight:inherit}
+.hw-hero .el-title .hw-sub{display:block;font-size:.42em;line-height:1.4;margin-top:.7rem;color:var(--on-glaze-muted)}
