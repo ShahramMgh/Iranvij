@@ -4,76 +4,212 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Moderate comments — The Iranian Heritage</title>
+<title>Moderate — The Iranian Heritage</title>
 <link rel="stylesheet" href="css/fonts.css?v=1">
 <link rel="stylesheet" href="css/base.css?v=2">
-<link rel="stylesheet" href="css/tile.css?v=81">
+<link rel="stylesheet" href="css/tile.css?v=82">
 <style>
-  .md{max-width:860px;margin:0 auto;padding:2.5rem 1.2rem 4rem;font-family:var(--ui)}
+  .md{max-width:980px;margin:0 auto;padding:2.5rem 1.2rem 4rem;font-family:var(--ui)}
   .md h1{font-size:1.6rem;margin:0 0 .4rem}
-  .md p.lead{color:var(--muted);margin:0 0 1.4rem}
-  .md form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
-  .md input{flex:1 1 18rem;font:inherit;padding:.5rem .7rem;border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--ink)}
-  .md button{font:inherit;padding:.45rem .9rem;border-radius:8px;border:1px solid var(--rule);background:var(--surface2);color:var(--ink);cursor:pointer}
+  .md p.lead{color:var(--muted);margin:0 0 1.2rem}
+  .md form.key{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+  .md input,.md textarea{font:inherit;padding:.5rem .7rem;border:1px solid var(--rule);border-radius:8px;background:var(--surface2);color:var(--ink)}
+  .md form.key input{flex:1 1 18rem}
+  .md textarea{width:100%;box-sizing:border-box;min-height:3.2rem;margin:.5rem 0 .3rem}
+  .md button{font:inherit;font-size:.88rem;padding:.4rem .85rem;border-radius:8px;border:1px solid var(--rule);background:var(--surface2);color:var(--ink);cursor:pointer}
+  .md button.ok{border-color:var(--turq);color:var(--turq)}
   .md button.del{border-color:#B4483C;color:#B4483C}
-  .md ol{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
-  .md li{border:1px solid var(--rule);border-radius:10px;padding:.7rem .9rem;background:var(--surface2)}
+  .tabs{display:flex;gap:.3rem;border-bottom:1px solid var(--rule);margin:0 0 1.2rem;flex-wrap:wrap}
+  .tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:.6rem .9rem;font-weight:600;color:var(--muted)}
+  .tabs button.on{border-bottom-color:var(--turq);color:var(--ink)}
+  .tabs b{display:inline-block;min-width:1.3rem;margin-inline-start:.3rem;padding:.1rem .35rem;border-radius:999px;background:var(--turq);color:#fff;font-size:.72rem}
+  .tabs b:empty{display:none}
+  .md ol{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+  .md li{border:1px solid var(--rule);border-radius:10px;padding:.8rem 1rem;background:var(--surface2)}
   .md .meta{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
   .md .meta a{color:var(--lapis)}
-  .md .meta button{margin-inline-start:auto}
-  .md .body{margin:.4rem 0 0;white-space:pre-wrap;font-family:var(--read)}
+  .md .acts{display:flex;gap:.4rem;flex-wrap:wrap;margin-inline-start:auto}
+  .md .body{margin:.45rem 0 0;white-space:pre-wrap;font-family:var(--read)}
+  .md .why{font-size:.78rem;color:#B4483C}
   .md .msg{color:var(--muted)}
+  .md .st{font-size:.72rem;font-weight:700;padding:.15rem .5rem;border-radius:999px;border:1px solid var(--rule)}
+  .md .st-held,.md .st-pending,.md .st-new{border-color:#C98A2B;color:#C98A2B}
+  .md .st-approved,.md .st-accepted,.md .st-ok{border-color:var(--turq);color:var(--turq)}
+  .md .st-refused,.md .st-revoked{border-color:#B4483C;color:#B4483C}
+  .md .cmp{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.6rem 0}
+  @media (max-width:700px){.md .cmp{grid-template-columns:1fr}}
+  .md .cmp div{border-radius:8px;padding:.55rem .7rem;white-space:pre-wrap;font:400 .9rem/1.6 var(--read);max-height:22rem;overflow:auto}
+  .md .was{background:rgba(180,72,60,.07);border:1px solid rgba(180,72,60,.3)}
+  .md .now{background:rgba(15,127,134,.07);border:1px solid rgba(15,127,134,.35)}
+  .md .cmp small,.md .lab{display:block;font:600 .72rem var(--ui);color:var(--muted);margin-bottom:.2rem;text-transform:uppercase;letter-spacing:.04em}
+  .md .keybox{margin:.6rem 0 0;padding:.7rem .8rem;border-radius:8px;background:rgba(15,127,134,.08);border:1px solid var(--turq);font-size:.86rem}
+  .md .keybox code{display:block;margin:.35rem 0;word-break:break-all;user-select:all;font-size:.82rem}
+  .md .files a{margin-inline-end:.8rem;color:var(--lapis);font-size:.86rem}
+  .md .filter{display:flex;gap:.4rem;margin:0 0 .9rem;flex-wrap:wrap}
+  .md .filter button.on{border-color:var(--turq);color:var(--turq)}
 </style>
 </head>
 <body>
 <main class="md">
-  <h1>Moderate comments</h1>
-  <p class="lead">The latest posts from every page, newest first. Paste the moderator key once; this browser keeps it, and then also shows a Delete button on every post of the site’s Discussion boxes.</p>
-  <form id="f"><input id="k" type="password" autocomplete="off" placeholder="Moderator key"><button type="submit">Save key</button><button type="button" id="forget">Forget key</button></form>
+  <h1>Moderate</h1>
+  <p class="lead">Comments held by the spam check or reported by readers, the contributors’ registrations, and what they send. Paste the moderator key once; this browser keeps it (and then also shows a Delete button on every post of the site’s Discussion boxes).</p>
+  <form class="key" id="f"><input id="k" type="password" autocomplete="off" placeholder="Moderator key"><button type="submit">Save key</button><button type="button" id="forget">Forget key</button></form>
+  <nav class="tabs" id="tabs">
+    <button type="button" data-t="held" class="on">Comments waiting<b id="n-held"></b></button>
+    <button type="button" data-t="all">All comments</button>
+    <button type="button" data-t="people">Registrations<b id="n-people"></b></button>
+    <button type="button" data-t="items">Contributions<b id="n-items"></b></button>
+  </nav>
   <p class="msg" id="msg"></p>
-  <ol id="list"></ol>
+  <div id="view"></div>
 </main>
 <script>
 (function () {
   "use strict";
-  var KEY = "hv-comments-admin", API = "/api/v1/comments";
+  var KEY = "hv-comments-admin", C = "/api/v1/comments", K = "/api/v1/contrib";
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var key = function () { try { return localStorage.getItem(KEY) || ""; } catch (e) { return ""; } };
-  /* where a post was written: the page key made by js/discuss.js */
+  var when = function (t) { return new Date(t).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }); };
+  var tab = "held", itemState = "new";
+  function api(method, url, data) {
+    var h = { Authorization: "Bearer " + key() }; if (data) h["Content-Type"] = "application/json";
+    return fetch(url, { method: method, headers: h, body: data ? JSON.stringify(data) : undefined, cache: "no-store" }).then(function (r) {
+      if (r.status === 401) throw new Error("This key is not the moderator key.");
+      if (!r.ok) throw new Error("The service did not answer (" + r.status + ").");
+      return r.json();
+    });
+  }
+  /* where a comment was written: the page key made by js/discuss.js */
   function where(k) {
     var m = /^page:([^:]+)(?::(.+))?$/.exec(k);
     if (m) return m[2] ? m[1] + ".html?id=" + encodeURIComponent(m[2]) : (m[1] === "index" ? "./" : m[1] + ".html");
     m = /^(full|kingdom|topic|people|year):(.+)$/.exec(k);
     return m ? "explore.html#" + m[1] + "=" + encodeURIComponent(m[2]) : "./";
   }
-  function load() {
-    var k = key(); $("list").innerHTML = "";
-    if (!k) { $("msg").textContent = "No key saved in this browser."; return; }
-    $("msg").textContent = "Loading…";
-    fetch(API + "/recent?limit=300", { headers: { Authorization: "Bearer " + k }, cache: "no-store" }).then(function (r) {
-      if (r.status === 401) throw new Error("This key is not the moderator key.");
-      if (!r.ok) throw new Error("The comments service did not answer (" + r.status + ").");
-      return r.json();
-    }).then(function (d) {
-      $("msg").textContent = d.total + (d.total === 1 ? " post" : " posts") + " in all.";
-      $("list").innerHTML = d.posts.map(function (p) {
-        return '<li><div class="meta"><b>' + esc(p.author || "Guest") + '</b><span>' + new Date(p.t).toLocaleString("en-GB") + '</span>' +
-          '<a href="' + esc(where(p.page)) + '" target="_blank" rel="noopener">' + esc(p.page) + '</a>' +
-          '<button type="button" class="del" data-id="' + esc(p.id) + '">Delete</button></div><p class="body" dir="auto">' + esc(p.text) + '</p></li>';
-      }).join("");
-    }).catch(function (e) { $("msg").textContent = e.message; });
+  function counts() {
+    api("GET", C + "/recent?state=held&limit=1").then(function (d) { $("n-held").textContent = d.held || ""; }, function () {});
+    api("GET", K + "/people").then(function (d) { $("n-people").textContent = d.people.filter(function (p) { return p.state === "pending"; }).length || ""; }, function () {});
+    api("GET", K + "/items?state=new").then(function (d) { $("n-items").textContent = d.items.length || ""; }, function () {});
   }
+
+  /* ---------- comments ---------- */
+  function comments(held) {
+    return api("GET", C + "/recent?limit=300" + (held ? "&state=held" : "")).then(function (d) {
+      $("msg").textContent = held ? (d.posts.length ? d.posts.length + " waiting. Approve lets a post appear; Delete removes it." : "Nothing waiting.") : d.total + " posts in all, " + d.held + " waiting.";
+      $("view").innerHTML = '<ol>' + d.posts.map(function (p) {
+        return '<li><div class="meta"><span class="st st-' + p.st + '">' + (p.st === "held" ? "waiting" : "shown") + '</span><b>' + esc(p.author || "Guest") + '</b><span>' + when(p.t) + '</span>' +
+          '<a href="' + esc(where(p.page)) + '" target="_blank" rel="noopener">' + esc(p.page) + '</a>' + (p.flags ? '<span>' + p.flags + ' reports</span>' : '') +
+          '<span class="acts">' + (p.st === "held" ? '<button type="button" class="ok" data-c="approve" data-id="' + esc(p.id) + '">Approve</button>' : '') +
+          '<button type="button" class="del" data-c="delete" data-id="' + esc(p.id) + '">Delete</button></span></div>' +
+          (p.why && p.why.length ? '<div class="why">' + esc(p.why.join(" · ")) + '</div>' : '') +
+          '<p class="body" dir="auto">' + esc(p.text) + '</p></li>';
+      }).join("") + '</ol>';
+    });
+  }
+
+  /* ---------- registrations ---------- */
+  function link(k) { return location.origin + "/contribute.html#key=" + k; }
+  function people() {
+    return api("GET", K + "/people").then(function (d) {
+      var pend = d.people.filter(function (p) { return p.state === "pending"; }).length;
+      $("msg").textContent = d.total + " registrations, " + pend + " waiting. Approving one gives you a personal sign-in link to send to that person by email.";
+      $("view").innerHTML = d.people.length ? '<ol>' + d.people.map(function (p) {
+        var a = p.state === "pending" ? '<button type="button" class="ok" data-p="approve">Approve</button><button type="button" class="del" data-p="refuse">Refuse</button>' :
+                p.state === "approved" ? '<button type="button" data-p="newkey">New link</button><button type="button" class="del" data-p="revoke">Revoke</button>' :
+                '<button type="button" class="ok" data-p="approve">Approve</button>';
+        return '<li data-id="' + esc(p.id) + '" data-email="' + esc(p.email) + '" data-name="' + esc(p.name) + '"><div class="meta"><span class="st st-' + p.state + '">' + p.state + '</span><b>' + esc(p.name) + '</b>' +
+          '<a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a><span>' + when(p.t) + '</span>' + (p.items ? '<span>' + p.items + ' sent</span>' : '') +
+          '<span class="acts">' + a + '<button type="button" class="del" data-p="delete">Delete</button></span></div>' +
+          '<p class="body" dir="auto">' + esc(p.about) + '</p>' +
+          (p.langs ? '<div class="meta"><span>Languages: ' + esc(p.langs) + '</span></div>' : '') + (p.areas ? '<div class="meta"><span>Fields: ' + esc(p.areas) + '</span></div>' : '') +
+          (p.link ? '<div class="meta"><a href="' + esc(/^https?:/.test(p.link) ? p.link : "https://" + p.link) + '" target="_blank" rel="noopener nofollow">' + esc(p.link) + '</a></div>' : '') +
+          '<div class="out"></div></li>';
+      }).join("") + '</ol>' : '';
+    });
+  }
+  function showKey(li, k) {
+    var name = li.getAttribute("data-name"), url = link(k);
+    var mail = "mailto:" + encodeURIComponent(li.getAttribute("data-email")) + "?subject=" + encodeURIComponent("Your sign-in link — The Iranian Heritage / یادگار ایران") +
+      "&body=" + encodeURIComponent("Dear " + name + ",\n\nThank you for offering to contribute. Here is your personal sign-in link. Keep it private: whoever has it can send in your name.\n\n" + url +
+      "\n\n" + "درود " + name + "،\nسپاس که می‌خواهید همکاری کنید. این پیوند ورود ویژهٔ شماست. آن را نزد خود نگه دارید: هر کس آن را داشته باشد، می‌تواند به نام شما بفرستد.\n\n" + url + "\n");
+    li.querySelector(".out").innerHTML = '<div class="keybox">Sign-in link for ' + esc(name) + ' (shown only now; you can always make a new one):<code>' + esc(url) + '</code>' +
+      '<button type="button" data-copy="' + esc(url) + '">Copy link</button> <a href="' + mail + '">Write the email</a></div>';
+  }
+
+  /* ---------- contributions ---------- */
+  function items() {
+    return api("GET", K + "/items" + (itemState ? "?state=" + itemState : "")).then(function (d) {
+      $("msg").textContent = d.total + " contributions in all.";
+      var f = '<div class="filter">' + [["new", "Waiting"], ["accepted", "Accepted"], ["refused", "Refused"], ["", "All"]].map(function (s) {
+        return '<button type="button" data-s="' + s[0] + '"' + (s[0] === itemState ? ' class="on"' : '') + '>' + s[1] + '</button>';
+      }).join("") + '</div>';
+      $("view").innerHTML = f + (d.items.length ? '<ol>' + d.items.map(function (i) {
+        var kind = { edit: "Change", "new": "New article", files: "Files" }[i.kind] || i.kind;
+        return '<li data-id="' + esc(i.id) + '"><div class="meta"><span class="st st-' + i.state + '">' + i.state + '</span><b>' + kind + (i.title ? ": " + esc(i.title) : "") + '</b>' +
+          '<span>by ' + esc(i.whoName) + '</span><span>' + when(i.t) + '</span>' + (i.url ? '<a href="' + esc(i.url) + '" target="_blank" rel="noopener">page</a>' : '') + '</div>' +
+          (i.kind === "edit" ? '<div class="cmp"><div class="was" dir="auto"><small>Now</small>' + esc(i.original || "(not quoted)") + '</div><div class="now" dir="auto"><small>Proposed</small>' + esc(i.text) + '</div></div>' :
+           i.text ? '<div class="cmp" style="grid-template-columns:1fr"><div class="now" dir="auto"><small>Text</small>' + esc(i.text) + '</div></div>' : '') +
+          (i.note ? '<span class="lab">' + (i.kind === "files" ? "About the files" : "Sources and reason") + '</span><p class="body" dir="auto" style="margin-top:0">' + esc(i.note) + '</p>' : '') +
+          (i.files.length ? '<div class="files">' + i.files.map(function (f, n) {
+            return '<a href="#" data-file="' + (n + 1) + '">⤓ ' + esc(f.name) + ' (' + f.type + ', ' + Math.max(1, Math.round(f.size / 1024)) + ' KB)</a>';
+          }).join("") + '</div>' : '') +
+          '<textarea placeholder="Answer to the contributor (optional; they see it on their page)">' + esc(i.reply || "") + '</textarea>' +
+          '<div class="meta"><span class="acts"><button type="button" class="ok" data-i="accepted">Accept</button><button type="button" class="del" data-i="refused">Refuse</button>' +
+          (i.state !== "new" ? '<button type="button" data-i="new">Back to waiting</button>' : '') + '</span></div></li>';
+      }).join("") + '</ol>' : '<p class="msg">Nothing here.</p>');
+    });
+  }
+
+  function load() {
+    $("view").innerHTML = "";
+    if (!key()) { $("msg").textContent = "No key saved in this browser."; return; }
+    $("msg").textContent = "Loading…";
+    (tab === "held" ? comments(true) : tab === "all" ? comments(false) : tab === "people" ? people() : items())
+      .catch(function (e) { $("msg").textContent = e.message; });
+    counts();
+  }
+  $("tabs").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    tab = b.getAttribute("data-t");
+    [].forEach.call($("tabs").children, function (x) { x.classList.toggle("on", x === b); });
+    load();
+  });
   $("f").addEventListener("submit", function (e) {
     e.preventDefault(); var v = $("k").value.trim(); if (!v) return;
     try { localStorage.setItem(KEY, v); } catch (e2) {} $("k").value = ""; load();
   });
   $("forget").addEventListener("click", function () { try { localStorage.removeItem(KEY); } catch (e) {} load(); });
-  $("list").addEventListener("click", function (e) {
-    var b = e.target.closest(".del"); if (!b) return;
-    b.disabled = true;
-    fetch(API + "/" + encodeURIComponent(b.dataset.id), { method: "DELETE", headers: { Authorization: "Bearer " + key() } })
-      .then(function (r) { if (r.ok || r.status === 404) b.closest("li").remove(); else b.disabled = false; });
+  $("view").addEventListener("click", function (e) {
+    var b = e.target.closest("button,a[data-file]"); if (!b) return;
+    var li = b.closest("li"), id = li && li.getAttribute("data-id");
+    if (b.hasAttribute("data-copy")) { navigator.clipboard && navigator.clipboard.writeText(b.getAttribute("data-copy")); b.textContent = "Copied"; return; }
+    if (b.hasAttribute("data-s")) { itemState = b.getAttribute("data-s"); return load(); }
+    if (b.hasAttribute("data-c")) {
+      var cid = b.getAttribute("data-id"), act = b.getAttribute("data-c"); b.disabled = true;
+      var r = act === "approve" ? api("POST", C + "/" + encodeURIComponent(cid) + "/approve") : api("DELETE", C + "/" + encodeURIComponent(cid));
+      return r.then(function () { b.closest("li").remove(); counts(); }, function (er) { b.disabled = false; $("msg").textContent = er.message; });
+    }
+    if (b.hasAttribute("data-p")) {
+      var a = b.getAttribute("data-p");
+      if ((a === "delete" || a === "revoke") && !window.confirm(a === "delete" ? "Delete this registration and everything this person sent? This cannot be undone." : "Revoke this person's sign-in link?")) return;
+      b.disabled = true;
+      return api("POST", K + "/people/" + id, { action: a }).then(function (d) {
+        if (d.key) { people().then(function () { var n = document.querySelector('li[data-id="' + id + '"]'); if (n) showKey(n, d.key); counts(); }); }
+        else { people(); counts(); }
+      }, function (er) { b.disabled = false; $("msg").textContent = er.message; });
+    }
+    if (b.hasAttribute("data-i")) {
+      b.disabled = true;
+      return api("POST", K + "/items/" + id, { state: b.getAttribute("data-i"), reply: li.querySelector("textarea").value }).then(function () { items(); counts(); },
+        function (er) { b.disabled = false; $("msg").textContent = er.message; });
+    }
+    if (b.hasAttribute("data-file")) {
+      e.preventDefault();
+      fetch(K + "/file/" + id + "/" + b.getAttribute("data-file"), { headers: { Authorization: "Bearer " + key() } }).then(function (r) { return r.blob(); }).then(function (bl) {
+        var a2 = document.createElement("a"); a2.href = URL.createObjectURL(bl); a2.download = id + "-" + b.textContent.replace(/^⤓ /, "").replace(/ \(.*$/, ""); a2.click(); setTimeout(function () { URL.revokeObjectURL(a2.href); }, 4000);
+      });
+    }
   });
   load();
 })();
