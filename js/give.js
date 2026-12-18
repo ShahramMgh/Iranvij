@@ -1,7 +1,7 @@
 /* ============================================================
    histoviz — a small support button in the corner of every page, made by the site itself: it loads nothing
    from Ko-fi, GitHub or anyone else until the reader clicks one of their links.
-   It appears only after the reader has read some way down a page (or after a while on short pages), opens
+   It appears once the reader has scrolled a fifth of a page (or after a while on short pages), opens
    a small card with why we ask and where to give, and hides for 60 days once closed (localStorage
    "hv-give-w", kept only in the reader's browser). It sits on the side opposite the back-to-top button.
    ============================================================ */
@@ -19,7 +19,7 @@
     text: "The Iranian Heritage is free and will stay free: no ads, no cookies, no tracking. Its costs have so far been paid by the people who made it. If it matters to you, you can chip in; there is no obligation.",
     kofi: "Give on Ko-fi", gh: "GitHub Sponsors", why: "Why we ask", hide: "Don’t show again"
   };
-  var css = ".hv-give{position:fixed;bottom:1.25rem;left:1.25rem;z-index:2990;font-family:var(--ui,system-ui,sans-serif)}" +
+  var css = ".hv-give{position:fixed;bottom:6rem;left:1.25rem;z-index:2990;font-family:var(--ui,system-ui,sans-serif)}" +
     "html[dir=rtl] .hv-give{left:auto;right:1.25rem}" +
     ".hv-give-pill{display:flex;align-items:center;gap:.4rem;padding:.5rem .85rem .5rem .6rem;border:1px solid rgba(255,255,255,.18);border-radius:999px;" +
     "background:var(--glaze,#14306a);color:var(--on-glaze,#f4efe2);font:600 .82rem/1 var(--ui,system-ui,sans-serif);cursor:pointer;" +
@@ -58,10 +58,10 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !card.hidden) { open(false); pill.focus(); } });
   document.addEventListener("click", function (e) { if (!card.hidden && !box.contains(e.target)) open(false); });
   var shown = false, show = function () { if (shown) return; shown = true; document.body.appendChild(box); requestAnimationFrame(function () { box.classList.add("on"); }); };
-  // only once the reader has read some way into the page, or after 40 seconds on a page too short to scroll
+  // only once the reader has read a little way into the page, or after 40 seconds on a page too short to scroll
   var onScroll = function () {
     var h = document.documentElement.scrollHeight - innerHeight;
-    if (h > 400 && scrollY / h > 0.45) { show(); removeEventListener("scroll", onScroll); }
+    if (h > 400 && scrollY / h > 0.2) { show(); removeEventListener("scroll", onScroll); }
   };
   addEventListener("scroll", onScroll, { passive: true });
   setTimeout(function () { if (document.documentElement.scrollHeight - innerHeight <= 400) show(); }, 40000);
