@@ -104,7 +104,7 @@ function shell(o) {
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
     '\n' +
     '<link rel="stylesheet" href="/css/fonts.css?v=1">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=2">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=2" defer></script>\n</head>\n<body>\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=3">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=2" defer></script>\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +

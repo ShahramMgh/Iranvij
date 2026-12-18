@@ -20,9 +20,9 @@
   --on-glaze:#EEF2FA; --on-glaze-muted:#AEBBDA; --glaze-line:rgba(238,242,250,.14);
   --glaze-turq:#4CC9CF;
   --display:"Vazirmatn","Segoe UI",system-ui,sans-serif;
-  --body:"Literata","Iowan Old Style",Georgia,serif;
+  --body:"Literata","Vazirmatn","Iowan Old Style",Georgia,serif;
   --ui:"Vazirmatn","Segoe UI",system-ui,sans-serif;
-  --read:"Literata","Iowan Old Style",Georgia,serif;
+  --read:"Literata","Vazirmatn","Iowan Old Style",Georgia,serif;
   --r-sm:6px; --r-md:10px; --r-lg:14px;
   --shadow-1:0 1px 2px rgba(20,36,72,.07), 0 4px 14px rgba(20,36,72,.07);
   --shadow-2:0 14px 38px rgba(20,36,72,.20);
@@ -411,7 +411,7 @@ body:not(.dash){overflow-x:clip}
    Persian arch, classical inscriptional capitals for titles.
    ============================================================ */
 :root{
-  --title:"Cormorant Garamond","Cormorant",Georgia,serif;
+  --title:"Cormorant Garamond","Cormorant","Vazirmatn",Georgia,serif;
   --fa:"Noto Nastaliq Urdu","Vazirmatn",serif;
   --peo:"Noto Sans Old Persian",sans-serif;
   --ochre:#E2B04A;
@@ -655,7 +655,7 @@ button.ft-name:hover,button.ft-name:focus-visible{background:color-mix(in srgb,v
 .lang-fa body{font-family:var(--ui)}
 /* Persian titles: one clean, classic Naskh (Noto Naskh Arabic) for every title and heading; Latin letters inside
    them keep Cormorant, which has no Persian glyphs and so falls through */
-.lang-fa{--title:"Cormorant Garamond","Noto Naskh Arabic","Vazirmatn",serif}
+.lang-fa{--title:"Cormorant Garamond","Vazirmatn",serif}
 .lang-fa :is(.hero .hero-title,.el-title,.pe-hero h1,.sl-hero h1,.tc-hero h1,body:not(.dash) > header.hero h1,.fp-hero h1,.section-title,.pe-section h2,.tc-section h2,.notes h2,.panel h2){
   font-family:var(--title)!important;font-weight:700!important;letter-spacing:0!important;line-height:1.35!important}
 .lang-fa :is(.el-title,.pe-hero h1,.sl-hero h1,.tc-hero h1,body:not(.dash) > header.hero h1,.fp-hero h1) span{
