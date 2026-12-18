@@ -373,3 +373,4 @@
 .hd-support-btn{padding:.45rem .95rem;border-radius:999px;background:var(--ochre);color:#1b1404;font:600 .84rem/1 var(--ui);text-decoration:none;white-space:nowrap}
 .hd-support-btn:hover{filter:brightness(1.08)}
 .hd-support-btn::after{content:" ↗";font-weight:400}
+.hd-support-gh{background:var(--glaze);color:var(--on-glaze)}
