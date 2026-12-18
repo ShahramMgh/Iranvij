@@ -102,9 +102,9 @@ function shell(o) {
     '<meta property="og:title" content="' + esc(o.title) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n' +
     '<meta property="og:url" content="' + esc(o.url) + '">\n' + (o.image ? '<meta property="og:image" content="' + esc(o.image) + '">\n<meta name="twitter:card" content="summary_large_image">\n' : "") +
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
-    '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap" rel="stylesheet">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=2">\n<script src="/js/to-top.js?v=1" defer></script>\n</head>\n<body>\n' +
+    '\n' +
+    '<link rel="stylesheet" href="/css/fonts.css?v=1">\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=2">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=1" defer></script>\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +

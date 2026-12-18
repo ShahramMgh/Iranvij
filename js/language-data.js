@@ -131,8 +131,8 @@
       var g = L.featureGroup(pts); m.fitBounds(g.getBounds().pad(.6), { maxZoom: 7 });
     };
     if (!window.L) {
-      var c = document.createElement("link"); c.rel = "stylesheet"; c.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"; document.head.appendChild(c);
-      var s = document.createElement("script"); s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"; s.onload = go; document.head.appendChild(s);
+      var c = document.createElement("link"); c.rel = "stylesheet"; c.href = "vendor/leaflet/leaflet.css"; document.head.appendChild(c);
+      var s = document.createElement("script"); s.src = "vendor/leaflet/leaflet.js"; s.onload = go; document.head.appendChild(s);
     } else go();
   }
 })();

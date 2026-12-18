@@ -374,3 +374,11 @@
 .hd-support-btn:hover{filter:brightness(1.08)}
 .hd-support-btn::after{content:" ↗";font-weight:400}
 .hd-support-gh{background:var(--glaze);color:var(--on-glaze)}
+/* privacy */
+.hd-privacy{padding:3rem 0;border-top:1px solid var(--rule)}
+.hd-privacy-in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.4rem;align-items:start;max-width:62rem}
+.hd-privacy-ic{display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--glaze);color:var(--glaze-turq,#5fc4c0)}
+.hd-privacy-lead{font:400 1.05rem/1.7 var(--read);margin:.2rem 0 .8rem;max-width:46rem;color:var(--ink)}
+.hd-privacy-list{margin:0;padding-inline-start:1.1rem;font:400 .93rem/1.65 var(--read);color:var(--muted);max-width:46rem}
+.hd-privacy-list li{margin:.25rem 0}
+@media (max-width:640px){.hd-privacy-in{grid-template-columns:1fr}}
