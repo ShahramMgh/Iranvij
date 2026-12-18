@@ -51,7 +51,7 @@ KW = {"mehregan": r"\bMehr[ae]?gan\b|\bMihragan\b|\bMihrajan\b|\bMithrakana\b|م
 EXTRA_EV = {"sadeh": ["e383"]}   # Mardavij's Sadeh of 934–935 CE (the Sadeh record, after Wikipedia)
 
 recs = []
-for f in sorted(glob.glob(P("research/festivals/*.json"))):
+for f in sorted(g for g in glob.glob(P("research/festivals/*.json")) if not g.endswith("eras.json")):
     recs += json.load(open(f, encoding="utf8"))
 
 EV, FEV = js_obj("js/data.js", "EV"), js_obj("js/fa/ev.js", "FA_EV")
@@ -75,7 +75,10 @@ for r in recs:
 recs.sort(key=lambda r: (r["month"], r["day"] or 24))   # Chaharshanbe Suri moves: about the 4th week of Esfand
 head = ("/* histoviz — the festivals of Iran. Written by tools/festivals.py from research/festivals/*.json; do not edit.\n"
         "   English and Persian side by side (x, x_fa); related: atlas entries, beliefs, word-origin pages. */\n")
-open(P("js/festivals.js"), "w", encoding="utf8").write(head + "window.FESTIVALS = " + json.dumps(recs, ensure_ascii=False) + ";\n")
+ERAS = json.load(open(P("research/festivals/eras.json"), encoding="utf8"))   # the year counts used for Iran (off: added to the Solar Hijri year)
+open(P("js/festivals.js"), "w", encoding="utf8").write(head + "window.FESTIVALS = " + json.dumps(recs, ensure_ascii=False) + ";\n" +
+  "window.FESTIVAL_ERAS = " + json.dumps(ERAS, ensure_ascii=False) + ";\n")
+json.dump(ERAS, open(P("data/eras.json"), "w", encoding="utf8"), ensure_ascii=False)
 json.dump(recs, open(P("data/festivals.json"), "w", encoding="utf8"), ensure_ascii=False)
 print(len(recs), "festivals;", sum(len(r["related"].get("ev", [])) for r in recs), "atlas links")
 for r in recs: print(" ", r["month"], r["day"], r["id"], {k: len(v) for k, v in r["related"].items()})

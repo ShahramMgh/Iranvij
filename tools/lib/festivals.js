@@ -5,7 +5,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", "..");
-const FILES = { festivals: path.join(ROOT, "data", "festivals.json"), facts: path.join(ROOT, "data", "facts.json") };
+const FILES = { festivals: path.join(ROOT, "data", "festivals.json"), facts: path.join(ROOT, "data", "facts.json"), eras: path.join(ROOT, "data", "eras.json") };
 const read = f => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { return []; } };
 const load = () => ({ festivals: read(FILES.festivals), facts: read(FILES.facts) });
 const MONTHS = ["Farvardin", "Ordibehesht", "Khordad", "Tir", "Amordad", "Shahrivar", "Mehr", "Aban", "Azar", "Dey", "Bahman", "Esfand"];
@@ -55,7 +55,14 @@ function calendar(F, year, lang) {
       gregorian: D[p.month + "-" + p.day] || null, page: "https://iranvij.satrap.cloud/festival.html?id=" + f.id
     }));
   });
-  return { year, calendar: "Solar Hijri (Iran's official calendar)", festivals: rows.sort((a, b) => a.month - b.month || a.day - b.day) };
+  // the same year in the other year counts used for Iran (data/eras.json); two numbers where that count's new year falls elsewhere
+  const H = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", { year: "numeric", timeZone: "UTC" });
+  const years = read(FILES.eras).map(e => {
+    let y = e.off ? e.off.map(o => year + o) : [parseInt(H.format(new Date(D["1-1"])), 10), parseInt(H.format(new Date(D["12-" + len(12)])), 10)];
+    if (y.length === 2 && y[0] === y[1]) y = [y[0]];
+    return { id: e.id, name: lang === "fa" ? e.name_fa : e.name, year: y.length === 1 ? y[0] : y, historical: !!e.historical, refs: e.refs };
+  });
+  return { year, calendar: "Solar Hijri (Iran's official calendar)", years, festivals: rows.sort((a, b) => a.month - b.month || a.day - b.day) };
 }
 /* the fact of a day: the same one the home page shows (js/home-samples.js) */
 const factOfDay = (facts, date) => facts.length ? facts[(Math.floor((date || new Date()).getTime() / 864e5) * 7 + 8) % facts.length] : null;

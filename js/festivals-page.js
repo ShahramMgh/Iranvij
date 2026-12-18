@@ -10,7 +10,7 @@
    ============================================================ */
 (function () {
   "use strict";
-  var F = (window.FESTIVALS || []).slice();
+  var F = (window.FESTIVALS || []).slice(), ERAS = window.FESTIVAL_ERAS || [];
   var fa = window.HV_LANG === "fa";
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var pd = function (s) { return fa ? String(s).replace(/\d/g, function (d) { return "۰۱۲۳۴۵۶۷۸۹"[d]; }) : String(s); };
@@ -35,7 +35,10 @@
     atlas: "در اطلس", beliefs: "باورها", words: "ریشهٔ واژه‌ها", others: "جشن‌های دیگر", all: "همهٔ جشن‌ها", prev: "پیشین", nextF: "پسین",
     missing: "این جشن پیدا نشد.", thisYear: "امسال", method: "چگونه این برگه‌ها را بخوانیم",
     methodP: "بسیاری از داستان‌هایی که دربارهٔ آغاز جشن‌ها گفته می‌شود، افسانه یا برداشت‌های تازه‌اند. در هر برگه، کهن‌ترین گواهی نوشته‌شده را جدا می‌آوریم و افسانه را با نام گویندهٔ آن. تاریخ‌ها بر پایهٔ گاه‌شمار رسمی ایران‌اند؛ گاه‌شمارهای زرتشتی گاهی روز دیگری دارند.",
-    season: "فصل", gdate: "میلادی", src: "سرچشمه‌ها"
+    season: "فصل", gdate: "میلادی", src: "سرچشمه‌ها",
+    erasK: "همین سال در دیگر گاه‌شماری‌های ایرانی", erasMore: "دربارهٔ این گاه‌شماری‌ها",
+    erasP: "سال‌شمارهایی که در ایران و جهان ایرانی به کار رفته‌اند یا هنوز به کار می‌روند، هر یک با سرآغاز، کاربرد و سرچشمه‌اش. جایی که سال نوِ آن گاه‌شماری روز دیگری است، دو سالی که امسال با آن‌ها هم‌پوشانی دارد آمده است. گاه‌شماری‌های تاریخی نشان‌دار شده‌اند.",
+    eraName: "گاه‌شماری", eraYear: "امسال", eraFrom: "سرآغاز و کاربرد", eraNote: "یادداشت", hist: "تاریخی"
   } : {
     title: "Festivals of Iran", sub: "The ancient celebrations of the Iranians in the calendar year, and where they come from",
     lead: "The feasts Iranians have kept through the year since ancient times: Nowruz and the seasonal feasts, the name-day feasts where the name of the day and of the month meet, and the feasts of fire and water. For each one we keep the oldest evidence apart from legend, and give the sources.",
@@ -46,7 +49,10 @@
     atlas: "In the atlas", beliefs: "Beliefs", words: "Word origins", others: "Other festivals", all: "All the festivals", prev: "Previous", nextF: "Next",
     missing: "This festival was not found.", thisYear: "This year", method: "How to read these pages",
     methodP: "Many stories about how the festivals began are legends or modern readings. On each page we give the oldest written evidence separately, and legends with the name of whoever tells them. Dates follow Iran's official calendar; the Zoroastrian calendars sometimes put a feast on another day.",
-    season: "Season", gdate: "Gregorian", src: "Sources"
+    season: "Season", gdate: "Gregorian", src: "Sources",
+    erasK: "This year in the other Iranian year counts", erasMore: "About these year counts",
+    erasP: "The year counts used in Iran and the Iranian world, then and now, each with what it counts from, who uses it and its sources. Where a count’s new year falls on another day, the two years this year overlaps are given. Historical counts are marked.",
+    eraName: "Year count", eraYear: "This year", eraFrom: "Counts from, and use", eraNote: "Note", hist: "historical"
   };
 
   /* ---- this Iranian year: the Gregorian date of every day ---- */
@@ -127,6 +133,30 @@
     return h + '</section>';
   }
 
+  /* this year in every count used for Iran (research/festivals/eras.json): a fixed offset, two years when the count's
+     new year falls elsewhere in the year, and the Lunar Hijri years from the browser's own Islamic calendar */
+  function eraYears(e) {
+    if (e.off) return e.off.map(function (o) { return year + o; });
+    var I = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", { year: "numeric", timeZone: "UTC" });
+    var a = parseInt(I.format(cal["1-1"]), 10), b = parseInt(I.format(cal["12-" + len(12)]), 10);
+    return a === b ? [a] : [a, b];
+  }
+  function eras() {
+    if (!ERAS.length) return "";
+    var shown = ERAS.filter(function (e) { return e.id !== "sh"; });
+    var yy = function (e) { return eraYears(e).map(pd).join("/"); };
+    var chips = shown.map(function (e) {
+      return '<a class="fe-era' + (e.historical ? " is-hist" : "") + '" href="#era-' + e.id + '"><b>' + yy(e) + '</b>' + esc(fa ? e.short_fa : e.short) + '</a>';
+    }).join("");
+    var rows = ERAS.map(function (e) {
+      return '<tr id="era-' + e.id + '"><th>' + esc(fa ? e.name_fa : e.name) + (e.historical ? ' <small>' + L.hist + '</small>' : '') + '</th><td class="fe-era-y">' + yy(e) + '</td><td>' +
+        esc(fa ? e.from_fa : e.from) + '<br><span class="fe-era-u">' + esc(fa ? e.use_fa : e.use) + '</span>' + (e.note ? '<details><summary>' + L.eraNote + '</summary>' + esc(fa ? e.note_fa : e.note) + '</details>' : '') +
+        '</td><td class="fe-era-r">' + (e.refs || []).map(function (r, i) { return '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" title="' + esc(r.label) + '">' + pd(i + 1) + '</a>'; }).join(" ") + '</td></tr>';
+    }).join("");
+    return '<div class="fe-eras"><p class="fe-eras-k">' + L.erasK + '</p><div class="fe-era-row">' + chips + '</div>' +
+      '<details class="fe-eras-more"><summary>' + L.erasMore + '</summary><p class="fe-p">' + L.erasP + '</p><div class="fe-eras-t"><table><thead><tr><th>' + L.eraName + '</th><th>' + L.eraYear + '</th><th>' + L.eraFrom + '</th><th>' + L.src + '</th></tr></thead><tbody>' + rows + '</tbody></table></div></details></div>';
+  }
+
   function legend() {
     var used = {}; F.forEach(function (f) { used[f.kind] = 1; });
     return '<p class="fe-legend">' + Object.keys(KIND).filter(function (k) { return used[k]; }).map(function (k) { return '<span class="fe-k-' + k + '"><i></i>' + KIND[k][fa ? 1 : 0] + '</span>'; }).join("") +
@@ -150,7 +180,7 @@
     var up = upcoming();
     hero.innerHTML = '<h1 class="el-title">' + L.title + '<span>' + L.sub + '</span></h1><p class="el-lead">' + L.lead + '</p>' +
       (up ? '<a class="fe-next" href="' + href(up.f.id) + '"><span>' + L.next + '</span><b>' + esc(up.p === up.f ? nm(up.f) : (fa ? up.p.fa || up.p.name : up.p.name)) + '</b><em>' + pdate(up.p.month, up.p.day) + ' · ' + gfmt.format(up.d) + ' · ' + L.inDays(up.n) + '</em></a>' : '');
-    var h = '<section class="fe-year"><h2>' + L.year(year) + '</h2><p class="fe-p">' + L.yearP + '</p>' + legend();
+    var h = '<section class="fe-year"><h2>' + L.year(year) + '</h2>' + eras() + '<p class="fe-p">' + L.yearP + '</p>' + legend();
     for (var s = 0; s < 4; s++) {
       h += '<h3 class="fe-season fe-s' + s + '">' + SEASONS[s][fa ? 1 : 0] + '</h3><div class="fe-months">';
       for (var m = s * 3 + 1; m <= s * 3 + 3; m++) h += month(m);
