@@ -143,7 +143,9 @@
   }
   function eras() {
     if (!ERAS.length) return "";
-    var shown = ERAS.filter(function (e) { return e.id !== "sh" && !e.historical; }).concat(ERAS.filter(function (e) { return e.historical; }));   // in use today first
+    // oldest first: the count that started earliest has the largest year number (the Lunar Hijri, with shorter years, still falls
+    // between the Arsacid and the Yazdegerdi counts, where its starting point, 622 CE, belongs)
+    var shown = ERAS.filter(function (e) { return e.id !== "sh"; }).sort(function (a, b) { return Math.max.apply(null, eraYears(b)) - Math.max.apply(null, eraYears(a)); });
     var yy = function (e) { return eraYears(e).map(pd).join("/"); };
     var chips = shown.map(function (e) {
       return '<a class="fe-era" href="#era-' + e.id + '"><b>' + yy(e) + '</b>' + esc(fa ? e.short_fa : e.short) + '</a>';
