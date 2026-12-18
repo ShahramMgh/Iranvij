@@ -22,7 +22,7 @@
 
   var stage = fig.querySelector(".hm-stage"), cv = stage.querySelector("canvas"), ctx = cv.getContext("2d");
   var ring = stage.querySelector(".hm-ring"), tip = stage.querySelector(".hm-tip");
-  var clock = stage.querySelector(".hm-clock"), cYear = clock.querySelector(".hm-year"), cEra = clock.querySelector(".hm-era");
+  // (no running year/period label: hundreds of entries pass in seconds; hovering a point names it)
   var P = M.P, N = P.length, born = new Float64Array(N).fill(-1);   // when each point appeared (ms), -1 = not yet
   /* many entries share one spot (Persepolis, Susa…): each one's glow is damped so a spot of n entries
      glows like n^0.3 entries — brighter, but never a white blot */
@@ -96,7 +96,6 @@
   function frame(now) {
     var f = Math.min(1, (now - t0) / DUR), upto = Math.min(N, Math.ceil(N * Math.pow(f, 1 / 0.85)));
     for (; shown < upto; shown++) born[shown] = now;
-    if (shown) { var r = P[shown - 1]; cYear.textContent = date(r); cEra.textContent = eraName(era(r)); cEra.style.setProperty("--era", era(r).c); }
     draw(now);
     if (f < 1 || now - born[N - 1] < 900) raf = requestAnimationFrame(frame);
     else { playing = false; fig.classList.remove("hm-playing"); fig.classList.add("hm-done"); }
