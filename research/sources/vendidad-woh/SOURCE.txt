@@ -1,0 +1,1 @@
+wheelofheaven/vendidad-woh (Hugging Face): the Avestan Vendidad aligned with an English translation, with glossary, fetched 17 Dec 2026. Licence: CC0 1.0.

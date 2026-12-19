@@ -1,0 +1,26 @@
+/* histoviz — research studies (study-*.html) */
+.st-main{padding:1.4rem 1.25rem 3rem;max-width:68rem}
+.st-sec{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:1.1rem 1.3rem;margin:0 0 1rem}
+.st-sec h2{margin:0 0 .5rem;font:600 1.2rem/1.3 var(--ui)}
+.st-sec p,.st-sec li{font:400 .98rem/1.7 var(--read);max-width:52rem}
+.lang-fa .st-sec p,.lang-fa .st-sec li{font-family:var(--ui)}
+.st-bar label{font:500 .88rem/1 var(--ui);color:var(--muted);display:flex;gap:.5rem;align-items:center;margin-bottom:.8rem}
+.st-bar select{font:600 .95rem/1.3 var(--ui);padding:.45rem .7rem;border-radius:var(--r-sm);border:1px solid var(--rule);background:var(--surface2);color:var(--ink)}
+.st-unit{margin:0 0 .6rem!important;font:400 .8rem/1.4 var(--ui)!important;color:var(--muted)}
+.st-rank{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+.st-rank li{display:grid;grid-template-columns:14rem 1fr 3.6rem;gap:.7rem;align-items:center;font:500 .88rem/1.3 var(--ui)}
+@media (max-width:640px){.st-rank li{grid-template-columns:8.5rem 1fr 3rem}}
+.st-l a{color:var(--lapis)}.st-l i{font-style:normal;font-size:.7rem;color:var(--muted);font-weight:400}
+.st-t{height:.8rem;background:var(--surface2);border-radius:999px;overflow:hidden}
+.st-t i{display:block;height:100%;background:var(--turq);border-radius:999px}
+.st-rank li.is-anc .st-t i{background:var(--lapis)}
+.st-rank li.is-ref .st-t i{background:var(--muted)}
+.st-rank b{text-align:end;font-weight:600}
+.st-mat-w{overflow:auto;max-height:42rem}
+.st-mat{border-collapse:collapse;font:500 .7rem/1 var(--ui)}
+.st-mat th{font-weight:500;color:var(--muted);white-space:nowrap;padding:.2rem .4rem;text-align:end}
+.st-mat thead th{height:9rem;vertical-align:bottom;padding:0}
+.st-mat thead th span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);padding:.3rem 0}
+.st-mat td{width:1.9rem;height:1.6rem;text-align:center;border:1px solid var(--surface)}
+.st-na{background:repeating-linear-gradient(45deg,var(--surface2) 0 3px,var(--surface) 3px 6px)}
+.st-src{font:400 .8rem/1.5 var(--ui)!important;color:var(--muted)}

@@ -1,0 +1,78 @@
+/* The Iranian Heritage — sources.html (js/sources.js). Loads after tile.css. */
+.sr-main{padding:2rem 1.25rem 3rem}
+.sr-h{font:600 1.6rem/1.2 var(--title);margin:1.6rem 0 .8rem}
+.lang-fa .sr-h{font-family:var(--ui);font-size:1.35rem}
+.sr-lead{font:400 .95rem/1.6 var(--read);color:var(--muted);max-width:52rem;margin:0 0 1rem}
+.sr-items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:14px}
+.sr-item{background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--muted);border-radius:var(--r-md);padding:1rem 1.1rem;font:400 .88rem/1.5 var(--ui)}
+.sr-have{border-top-color:var(--turq)}.sr-partial{border-top-color:var(--gold)}.sr-recreate{border-top-color:var(--lapis)}.sr-wanted{border-top-color:var(--ochre)}
+.sr-top{display:flex;justify-content:space-between;gap:.5rem;font:600 .7rem/1 var(--ui);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.lang-fa .sr-top{text-transform:none;letter-spacing:0}
+.sr-st{padding:.2rem .5rem;border-radius:999px;background:var(--surface2)}
+.sr-item h3{margin:.55rem 0 .3rem;font:600 1.05rem/1.3 var(--ui)}
+.sr-by{margin:0 0 .5rem;color:var(--muted);font-size:.82rem}
+.sr-note{margin:0 0 .4rem}.sr-lic{margin:0 0 .4rem;font-size:.8rem;color:var(--muted)}
+.sr-item a{color:var(--lapis)}
+.sr-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:0 0 .8rem}
+.sr-bar input[type=search]{flex:1 1 18rem;padding:.65rem .95rem;border:1px solid var(--rule);border-radius:var(--r-md);background:var(--surface2);color:var(--ink);font:400 .95rem/1.3 var(--ui)}
+.sr-only,.sr-found{font:500 .85rem/1 var(--ui);color:var(--muted)}
+.sr-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 1.2rem}
+.sr-chips button{font:500 .8rem/1 var(--ui);padding:.45rem .7rem;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.sr-chips button[aria-pressed=true]{background:var(--glaze);color:var(--on-glaze);border-color:var(--glaze)}
+.sr-chips i{font-style:normal;opacity:.65;margin-inline-start:.2rem}
+.sr-g{margin:0 0 1.4rem}
+.sr-g h3{font:600 1.05rem/1.3 var(--ui);margin:0 0 .4rem;padding-bottom:.3rem;border-bottom:1px solid var(--rule)}
+.sr-g h3 i{font-style:normal;color:var(--muted);font-weight:400;font-size:.85rem}
+.sr-books{list-style:none;margin:0;padding:0;font:400 .92rem/1.5 var(--ui)}
+.sr-books li{display:grid;grid-template-columns:3.2rem 1fr auto;gap:.2rem .8rem;align-items:baseline;padding:.45rem .4rem;border-bottom:1px dashed var(--rule)}
+.sr-books li:hover{background:var(--surface2)}
+.sr-y{color:var(--muted);font-size:.85rem}
+.sr-t b{font-weight:600}.sr-a{display:block;color:var(--muted);font-size:.82rem}
+.sr-l{font-size:.78rem;color:var(--muted);white-space:nowrap}
+.sr-mark{grid-column:2/-1;justify-self:start;font:500 .72rem/1.3 var(--ui);padding:.1rem .5rem;border-radius:var(--r-sm);color:var(--turq);background:color-mix(in srgb,var(--turq) 10%,transparent)}
+.sr-maybe .sr-mark{color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.sr-dup{color:var(--muted);background:var(--surface2)}
+.sr-have{box-shadow:inset 3px 0 0 var(--turq)}
+.sr-none{color:var(--muted)}
+@media (max-width:600px){.sr-books li{grid-template-columns:2.8rem 1fr}.sr-l{grid-column:2}}
+
+/* "I have this" on a wanted book, and the form that sends a source (js/submit.js) */
+.sr-give{margin-inline-start:auto;font:500 .74rem/1.2 var(--ui);padding:.2rem .55rem;border-radius:999px;border:1px solid var(--turq);background:transparent;color:var(--turq);cursor:pointer;white-space:nowrap}
+.sr-give:hover{background:var(--turq);color:var(--surface)}
+.sb-box{scroll-margin-top:5rem;padding-top:0}
+.sb-form{max-width:46rem;background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:1.2rem 1.3rem}
+.sb-row{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media (max-width:640px){.sb-row{grid-template-columns:1fr}}
+.sb-f{display:block;margin:0 0 .9rem}
+.sb-f>span{display:block;font:600 .85rem/1.4 var(--ui);margin-bottom:.3rem}
+.sb-f input,.sb-f select,.sb-f textarea{width:100%;box-sizing:border-box;font:400 .95rem/1.5 var(--ui);padding:.5rem .65rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2);color:var(--ink)}
+.sb-f input:focus,.sb-f select:focus,.sb-f textarea:focus,.sb-drop:focus{outline:2px solid var(--turq);outline-offset:1px}
+.sb-drop{border:2px dashed var(--rule);border-radius:var(--r-md);padding:1.3rem;text-align:center;cursor:pointer;font:500 .92rem/1.5 var(--ui);color:var(--ink);background:var(--surface2)}
+.sb-drop small{display:block;color:var(--muted);font-weight:400;margin-top:.3rem}
+.sb-drop.on,.sb-drop:hover{border-color:var(--turq)}
+.sb-list{list-style:none;margin:.5rem 0 0;padding:0;font:400 .88rem/1.5 var(--ui)}
+.sb-list li{display:flex;gap:.6rem;align-items:center;padding:.25rem 0}
+.sb-list i{color:var(--muted);font-style:normal}
+.sb-list button{margin-inline-start:auto;border:0;background:none;color:var(--lapis);cursor:pointer;font:inherit;text-decoration:underline}
+.sb-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sb-ok{display:flex;gap:.6rem;align-items:flex-start;font:400 .86rem/1.55 var(--ui);color:var(--ink);margin:.4rem 0 .8rem}
+.sb-ok input{margin-top:.25rem}
+.sb-err{color:#b3261e;font:500 .9rem/1.5 var(--ui)}
+.sb-pre{font:600 .9rem/1.5 var(--ui);color:var(--turq);margin:0 0 .8rem}
+.sb-done{max-width:46rem;background:var(--surface);border:1px solid var(--turq);border-radius:var(--r-md);padding:1.2rem 1.3rem;font:400 1rem/1.6 var(--ui)}
+/* open-data directory (js/opendata.js) */
+.od-box{margin-top:1.5rem}
+.od-box h2{margin:0 0 .4rem;font:600 1.3rem/1.3 var(--ui)}
+.od-p{max-width:52rem;color:var(--muted);font:400 .95rem/1.6 var(--read);margin:0 0 .8rem}
+.od-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.7rem}
+.od-chips button{font:500 .82rem/1 var(--ui);padding:.45rem .7rem;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.od-chips button i{font-style:normal;color:var(--muted);font-size:.72rem}
+.od-chips button[aria-pressed]{background:var(--turq);border-color:var(--turq);color:#fff}.od-chips button[aria-pressed] i{color:#e6f4f2}
+.od-q{width:100%;max-width:28rem;font:500 .9rem/1.3 var(--ui);padding:.5rem .7rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface);color:var(--ink)}
+.od-found{font:500 .8rem/1 var(--ui);color:var(--muted)}
+.od-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:8px}
+.od-list li{display:flex;flex-direction:column;gap:.2rem;padding:.65rem .8rem;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--rule)}
+.od-list a{font:600 .9rem/1.3 var(--ui);color:var(--lapis);word-break:break-word;text-align:start}
+.od-k{font:400 .82rem/1.4 var(--ui)}.od-m{font:400 .72rem/1.4 var(--ui);color:var(--muted)}.od-m b{color:var(--ochre);font-weight:600}
+.od-t{font:500 .72rem/1.3 var(--ui);color:var(--turq)}
+.od-more{margin-top:.8rem;font:600 .85rem/1 var(--ui);padding:.55rem .9rem;border-radius:999px;border:1px solid var(--turq);background:transparent;color:var(--turq);cursor:pointer}

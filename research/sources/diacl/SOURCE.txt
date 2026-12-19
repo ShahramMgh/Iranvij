@@ -1,0 +1,1 @@
+DiACL, Diachronic Atlas of Comparative Linguistics (Carling et al.), CLDF, https://github.com/lexibank/diacl , fetched 17 Dec 2026. Licence: CC BY 4.0. 18 Iranian varieties with etymological links.

@@ -1,0 +1,1 @@
+Invisible East Digital Corpus (IEDC), JSON dataset, Zenodo 20490171 (version 01.06.2026), fetched 17 Dec 2026. Licence: CC BY 4.0. Documents from early Islamic Afghanistan: New Persian, Middle Persian, Bactrian, Sogdian, Arabic.

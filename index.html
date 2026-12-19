@@ -3,34 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Iranian Heritage — 100,000 years of human history</title>
-<meta name="description" content="The Iranian Heritage: an interactive timeline and map of 100,000 years of human history on the Iranian Plateau, from Neanderthal caves in the Zagros to the fall of the Sasanians and beyond.">
+<title>The Iranian Heritage — history, languages and dialects of Iran</title>
+<meta name="description" content="The Iranian Heritage: a sourced atlas of 100,000 years on the Iranian plateau, with its languages and dialects, a glossary of 79,768 dialect words, word origins, inscriptions, recordings and open data.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IranVij — The Iranian Heritage">
 <meta property="og:title" content="IranVij — The Iranian Heritage">
-<meta property="og:description" content="The Iranian Heritage: an interactive timeline and map of 100,000 years of human history on the Iranian Plateau, from Neanderthal caves in the Zagros to the fall of the Sasanians and beyond.">
+<meta property="og:description" content="The Iranian Heritage: a sourced atlas of 100,000 years on the Iranian plateau, with its languages and dialects, a glossary of 79,768 dialect words, word origins, inscriptions, recordings and open data.">
 <meta property="og:url" content="https://iranvij.satrap.cloud/">
 <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg?width=1200">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://iranvij.satrap.cloud/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/base.css?v=1">
-<link rel="stylesheet" href="css/tile.css?v=79">
-<link rel="stylesheet" href="css/home.css?v=1">
-<script src="js/i18n.js?v=27"></script>
-<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/pages.js?v=15"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
-<script src="js/news.js?v=1" defer></script>
-<script src="js/updates.js?v=4" defer></script>
-<script src="js/home.js?v=1" defer></script>
-<script src="js/home-word.js?v=1" defer></script>
-<script src="js/home-map.js?v=5" defer></script>
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/base.css?v=2">
+<link rel="stylesheet" href="css/tile.css?v=82">
+<link rel="stylesheet" href="css/home.css?v=19">
+<link rel="stylesheet" href="css/listen.css?v=3">
+<script src="js/i18n.js?v=33"></script>
+<script>if(window.HV_LANG==="fa")document.write('<script src="js/fa/pages.js?v=34"><\/script><script src="js/fa-pages.js?v=4"><\/script>');</script>
+<script src="js/timeline-data.js?v=1" defer></script>
+<script src="js/updates.js?v=5" defer></script>
+<script src="js/home.js?v=3" defer></script>
+<script src="js/home-word.js?v=2" defer></script>
+<script src="js/home-map.js?v=6" defer></script>
 <script src="js/credits-ui.js?v=3" defer></script>
 <script src="js/home-ways.js?v=1" defer></script>
-<script src="js/hero-map.js?v=4" defer></script>
-<script src="js/discuss.js?v=4" defer></script>
+<script src="js/listen.js?v=4" defer></script>
+<script src="js/home-voice.js?v=1" defer></script>
+<script src="js/home-samples.js?v=8" defer></script>
+<script src="js/home-support.js?v=1" defer></script>
+<script src="js/hero-map.js?v=6" defer></script>
+<script src="js/discuss.js?v=5" defer></script>
 <script src="js/to-top.js?v=1" defer></script>
+<script src="js/give.js?v=2" defer></script>
 </head>
 <body>
 <span id="top"></span>
@@ -50,13 +54,12 @@
 
     <nav class="masthead-nav" aria-label="Sections">
       <a href="explore.html">Atlas</a>
-      <a href="beliefs.html">Beliefs</a>
       <a href="languages.html">Languages</a>
-      <a href="glossary.html">Dialect glossary</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="etymology.html">Word origins</a>
+      <a href="listen.html">Listen</a>
       <a href="research.html">Research</a>
-      <a href="#about">About</a>
-      <a href="#reference">Reference</a>
-      <a href="api.html">Open data</a>
+      <a href="sources.html">Sources</a>
     </nav>
 
     <div class="masthead-tools">
@@ -66,6 +69,21 @@
   </div>
 </header>
 
+<!-- ============================ Support banner (dismissible; js/home-support.js) ============================ -->
+<aside class="hd-give" id="hvGive" role="complementary" aria-label="Support this work" hidden>
+  <div class="wrap">
+    <div class="hd-give-card">
+      <span class="hd-give-ic" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="9" y="9" width="22" height="22" rx="1.5"/><rect x="9" y="9" width="22" height="22" rx="1.5" transform="rotate(45 20 20)"/></g><path fill="currentColor" d="M20 26.2s-5.6-3.4-6.9-6.6c-.9-2.3.5-4.9 3-4.9 1.6 0 2.9.9 3.9 2.2 1-1.3 2.3-2.2 3.9-2.2 2.5 0 3.9 2.6 3 4.9-1.3 3.2-6.9 6.6-6.9 6.6z"/></svg></span>
+      <div class="hd-give-tx">
+        <p class="hd-give-h">Free, now and always</p>
+        <p class="hd-give-s">Kept alive by the people who made it, with no government, university or organisation behind it. If it matters to you, you can help it go on.</p>
+      </div>
+      <a class="hd-give-go" href="#support">Support this work</a>
+      <button type="button" class="hd-give-x" id="hvGiveX" aria-label="Hide this message">×</button>
+    </div>
+  </div>
+</aside>
+
 <!-- ============================ Hero ============================ -->
 <header class="hero hero-landing hero-atlas">
   <div class="wrap hero-in">
@@ -74,12 +92,18 @@
         <p class="inscr-line" lang="peo" dir="ltr" aria-hidden="true">𐎠𐎭𐎶 𐏐 𐎭𐎠𐎼𐎹𐎺𐎢𐏁 𐏐 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 𐏐 𐎺𐏀𐎼𐎣 𐏐 𐎧𐏁𐎠𐎹𐎰𐎡𐎹 𐏐 𐎧𐏁𐎠𐎹𐎰𐎡𐎹𐎠𐎴𐎠𐎶</p>
         <figcaption>“I am Darius, the great king, king of kings” — Bisotun inscription, Old Persian, c. 520 BCE</figcaption>
       </figure>
-      <h1 class="hero-title">The Iranian Heritage<span>100,000 years of the Iranian plateau, place by place</span></h1>
-      <p class="hero-lead">A sourced atlas built from archaeology, inscriptions and ancient writers. Follow the kingdoms across the map year by year, and open any site, ruler or event for its story, pictures and sources.</p>
+      <h1 class="hero-title">The Iranian Heritage<span>The history, languages and dialects of the Iranian world</span></h1>
+      <p class="hero-lead">A sourced atlas of the Iranian plateau over 100,000 years: its places and kingdoms, its faiths, its ancient scripts, and the languages and dialects people still speak, with the words, voices and origins behind them.</p>
+      <ul class="hd-figs">
+        <li><a href="explore.html"><b>838</b><span>atlas entries</span></a></li>
+        <li><a href="glossary.html"><b>79,768</b><span>dialect words</span></a></li>
+        <li><a href="language-tree.html"><b>646</b><span>languages and dialects</span></a></li>
+        <li><a href="listen.html"><b>2,602</b><span>recordings</span></a></li>
+        <li><a href="readers.html"><b>140</b><span>inscriptions</span></a></li>
+      </ul>
       <div class="hero-cta">
         <a class="cta primary" href="explore.html">Enter the atlas →</a>
-        <a class="cta ghost" href="glossary.html">Dialect glossary</a>
-        <a class="cta ghost" href="#about">What’s inside</a>
+        <a class="cta ghost" href="#all">Everything on the site</a>
       </div>
     </div>
     <figure class="hero-map no-i18n" id="heroMap">
@@ -87,113 +111,146 @@
         <canvas role="img" aria-label="Map of the atlas entries on the Iranian plateau, coloured by era"></canvas>
         <div class="hm-ring" aria-hidden="true"></div>
         <div class="hm-tip" aria-hidden="true"></div>
-        <div class="hm-clock" aria-hidden="true"><b class="hm-year"></b><span class="hm-era"></span></div>
       </div>
       <figcaption class="hm-key"></figcaption>
       <div class="hm-foot"><p class="hm-note"></p><button type="button" class="hm-replay"></button></div>
     </figure>
   </div>
-  <!-- the eras of the atlas, each a way in (js/home-ways.js, from js/home-map.js) -->
-  <div class="wrap hv-eras-wrap">
-    <h2 class="hv-eras-h">Eleven eras, one plateau</h2>
-    <p class="hv-eras-lead">Open any era in the atlas. The bar under each one shows how many entries it holds.</p>
-    <ol class="hv-eras no-i18n" id="hvEras"></ol>
-  </div>
 </header>
 
-<!-- ============================ Ways in ============================ -->
-<section class="hv-ways" id="about">
+<!-- ============================ Everything on the site ============================ -->
+<section class="hd-all" id="all" aria-labelledby="all-h">
   <div class="wrap">
-    <div class="hv-head">
-      <p class="eyebrow">What’s inside</p>
-      <h2 class="section-title">Seven ways into Iran’s past</h2>
-      <p class="hv-head-lead">Places and kingdoms, faiths and scripts, the words people still speak and where those words come from. Every page names its sources.</p>
+    <aside class="hd-note" role="note" aria-labelledby="note-h">
+      <span class="hd-note-ic" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 25.5 7.4 20 20.6 6.8a2.6 2.6 0 0 1 3.6 3.6L11 23.6Z"/><path d="m18.6 8.8 3.6 3.6"/><path d="M15 26h11"/></g></svg></span>
+      <div class="hd-note-b">
+        <h3 id="note-h">A living, open work</h3>
+        <p>Much of what you read here was gathered and processed in bulk from books, datasets and archives: tens of thousands of entries, more than our small team and the experts who help us can check one by one, so mistakes can slip through.</p>
+        <p>If you spot one, please tell us. Every page has a discussion section at the bottom; every report is read and looked into.</p>
+      </div>
+      <a class="hd-note-go" href="#contribute">How to help</a>
+    </aside>
+    <div class="hd-head">
+      <p class="eyebrow">The whole site</p>
+      <h2 class="section-title" id="all-h">Everything in the Iranian Heritage</h2>
+      <p class="hd-lead">Five parts, one aim: to show what is known about Iran’s past and its languages, and where each fact comes from.</p>
     </div>
 
-    <div class="hv-bento">
-      <article class="hv-way hv-photo hv-w-atlas">
-        <img class="hv-way-img" data-commons="2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg" data-w="1100" alt="The Tachara at Persepolis" width="1100" height="733" loading="lazy">
-        <div class="hv-way-body">
-          <p class="hv-way-k">The atlas</p>
-          <h3>Timeline and map, side by side</h3>
-          <p>More than 800 sites, rulers and events, from Palaeolithic caves to the present. A year slider redraws the borders of the whole region, and every entry opens a page with its story, pictures and sources.</p>
-          <a class="hv-way-go" href="explore.html">Enter the atlas →</a>
-        </div>
-        <small class="hv-way-cr">Tachara, Persepolis · <a href="https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg" target="_blank" rel="noopener">Laurens R. Krol</a> · <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="license noopener">CC BY 4.0</a></small>
-      </article>
+    <div class="hd-groups">
+      <section class="hd-g hd-g-hist" aria-labelledby="g-hist">
+        <header class="hd-g-head"><span class="hd-orn" lang="fa" aria-hidden="true">گذشته</span><h3 id="g-hist">History</h3><p>Places, peoples, kingdoms and faiths.</p></header>
+        <ul class="hd-rows">
+          <li class="hd-row"><h4><a href="explore.html">The atlas</a></h4><p>Timeline and map side by side, from Palaeolithic caves to today. Every entry has its story, pictures and sources.</p><span class="hd-n"><b>838</b> entries</span></li>
+          <li class="hd-row"><h4><a href="explore.html#people=intro">Peoples of Iran</a></h4><p>The peoples of the plateau, their history, and the languages they speak.</p><span class="hd-n">In the atlas</span></li>
+          <li class="hd-row"><h4><a href="beliefs.html">Beliefs of Iran</a></h4><p>From prehistoric ritual and the gods of Elam to Zoroastrianism, Mani and Mazdak: what the evidence shows.</p><span class="hd-n"><b>14</b> beliefs</span></li>
+          <li class="hd-row"><h4><a href="festivals.html">Festivals of Iran</a></h4><p>Nowruz, Sadeh, Mehregan, Yalda and the other ancient feasts in a calendar of this year, with their origins.</p><span class="hd-n"><b>18</b> festivals</span></li>
+          <li class="hd-row"><h4><a href="facts.html">Facts about Iran</a></h4><p>Short facts on science, the calendar, engineering and the arts, each with its sources; popular claims checked.</p><span class="hd-n">one a day</span></li>
+        </ul>
+        <p class="hd-eras-k">Open an era in the atlas</p>
+        <ol class="hv-eras hd-eras no-i18n" id="hvEras"></ol>
+      </section>
 
-      <article class="hv-way hv-glazed hv-w-gloss">
-        <div class="hv-way-body">
-          <p class="hv-way-k">Dialect glossary</p>
-          <h3>Glossary of Iran's dialects</h3>
-          <p class="hv-stat"><b>79,768</b> words · <b>44</b> dialects</p>
-          <p>Thousands of words from the local dialects of Iran, read from dialect books and grouped by meaning. Each word has its own page: the form in every dialect, the Persian word, a map, and the book and page it comes from.</p>
-          <a class="cta primary" href="glossary.html">Open the glossary</a>
-        </div>
-        <aside class="hv-word no-i18n" id="hvWord" hidden></aside>
-      </article>
+      <section class="hd-g hd-g-lang" aria-labelledby="g-lang">
+        <header class="hd-g-head"><span class="hd-orn" lang="fa" aria-hidden="true">زبان</span><h3 id="g-lang">Languages</h3><p>The tongues of Iran, ancient and living.</p></header>
+        <ul class="hd-rows">
+          <li class="hd-row"><h4><a href="languages.html">Languages of Iran</a></h4><p>The ten written languages of ancient Iran, and the Iranian languages in three ages.</p><span class="hd-n"><b>10</b> languages</span></li>
+          <li class="hd-row"><h4><a href="language-tree.html">Language tree</a></h4><p>Every Iranian language and dialect in one chart. Each has a page with its words, sentences, grammar and map.</p><span class="hd-n"><b>646</b> varieties</span></li>
+          <li class="hd-row"><h4><a href="language-map.html">Map of the languages</a></h4><p>Where the word lists and recordings were made, coloured by branch.</p><span class="hd-n"><b>135</b> places</span></li>
+          <li class="hd-row"><h4><a href="listen.html">Listen to the dialects</a></h4><p>Speakers of 30 Iranian varieties, cleaned of hum, with transcript and translation.</p><span class="hd-n"><b>2,602</b> recordings</span></li>
+          <li class="hd-row"><h4><a href="readers.html">Inscription readers</a></h4><p>Old Persian inscriptions word by word, and Shapur’s inscription in Greek, Parthian and Middle Persian.</p><span class="hd-n"><b>140</b> inscriptions</span></li>
+          <li class="hd-row"><h4><a href="proto-elamite.html">The oldest writing</a></h4><p>Proto-Elamite signs and tablets from about 3100 BCE, and the Elamite language.</p><span class="hd-n">c. 3100 BCE</span></li>
+        </ul>
+      </section>
 
-      <article class="hv-way hv-photo hv-w-beliefs">
-        <img class="hv-way-img" data-commons="Faravahar on Fire Temple, Yazd.jpg" data-w="800" alt="The winged figure on the fire temple of Yazd" width="800" height="600" loading="lazy">
-        <div class="hv-way-body">
-          <p class="hv-way-k">Beliefs</p>
-          <h3>Beliefs of Iran</h3>
-          <p>From prehistoric ritual and the gods of Elam to Zoroastrianism, Mani, Mazdak and the faiths born in modern Iran: what the evidence shows and what is still debated, with sources.</p>
-          <a class="hv-way-go" href="beliefs.html">Read about the beliefs →</a>
-        </div>
-        <small class="hv-way-cr">Fire temple, Yazd · <a href="https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg" target="_blank" rel="noopener">Bernard Gagnon</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="license noopener">CC BY-SA 4.0</a></small>
-      </article>
+      <section class="hd-g hd-g-word" aria-labelledby="g-word">
+        <header class="hd-g-head"><span class="hd-orn" lang="fa" aria-hidden="true">واژه</span><h3 id="g-word">Words</h3><p>What people say, and where it came from.</p></header>
+        <ul class="hd-rows">
+          <li class="hd-row"><h4><a href="glossary.html">The dialect glossary</a></h4><p>Words of Iran’s local dialects, read from dialect books and grouped by meaning, each with its book and page.</p><span class="hd-n"><b>79,768</b> words · <b>44</b> dialects</span></li>
+          <li class="hd-row"><h4><a href="etymology.html">Where words come from</a></h4><p>The path of Persian words from their old roots to today, with the older forms of 4,725 more words.</p><span class="hd-n"><b>1,757</b> words traced</span></li>
+        </ul>
+      </section>
 
-      <article class="hv-way hv-photo hv-w-langs">
-        <img class="hv-way-img" data-commons="Bisotun_Iran_Relief_Achamenid_Period.JPG" data-w="800" alt="The relief of Darius I at Bisotun" width="800" height="600" loading="lazy">
-        <div class="hv-way-body">
-          <p class="hv-way-k">Languages</p>
-          <h3>Languages of Iran</h3>
-          <p>One reference page for each written language of ancient Iran — Proto-Elamite, Elamite, Old Persian, Avestan, Parthian, Middle Persian, Bactrian, Sogdian, Khwarezmian and Saka — with its script, grammar, main texts and photographs of the objects that carry it.</p>
-          <a class="hv-way-go" href="languages.html">See the ten languages →</a>
-        </div>
-        <small class="hv-way-cr">Bisotun · <a href="https://commons.wikimedia.org/wiki/File:Bisotun_Iran_Relief_Achamenid_Period.JPG" target="_blank" rel="noopener">Wikimedia Commons</a> · Public domain</small>
-      </article>
+      <section class="hd-g hd-g-res" aria-labelledby="g-res">
+        <header class="hd-g-head"><span class="hd-orn" lang="fa" aria-hidden="true">پژوهش</span><h3 id="g-res">Research</h3><p>Open questions, studied in the open.</p></header>
+        <ul class="hd-rows">
+          <li class="hd-row"><h4><a href="pre-iranian-layers.html">Before the Iranian languages</a></h4><p>A search for words and place names older than the Iranian languages in western Iran.</p><span class="hd-n">Ongoing</span></li>
+          <li class="hd-row"><h4><a href="dialects.html">Dialects of Iran</a></h4><p>A century of dialect books, read by computer region by region.</p><span class="hd-n">Ongoing</span></li>
+          <li class="hd-row"><h4><a href="study-shared-words.html">Shared words</a></h4><p>How many basic words the Iranian languages share with each other.</p><span class="hd-n"><b>27</b> languages</span></li>
+        </ul>
+      </section>
 
-      <article class="hv-way hv-plain hv-w-ety">
-        <span class="hv-way-orn" lang="fa" aria-hidden="true">ریشه</span>
-        <div class="hv-way-body">
-          <p class="hv-way-k">Word origins</p>
-          <h3>Where Persian words come from</h3>
-          <p>The way of each word from its Indo-European root through Avestan, Old Persian and Pahlavi to Persian, with its relatives in other languages.</p>
-          <ol class="hv-chain" aria-label="The stages a word passes through">
-            <li><span>Indo-European</span></li><li><span>Avestan · Old Persian</span></li><li><span>Pahlavi</span></li><li><span>Persian</span></li>
-          </ol>
-          <a class="hv-way-go" href="etymology.html">Trace a word →</a>
-        </div>
-      </article>
+      <section class="hd-g hd-g-open" aria-labelledby="g-open">
+        <header class="hd-g-head"><span class="hd-orn" lang="fa" aria-hidden="true">داده</span><h3 id="g-open">Sources and open data</h3><p>Free to check, free to reuse.</p></header>
+        <ul class="hd-rows">
+          <li class="hd-row"><h4><a href="sources.html">Our sources</a></h4><p>The books and data behind the site, the ones still missing, and a form to send one.</p><span class="hd-n">Send a source</span></li>
+          <li class="hd-row"><h4><a href="sources.html#open-data">Open datasets</a></h4><p>A directory of open data on the Iranian languages, by language.</p><span class="hd-n"><b>2,842</b> datasets</span></li>
+          <li class="hd-row"><h4><a href="api.html">Open data API</a></h4><p>The atlas, the glossary and the language data as free JSON files.</p><span class="hd-n">JSON</span></li>
+          <li class="hd-row"><h4><a href="how.html">How this site works</a></h4><p>Where our information comes from, how we check it, how the site is paid for, and how we respect your privacy.</p><span class="hd-n">No cookies</span></li>
+          <li class="hd-row"><h4><a href="contribute.html">Contribute</a></h4><p>Register to suggest corrections or new articles, or to send sources, pictures and recordings. Optional; every contribution is read by a person.</p><span class="hd-n">Optional</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>
 
-      <article class="hv-way hv-plain hv-w-research">
-        <span class="hv-way-orn" lang="fa" aria-hidden="true">پژوهش</span>
-        <div class="hv-way-body">
-          <p class="hv-way-k">Research</p>
-          <h3>Before the Iranian languages</h3>
-          <p>Open questions studied in the open. The first project, still in progress, searches for words and place names older than the Iranian languages in western and south-western Iran, and counts nothing as found unless it beats chance.</p>
-          <a class="hv-way-go" href="research.html">Follow the research →</a>
-        </div>
-      </article>
-
-      <article class="hv-way hv-plain hv-w-script">
-        <span class="hv-way-orn hv-way-orn-peo" lang="peo" aria-hidden="true">𐎠𐎭𐎶</span>
-        <div class="hv-way-body">
-          <p class="hv-way-k">The oldest writing</p>
-          <h3>Proto-Elamite and Elamite</h3>
-          <ul class="hv-sublinks">
-            <li><a href="proto-elamite.html">Proto-Elamite writing</a> c. 3100–2900 BCE: signs, tablets and counting systems, with the <a href="proto-elamite-signlist.html">sign catalogue</a> and the <a href="proto-elamite-tablets.html">tablet corpus</a>.</li>
-            <li><a href="elamite.html">The Elamite language</a> c. 2400–330 BCE: a language with no known relatives, its three scripts, its grammar and the Persepolis archive.</li>
-          </ul>
-        </div>
-      </article>
+<!-- ============================ Today: a sample of each part (js/home-samples.js, home-word.js, home-voice.js) ============================ -->
+<section class="hd-today" aria-labelledby="today-h">
+  <div class="wrap">
+    <h2 class="hd-today-h" id="today-h">Today on the site</h2>
+    <p class="hd-lead">A sample from each part, new every day. Follow any of them to its section.</p>
+    <div class="hd-today-in no-i18n" id="hvToday">
+      <aside class="hv-word hd-card" id="hvWord" hidden></aside>
+      <div class="hd-card hd-voice" id="hvVoice" hidden></div>
     </div>
   </div>
 </section>
 
 <!-- ============================ Call for dialect sources ============================ -->
+<!-- ============================ Support (a template: the way to give comes later) ============================ -->
+<section class="hd-support" id="support" aria-labelledby="support-h">
+  <div class="wrap hd-support-in">
+    <div class="hd-support-t">
+      <p class="eyebrow">Support</p>
+      <h2 class="section-title" id="support-h">Help keep this work alive</h2>
+      <p>The Iranian Heritage is free for everyone, and it will stay free. Reading it needs no account, and there are no paid features and no advertising.</p>
+      <p>Making it does cost money: buying and scanning books, gathering and cleaning data, the services that help analyse it, and the servers that keep the site, its recordings and its open data online.</p>
+      <p>So far all of it has been paid for privately by the people who created it, out of love for the culture and history of Iran. It has received no support from any government, university or organisation.</p>
+      <p>If you value this work, you are warmly invited to contribute. There is no obligation: those who give receive nothing extra, and those who do not give lose nothing. Every contribution simply helps the work go on.</p>
+    </div>
+    <div class="hd-support-box">
+      <h3>Ways to give</h3>
+      <p class="hd-support-soon">Contributions go through Ko-fi, where you can give once or every month, in any amount you choose, or through GitHub Sponsors if you already use GitHub.</p>
+      <ul class="hd-support-ways">
+        <li><span>One-time gift</span><a class="hd-support-btn" href="https://ko-fi.com/shmgh" target="_blank" rel="noopener">Give on Ko-fi</a></li>
+        <li><span>Monthly support</span><a class="hd-support-btn" href="https://ko-fi.com/shmgh" target="_blank" rel="noopener">Give monthly on Ko-fi</a></li>
+        <li><span>Through GitHub</span><a class="hd-support-btn hd-support-gh" href="https://github.com/sponsors/ShahramMgh" target="_blank" rel="noopener">GitHub Sponsors</a></li>
+      </ul>
+      <p class="hd-support-alt">Not able to give? Reporting an error, sharing a source or simply telling others about the site helps just as much. <a href="#contribute">How to help</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ Privacy ============================ -->
+<section class="hd-privacy" id="privacy" aria-labelledby="privacy-h">
+  <div class="wrap hd-privacy-in">
+    <span class="hd-privacy-ic" aria-hidden="true"><svg viewBox="0 0 32 32" width="34" height="34"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16 3.5 26 7.5v7.2c0 6.3-4.2 11.2-10 13.8-5.8-2.6-10-7.5-10-13.8V7.5Z"/><path d="m11.5 16 3.2 3.2 6-6.4" stroke-linecap="round"/></g></svg></span>
+    <div>
+      <p class="eyebrow">Your privacy</p>
+      <h2 class="section-title" id="privacy-h">Free knowledge, without giving up your privacy</h2>
+      <p class="hd-privacy-lead">Everyone has the right to learn freely, without being watched while they read. This site has no cookies, no analytics and no advertising, and reading or commenting needs no account. Nothing here follows you or builds a profile of you.</p>
+      <ul class="hd-privacy-list">
+        <li>Fonts, code and pictures are served from our own server, so reading a page tells no other company what you read. (If our copy of a picture fails to load, your browser fetches it from Wikimedia Commons.)</li>
+        <li>Your choices, such as language, theme or a name you typed for the discussions, stay in your own browser. They are never sent to us.</li>
+        <li>What you post in a discussion is public. We keep your post and the name you give, nothing else. Posts are checked for advertising on our own server, never by an outside service.</li>
+        <li>Registering as a contributor is optional and only for those who want to send changes or files. It keeps your name, your email and what you send, nothing else, and you can delete it at any time.</li>
+        <li>Two exceptions: the maps load their map images from Esri, and links to sources, Ko-fi or GitHub take you to other sites with their own rules.</li>
+        <li>Like every web server, the one in front of this site notes each request (address, page and time) in a technical log. We do not analyse, share or sell it.</li>
+      </ul>
+      <p class="hd-privacy-more"><a href="how.html#privacy">How we work, and our privacy in full</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="hv-call" id="contribute">
   <div class="wrap hv-call-in">
     <div class="hv-call-head">
@@ -202,10 +259,10 @@
       <p class="hv-call-fa" lang="fa" aria-hidden="true">گویش‌ها</p>
     </div>
     <div class="hv-call-text">
-    <p>The dialect glossary already brings together more than 79,000 words from over 40 local dialects, read from published dialect books. Many dialects are still missing, and some are disappearing with their last speakers.</p>
-    <p>We are looking for any source on the local languages and dialects of the Iranian world: dictionaries and word lists, books, theses and articles, scans or photos of pages, PDFs, typed or handwritten notes. We read the pages with AI and add the words to the glossary, each with its source and page, so anyone can check it against the original. We publish the words only, never the full text of a book.</p>
+    <p>Many dialects are still missing from the glossary, and some are disappearing with their last speakers. Dictionaries, word lists, theses, scans of pages or handwritten notes all help. We add the words with their source and page, never the full text of a book.</p>
     <p>The glossary and the whole atlas are free for everyone, and will stay free forever.</p>
-    <p><a class="cta primary" href="https://github.com/ShahramMgh/Iranvij/issues/new?title=Dialect%20source%3A%20">Send a source on GitHub</a> <a class="cta ghost" href="glossary.html">Open the glossary</a></p>
+    <p><a class="cta primary" href="sources.html#send">Send a source</a> <a class="cta ghost" href="sources.html">The sources we are looking for</a></p>
+    <p>Know a subject well? <a href="contribute.html">Register as a contributor</a> to suggest corrections to the articles, propose new ones, or send pictures and recordings. It is optional, and everything is read by a person first.</p>
     </div>
   </div>
 </section>
@@ -214,18 +271,14 @@
 <section class="reference notes hv-home-live" id="news">
   <div class="wrap">
     <p class="eyebrow">Living archive</p>
-    <h2 class="section-title">What’s new in the atlas</h2>
-    <div class="hv-live-grid">
-      <div class="hv-live-col">
-        <h3 class="hv-live-h">News</h3>
-        <div class="hv-news no-i18n" id="hvNews"></div>
-      </div>
-      <div class="hv-live-col">
-        <h3 class="hv-live-h">Latest updates</h3>
-        <p class="hv-live-lead">Every page that is added, corrected or translated is listed here, day by day.</p>
-        <div class="hv-updates no-i18n" id="hvUpdates"></div>
-      </div>
-    </div>
+    <h2 class="section-title">What’s new</h2>
+    <p class="hv-live-lead">What has been added to the site, and where to see it.</p>
+    <div class="hv-tl no-i18n" id="hvTimeline"></div>
+    <details class="hv-edits">
+      <summary>Pages edited, day by day</summary>
+      <p class="hv-live-lead">Every atlas page that is added, corrected or translated.</p>
+      <div class="hv-updates no-i18n" id="hvUpdates"></div>
+    </details>
   </div>
 </section>
 
@@ -250,6 +303,8 @@
       </article>
     </div>
 
+    <details class="hv-ref-more">
+      <summary>UNESCO World Heritage sites and further reading</summary>
     <h3 class="ref-subhead">UNESCO World Heritage sites from this period in Iran</h3>
     <ol class="hv-unesco">
       <li><span class="hv-u-y">1979</span><b>Tchogha Zanbil</b><span class="hv-u-p">Middle Elamite, c. 1250 BCE</span></li>
@@ -273,9 +328,8 @@
       <li>D. T. Potts, <em>The Archaeology of Elam</em> (2nd ed., Cambridge, 2016)</li>
       <li>Pierre Briant, <em>From Cyrus to Alexander: A History of the Persian Empire</em> (2002)</li>
       <li>Touraj Daryaee, <em>Sasanian Persia: The Rise and Fall of an Empire</em> (2009)</li>
-      <li>Proto-Elamite writing (c. 3100–2900 BCE): <a href="proto-elamite.html">Iranian Heritage encyclopedia</a> — sign catalogue, tablet anatomy, transcription guide</li>
-      <li>Elamite language (c. 2400–330 BCE): <a href="elamite.html">Iranian Heritage encyclopedia</a> — grammar, cuneiform signs, Persepolis archive, Linear Elamite 2022 decipherment</li>
     </ul>
+    </details>
 
     <div class="hv-end">
       <p class="hv-end-fa" lang="fa" aria-hidden="true">یادگار ایران</p>
@@ -284,7 +338,7 @@
   </div>
 </section>
 
-<footer class="wrap">A living archive: figures and dates reflect published scholarship as of 2026; new excavations regularly revise prehistoric dates. Map tiles © OpenStreetMap contributors &amp; Esri. Historical borders © the historical-basemaps project (CC-BY-SA). Photos via Wikimedia Commons under their respective licences.</footer>
+<footer class="wrap">A living archive: figures and dates reflect published scholarship as of 2026; new excavations regularly revise prehistoric dates. Map tiles © OpenStreetMap contributors &amp; Esri. Historical borders © the historical-basemaps project (CC-BY-SA). Recordings and language data under the licences named on their pages. Photos via Wikimedia Commons under their respective licences.</footer>
 
 <!-- Profile: theme & settings (full account / content tools live in the atlas) -->
 <div class="profile" id="profile" hidden role="dialog" aria-modal="true" aria-label="Theme and settings">

@@ -85,10 +85,10 @@ function entry(v0, fa) {
 }
 const T = {
   en: { site: "IranVij — The Iranian Heritage", open: "Open in the interactive atlas", refs: "Sources", related: "Related entries",
-        all: "All entries", period: "Period", where: "Where", when: "When", kingdom: "Kingdom", other: "فارسی", note: "" },
+        all: "All entries", period: "Period", where: "Where", when: "When", kingdom: "Kingdom", other: "پارسی", note: "" },
   fa: { site: "یادگار ایران", open: "گشودن در اطلس میان‌کنشی", refs: "سرچشمه‌ها", related: "مدخل‌های پیوسته",
         all: "همهٔ مدخل‌ها", period: "روزگار", where: "کجا", when: "کی", kingdom: "پادشاهی", other: "English",
-        note: "متن فارسی این مدخل هنوز آماده نیست؛ متن انگلیسی آمده است." }
+        note: "متن پارسی این مدخل هنوز آماده نیست؛ متن انگلیسی آمده است." }
 };
 function shell(o) {
   const fa = o.fa, L = fa ? T.fa : T.en;
@@ -102,9 +102,9 @@ function shell(o) {
     '<meta property="og:title" content="' + esc(o.title) + '">\n<meta property="og:description" content="' + esc(o.desc) + '">\n' +
     '<meta property="og:url" content="' + esc(o.url) + '">\n' + (o.image ? '<meta property="og:image" content="' + esc(o.image) + '">\n<meta name="twitter:card" content="summary_large_image">\n' : "") +
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
-    '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap" rel="stylesheet">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=2">\n<script src="/js/to-top.js?v=1" defer></script>\n</head>\n<body>\n' +
+    '\n' +
+    '<link rel="stylesheet" href="/css/fonts.css?v=1">\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=3">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=2" defer></script>\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +
@@ -167,10 +167,14 @@ fs.writeFileSync(path.join(dir, "index.html"), indexPage(false));
 fs.writeFileSync(path.join(dir, "index-fa.html"), indexPage(true));
 const today = new Date().toISOString().slice(0, 10);
 const BELIEF_IDS = (() => { const w = {}; new Function("window", fs.readFileSync(path.join(__dirname, "..", "js", "beliefs.js"), "utf8"))(w); return (w.BELIEFS || []).map(b => b.id); })();
+const LANG_IDS = (() => { const w = {}; try { new Function("window", fs.readFileSync(path.join(__dirname, "..", "js", "lang-tree-data.js"), "utf8"))(w); } catch (e) {} return ((w.LANG_TREE || {}).nodes || []).filter(n => !/^\(/.test(n.en)).map(n => n.id); })();
 const ETYM_IDS = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "..", "research", "pre-iranian-layers", "data", "etymology", "words.json"), "utf8")).words.map(w => w.id); } catch (e) { return []; } })();
 const urls = ["/", "/explore.html", "/beliefs.html", "/proto-elamite.html", "/proto-elamite-signlist.html", "/proto-elamite-tablets.html", "/elamite.html", "/languages.html", "/research.html", "/pre-iranian-layers.html", "/old-persian.html", "/avestan.html", "/parthian.html", "/middle-persian.html", "/bactrian.html", "/sogdian.html", "/khwarezmian.html", "/saka.html", "/api.html", "/a/", "/a/index-fa.html"]
   .concat(BELIEF_IDS.map(id => "/belief.html?id=" + id))
   .concat(["/etymology.html"]).concat(ETYM_IDS.map(id => "/etymology-word.html?w=" + encodeURIComponent(id)))
+  .concat(["/glossary.html", "/language-tree.html", "/language-map.html", "/sources.html", "/readers.html", "/readers.html?t=skz", "/study-shared-words.html", "/listen.html"])
+  .concat(LANG_IDS.map(id => "/language.html?v=" + id))
+  .concat(["/festivals.html", "/facts.html", "/how.html", "/contribute.html"]).concat((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "festivals.json"), "utf8")).map(f => "/festival.html?id=" + f.id); } catch (e) { return []; } })())
   .concat(EV.flatMap(v => ["/a/" + v.id + ".html", "/a/" + v.id + "-fa.html"]));
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => "<url><loc>" + SITE + u + "</loc><lastmod>" + today + "</lastmod></url>").join("\n") + "\n</urlset>\n");

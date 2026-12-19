@@ -19,8 +19,8 @@ function loadScript(src){return new Promise((res,rej)=>{const s=document.createE
 async function ensureThree(){
   if(window.THREE)return true;
   try{
-    await loadScript("https://unpkg.com/three@0.128.0/build/three.min.js");
-    await loadScript("https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js");
+    await loadScript("vendor/three/three.min.js");
+    await loadScript("vendor/three/OrbitControls.js");
     return !!window.THREE;
   }catch(e){return false;}
 }

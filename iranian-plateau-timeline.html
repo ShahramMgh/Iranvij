@@ -4,17 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Iranian Plateau: 100,000 years of human history</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@400..700&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Old+Persian&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <style>
 :root{
   --bg:#EDF0F1; --surface:#F8FAFA; --ink:#18223A; --muted:#4F5A72;
   --lapis:#23408E; --turq:#146F70; --gold:#8A6212; --rule:#C6CED4; --debate:#8C3A2B;
-  --display:"Marcellus","Trajan Pro","Palatino Linotype",Palatino,Georgia,serif;
-  --body:"Alegreya","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --display:"Marcellus","Vazirmatn","Trajan Pro","Palatino Linotype",Palatino,Georgia,serif;
+  --body:"Alegreya","Vazirmatn","Iowan Old Style","Palatino Linotype",Georgia,serif;
   --shadow:0 6px 24px rgba(24,34,58,.14);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
@@ -155,8 +152,9 @@ th,td{text-align:left;padding:.35rem .8rem .35rem 0;border-bottom:1px solid var(
 th{font-family:var(--display);font-weight:400;color:var(--muted)}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
 </style>
-<link rel="stylesheet" href="css/tile.css?v=78">
+<link rel="stylesheet" href="css/tile.css?v=82">
 <script src="js/to-top.js?v=1" defer></script>
+<script src="js/give.js?v=2" defer></script>
 </head>
 <body>
 
@@ -247,9 +245,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.92rem}
 
 <footer class="wrap">Timeline ends with the death of Yazdegerd III in 651 CE. Figures and dates reflect published scholarship as of 2026; new excavations regularly revise prehistoric dates. Map tiles © OpenStreetMap contributors.</footer>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-        crossorigin=""></script>
+<script src="vendor/leaflet/leaflet.js"></script>
 <script>
 const CATS = {
   site:{name:"Sites & human remains", color:"#7E4F25"},

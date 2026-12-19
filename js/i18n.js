@@ -1,6 +1,6 @@
 /* ============================================================
-   histoviz — Persian interface (فارسی, right-to-left).
-   Chosen with the EN / فارسی button in the header, or ?lang=fa / ?lang=en;
+   histoviz — Persian interface (پارسی, right-to-left).
+   Chosen with the EN / پارسی button in the header, or ?lang=fa / ?lang=en;
    remembered in localStorage("hv-lang").
    Translates the interface, the names of periods, dynasties, themes and
    the world strip, and writes dates in Persian numerals. Entry texts stay in
@@ -58,7 +58,7 @@ var D = {
  "Year snapshot":"نمای یک سال","Reigned":"فرمانروایی کرد","debated or indirect link":"پیوند ناروشن یا با میانجی","reigned":"به فرمانروایی رسید",
  "Show all":"نمایش همه","Read more":"بیشتر بخوانید","Open its page":"گشودن برگه",
  "Guided tours":"گشت‌های راهنما","Read the entry":"خواندن نوشتار","‹ Previous":"پیشین ›","Next ›":"پسین ‹","Finish":"پایان",
- "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Beliefs":"باورها","In context":"زمان و جا","When":"کی","Where":"کجا","Kingdom":"پادشاهی","Reign":"فرمانروایی","Earlier in this kingdom":"پیش‌تر در همین پادشاهی","Later in this kingdom":"پس‌تر در همین پادشاهی","At the same time":"در همان روزگار","In Iran and its neighbours":"در ایران و همسایگانش","See this year across Iran and the world":"این سال را در ایران و جهان ببینید","less than a year":"کمتر از یک سال","faiths of Iran, from prehistory on":"باورهای ایران، از پیش از تاریخ به این سو","Belief":"باور","All the beliefs of Iran, on one page":"همهٔ باورهای ایران در یک برگه","The full page on this belief":"برگهٔ کامل این باور","All the beliefs of Iran":"همهٔ باورهای ایران","Beliefs of Iran":"باورهای ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
+ "End tour":"پایان گشت","Tour finished":"گشت به پایان رسید","details ›":"بیشتر ‹","details":"بیشتر","BCE":"پ.م.","CE":"م.","Kingdoms of Iran":"پادشاهی‌های ایران","Beliefs":"باورها","Festivals":"جشن‌ها","Languages":"زبان‌ها","Facts":"دانستنی‌ها","How we work":"چگونه کار می‌کنیم","Every fact cites its sources; popular claims that go too far are corrected and marked. Part of The Iranian Heritage atlas project.":"هر دانستنی سرچشمه‌هایش را می‌آورد؛ گفته‌های رایجی که گزافه‌اند درست و نشان‌دار شده‌اند. بخشی از پروژهٔ اطلس یادگار ایران.","Every festival page cites its sources; legends are given as legends, with who tells them. Part of The Iranian Heritage atlas project.":"هر برگهٔ جشن سرچشمه‌هایش را می‌آورد؛ افسانه‌ها افسانه خوانده شده‌اند، با نام گوینده‌شان. بخشی از پروژهٔ اطلس یادگار ایران.","In context":"زمان و جا","When":"کی","Where":"کجا","Kingdom":"پادشاهی","Reign":"فرمانروایی","Earlier in this kingdom":"پیش‌تر در همین پادشاهی","Later in this kingdom":"پس‌تر در همین پادشاهی","At the same time":"در همان روزگار","In Iran and its neighbours":"در ایران و همسایگانش","See this year across Iran and the world":"این سال را در ایران و جهان ببینید","less than a year":"کمتر از یک سال","faiths of Iran, from prehistory on":"باورهای ایران، از پیش از تاریخ به این سو","Belief":"باور","All the beliefs of Iran, on one page":"همهٔ باورهای ایران در یک برگه","The full page on this belief":"برگهٔ کامل این باور","All the beliefs of Iran":"همهٔ باورهای ایران","Beliefs of Iran":"باورهای ایران","Peoples & languages of Iran":"مردمان و زبان‌های ایران",
  /* home and Elamite reference pages */
  "Atlas":"اطلس","Open data":"دادهٔ باز","Dialect glossary":"واژه‌نامهٔ گویش‌ها","About":"درباره","Reference":"بنمایه","Paper":"کاغذی","Light":"روشن","Dark":"تیره","Auto":"خودکار",
  "Atlas of 100,000 years":"اطلس صد هزار سال","Enter the atlas →":"رفتن به اطلس ←",
@@ -174,7 +174,7 @@ var D = {
 "Match system":"همسان با سیستم",
 "auto, e.g. “c. 550 BCE”":"خودکار، مانند «حدود ۵۵۰ پ.م.»",
 "Name of the event or site":"نام رویداد یا جایگاه",
-"e.g. Fars, Iran":"مانند فارس، ایران",
+"e.g. Fars, Iran":"مانند پارس، ایران",
 "One or two sentences shown on the card":"یکی دو جمله که روی کارت نشان داده می‌شود",
 "Longer article shown in the “read more” panel. Blank lines separate paragraphs.":"جستار بلندتری که در بخش «بیشتر بخوانید» نشان داده می‌شود. خط خالی بندها را از هم جدا می‌کند.",
 "https://…  or  File:Persepolis.jpg":"https://…  یا  File:Persepolis.jpg",
@@ -189,8 +189,8 @@ var D = {
 "Signing in, adding events and managing your content all happen inside the interactive atlas.":"ورود، افزودن رویداد و سامان دادن به نوشته‌ها همه در اطلس میان‌کنشی انجام می‌شود.",
  "borders ©":"مرزها ©",
  "Numerical":"شمارشی","Undetermined":"ناروشن","D (hapax)":"D (تک‌کاربرد)","Search M288, cereals, vessel…":"جست‌وجو: M288، دانه‌ها، ظرف…",
- "Living archive":"بایگانی زنده","What’s new in the atlas":"تازه‌های اطلس","News":"خبرها","Latest updates":"تازه‌ترین دگرگونی‌ها",
-"Every page that is added, corrected or translated is listed here, day by day.":"هر برگه‌ای که افزوده، درست یا به فارسی برگردانده می‌شود، روز به روز اینجا می‌آید.",
+ "Living archive":"بایگانی زنده","What’s new in the atlas":"تازه‌های اطلس","News":"خبرها","Latest updates":"تازه‌ترین دگرگونی‌ها","Each update of the site, as it goes live: what changed, and where to see it.":"هر دگرگونی تارنما، همان روز که دیدنی می‌شود: چه چیزی تازه شد و کجا آن را ببینید.","Pages edited, day by day":"برگه‌های ویرایش‌شده، روز به روز","Every atlas page that is added, corrected or translated.":"هر برگهٔ اطلس که افزوده، درست یا به پارسی برگردانده می‌شود.",
+"Every page that is added, corrected or translated is listed here, day by day.":"هر برگه‌ای که افزوده، درست یا به پارسی برگردانده می‌شود، روز به روز اینجا می‌آید.",
  "Page texts are in English for now.":"نوشته‌های این برگه هنوز به انگلیسی است.",
  "Entry texts are in English for now.":"نوشتارها هنوز به انگلیسی است."
 };
@@ -205,8 +205,8 @@ var DYN = {elamite:"ایلام (اوان تا ایلام نو)",gutian:"پادش
  ziyarid:"زیاریان",buyid:"بوییان",ghaznavid:"غزنویان",seljuk:"سلجوقیان بزرگ",khwarazmian:"خوارزمشاهیان",ilkhanate:"ایلخانان (ایران مغول)",
  timurid:"تیموریان",aqqoyunlu:"آق‌قویونلو",dabuyid:"دابوییان طبرستان",bavandid:"باوندیان طبرستان",alavid:"علویان طبرستان",
  sajid:"ساجیان آذربایجان",sallarid:"سالاریان (مسافریان)",hasanwayhid:"حسنویان",kakuyid:"کاکوییان",ghurid:"غوریان",
- seljukkerman:"سلجوقیان کرمان",eldiguzid:"ایلدگزیان (اتابکان آذربایجان)",salghurid:"سلغریان (اتابکان فارس)",
- hazaraspid:"هزاراسپیان (اتابکان لر)",kartid:"کرتیان هرات",chobanid:"چوپانیان",injuid:"اینجوییان فارس",muzaffarid:"مظفریان",
+ seljukkerman:"سلجوقیان کرمان",eldiguzid:"ایلدگزیان (اتابکان آذربایجان)",salghurid:"سلغریان (اتابکان پارس)",
+ hazaraspid:"هزاراسپیان (اتابکان لر)",kartid:"کرتیان هرات",chobanid:"چوپانیان",injuid:"اینجوییان پارس",muzaffarid:"مظفریان",
  jalayirid:"جلایریان",sarbadar:"سربداران خراسان",karakoyunlu:"قراقویونلو",safavid:"شاهنشاهی صفوی",afsharid:"افشاریان",
  zand:"زندیان",qajar:"ایران قاجاری",pahlavi:"پهلوی"};
 var CAT = {site:"جاها و بازمانده‌های آدمی",state:"پادشاهی‌ها و رویدادها",culture:"دین، هنر و زندگی روزانه",sage:"سرایندگان، دانشمندان و فرزانگان",
@@ -344,8 +344,8 @@ function addToggle() {
   var go = function () {
     var tools = document.querySelector(".masthead-tools,.site-nav,.topnav"); if (!tools || tools.querySelector(".lang-btn")) return;
     var b = document.createElement("button"); b.type = "button"; b.className = "iconbtn ghost2 lang-btn no-i18n";
-    b.textContent = L === "fa" ? "English" : "فارسی"; b.lang = L === "fa" ? "en" : "fa";
-    b.title = L === "fa" ? "Switch to English" : "نمایش به فارسی";
+    b.textContent = L === "fa" ? "English" : "پارسی"; b.lang = L === "fa" ? "en" : "fa";
+    b.title = L === "fa" ? "Switch to English" : "نمایش به پارسی";
     b.addEventListener("click", function () {
       try { localStorage.setItem("hv-lang", L === "fa" ? "en" : "fa"); } catch (e) {}
       var u = new URL(location.href);

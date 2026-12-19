@@ -1,0 +1,1834 @@
+[
+ {
+  "id": "khwarizmi-algebra",
+  "topic": "science",
+  "title": "The book that named algebra",
+  "title_fa": "کتابی که نام جبر را ساخت",
+  "text": "The word “algebra” comes from al-Jabr, a book by Muhammad ibn Musa al-Khwarizmi (c. 780–c. 850), a scholar at the House of Wisdom in Baghdad. Robert of Chester’s Latin translation of 1145 was a main mathematics textbook in European universities until the 16th century.",
+  "text_fa": "واژهٔ «algebra» از نام کتاب «الجبر» نوشتهٔ محمد بن موسی خوارزمی (حدود ۷۸۰ تا ۸۵۰ م.)، دانشمند «بیت‌الحکمه» در بغداد، آمده است. برگردان لاتین رابرت چستری در ۱۱۴۵ م. تا سدهٔ شانزدهم کتاب درسی اصلی ریاضی در دانشگاه‌های اروپا بود.",
+  "link": "etymology.html",
+  "careful": true,
+  "note": "Corrects “Iranians invented algebra”: the sources say his book gave algebra its name and the first systematic solution of linear and quadratic equations; it was written in Arabic in Baghdad. Wikipedia says he probably came from Khwarazm and was of Persian descent; MacTutor gives his birthplace as possibly Baghdad.",
+  "refs": [
+   {
+    "label": "Wikipedia — Muhammad ibn Musa al-Khwarizmi",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi"
+   },
+   {
+    "label": "MacTutor History of Mathematics — Al-Khwarizmi",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+   }
+  ],
+  "img": {
+   "file": "Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg",
+   "author": "Zarateman",
+   "licence": "CC0"
+  }
+ },
+ {
+  "id": "khwarizmi-algorithm",
+  "topic": "science",
+  "title": "From a name to “algorithm”",
+  "title_fa": "از یک نام تا «الگوریتم»",
+  "text": "In Latin, al-Khwarizmi’s name became “Algoritmi”, the source of the word “algorithm”. The Latin translation of his book on Indian arithmetic brought the decimal place-value numerals, with zero, to Europe in the 12th century.",
+  "text_fa": "نام خوارزمی در لاتین «Algoritmi» شد و واژهٔ «الگوریتم» از آن برآمد. برگردان لاتین کتاب او دربارهٔ شمار هندی، در سدهٔ دوازدهم م.، شمارش دهدهی جایگاهی و صفر را به اروپا رساند.",
+  "link": "etymology.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Muhammad ibn Musa al-Khwarizmi",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi"
+   },
+   {
+    "label": "MacTutor History of Mathematics — Al-Khwarizmi",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "khayyam-cubics",
+  "topic": "science",
+  "title": "Khayyam and the cubic equations",
+  "title_fa": "خیام و معادله‌های درجهٔ سه",
+  "text": "Omar Khayyam (1048–1131) of Nishapur classified cubic equations and solved them geometrically by intersecting conic sections. He stated that such cubics cannot be solved with ruler and compass, a result proved about 750 years later.",
+  "text_fa": "عمر خیام نیشابوری (۱۰۴۸ تا ۱۱۳۱ م.) معادله‌های درجهٔ سه را دسته‌بندی کرد و آن‌ها را با برخورد مقطع‌های مخروطی، به روش هندسی، حل کرد. او گفت این معادله‌ها با خط‌کش و پرگار حل‌شدنی نیستند؛ گزاره‌ای که حدود ۷۵۰ سال پس از او اثبات شد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "MacTutor History of Mathematics — Omar Khayyam",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+   },
+   {
+    "label": "Wikipedia — Omar Khayyam",
+    "url": "https://en.wikipedia.org/wiki/Omar_Khayyam"
+   }
+  ],
+  "img": {
+   "file": "Hakim_Omar_Khayam_-_panoramio.jpg",
+   "author": "Alireza Javaheri",
+   "licence": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "biruni-earth-radius",
+  "topic": "science",
+  "title": "Measuring the Earth from a hill",
+  "title_fa": "اندازه‌گیری زمین از فراز یک تپه",
+  "text": "Al-Biruni (973–1048) measured the Earth’s radius at Nandana, in present-day Pakistan, from a hill’s height and the dip of the horizon seen from its top. A modern study puts his result about 2% above the true mean radius.",
+  "text_fa": "ابوریحان بیرونی (۹۷۳ تا ۱۰۴۸ م.) شعاع زمین را در نندنه، در پاکستان امروز، از بلندی یک تپه و فرورفتگی افق از فراز آن اندازه گرفت. پژوهشی نو، پاسخ او را حدود ۲ درصد بیشتر از میانگین راستین شعاع زمین می‌داند.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Al-Biruni",
+    "url": "https://en.wikipedia.org/wiki/Al-Biruni"
+   },
+   {
+    "label": "MacTutor History of Mathematics — Al-Biruni",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "biruni-india",
+  "topic": "science",
+  "title": "Al-Biruni’s book on India",
+  "title_fa": "کتاب بیرونی دربارهٔ هند",
+  "text": "Al-Biruni travelled with Mahmud of Ghazni’s campaigns and finished his study of India, Tarikh al-Hind, around 1030. He read Indian literature in the original and translated Sanskrit texts. Of his 146 books, 95 are on astronomy, mathematics and related subjects.",
+  "text_fa": "بیرونی همراه لشکرکشی‌های محمود غزنوی به هند رفت و کتاب «تحقیق ماللهند» را حدود ۱۰۳۰ م. به پایان برد. او نوشته‌های هندی را به زبان اصلی خواند و متن‌هایی سنسکریت را برگرداند. از ۱۴۶ کتاب او، ۹۵ کتاب دربارهٔ اخترشناسی، ریاضی و دانش‌های نزدیک به آن‌هاست.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Al-Biruni",
+    "url": "https://en.wikipedia.org/wiki/Al-Biruni"
+   },
+   {
+    "label": "MacTutor History of Mathematics — Al-Biruni",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "avicenna-canon",
+  "topic": "science",
+  "title": "A medical textbook for six centuries",
+  "title_fa": "کتاب پزشکی برای شش سده",
+  "text": "Ibn Sina (Avicenna, c. 980–1037) completed his Canon of Medicine, in five books, at Hamadan in 1025. Translated into Latin in 12th-century Toledo, it remained a standard text at some European universities as late as 1650.",
+  "text_fa": "ابن‌سینا (حدود ۹۸۰ تا ۱۰۳۷ م.) «قانون» در پزشکی را در پنج کتاب نوشت و در ۱۰۲۵ م. در همدان به پایان برد. برگردان لاتین آن در تولدوی سدهٔ دوازدهم ساخته شد و تا ۱۶۵۰ م. در برخی دانشگاه‌های اروپا کتاب درسی بود.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — The Canon of Medicine",
+    "url": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine"
+   },
+   {
+    "label": "Wikipedia — Avicenna",
+    "url": "https://en.wikipedia.org/wiki/Avicenna"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "razi-smallpox",
+  "topic": "science",
+  "title": "Telling smallpox from measles",
+  "title_fa": "جدا کردن آبله از سرخک",
+  "text": "Abu Bakr al-Razi (Rhazes) of Rey, who died in 925 or 935, wrote “On Smallpox and Measles”. With a book of the same name by Thabit ibn Qurra, it is among the earliest surviving works to describe the two as separate diseases.",
+  "text_fa": "محمد زکریای رازی، پزشک ری که در ۹۲۵ یا ۹۳۵ م. درگذشت، کتابی دربارهٔ «آبله و سرخک» نوشت. این کتاب، همراه کتابی هم‌نام از ثابت بن قره، از کهن‌ترین نوشته‌های بازمانده‌ای است که این دو را دو بیماری جدا می‌شناسد.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Often told as “Razi was the first to distinguish smallpox from measles”. Wikipedia says the distinction was probably made earlier by late-antique Greek and Syriac authors whose works Razi and Thabit knew; so the fact is worded as “among the earliest surviving works”.",
+  "refs": [
+   {
+    "label": "Wikipedia — Abu Bakr al-Razi",
+    "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "razi-hawi",
+  "topic": "science",
+  "title": "Razi’s notebooks became a book",
+  "title_fa": "یادداشت‌های رازی کتاب شد",
+  "text": "Al-Razi’s al-Hawi (“The Comprehensive Book”) runs to 23 volumes. It is not a planned encyclopedia but a compilation of his working notebooks, made after his death, mixing readings from other books with his own clinical observations.",
+  "text_fa": "«الحاوی» رازی ۲۳ جلد است. این کتاب دانش‌نامه‌ای از پیش طراحی‌شده نیست، بلکه پس از مرگ او از دفترهای کاری‌اش گرد آمده و برگرفته‌هایی از کتاب‌های دیگر را با دیده‌های پزشکی خود او درآمیخته است.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Abu Bakr al-Razi",
+    "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "jalali-1079",
+  "topic": "calendar",
+  "title": "The Jalali calendar of 1079",
+  "title_fa": "گاه‌شماری جلالی در ۱۰۷۹ م.",
+  "text": "On 15 March 1079 the Seljuk sultan Malik-Shah adopted a solar calendar drawn up by a committee of astronomers that included Omar Khayyam. The year began at the March equinox, and the calendar stayed in use for eight centuries.",
+  "text_fa": "در ۱۵ مارس ۱۰۷۹ م. ملکشاه سلجوقی گاه‌شماری خورشیدی‌ای را پذیرفت که گروهی از اخترشناسان، از جمله عمر خیام، فراهم کرده بودند. سال از برابری بهاری شب و روز آغاز می‌شد و این گاه‌شماری هشت سده به کار رفت.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Jalali calendar",
+    "url": "https://en.wikipedia.org/wiki/Jalali_calendar"
+   },
+   {
+    "label": "MacTutor History of Mathematics — Omar Khayyam",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "khayyam-year-length",
+  "topic": "calendar",
+  "title": "Khayyam’s year length",
+  "title_fa": "درازای سال در کار خیام",
+  "text": "The MacTutor history of mathematics site credits Khayyam with a year length of 365.24219858156 days, close to the modern 365.242190. MacTutor itself notes that the year’s length changes in the sixth decimal place within a lifetime.",
+  "text_fa": "تارنمای تاریخ ریاضی MacTutor درازای سال را در کار خیام ۳۶۵٫۲۴۲۱۹۸۵۸۱۵۶ روز می‌آورد که به اندازهٔ امروزی، ۳۶۵٫۲۴۲۱۹۰ روز، نزدیک است. خود MacTutor یادآوری می‌کند که درازای سال در رقم ششم اعشار، در طول یک عمر، دگرگون می‌شود.",
+  "link": "festivals.html",
+  "careful": true,
+  "note": "Attributed rather than stated as fact: the many-decimal figure is reported by MacTutor; Wikipedia’s Jalali calendar article does not give it, and the precision exceeds what any measurement could fix.",
+  "refs": [
+   {
+    "label": "MacTutor History of Mathematics — Omar Khayyam",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "solar-hijri-noon",
+  "topic": "calendar",
+  "title": "Nowruz and the noon rule",
+  "title_fa": "نوروز و قاعدهٔ نیم‌روز",
+  "text": "Iran’s official Solar Hijri calendar starts each year at the March equinox. If the equinox falls before noon, Tehran time, that day is 1 Farvardin (Nowruz); if after noon, the next day is.",
+  "text_fa": "سال در گاه‌شماری رسمی ایران با برابری بهاری شب و روز آغاز می‌شود. اگر لحظهٔ برابری شب و روز پیش از نیم‌روز به وقت تهران باشد، همان روز یکم فروردین (نوروز) است؛ اگر پس از نیم‌روز باشد، روز بعد نوروز می‌شود.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Solar Hijri calendar",
+    "url": "https://en.wikipedia.org/wiki/Solar_Hijri_calendar"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "solar-hijri-months",
+  "topic": "calendar",
+  "title": "Six months of 31 days",
+  "title_fa": "شش ماه سی‌ویک‌روزه",
+  "text": "In the Solar Hijri calendar the first six months have 31 days, the next five have 30, and Esfand has 29, or 30 in a leap year. The present form was set in 1925 (1304 SH), simplifying the older zodiac-based months.",
+  "text_fa": "در گاه‌شماری خورشیدی، شش ماه نخست ۳۱ روز، پنج ماه بعد ۳۰ روز و اسفند ۲۹ روز (در سال کبیسه ۳۰ روز) دارد. ساختار کنونی در ۱۳۰۴ خورشیدی (۱۹۲۵ م.) نهاده شد و ماه‌های کهن‌تر برجی را ساده کرد.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Solar Hijri calendar",
+    "url": "https://en.wikipedia.org/wiki/Solar_Hijri_calendar"
+   },
+   {
+    "label": "Wikipedia — Jalali calendar",
+    "url": "https://en.wikipedia.org/wiki/Jalali_calendar"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "calendar-accuracy",
+  "topic": "calendar",
+  "title": "How exact is Iran’s calendar?",
+  "title_fa": "گاه‌شماری ایرانی چه اندازه دقیق است؟",
+  "text": "Iran’s calendar fixes each new year by the observed equinox rather than a formula, so it does not drift from the spring equinox. Ahmad Birashk’s proposed 2820-year leap cycle has been shown to be less precise than the traditional 33-year cycle.",
+  "text_fa": "گاه‌شماری ایرانی آغاز هر سال را با لحظهٔ اخترشناختیِ برابری شب و روز، نه با یک فرمول، تعیین می‌کند و از این رو از آغاز بهار دور نمی‌شود. نشان داده شده که چرخهٔ کبیسهٔ ۲۸۲۰ ساله‌ای که احمد بیرشک پیشنهاد کرد، از چرخهٔ سنتی ۳۳ ساله کم‌دقت‌تر است.",
+  "link": "festivals.html",
+  "careful": true,
+  "note": "Corrects “the Iranian calendar is the most accurate in the world”: Wikipedia notes the Gregorian calendar has the same average year length; the Iranian calendar’s advantage is that it is tied to the observed equinox. The often-quoted 2820-year cycle is refuted in the sources.",
+  "refs": [
+   {
+    "label": "Wikipedia — Solar Hijri calendar",
+    "url": "https://en.wikipedia.org/wiki/Solar_Hijri_calendar"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "yazd-atash-behram",
+  "topic": "faith",
+  "title": "The fire of Yazd’s Atash Behram",
+  "title_fa": "آتش بهرام یزد",
+  "text": "The Zoroastrian fire temple of Yazd holds an Atash Behram (“victorious fire”) that, by the temple’s own account, has burned since about 470 CE. The fire was moved several times; the present building dates from 1934, funded by Parsi Zoroastrians of India.",
+  "text_fa": "آتشکدهٔ یزد آتش بهرامی را نگه می‌دارد که به گفتهٔ خود آتشکده، از حدود ۴۷۰ م. روشن مانده است. این آتش چند بار جابه‌جا شده و ساختمان کنونی در ۱۹۳۴ م. با یاری پارسیان زرتشتی هند ساخته شد.",
+  "link": "beliefs.html",
+  "careful": true,
+  "note": "The popular claim “has burned for 1,500 years” is presented as the temple’s tradition, not as a verified fact. Wikipedia’s account: kindled at Pars Karyan, kept at Aqda about 700 years, moved to Ardakan in 1173, later to a priest’s house in Yazd, and installed in the new temple in 1934.",
+  "refs": [
+   {
+    "label": "Wikipedia — Fire Temple of Yazd (Yazd Atash Behram)",
+    "url": "https://en.wikipedia.org/wiki/Yazd_Atash_Behram"
+   }
+  ],
+  "img": {
+   "file": "Zoroastrian_Fire_Temple_in_Yazd.JPG",
+   "author": "Zenith210",
+   "licence": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "adur-gushnasp",
+  "topic": "faith",
+  "title": "The warriors’ fire at Takht-e Soleyman",
+  "title_fa": "آتش ارتشتاران در تخت سلیمان",
+  "text": "Takht-e Soleyman in West Azerbaijan holds the remains of Adur Gushnasp, a Sasanian fire temple dedicated to the warrior class. Under the Ilkhanids part of it was rebuilt as a mosque. The site became a World Heritage Site in 2003.",
+  "text_fa": "تخت سلیمان در آذربایجان غربی بازمانده‌های آذرگشنسب، آتشکدهٔ ساسانی ویژهٔ ارتشتاران، را در خود دارد. بخشی از آن در روزگار ایلخانان به مسجد بدل شد. این جایگاه در ۲۰۰۳ م. در فهرست میراث جهانی جای گرفت.",
+  "link": "beliefs.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Takht-e Soleyman",
+    "url": "https://en.wikipedia.org/wiki/Takht-e_Soleyman"
+   }
+  ],
+  "img": {
+   "file": "Takhte_Soleyman_(5).jpg",
+   "author": "Elaheabed",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "avesta-oral",
+  "topic": "faith",
+  "title": "The Avesta was first spoken",
+  "title_fa": "اوستا نخست گفتاری بود",
+  "text": "The texts of the Avesta began as oral compositions; the oldest parts, the Gathas, are dated to roughly 1500–900 BCE. They were written down only in the Sasanian era, with a script made for them. The oldest surviving manuscript dates to 1323 CE.",
+  "text_fa": "متن‌های اوستا نخست سروده‌هایی گفتاری بودند؛ کهن‌ترین بخش آن، گاهان، را حدود ۱۵۰۰ تا ۹۰۰ پ.م. می‌دانند. این متن‌ها تنها در روزگار ساسانی و با خطی که برایشان ساخته شد نوشته شدند. کهن‌ترین دست‌نویس بازمانده از ۱۳۲۳ م. است.",
+  "link": "avestan.html",
+  "careful": true,
+  "note": "Dates for the Gathas are a scholarly estimate (Wikipedia gives c. 1500–900 BCE); worded as “dated to roughly”.",
+  "refs": [
+   {
+    "label": "Wikipedia — Avesta",
+    "url": "https://en.wikipedia.org/wiki/Avesta"
+   },
+   {
+    "label": "Wikipedia — Avestan alphabet",
+    "url": "https://en.wikipedia.org/wiki/Avestan_alphabet"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "kaba-zartosht",
+  "topic": "faith",
+  "title": "A tower wrongly named for Zoroaster",
+  "title_fa": "برجی که نامش از زرتشت نیست",
+  "text": "The stone tower at Naqsh-e Rostam called Ka‘ba-ye Zartosht (“Cube of Zoroaster”) got that name only around the 14th century. Its walls carry Shapur I’s great inscription in Middle Persian, Parthian and Greek, and an inscription of the priest Kartir.",
+  "text_fa": "برج سنگی نقش رستم که «کعبهٔ زرتشت» خوانده می‌شود، این نام را تنها از حدود سدهٔ چهاردهم م. گرفته است. بر دیوارهای آن سنگ‌نبشتهٔ بزرگ شاپور یکم به پارسی میانه، پارتی و یونانی و نیز نوشته‌ای از کرتیر موبد دیده می‌شود.",
+  "link": "middle-persian.html",
+  "careful": true,
+  "note": "The popular name suggests a link with Zoroaster; Wikipedia, citing A. Sh. Shahbazi, says the name is recent and inaccurate. The tower’s actual use is debated, so no purpose is stated.",
+  "refs": [
+   {
+    "label": "Wikipedia — Ka'ba-ye Zartosht",
+    "url": "https://en.wikipedia.org/wiki/Ka%27ba-ye_Zartosht"
+   }
+  ],
+  "img": {
+   "file": "Naghsh-e_rostam,_Irán,_2016-09-24,_DD_14.jpg",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "nowruz-origin",
+  "topic": "faith",
+  "title": "How old is Nowruz?",
+  "title_fa": "نوروز چه اندازه کهن است؟",
+  "text": "There is no clear date for the origin of Nowruz. The historian of Zoroastrianism Mary Boyce judged it “a reasonable surmise” that the festival was founded by Zoroaster himself.",
+  "text_fa": "برای پیدایش نوروز تاریخ روشنی در دست نیست. مری بویس، پژوهشگر دین زرتشتی، این را «گمانی پذیرفتنی» دانست که خود زرتشت این جشن را بنیاد نهاده باشد.",
+  "link": "festivals.html",
+  "careful": true,
+  "note": "Avoids the popular fixed figures (“3,000 years”, “Jamshid founded it”); only Boyce’s attributed surmise is given.",
+  "refs": [
+   {
+    "label": "Wikipedia — Nowruz",
+    "url": "https://en.wikipedia.org/wiki/Nowruz"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "qanat-gonabad",
+  "topic": "engineering",
+  "title": "The qanat of Gonabad",
+  "title_fa": "کاریز گناباد",
+  "text": "Wikipedia describes the qanat of Gonabad, also called kariz Kai Khosrow, as one of the oldest and largest qanats, built between about 700 and 500 BCE. It reports that the qanat still supplies water to nearly 40,000 people.",
+  "text_fa": "ویکی‌پدیا کاریز گناباد، که کاریز کیخسرو هم خوانده می‌شود، را یکی از کهن‌ترین و بزرگ‌ترین کاریزها می‌داند که میان حدود ۷۰۰ تا ۵۰۰ پ.م. ساخته شده است. به گفتهٔ همین سرچشمه، این کاریز هنوز به نزدیک ۴۰٬۰۰۰ تن آب می‌رساند.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "The age (often quoted as “2,700 years”) and the 40,000 figure come from Wikipedia without an independent check (Encyclopaedia Iranica and UNESCO pages refused automated fetching), so they are attributed.",
+  "refs": [
+   {
+    "label": "Wikipedia — Qanat",
+    "url": "https://en.wikipedia.org/wiki/Qanat"
+   }
+  ],
+  "img": {
+   "file": "Ghasabe_Qanats_of_Gonabad2.jpg",
+   "author": "Tavasoli mohsen",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "persian-qanat-unesco",
+  "topic": "engineering",
+  "title": "Eleven qanats on the World Heritage List",
+  "title_fa": "یازده کاریز در فهرست میراث جهانی",
+  "text": "In 2016 UNESCO inscribed “The Persian Qanat”: eleven qanats in six provinces, with rest areas, reservoirs and watermills. A qanat is a gently sloping tunnel joined to a line of well-like shafts, usually spaced 20–35 m apart.",
+  "text_fa": "یونسکو در ۲۰۱۶ م. «کاریز ایرانی» را در فهرست میراث جهانی نهاد: یازده کاریز در شش استان، همراه با جای آسودن، آب‌انبار و آسیاب آبی. کاریز تونلی با شیب کم است که به رشته‌ای از چاه‌ها، معمولاً با فاصلهٔ ۲۰ تا ۳۵ متر، پیوسته است.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — List of World Heritage Sites in Iran",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+   },
+   {
+    "label": "Wikipedia — Qanat",
+    "url": "https://en.wikipedia.org/wiki/Qanat"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "qanat-water-clock",
+  "topic": "engineering",
+  "title": "Water clocks for sharing water",
+  "title_fa": "تشت‌های زمان‌سنج برای بخش آب",
+  "text": "According to Callisthenes, cited on Wikipedia, Persians used water clocks in 328 BCE to divide qanat water fairly among farmers. In Gonabad the water clock, the fenjaan, measured each farmer’s turn until modern clocks replaced it.",
+  "text_fa": "به گزارش کالیستنس که ویکی‌پدیا آورده است، ایرانیان در ۳۲۸ پ.م. با ساعت آبی، آب کاریز را به‌داد میان کشاورزان بخش می‌کردند. در گناباد این ساعت آبی، «فنجان»، نوبت آب هر کشاورز را می‌سنجید تا آن‌که ساعت‌های امروزی جای آن را گرفتند.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "The 328 BCE date rests on a single ancient author (Callisthenes) as cited by Wikipedia, so it is attributed.",
+  "refs": [
+   {
+    "label": "Wikipedia — Qanat",
+    "url": "https://en.wikipedia.org/wiki/Qanat"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "yakhchal",
+  "topic": "engineering",
+  "title": "Ice houses in the desert",
+  "title_fa": "یخچال‌های بیابانی",
+  "text": "A yakhchal (“ice pit”) is a traditional domed ice house with a store below ground, shade walls and freezing pools. Ice made nearby in winter was kept through the summer for food and desserts such as faloodeh.",
+  "text_fa": "یخچال سازه‌ای کهن با گنبدی بر زمین، انباری زیرزمینی، دیوارهای سایه‌انداز و حوضچه‌های یخ‌بندان بود. یخی که در زمستان در نزدیکی آن بسته می‌شد، برای نگه‌داری خوراک و ساختن پالوده تا تابستان می‌ماند.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Wikipedia says records place such structures as early as 400 BCE; that date is not repeated here because it could not be checked against a second source. The claim “Iranians invented ice cream” is dropped.",
+  "refs": [
+   {
+    "label": "Wikipedia — Yakhchāl",
+    "url": "https://en.wikipedia.org/wiki/Yakhchal"
+   }
+  ],
+  "img": {
+   "file": "Yakhchal.jpg",
+   "author": "Zereshk",
+   "licence": "Public domain"
+  }
+ },
+ {
+  "id": "badgir",
+  "topic": "engineering",
+  "title": "Windcatchers of Yazd",
+  "title_fa": "بادگیرهای یزد",
+  "text": "In Persian a windcatcher is a badgir, “wind-catcher”. In Yazd all windcatchers are four- or eight-sided, and the one at Dowlatabad Garden is among the tallest standing. Egypt, Iran and the United Arab Emirates all claim the invention.",
+  "text_fa": "بادگیر سازه‌ای برای گرداندن هوا و خنک کردن خانه است. در یزد همهٔ بادگیرها چهار یا هشت‌سویه‌اند و بادگیر باغ دولت‌آباد از بلندترین بادگیرهای بازمانده است. مصر، ایران و امارات هر سه، خاستگاه بادگیر را از آنِ خود می‌دانند.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Corrects “Iranians invented the windcatcher”: Wikipedia says the place of invention is intensely disputed, and ancient Egyptian houses already had windcatchers.",
+  "refs": [
+   {
+    "label": "Wikipedia — Windcatcher",
+    "url": "https://en.wikipedia.org/wiki/Windcatcher"
+   }
+  ],
+  "img": {
+   "file": "Edificios_en_Yazd,_Irán,_2016-09-21,_DD_17.jpg",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "shushtar",
+  "topic": "engineering",
+  "title": "Shushtar’s water works",
+  "title_fa": "سازه‌های آبی شوشتر",
+  "text": "The Shushtar Historical Hydraulic System is a group of 13 dams, bridges, canals and other works on the Karun, listed by UNESCO in 2009. Its key weir, Band-e Kaisar, was built in the 3rd century CE by a Roman workforce on Sasanian orders.",
+  "text_fa": "سازه‌های آبی شوشتر گروهی از ۱۳ سد، پل، کانال و سازهٔ دیگر بر رود کارون است که یونسکو در ۲۰۰۹ م. آن را ثبت کرد. بند قیصر، سازهٔ کلیدی آن، در سدهٔ سوم م. به فرمان ساسانیان و به دست کارگرانی رومی ساخته شد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Shushtar Historical Hydraulic System",
+    "url": "https://en.wikipedia.org/wiki/Shushtar_Historical_Hydraulic_System"
+   }
+  ],
+  "img": {
+   "file": "Shushtar_Historical_Hydraulic_System_Panorama.jpg",
+   "author": "Iman Yari",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "wall-of-gorgan",
+  "topic": "engineering",
+  "title": "The Red Snake of Gorgan",
+  "title_fa": "مار سرخ گرگان",
+  "text": "The Sasanian-era Great Wall of Gorgan runs 195 km near the southeast corner of the Caspian Sea, with over 30 forts. Built in the 5th or 6th century of mud and fired brick, archaeologists also call it “the Red Snake” for its brick colour.",
+  "text_fa": "دیوار بزرگ گرگان، از روزگار ساسانی، ۱۹۵ کیلومتر در نزدیکی گوشهٔ جنوب‌خاوری دریای کاسپین کشیده شده و بیش از ۳۰ دژ دارد. این دیوار در سدهٔ پنجم یا ششم م. از خشت و آجر ساخته شد و باستان‌شناسان آن را برای رنگ آجرهایش «مار سرخ» هم می‌نامند.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Great Wall of Gorgan",
+    "url": "https://en.wikipedia.org/wiki/Great_Wall_of_Gorgan"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "gonbad-qabus",
+  "topic": "engineering",
+  "title": "A brick tower for a living king",
+  "title_fa": "برجی آجری برای پادشاهی زنده",
+  "text": "The tomb tower of Gonbad-e Qabus was built in 1006/7 for the Ziyarid ruler Qabus, during his own lifetime. The brick tower can be seen from some 30 km away and became a World Heritage Site in 2012.",
+  "text_fa": "برج گنبد قابوس در ۱۰۰۶/۷ م. برای قابوس، فرمانروای زیاری، و در زمان زندگی خود او ساخته شد. این برج آجری از حدود ۳۰ کیلومتری دیده می‌شود و در ۲۰۱۲ م. در فهرست میراث جهانی جای گرفت.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Gonbad-e Qabus (tower)",
+    "url": "https://en.wikipedia.org/wiki/Gonbad-e_Qabus_(tower)"
+   }
+  ],
+  "img": {
+   "file": "Gonbad-e_Qabus_tower2017.jpg",
+   "author": "Farzaaaad2000",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "soltaniyeh-dome",
+  "topic": "engineering",
+  "title": "The dome of Soltaniyeh",
+  "title_fa": "گنبد سلطانیه",
+  "text": "The double-shelled brick dome of Soltaniyeh, built for the Ilkhanid ruler Öljaitü in the 14th century, is about 25 m across and some 50 m high, one of the largest brick domes in the world. UNESCO listed Soltaniyeh in 2005.",
+  "text_fa": "گنبد دوپوستهٔ آجری سلطانیه که در سدهٔ چهاردهم م. برای الجایتو، فرمانروای ایلخانی، ساخته شد، حدود ۲۵ متر پهنا و نزدیک به ۵۰ متر بلندی دارد و از بزرگ‌ترین گنبدهای آجری جهان است. یونسکو سلطانیه را در ۲۰۰۵ م. ثبت کرد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Dome of Soltaniyeh",
+    "url": "https://en.wikipedia.org/wiki/Dome_of_Soltaniyeh"
+   },
+   {
+    "label": "Wikipedia — Soltaniyeh",
+    "url": "https://en.wikipedia.org/wiki/Soltaniyeh"
+   }
+  ],
+  "img": {
+   "file": "Soltaniyeh_Dome.JPG",
+   "author": "Hammu-rapium",
+   "licence": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "taq-kasra",
+  "topic": "engineering",
+  "title": "The arch of Ctesiphon",
+  "title_fa": "طاق کسری",
+  "text": "Taq Kasra, the surviving arch of the Sasanian palace at Ctesiphon in today’s Iraq, stands about 37 m high. It is the second largest single-span vault of unreinforced brickwork in the world, after the Gavmishan Bridge in Iran.",
+  "text_fa": "طاق کسری، طاق بازماندهٔ کاخ ساسانی در تیسفون (در عراق امروز)، حدود ۳۷ متر بلندی دارد. این طاق پس از پل گاومیشان در ایران، دومین طاق بزرگ تک‌دهانه از آجر بی‌آرماتور در جهان است.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Taq Kasra",
+    "url": "https://en.wikipedia.org/wiki/Taq_Kasra"
+   }
+  ],
+  "img": {
+   "file": "001125-TaqKasra-Iraq-IMG_7914-2.jpg",
+   "author": "Safa.daneshvar",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "si-o-se-pol",
+  "topic": "heritage",
+  "title": "The bridge of 33 arches",
+  "title_fa": "پل سی‌وسه‌چشمه",
+  "text": "Isfahan’s Allahverdi Khan Bridge, known as Si-o-se-pol (“33 bridges”), was built in 1599–1602 across the Zayanderud. It is a two-level arched bridge about 297 m long with 33 spans.",
+  "text_fa": "پل الله‌وردی‌خان اصفهان، که «سی‌وسه‌پل» خوانده می‌شود، در ۱۵۹۹ تا ۱۶۰۲ م. بر زاینده‌رود ساخته شد. این پل دواشکوبهٔ طاق‌دار حدود ۲۹۷ متر درازا و ۳۳ دهانه دارد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Si-o-se-pol",
+    "url": "https://en.wikipedia.org/wiki/Si-o-se-pol"
+   }
+  ],
+  "img": {
+   "file": "33_pol_esfahan.jpg",
+   "author": "Wikinewis1377q",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "arg-e-bam",
+  "topic": "heritage",
+  "title": "The mud-brick citadel of Bam",
+  "title_fa": "ارگ خشتی بم",
+  "text": "Before the earthquake of 26 December 2003, the Arg-e Bam in Kerman province was most likely the largest adobe structure in the world. The quake, centred just below the city at about 7 km depth, almost completely destroyed it.",
+  "text_fa": "ارگ بم در استان کرمان، پیش از زمین‌لرزهٔ ۲۶ دسامبر ۲۰۰۳ م.، به احتمال زیاد بزرگ‌ترین سازهٔ خشتی جهان بود. کانون این زمین‌لرزه درست زیر شهر و در ژرفای حدود ۷ کیلومتری بود و ارگ را تقریباً یکسره ویران کرد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Arg-e Bam",
+    "url": "https://en.wikipedia.org/wiki/Arg-e_Bam"
+   }
+  ],
+  "img": {
+   "file": "010213-Kerman-IMG_0371-2.jpg",
+   "author": "Safa.daneshvar",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "wezmeh-neanderthal",
+  "topic": "archaeology",
+  "title": "A Neanderthal child in the Zagros",
+  "title_fa": "کودکی نئاندرتال در زاگرس",
+  "text": "A tooth found in 1999 in Wezmeh Cave near Kermanshah was shown in 2019, by micro-CT scanning, to belong to a Neanderthal child aged about six to ten. It is the first direct evidence of Neanderthals in the Iranian Zagros.",
+  "text_fa": "دندانی که در ۱۹۹۹ م. در غار وزمه نزدیک کرمانشاه یافت شد، در ۲۰۱۹ م. با پرتونگاری ریزمقطعی، از آنِ کودکی نئاندرتال حدود شش تا ده‌ساله شناخته شد. این نخستین گواه مستقیم بودن نئاندرتال‌ها در زاگرس ایران است.",
+  "link": "research.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Archaeology Magazine — Tooth Confirms Neanderthal Presence in Iran (2019)",
+    "url": "https://archaeology.org/news/2019/08/20/190820-iran-neanderthal-tooth/"
+   },
+   {
+    "label": "Wikipedia — Wezmeh Child",
+    "url": "https://en.wikipedia.org/wiki/Wezmeh_Child"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "ganj-dareh",
+  "topic": "archaeology",
+  "title": "Early goat herders of Ganj Dareh",
+  "title_fa": "بزداران کهن گنج‌دره",
+  "text": "Ganj Dareh, near Kermanshah, was settled from about 8200 BCE and has yielded the earliest evidence for goat domestication in the world. Two-row barley is the only domesticated crop found there so far.",
+  "text_fa": "گنج‌دره در نزدیکی کرمانشاه از حدود ۸۲۰۰ پ.م. جای زیست بوده و کهن‌ترین گواه اهلی کردن بز در جهان از آن به دست آمده است. جو دوردیفه تنها گیاه اهلی‌ای است که تاکنون در آن یافت شده است.",
+  "link": "research.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Ganj Dareh",
+    "url": "https://en.wikipedia.org/wiki/Ganj_Dareh"
+   }
+  ],
+  "img": {
+   "file": "Ganj_Dareh_site.jpg",
+   "author": "Masdf98",
+   "licence": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "chogha-golan",
+  "topic": "archaeology",
+  "title": "Early wheat at Chogha Golan",
+  "title_fa": "گندم کهن در چغاگلان",
+  "text": "At Chogha Golan, near Mehran in Ilam, excavators from Tübingen and Iran (2009–2010) analysed over 100,000 charred plant remains. Domesticated emmer wheat appears around 9,800 years ago, the earliest record of long-term plant management in Iran.",
+  "text_fa": "در چغاگلان نزدیک مهران در ایلام، کاوشگرانی از توبینگن و ایران (۲۰۰۹ تا ۲۰۱۰ م.) بیش از ۱۰۰٬۰۰۰ بازماندهٔ سوختهٔ گیاهی را بررسی کردند. گندم دانه‌دار اهلی (امر) از حدود ۹٬۸۰۰ سال پیش پیدا می‌شود؛ کهن‌ترین نشان کشت درازمدت گیاه در ایران.",
+  "link": "research.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Chogha Golan",
+    "url": "https://en.wikipedia.org/wiki/Chogha_Golan"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "tepe-sialk",
+  "topic": "archaeology",
+  "title": "The first villagers of Sialk",
+  "title_fa": "نخستین روستانشینان سیلک",
+  "text": "A joint study by Iran’s Cultural Heritage Organization, the Louvre and the French Institute in Iran dates the oldest settlement at Tepe Sialk, near Kashan, to about 6000–5500 BCE.",
+  "text_fa": "پژوهشی مشترک از سازمان میراث فرهنگی ایران، موزهٔ لوور و انجمن ایران‌شناسی فرانسه، کهن‌ترین زیستگاه تپه سیلک در نزدیکی کاشان را از حدود ۶۰۰۰ تا ۵۵۰۰ پ.م. می‌داند.",
+  "link": "research.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Tepe Sialk",
+    "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "sokhta-eye",
+  "topic": "archaeology",
+  "title": "A golden artificial eye",
+  "title_fa": "چشم ساختگی زرین",
+  "text": "In 2006 archaeologists at Shahr-i Sokhta found an artificial eyeball in a woman’s burial dated 2900–2800 BCE. Made probably of bitumen paste, it is covered with thin gold, engraved with an iris and sun-like rays.",
+  "text_fa": "در ۲۰۰۶ م. باستان‌شناسان در شهر سوخته چشمی ساختگی در گور زنی از ۲۹۰۰ تا ۲۸۰۰ پ.م. یافتند. این چشم به احتمال از خمیر قیر ساخته شده و با لایه‌ای نازک از زر پوشیده است که عنبیه و پرتوهایی خورشیدوار بر آن کنده شده است.",
+  "link": "research.html",
+  "careful": true,
+  "note": "Wikipedia calls it “the earliest known artificial eyeball”; that superlative is left out because it could not be checked against a second source.",
+  "refs": [
+   {
+    "label": "Wikipedia — Shahr-e Sukhteh",
+    "url": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "sokhta-game",
+  "topic": "archaeology",
+  "title": "A board game from the Burnt City",
+  "title_fa": "بازی تخته‌ای شهر سوخته",
+  "text": "Excavations at Shahr-i Sokhta, a Bronze Age city in Sistan, found a board game with 27 geometric pieces and four dice. The site, inhabited from about 3550 to 2300 BCE, became a World Heritage Site in 2014.",
+  "text_fa": "در کاوش شهر سوخته، شهری از عصر مفرغ در سیستان، یک بازی تخته‌ای با ۲۷ مهرهٔ هندسی و چهار تاس یافت شد. این شهر از حدود ۳۵۵۰ تا ۲۳۰۰ پ.م. زیستگاه بود و در ۲۰۱۴ م. در فهرست میراث جهانی جای گرفت.",
+  "link": "research.html",
+  "careful": true,
+  "note": "Not presented as “the invention of backgammon”: the sources describe an early board game with dice, not a proven ancestor of backgammon.",
+  "refs": [
+   {
+    "label": "Wikipedia — Shahr-e Sukhteh",
+    "url": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "jiroft",
+  "topic": "archaeology",
+  "title": "Jiroft and the Halil River",
+  "title_fa": "جیرفت و هلیل‌رود",
+  "text": "The Jiroft culture of the 3rd millennium BCE is known partly from objects taken by looters before 2001, when Yusef Madjidzadeh’s team began digging near Jiroft. His team dates the city’s height to 2500–2200 BCE.",
+  "text_fa": "فرهنگ جیرفت در هزارهٔ سوم پ.م. تا اندازه‌ای از اشیایی شناخته می‌شود که غارتگران پیش از ۲۰۰۱ م. برده بودند؛ سالی که گروه یوسف مجیدزاده کاوش در نزدیکی جیرفت را آغاز کرد. این گروه شکوفایی شهر را از ۲۵۰۰ تا ۲۲۰۰ پ.م. می‌داند.",
+  "link": "research.html",
+  "careful": true,
+  "note": "Wikipedia notes the culture is a hypothesis partly built on looted objects of uncertain findspot; the dating is attributed to Madjidzadeh’s team.",
+  "refs": [
+   {
+    "label": "Wikipedia — Jiroft culture",
+    "url": "https://en.wikipedia.org/wiki/Jiroft_culture"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "proto-elamite",
+  "topic": "archaeology",
+  "title": "Iran’s undeciphered first script",
+  "title_fa": "نخستین خط ایران که هنوز خوانده نشده",
+  "text": "Proto-Elamite writing, used about 3100–2850 BCE, remains largely undeciphered except for its numbers. Nearly 1,600 tablets are online through the Cuneiform Digital Library Initiative; François Desset’s 2020 proposed decipherment has not won general agreement.",
+  "text_fa": "خط پیش‌ایلامی که حدود ۳۱۰۰ تا ۲۸۵۰ پ.م. به کار می‌رفت، جز نشانه‌های شمار، هنوز بیشتر ناخوانده مانده است. نزدیک به ۱٬۶۰۰ لوح آن در پایگاه CDLI در دسترس است و پیشنهاد خوانش فرانسوا دسه در ۲۰۲۰ م. پذیرش همگانی نیافته است.",
+  "link": "proto-elamite.html",
+  "careful": true,
+  "note": "Wikipedia says Desset’s 2020 proposal was “not met with universal agreement”; it is not presented as a decipherment.",
+  "refs": [
+   {
+    "label": "Wikipedia — Proto-Elamite script",
+    "url": "https://en.wikipedia.org/wiki/Proto-Elamite_script"
+   }
+  ],
+  "img": {
+   "file": "Proto-Elamite_Tablets.jpg",
+   "author": "Seyed Mansour Seyed Sajjadi & Hosein Moradi",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "chogha-zanbil",
+  "topic": "archaeology",
+  "title": "A ziggurat outside Mesopotamia",
+  "title_fa": "زیگوراتی بیرون از میان‌رودان",
+  "text": "Chogha Zanbil in Khuzestan was built by the Elamite king Untash-Napirisha in the 14th or 13th century BCE. It is one of the few ziggurats outside Mesopotamia and was inscribed on the World Heritage List in 1979.",
+  "text_fa": "چغازنبیل در خوزستان را اونتاش‌ناپیریشا، شاه ایلام، در سدهٔ چهاردهم یا سیزدهم پ.م. ساخت. این یکی از معدود زیگورات‌های بیرون از میان‌رودان است و در ۱۹۷۹ م. در فهرست میراث جهانی جای گرفت.",
+  "link": "elamite.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Chogha Zanbil",
+    "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+   }
+  ],
+  "img": {
+   "file": "زیگورات_چغا_زنبیل.jpg",
+   "author": "Mobina ghanbaryan",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "persepolis-archive",
+  "topic": "archaeology",
+  "title": "The tablets of Persepolis",
+  "title_fa": "لوح‌های تخت جمشید",
+  "text": "In March 1933 Ernst Herzfeld’s team found tens of thousands of clay tablets and fragments in the fortification wall of Persepolis. Mostly in Elamite, they record food handling from 509 to 457 BCE; Richard Hallock published 2,087 of them in 1969.",
+  "text_fa": "در مارس ۱۹۳۳ م. گروه ارنست هرتسفلد ده‌ها هزار لوح و پارهٔ گلی را در باروی تخت جمشید یافت. این لوح‌ها بیشتر به زبان ایلامی‌اند و جابه‌جایی خوراک را از ۵۰۹ تا ۴۵۷ پ.م. ثبت کرده‌اند؛ ریچارد هلک ۲٬۰۸۷ لوح را در ۱۹۶۹ م. منتشر کرد.",
+  "link": "elamite.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persepolis Administrative Archives",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "persepolis-workers",
+  "topic": "archaeology",
+  "title": "Rations for the workers of Persepolis",
+  "title_fa": "جیرهٔ کارگران تخت جمشید",
+  "text": "The Persepolis Fortification tablets list as many women as men among workers receiving rations of grain, wine, beer and other goods. New mothers received extra rations, and mothers of boys got twice as much as mothers of girls.",
+  "text_fa": "در لوح‌های باروی تخت جمشید، شمار زنان و مردانی که جیرهٔ غله، می، آبجو و کالاهای دیگر می‌گرفتند برابر است. مادران تازه‌زا جیرهٔ افزوده می‌گرفتند و مادرِ پسر دو برابر مادرِ دختر دریافت می‌کرد.",
+  "link": "elamite.html",
+  "careful": true,
+  "note": "Corrects the popular line “Persepolis was built only by paid free workers, with no slaves”: the archive records rations and silver wages, but one tablet records the purchase of a slave at Persepolis under Darius I.",
+  "refs": [
+   {
+    "label": "Wikipedia — Persepolis Administrative Archives",
+    "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "royal-road",
+  "topic": "empire",
+  "title": "Nine days from Susa to Sardis",
+  "title_fa": "نُه روز از شوش تا سارد",
+  "text": "The Achaemenid Royal Road ran about 2,699 km from Susa to Sardis, with 111 posting stations keeping fresh horses. Mounted couriers were meant to cover it in nine days; on foot the journey took ninety.",
+  "text_fa": "راه شاهی هخامنشی حدود ۲٬۶۹۹ کیلومتر از شوش تا سارد کشیده می‌شد و ۱۱۱ ایستگاه با اسب‌های تازه‌نفس داشت. پیک‌های سواره باید آن را در نُه روز می‌پیمودند؛ پیاده نود روز راه بود.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Royal Road",
+    "url": "https://en.wikipedia.org/wiki/Royal_Road"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "herodotus-couriers",
+  "topic": "empire",
+  "title": "Persian couriers on a New York post office",
+  "title_fa": "پیک‌های ایرانی بر سردر اداره‌ای در نیویورک",
+  "text": "Herodotus praised the Persian royal couriers: “Neither snow nor rain nor heat nor gloom of night stays these couriers…”. The line is carved on New York’s James Farley Post Office, though the US Postal Service has no official motto.",
+  "text_fa": "هرودوت پیک‌های شاهی ایران را چنین ستود: «نه برف، نه باران، نه گرما و نه تاریکی شب، این پیک‌ها را از رساندن پیام بازنمی‌دارد». این جمله بر ساختمان پست جیمز فارلی در نیویورک کنده شده است، هرچند پست آمریکا شعار رسمی ندارد.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Corrects the common claim that this is “the official motto of the US Postal Service”: Wikipedia says the USPS has no official motto.",
+  "refs": [
+   {
+    "label": "Wikipedia — Royal Road",
+    "url": "https://en.wikipedia.org/wiki/Royal_Road"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "darius-canal",
+  "topic": "empire",
+  "title": "Darius and the Suez canal",
+  "title_fa": "داریوش و آبراههٔ سوئز",
+  "text": "Darius I set up granite stelae in Egypt saying: “I ordered to dig this canal from the river called Nile… to the sea that begins in Persia.” The canal was probably begun earlier by the pharaoh Necho II and re-dug or completed under Darius.",
+  "text_fa": "داریوش یکم در مصر سنگ‌نبشته‌هایی از سنگ خارا برپا کرد که می‌گوید: «فرمان دادم این آبراهه را از رودی که نیل نام دارد… تا دریایی که از پارس آغاز می‌شود بکنند.» این آبراهه احتمالاً پیش‌تر به دست نخائوی دوم، فرعون مصر، آغاز شده و در زمان داریوش دوباره کنده یا کامل شد.",
+  "link": "old-persian.html",
+  "careful": true,
+  "note": "Corrects “Darius built the first Suez Canal”: Wikipedia says the Nile–Red Sea canal was probably begun by Necho II, and ancient authors disagree on whether Darius completed it.",
+  "refs": [
+   {
+    "label": "Wikipedia — Darius the Great's Suez Inscriptions",
+    "url": "https://en.wikipedia.org/wiki/Darius_the_Great%27s_Suez_Inscriptions"
+   },
+   {
+    "label": "Wikipedia — Canal of the Pharaohs",
+    "url": "https://en.wikipedia.org/wiki/Canal_of_the_Pharaohs"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "cyrus-cylinder",
+  "topic": "empire",
+  "title": "What the Cyrus Cylinder is",
+  "title_fa": "استوانهٔ کوروش چیست",
+  "text": "The Cyrus Cylinder is a clay foundation deposit in Akkadian cuneiform, made after Cyrus took Babylon in 539 BCE. It presents Cyrus as chosen by the god Marduk and tells of returning displaced people and restoring temples. It was found at Babylon in 1879.",
+  "text_fa": "استوانهٔ کوروش استوانه‌ای گلی با نوشته‌ای به خط میخی اکدی است که پس از گشودن بابل به دست کوروش در ۵۳۹ پ.م. ساخته و در پی ساختمانی نهاده شد. در آن، کوروش برگزیدهٔ مردوک، خدای بابل، خوانده شده و از بازگرداندن مردمان جابه‌جاشده و بازسازی پرستشگاه‌ها سخن رفته است. این استوانه در ۱۸۷۹ م. در بابل یافت شد.",
+  "link": "old-persian.html",
+  "careful": true,
+  "note": "Corrects “the first charter of human rights”: Wikipedia says this reading was promoted by Mohammad Reza Shah in the late 1960s and most historians call it anachronistic; the text follows a conventional Mesopotamian form.",
+  "refs": [
+   {
+    "label": "Wikipedia — Cyrus Cylinder",
+    "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+   }
+  ],
+  "img": {
+   "file": "Cyrus_Cylinder_front.jpg",
+   "author": "Prioryman",
+   "licence": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "achaemenid-extent",
+  "topic": "empire",
+  "title": "An empire of 5.5 million km²",
+  "title_fa": "شاهنشاهی ۵٫۵ میلیون کیلومترمربعی",
+  "text": "At its height the Achaemenid Empire covered roughly 5.5 million square kilometres, making it the largest empire of its time.",
+  "text_fa": "شاهنشاهی هخامنشی در اوج گسترش خود حدود ۵٫۵ میلیون کیلومتر مربع پهنا داشت و بزرگ‌ترین شاهنشاهی روزگار خود بود.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Achaemenid Empire",
+    "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "behistun",
+  "topic": "empire",
+  "title": "The cliff that unlocked cuneiform",
+  "title_fa": "صخره‌ای که کلید خط میخی شد",
+  "text": "Darius I’s Behistun inscription, about 15 m high and 25 m wide, is cut 100 m up a cliff in Kermanshah province. Its versions in Old Persian, Elamite and Babylonian made it key to deciphering cuneiform; Henry Rawlinson began copying it in 1835.",
+  "text_fa": "سنگ‌نبشتهٔ داریوش یکم در بیستون، با حدود ۱۵ متر بلندی و ۲۵ متر پهنا، در ۱۰۰ متری بالای صخره‌ای در استان کرمانشاه کنده شده است. سه زبانهٔ پارسی باستان، ایلامی و بابلی آن، کلید خواندن خط میخی شد؛ هنری راولینسون از ۱۸۳۵ م. رونویسی آن را آغاز کرد.",
+  "link": "old-persian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Behistun Inscription",
+    "url": "https://en.wikipedia.org/wiki/Behistun_Inscription"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "pasargadae",
+  "topic": "empire",
+  "title": "Cyrus’s capital and the first chahar bagh",
+  "title_fa": "پایتخت کوروش و نخستین چهارباغ",
+  "text": "Pasargadae, founded by Cyrus the Great in the 6th century BCE about 90 km northeast of Shiraz, was the first Achaemenid capital. Its gardens are the earliest known example of the Persian chahar bagh, or fourfold garden. It became a World Heritage Site in 2004.",
+  "text_fa": "پاسارگاد، که کوروش بزرگ در سدهٔ ششم پ.م. در حدود ۹۰ کیلومتری شمال‌خاوری شیراز بنیاد نهاد، نخستین پایتخت هخامنشیان بود. باغ‌های آن کهن‌ترین نمونهٔ شناخته‌شدهٔ چهارباغ ایرانی است. پاسارگاد در ۲۰۰۴ م. در فهرست میراث جهانی جای گرفت.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Pasargadae",
+    "url": "https://en.wikipedia.org/wiki/Pasargadae"
+   },
+   {
+    "label": "Wikipedia — Persian gardens",
+    "url": "https://en.wikipedia.org/wiki/Persian_gardens"
+   }
+  ],
+  "img": {
+   "file": "Pasargad_Tomb_Cyrus3.jpg",
+   "author": "Bernd81",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "persepolis-fire",
+  "topic": "empire",
+  "title": "Why Persepolis burned",
+  "title_fa": "چرا تخت جمشید سوخت",
+  "text": "Alexander’s army took Persepolis in 330 BCE, and soon after its wooden parts were destroyed by fire. Ancient writers give different reasons: deliberate revenge for the Persian burning of Athens, or a drunken feast urged on by the courtesan Thaïs.",
+  "text_fa": "سپاه اسکندر در ۳۳۰ پ.م. تخت جمشید را گرفت و اندکی پس از آن بخش‌های چوبی آن در آتش نابود شد. نویسندگان کهن انگیزه‌های گوناگونی آورده‌اند: کین‌خواهی آگاهانه برای سوزاندن آتن به دست ایرانیان، یا جشنی مستانه به تشویق تائیس.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "The cause of the fire is debated; both ancient explanations are given as accounts, not as fact.",
+  "refs": [
+   {
+    "label": "Wikipedia — Persepolis",
+    "url": "https://en.wikipedia.org/wiki/Persepolis"
+   }
+  ],
+  "img": {
+   "file": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+   "author": "Laurens R. Krol",
+   "licence": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "parthian-shot",
+  "topic": "empire",
+  "title": "The Parthian shot at Carrhae",
+  "title_fa": "تیر پارتی در حران",
+  "text": "The “Parthian shot” was a mounted archer’s trick: riding away at full gallop, real or feigned, then turning to shoot at pursuers. The Parthians used it to defeat the Roman general Crassus at Carrhae in 53 BCE.",
+  "text_fa": "«تیر پارتی» شگرد سواران کماندار بود: گریز راستین یا وانمودی با تاخت، و سپس چرخیدن روی اسب و تیر انداختن به دنبال‌کنندگان. پارت‌ها با آن در ۵۳ پ.م. کراسوس، سردار رومی، را در نبرد حران شکست دادند.",
+  "link": "parthian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Parthian shot",
+    "url": "https://en.wikipedia.org/wiki/Parthian_shot"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "parthian-silk-road",
+  "topic": "empire",
+  "title": "Parthia between Rome and Han China",
+  "title_fa": "پارت میان روم و چین",
+  "text": "The Parthian (Arsacid) Empire ruled from 247 BCE to 224 CE. Sitting on the Silk Road between Rome and Han China, it became a centre of trade; Chinese histories are among the sources for its story.",
+  "text_fa": "شاهنشاهی اشکانی از ۲۴۷ پ.م. تا ۲۲۴ م. فرمان راند. این شاهنشاهی بر راه ابریشم، میان روم و چینِ دودمان هان، جای داشت و کانون بازرگانی شد؛ تاریخ‌نامه‌های چینی هم از سرچشمه‌های شناخت آن‌اند.",
+  "link": "parthian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Parthian Empire",
+    "url": "https://en.wikipedia.org/wiki/Parthian_Empire"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "shapur-valerian",
+  "topic": "empire",
+  "title": "A Roman emperor taken prisoner",
+  "title_fa": "امپراتوری رومی در بند",
+  "text": "In 260 CE the Roman emperor Valerian was defeated near Edessa and captured by the Sasanian king Shapur I, remaining his prisoner for life. A rock relief at Naqsh-e Rostam shows Shapur on horseback with Valerian.",
+  "text_fa": "در ۲۶۰ م. والرین، امپراتور روم، نزدیک ادسا شکست خورد و به دست شاپور یکم ساسانی گرفتار شد و تا پایان زندگی در بند او ماند. نگاره‌ای سنگی در نقش رستم شاپور را سوار بر اسب همراه والرین نشان می‌دهد.",
+  "link": "middle-persian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Sasanian Empire",
+    "url": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+   },
+   {
+    "label": "Wikipedia — Naqsh-e Rostam",
+    "url": "https://en.wikipedia.org/wiki/Naqsh-e_Rostam"
+   }
+  ],
+  "img": {
+   "file": "Naqsh-e_Rustam_necropolis_in_Iran.jpg",
+   "author": "Maasaak",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "eranshahr",
+  "topic": "language",
+  "title": "“Empire of the Iranians”",
+  "title_fa": "«ایرانشهر»",
+  "text": "The Sasanians officially called their state Ērānšahr, “Empire of the Iranians”. The term is first attested in Shapur I’s trilingual inscription, where the king calls himself “lord of the Empire of the Iranians”.",
+  "text_fa": "ساسانیان کشور خود را به‌طور رسمی «ایرانشهر» می‌نامیدند. این نام نخستین بار در سنگ‌نبشتهٔ سه‌زبانهٔ شاپور یکم دیده می‌شود که در آن شاه خود را «خداوند ایرانشهر» می‌خواند.",
+  "link": "middle-persian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Sasanian Empire",
+    "url": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "chess-chatrang",
+  "topic": "empire",
+  "title": "Chess came from India",
+  "title_fa": "شطرنج از هند آمد",
+  "text": "Chess was not invented in Iran: the Sasanian Persians took over the Indian game chaturanga, which they called chatrang in Middle Persian. The Persian words shah and shah mat (“the king is dead”) gave English “chess” and “checkmate” via other languages.",
+  "text_fa": "شطرنج در ایران ساخته نشد: ایرانیان ساسانی بازی هندی «چتورنگ» را گرفتند و آن را به پارسی میانه «چترنگ» نامیدند. واژه‌های «شاه» و «شاه‌مات» از راه زبان‌های دیگر در انگلیسی «chess» و «checkmate» شدند.",
+  "link": "etymology.html",
+  "careful": true,
+  "note": "Corrects “Iranians invented chess”. The Sasanian article also says Persians introduced backgammon to India in exchange; that claim is left out because the origin of backgammon is debated.",
+  "refs": [
+   {
+    "label": "Wikipedia — Sasanian Empire",
+    "url": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+   },
+   {
+    "label": "Wikipedia — English words of Persian origin",
+    "url": "https://en.wikipedia.org/wiki/English_words_of_Persian_origin"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "old-persian-script",
+  "topic": "language",
+  "title": "A script made for Darius",
+  "title_fa": "خطی که برای داریوش ساخته شد",
+  "text": "When Darius I began his reign in 521 BCE, the Persians had no writing system of their own. He ordered one made: Old Persian cuneiform, with about 34 characters and word dividers, far simpler than Elamite (about 200 signs) or Babylonian (about 600).",
+  "text_fa": "هنگامی که داریوش یکم در ۵۲۱ پ.م. به پادشاهی رسید، پارسیان خط ویژهٔ خود را نداشتند. او فرمان داد خطی ساخته شود: خط میخی پارسی باستان با حدود ۳۴ نشانه و جداکنندهٔ واژه‌ها، بسیار ساده‌تر از ایلامی (حدود ۲۰۰ نشانه) و بابلی (حدود ۶۰۰ نشانه).",
+  "link": "old-persian.html",
+  "careful": true,
+  "note": "Old Persian texts in the names of Cyrus and earlier kings exist, but Wikipedia says they are generally agreed to be later inscriptions; the sign count varies by how signs are counted.",
+  "refs": [
+   {
+    "label": "Wikipedia — Old Persian cuneiform",
+    "url": "https://en.wikipedia.org/wiki/Old_Persian_cuneiform"
+   }
+  ],
+  "img": {
+   "file": "Tomb_of_Darius_I_DNa_inscription_part_II.jpg",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "old-persian-decipherment",
+  "topic": "language",
+  "title": "Guessing the word for “king”",
+  "title_fa": "حدس زدن واژهٔ «شاه»",
+  "text": "Decipherment of Old Persian began with copies of Persepolis inscriptions published by Jean Chardin in 1711. In 1802 Friedrich Münter guessed the often-repeated word for “king”, and Georg Grotefend went on to identify royal names.",
+  "text_fa": "رمزگشایی پارسی باستان با رونوشت‌هایی از سنگ‌نبشته‌های تخت جمشید آغاز شد که ژان شاردن در ۱۷۱۱ م. منتشر کرد. در ۱۸۰۲ م. فریدریش مونتر واژهٔ پرتکرار «شاه» را درست حدس زد و گئورگ گروتفند نام شاهان را بازشناخت.",
+  "link": "old-persian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Old Persian cuneiform",
+    "url": "https://en.wikipedia.org/wiki/Old_Persian_cuneiform"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "avestan-alphabet",
+  "topic": "language",
+  "title": "An alphabet with every vowel",
+  "title_fa": "الفبایی با همهٔ واکه‌ها",
+  "text": "The Avestan alphabet, din dabireh, was developed in the Sasanian era (224–651 CE) to write the Avesta. Built on the Pahlavi script, it was a full alphabet with letters for vowels, unlike the scripts it came from.",
+  "text_fa": "الفبای اوستایی، «دین دبیره»، در روزگار ساسانی (۲۲۴ تا ۶۵۱ م.) برای نوشتن اوستا ساخته شد. این الفبا بر پایهٔ خط پهلوی بود، اما برخلاف خط‌های سرچشمهٔ خود، الفبایی کامل با نشانه‌هایی برای واکه‌ها بود.",
+  "link": "avestan.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Avestan alphabet",
+    "url": "https://en.wikipedia.org/wiki/Avestan_alphabet"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "persian-continuity",
+  "topic": "language",
+  "title": "Old, Middle and New Persian",
+  "title_fa": "پارسی باستان، میانه و نو",
+  "text": "Today’s Persian continues Middle Persian, the official language of the Sasanians, which in turn continues Old Persian, written in cuneiform from the 6th to the 4th century BCE. The language changed greatly across these stages.",
+  "text_fa": "پارسی امروز دنبالهٔ پارسی میانه، زبان رسمی ساسانیان، است و پارسی میانه نیز دنبالهٔ پارسی باستان که از سدهٔ ششم تا چهارم پ.م. به خط میخی نوشته می‌شد. زبان در گذر این سه دوره بسیار دگرگون شده است.",
+  "link": "language-tree.html",
+  "careful": true,
+  "note": "Corrects “Persian is 3,000 years old and unchanged”: the sources describe a line of descent (Old → Middle → New Persian) with large changes, not one unchanged language.",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian language",
+    "url": "https://en.wikipedia.org/wiki/Persian_language"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "persian-lingua-franca",
+  "topic": "language",
+  "title": "Persian from Anatolia to India",
+  "title_fa": "پارسی از آناتولی تا هند",
+  "text": "Persian served as a language of government even for non-native rulers: the Ottomans in Anatolia, the Delhi Sultanate and the Mughals in India. It was the Mughals’ sole official language; from 1843 English and Hindustani gradually replaced it in India.",
+  "text_fa": "پارسی حتی برای فرمانروایانی که زبان مادری‌شان نبود زبان دیوانی بود: عثمانیان در آناتولی، سلطان‌نشین دهلی و گورکانیان در هند. پارسی تنها زبان رسمی گورکانیان بود و از ۱۸۴۳ م. انگلیسی و هندوستانی کم‌کم جای آن را در هند گرفتند.",
+  "link": "languages.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian language",
+    "url": "https://en.wikipedia.org/wiki/Persian_language"
+   },
+   {
+    "label": "Wikipedia — Persianate society",
+    "url": "https://en.wikipedia.org/wiki/Persianate_society"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "english-persian-words",
+  "topic": "language",
+  "title": "Persian words in English",
+  "title_fa": "واژه‌های پارسی در انگلیسی",
+  "text": "Several everyday English words go back to Persian: bazaar (bāzār), caravan (kārvān), shawl (shāl), taffeta (tāfte, “woven”) and khaki, from khāk, “soil”, which came through Hindustani.",
+  "text_fa": "چند واژهٔ روزمرهٔ انگلیسی از پارسی آمده‌اند: bazaar از «بازار»، caravan از «کاروان»، shawl از «شال»، taffeta از «تافته» و khaki از «خاک» که از راه هندوستانی رسید.",
+  "link": "etymology.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — English words of Persian origin",
+    "url": "https://en.wikipedia.org/wiki/English_words_of_Persian_origin"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "paradise-word",
+  "topic": "language",
+  "title": "“Paradise” was a walled garden",
+  "title_fa": "«پردیس» باغی دیوارکشیده بود",
+  "text": "English “paradise” goes back, through Greek parádeisos, to an Iranian word for a walled enclosure: Avestan pairi-daēza, Old Persian *paridaida-, “walled-around”. The word was also borrowed into Elamite and Akkadian.",
+  "text_fa": "واژهٔ انگلیسی «paradise» از راه یونانی «پارادئیسوس» به واژه‌ای ایرانی برای جای دیوارکشیده می‌رسد: اوستایی «پئیری‌دئزه» و پارسی باستان «پَریدَیدَ»، به معنای «پیرامون دیوارکشیده». این واژه به ایلامی و اکدی هم راه یافت.",
+  "link": "etymology.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian gardens",
+    "url": "https://en.wikipedia.org/wiki/Persian_gardens"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "dari-court",
+  "topic": "language",
+  "title": "Dari, the language of the court",
+  "title_fa": "دری، زبان دربار",
+  "text": "The name Dari, meaning “of the court”, first referred to the Persian spoken at the Sasanian court in Ctesiphon. That variety spread northeast and gradually replaced Parthian; in Afghanistan Persian has officially been called Dari since 1964.",
+  "text_fa": "نام «دری» به معنای «درباری» نخست به پارسیِ رایج در دربار ساسانی در تیسفون گفته می‌شد. این گونه به شمال‌خاوری گسترش یافت و کم‌کم جای پارتی را گرفت؛ در افغانستان از ۱۹۶۴ م. نام رسمی پارسی «دری» است.",
+  "link": "languages.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian language",
+    "url": "https://en.wikipedia.org/wiki/Persian_language"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "academy-1935",
+  "topic": "language",
+  "title": "The first Persian academy",
+  "title_fa": "نخستین فرهنگستان",
+  "text": "Iran’s first academy for the Persian language was founded on 20 May 1935. In the 1930s and 1940s it led campaigns to replace many Arabic, Russian, French and Greek loanwords with Persian ones.",
+  "text_fa": "نخستین فرهنگستان زبان پارسی در ایران در ۲۰ مه ۱۹۳۵ م. بنیاد نهاده شد. این فرهنگستان در دهه‌های ۱۹۳۰ و ۱۹۴۰ م. برای جایگزینی بسیاری از واژه‌های وام‌گرفته از عربی، روسی، فرانسوی و یونانی با واژه‌های پارسی کوشید.",
+  "link": "glossary.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian language",
+    "url": "https://en.wikipedia.org/wiki/Persian_language"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "kalila-dimna",
+  "topic": "literature",
+  "title": "A book that came from India",
+  "title_fa": "کتابی که از هند آمد",
+  "text": "Kalila and Dimna comes from the Indian Panchatantra. Around 570 the physician Borzuya translated it into Middle Persian for Khosrow I, adding tales from other Indian sources; the Persian Ibn al-Muqaffa made the widely known Arabic version around 750.",
+  "text_fa": "«کلیله و دمنه» از «پنچه‌تنتره» هندی سرچشمه می‌گیرد. حدود ۵۷۰ م. برزویهٔ پزشک آن را برای خسرو یکم (انوشیروان) به پارسی میانه برگرداند و داستان‌هایی از دیگر سرچشمه‌های هندی بر آن افزود؛ ابن مقفع ایرانی حدود ۷۵۰ م. گونهٔ عربی پرآوازهٔ آن را ساخت.",
+  "link": "middle-persian.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Kalila and Dimna",
+    "url": "https://en.wikipedia.org/wiki/Kalila_and_Dimna"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "shahnameh-length",
+  "topic": "literature",
+  "title": "Fifty thousand couplets",
+  "title_fa": "پنجاه هزار بیت",
+  "text": "Ferdowsi began the Shahnameh in 977 and completed it on 8 March 1010. With some 50,000 couplets, depending on the manuscript, it is more than three times as long as Homer’s Iliad and among the longest epic poems by a single author.",
+  "text_fa": "فردوسی سرودن شاهنامه را در ۹۷۷ م. آغاز کرد و در ۸ مارس ۱۰۱۰ م. به پایان رساند. شاهنامه، بسته به دست‌نویس، حدود ۵۰٬۰۰۰ بیت دارد؛ بیش از سه برابر «ایلیاد» هومر و از بلندترین حماسه‌هایی که یک سراینده سروده است.",
+  "link": "readers.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Shahnameh",
+    "url": "https://en.wikipedia.org/wiki/Shahnameh"
+   }
+  ],
+  "img": {
+   "file": "The_Court_of_Gayumars_(Cropped).jpg",
+   "author": "Attributed to Sultan Muhammad",
+   "licence": "Public domain"
+  }
+ },
+ {
+  "id": "shahnameh-arabic",
+  "topic": "literature",
+  "title": "Arabic words in the Shahnameh",
+  "title_fa": "واژه‌های عربی در شاهنامه",
+  "text": "Ferdowsi is often said to have used no Arabic words. A study by Mohammad Moinfar counts about 700 words of Arabic origin in the Shahnameh,, around 9% of its vocabulary.",
+  "text_fa": "بسیار گفته می‌شود که فردوسی هیچ واژهٔ عربی به کار نبرده است. پژوهش محمد معین‌فر حدود ۷۰۰ واژهٔ عربی‌تبار، نزدیک به ۹ درصد واژگان شاهنامه، را در آن برمی‌شمارد.",
+  "link": "readers.html",
+  "careful": true,
+  "note": "Corrects “the Shahnameh has no Arabic words”: Wikipedia cites Moinfar’s count of about 700 Arabic-origin words (about 9%). Wikipedia also reports the older view that he purposely avoided Arabic vocabulary.",
+  "refs": [
+   {
+    "label": "Wikipedia — Shahnameh",
+    "url": "https://en.wikipedia.org/wiki/Shahnameh"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "rumi",
+  "topic": "literature",
+  "title": "Rumi, from Balkh to Konya",
+  "title_fa": "مولوی، از بلخ تا قونیه",
+  "text": "Jalal al-Din Muhammad Balkhi, known as Rumi, was born on 30 September 1207 to a family from Balkh and died in Konya on 17 December 1273. His best-known work is the Masnavi. Coleman Barks’s English versions of his poems have sold over half a million copies.",
+  "text_fa": "جلال‌الدین محمد بلخی، مولوی، در ۳۰ سپتامبر ۱۲۰۷ م. در خانواده‌ای از بلخ زاده شد و در ۱۷ دسامبر ۱۲۷۳ م. در قونیه درگذشت. پرآوازه‌ترین اثر او «مثنوی» است. برگردان‌های انگلیسی کلمن بارکس از سروده‌های او بیش از نیم میلیون نسخه فروش داشته است.",
+  "link": "readers.html",
+  "careful": true,
+  "note": "His birthplace is debated: Wikipedia notes the family was based in Vakhsh (in today’s Tajikistan) when he was born; the text says “to a family from Balkh”. Barks’s versions are interpretations rather than close translations.",
+  "refs": [
+   {
+    "label": "Wikipedia — Rumi",
+    "url": "https://en.wikipedia.org/wiki/Rumi"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "hafez-fal",
+  "topic": "literature",
+  "title": "Asking Hafez for an omen",
+  "title_fa": "فال حافظ",
+  "text": "Many Iranians use the Divan of Hafez of Shiraz (1325–1390) for divination, the fal-e Hafez. His pen name means one who has memorised the Quran, which he is said to have done as a child.",
+  "text_fa": "بسیاری از ایرانیان با دیوان حافظ شیرازی (۱۳۲۵ تا ۱۳۹۰ م.) فال می‌گیرند. تخلص او به معنای کسی است که قرآن را از بر دارد؛ گفته می‌شود او در کودکی چنین کرد.",
+  "link": "readers.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Hafez",
+    "url": "https://en.wikipedia.org/wiki/Hafez"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "saadi-bani-adam",
+  "topic": "literature",
+  "title": "Saadi’s verses at the United Nations",
+  "title_fa": "سروده‌های سعدی در سازمان ملل",
+  "text": "Saadi’s lines “Bani Adam” (“The children of Adam are members of one body”) from the Gulistan are woven into a carpet installed in the United Nations building in New York in 2005. They also appear on Iran’s 500-rial coin.",
+  "text_fa": "بیت‌های «بنی‌آدم اعضای یک پیکرند» از گلستان سعدی بر فرشی بافته شده که در ۲۰۰۵ م. در ساختمان سازمان ملل در نیویورک نصب شد. همین بیت‌ها بر سکهٔ ۵۰۰ ریالی ایران هم آمده است.",
+  "link": "readers.html",
+  "careful": true,
+  "note": "Corrects the popular claim that the poem is “inscribed on the entrance of the UN”: the source says it is on a carpet installed in the UN building in 2005.",
+  "refs": [
+   {
+    "label": "Wikipedia — Saadi Shirazi",
+    "url": "https://en.wikipedia.org/wiki/Saadi_Shirazi"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "sadi-carnot",
+  "topic": "literature",
+  "title": "A physicist named after Saadi",
+  "title_fa": "فیزیک‌دانی که نامش را از سعدی گرفت",
+  "text": "The French physicist Nicolas Léonard Sadi Carnot, a founder of thermodynamics, owed his third given name to Saadi: his father Lazare Carnot chose it out of admiration for the Persian poet.",
+  "text_fa": "نام سوم نیکلا لئونار سادی کارنو، فیزیک‌دان فرانسوی، از سعدی گرفته شده است: پدرش لازار کارنو از روی دلبستگی به سعدی و سروده‌هایش این نام را برگزید.",
+  "link": "readers.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Saadi Shirazi",
+    "url": "https://en.wikipedia.org/wiki/Saadi_Shirazi"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "khayyam-rubaiyat",
+  "topic": "literature",
+  "title": "Did Khayyam write the Rubaiyat?",
+  "title_fa": "آیا رباعیات از خیام است؟",
+  "text": "Edward FitzGerald’s 1859 Rubaiyat made Khayyam famous in English. Yet the scholar E. G. Browne wrote that, save in a few cases, it is hardly possible to assert positively that Khayyam wrote any of the quatrains ascribed to him.",
+  "text_fa": "رباعیات ادوارد فیتزجرالد در ۱۸۵۹ م. خیام را در جهان انگلیسی‌زبان پرآوازه کرد. با این همه، ادوارد براون نوشت که جز در چند مورد، به‌سختی می‌توان با اطمینان گفت که خیام هیچ‌یک از رباعی‌هایی را که به او نسبت داده‌اند سروده است.",
+  "link": "readers.html",
+  "careful": true,
+  "note": "Corrects the assumption that all “Khayyam” quatrains are his; authorship is uncertain and some scholars think the whole tradition may be pseudepigraphic.",
+  "refs": [
+   {
+    "label": "Wikipedia — Omar Khayyam",
+    "url": "https://en.wikipedia.org/wiki/Omar_Khayyam"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "pazyryk-carpet",
+  "topic": "art",
+  "title": "The oldest surviving pile carpet",
+  "title_fa": "کهن‌ترین فرش پرزدار بازمانده",
+  "text": "The Pazyryk carpet, radiocarbon-dated to the 5th century BCE, was found frozen in ice in a Scythian grave in Siberia’s Altai Mountains in 1949. It is probably the oldest surviving pile carpet and is kept in the Hermitage Museum.",
+  "text_fa": "فرش پازیریک که با کربن پرتوزا به سدهٔ پنجم پ.م. تاریخ‌گذاری شده، در ۱۹۴۹ م. یخ‌زده در گور یک سکایی در کوه‌های آلتای سیبری یافت شد. این فرش به احتمال کهن‌ترین فرش پرزدار بازمانده است و در موزهٔ ارمیتاژ نگه‌داری می‌شود.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Corrects “the oldest Persian carpet”: where it was woven is debated. Wikipedia cites views that it is Armenian work and that it is an imported Persian work; its design has been compared with Persepolis reliefs. No origin is stated.",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian carpet",
+    "url": "https://en.wikipedia.org/wiki/Persian_carpet"
+   },
+   {
+    "label": "Wikipedia — Pazyryk burials",
+    "url": "https://en.wikipedia.org/wiki/Pazyryk_burials"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "kashan-carpets",
+  "topic": "art",
+  "title": "The carpet weavers of Kashan",
+  "title_fa": "فرش‌بافان کاشان",
+  "text": "UNESCO’s 2010 listing of Kashan carpet weaving says almost one in three residents work in carpet-making, over two-thirds of them women. Colours come from natural dyes such as madder root, walnut skin, pomegranate skin and vine leaves.",
+  "text_fa": "یونسکو در ثبت مهارت فرش‌بافی کاشان در ۲۰۱۰ م. می‌گوید نزدیک به یک‌سوم مردم کاشان در کار فرش‌اند و بیش از دوسوم فرش‌بافان زن‌اند. رنگ‌ها از رنگینه‌های گیاهی مانند ریشهٔ روناس، پوست گردو، پوست انار و برگ مو به دست می‌آید.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Traditional skills of carpet weaving in Kashan",
+    "url": "https://ich.unesco.org/en/RL/traditional-skills-of-carpet-weaving-in-kashan-00383"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "radif",
+  "topic": "art",
+  "title": "The radif of Persian music",
+  "title_fa": "ردیف موسیقی ایرانی",
+  "text": "The radif, the traditional repertoire of Iranian classical music, arranges more than 250 melodic units called gushe into cycles. Learning it takes at least a decade, passed from master to student by ear. UNESCO listed it in 2009.",
+  "text_fa": "ردیف، گنجینهٔ سنتی موسیقی کلاسیک ایرانی، بیش از ۲۵۰ واحد آوازی به نام «گوشه» را در چرخه‌هایی کنار هم می‌نهد. آموختن آن دست‌کم ده سال زمان می‌برد و سینه‌به‌سینه از استاد به شاگرد می‌رسد. یونسکو آن را در ۲۰۰۹ م. ثبت کرد.",
+  "link": "listen.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Radif of Iranian music",
+    "url": "https://ich.unesco.org/en/RL/radif-of-iranian-music-00279"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "naqqali",
+  "topic": "art",
+  "title": "Naqqali storytellers",
+  "title_fa": "نقالی",
+  "text": "Naqqali, dramatic storytelling in verse or prose, sometimes with painted scrolls and music, was placed on UNESCO’s list of heritage in need of urgent safeguarding in 2011. Naqqals were long guardians of folk tales and epics.",
+  "text_fa": "نقالی، داستان‌گویی نمایشی به نظم یا نثر که گاه با پرده‌های نگارین و موسیقی همراه است، در ۲۰۱۱ م. در فهرست میراث ناملموس نیازمند پاسداری فوری یونسکو جای گرفت. نقالان دیرزمانی نگهبانان افسانه‌ها و حماسه‌های مردمی بودند.",
+  "link": "readers.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Naqqāli, Iranian dramatic story-telling",
+    "url": "https://ich.unesco.org/en/USL/naqqli-iranian-dramatic-story-telling-00535"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "zoorkhaneh",
+  "topic": "art",
+  "title": "The rituals of the zurkhaneh",
+  "title_fa": "آیین‌های زورخانه",
+  "text": "Pahlevani is a ritual sport performed by ten to twenty men in a zurkhaneh, a domed building with an octagonal sunken pit. A master, the morshed, recites epic and mystic poems and beats time on a goblet drum. UNESCO listed it in 2010.",
+  "text_fa": "پهلوانی آیینی ورزشی است که ده تا بیست مرد در زورخانه، ساختمانی گنبددار با گودی هشت‌گوش، انجام می‌دهند. مرشد سروده‌های حماسی و عرفانی می‌خواند و با ضرب ضرباهنگ را نگه می‌دارد. یونسکو آن را در ۲۰۱۰ م. ثبت کرد.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Pahlevani and Zoorkhanei rituals",
+    "url": "https://ich.unesco.org/en/RL/pahlevani-and-zoorkhanei-rituals-00378"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "lenj-boats",
+  "topic": "heritage",
+  "title": "Lenj boats of the Persian Gulf",
+  "title_fa": "لنج‌های خلیج پارس",
+  "text": "Hand-built wooden lenj boats of the Persian Gulf’s northern coast were used for trade, fishing and pearl diving. Their navigators found position by the sun, moon and stars and named each wind. UNESCO listed the skills for urgent safeguarding in 2011.",
+  "text_fa": "لنج‌های چوبی دست‌ساز کرانهٔ شمالی خلیج پارس برای بازرگانی، ماهیگیری و صید مروارید به کار می‌رفتند. ناخدایان جای کشتی را از روی خورشید، ماه و ستارگان می‌یافتند و برای هر باد نامی داشتند. یونسکو این مهارت‌ها را در ۲۰۱۱ م. در فهرست نیازمند پاسداری فوری نهاد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Traditional skills of building and sailing Iranian Lenj boats",
+    "url": "https://ich.unesco.org/en/USL/traditional-skills-of-building-and-sailing-iranian-lenj-boats-in-the-persian-gulf-00534"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "persian-garden",
+  "topic": "heritage",
+  "title": "Nine Persian gardens",
+  "title_fa": "نُه باغ ایرانی",
+  "text": "Since 2011 nine historic gardens in Iran have been inscribed together on the World Heritage List as “The Persian Garden”, among them Pasargadae, Eram in Shiraz, Chehel Sotun in Isfahan, Fin in Kashan and Shahzadeh in Mahan.",
+  "text_fa": "از ۲۰۱۱ م. نُه باغ تاریخی ایران با هم با نام «باغ ایرانی» در فهرست میراث جهانی جای گرفته‌اند؛ از جمله پاسارگاد، باغ ارم شیراز، چهلستون اصفهان، باغ فین کاشان و باغ شاهزادهٔ ماهان.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian gardens",
+    "url": "https://en.wikipedia.org/wiki/Persian_gardens"
+   },
+   {
+    "label": "Wikipedia — List of World Heritage Sites in Iran",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+   }
+  ],
+  "img": {
+   "file": "Botanical_Garden,_Shiraz.jpg",
+   "author": "Ali Naderi",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "caravanserai",
+  "topic": "heritage",
+  "title": "54 caravanserais",
+  "title_fa": "پنجاه‌وچهار کاروانسرا",
+  "text": "In 2023 “The Persian Caravanserai” joined the World Heritage List: 54 roadside inns that offered travellers, pilgrims and caravans food, water and shelter. They are a small fraction of the many built along Iran’s historic roads.",
+  "text_fa": "در ۲۰۲۳ م. «کاروانسرای ایرانی» در فهرست میراث جهانی جای گرفت: ۵۴ کاروانسرا که به رهگذران، زائران و کاروان‌ها خوراک، آب و پناه می‌دادند. این‌ها تنها بخش کوچکی از کاروانسراهای فراوان راه‌های تاریخی ایران‌اند.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — List of World Heritage Sites in Iran",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Iran"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "hyrcanian-forests",
+  "topic": "nature",
+  "title": "The Hyrcanian forests",
+  "title_fa": "جنگل‌های هیرکانی",
+  "text": "The Hyrcanian forests cover about 55,000 km² along the Caspian Sea in Iran and Azerbaijan. They became a World Heritage Site on 5 July 2019; the Persian ironwood tree is native to them.",
+  "text_fa": "جنگل‌های هیرکانی حدود ۵۵٬۰۰۰ کیلومتر مربع در کرانهٔ دریای کاسپین، در ایران و جمهوری آذربایجان، را می‌پوشانند. این جنگل‌ها در ۵ ژوئیهٔ ۲۰۱۹ م. در فهرست میراث جهانی جای گرفتند و درخت انجیلی بومی آن‌هاست.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Hyrcanian forests",
+    "url": "https://en.wikipedia.org/wiki/Hyrcanian_forests"
+   }
+  ],
+  "img": {
+   "file": "3615554_تصاویر_هوایی_جاده_های_پاییزی_جنگل_های_هیرکانی.jpg",
+   "author": "Mahsa Safari",
+   "licence": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "nowruz-unesco",
+  "topic": "festival",
+  "title": "Nowruz, shared by thirteen countries",
+  "title_fa": "نوروز، جشن سیزده کشور",
+  "text": "UNESCO’s current listing of Nowruz, updated in 2024, is shared by 13 countries, among them Iran, Afghanistan, Azerbaijan, India, Iraq, Tajikistan and Türkiye. In February 2010 the UN General Assembly recognised an International Day of Nowruz.",
+  "text_fa": "ثبت کنونی نوروز در یونسکو، که در ۲۰۲۴ م. به‌روز شد، از آنِ ۱۳ کشور است؛ از جمله ایران، افغانستان، جمهوری آذربایجان، هند، عراق، تاجیکستان و ترکیه. مجمع عمومی سازمان ملل در فوریهٔ ۲۰۱۰ م. «روز جهانی نوروز» را به رسمیت شناخت.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Nowruz",
+    "url": "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097"
+   },
+   {
+    "label": "Wikipedia — Nowruz",
+    "url": "https://en.wikipedia.org/wiki/Nowruz"
+   }
+  ],
+  "img": {
+   "file": "Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+   "author": "Katzenfee50",
+   "licence": "CC0"
+  }
+ },
+ {
+  "id": "yalda",
+  "topic": "festival",
+  "title": "Yalda, the last night of autumn",
+  "title_fa": "یلدا، واپسین شب پاییز",
+  "text": "UNESCO listed Yalda/Chella in 2022 as a celebration shared by Iran and Afghanistan. On the last night of autumn families gather at elders’ homes around a table with a lamp, water and red fruits such as pomegranates and watermelons, and read poetry.",
+  "text_fa": "یونسکو در ۲۰۲۲ م. یلدا/چله را جشنی مشترک میان ایران و افغانستان ثبت کرد. در واپسین شب پاییز، خانواده‌ها در خانهٔ بزرگ‌ترها گرد سفره‌ای با چراغ، آب و میوه‌های سرخ مانند انار و هندوانه می‌نشینند و شعر می‌خوانند.",
+  "link": "festivals.html",
+  "careful": true,
+  "note": "Leaves out the popular link between Yalda and the “birth of Mithra”, which is not supported by the sources consulted.",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Yaldā/Chella",
+    "url": "https://ich.unesco.org/en/RL/yald-chella-01877"
+   },
+   {
+    "label": "Wikipedia — Yalda Night",
+    "url": "https://en.wikipedia.org/wiki/Yalda_Night"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "sadeh",
+  "topic": "festival",
+  "title": "Sadeh: fifty days and fifty nights",
+  "title_fa": "سده: پنجاه روز و پنجاه شب",
+  "text": "Sadeh, listed by UNESCO in 2023 for Iran and Tajikistan, is held on 30 January around a fire. In the folk calendar it marks the end of the coldest days, with 50 days and 50 nights left until spring; hence “sadeh”, one hundred.",
+  "text_fa": "سده که یونسکو در ۲۰۲۳ م. برای ایران و تاجیکستان ثبت کرد، در ۳۰ ژانویه گرد آتش برگزار می‌شود. در گاه‌شماری مردمی، این روز پایان سردترین روزهاست و ۵۰ روز و ۵۰ شب به بهار مانده است؛ از این رو «سده» یعنی صد.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Sadeh/Sada celebration",
+    "url": "https://ich.unesco.org/en/RL/sadeh-sada-celebration-01713"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "mehregan",
+  "topic": "festival",
+  "title": "Mehregan, an autumn thanksgiving",
+  "title_fa": "مهرگان، سپاس پاییزی",
+  "text": "UNESCO listed Mehregan in 2024 for Iran and Tajikistan as an autumn harvest celebration. Zoroastrians recite parts of their holy book, Muslims say special prayers, and both set a table of pomegranates, apples, grapes, rice and wheat.",
+  "text_fa": "یونسکو در ۲۰۲۴ م. مهرگان را جشن پاییزی برداشت محصول در ایران و تاجیکستان ثبت کرد. زرتشتیان بخش‌هایی از کتاب دینی خود را می‌خوانند، مسلمانان نیایش‌های ویژه دارند و هر دو سفره‌ای از انار، سیب، انگور، برنج و گندم می‌گسترند.",
+  "link": "festivals.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "UNESCO Intangible Cultural Heritage — Ceremony of Mehregan",
+    "url": "https://ich.unesco.org/en/RL/ceremony-of-mehregan-02144"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "lut-hottest",
+  "topic": "nature",
+  "title": "The hottest ground on Earth",
+  "title_fa": "داغ‌ترین رویهٔ خاک در جهان",
+  "text": "NASA’s MODIS satellite instruments found the Lut Desert had the highest land surface temperature on Earth in five of seven years studied (2003–2009). The peak, 70.7°C, was recorded in 2005. This is ground temperature, not air temperature.",
+  "text_fa": "سنجنده‌های ماهواره‌ای MODIS ناسا نشان دادند که در پنج سال از هفت سال بررسی‌شده (۲۰۰۳ تا ۲۰۰۹ م.) بیشترین دمای رویهٔ زمین در سراسر جهان در دشت لوت بوده است. بالاترین دما، ۷۰٫۷ درجهٔ سانتی‌گراد، در ۲۰۰۵ م. ثبت شد. این دمای رویهٔ زمین است، نه دمای هوا.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Avoids “hottest place on Earth” without qualification: NASA measured land skin temperature by satellite, which is often much higher than the air temperature used for official weather records.",
+  "refs": [
+   {
+    "label": "NASA Earth Observatory — The Hottest Spot on Earth (2012)",
+    "url": "https://science.nasa.gov/earth/earth-observatory/the-hottest-spot-on-earth-77627/"
+   },
+   {
+    "label": "NASA Earth Observatory — Where is the Hottest Place on Earth?",
+    "url": "https://science.nasa.gov/earth/earth-observatory/where-is-the-hottest-place-on-earth/"
+   }
+  ],
+  "img": {
+   "file": "Dasht-e_Lut_Desert_in_Kerman_Province_02.jpg",
+   "author": "Ninaras",
+   "licence": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "lut-unesco",
+  "topic": "nature",
+  "title": "Dunes 300 metres high",
+  "title_fa": "تپه‌های ماسه‌ای سیصدمتری",
+  "text": "The Lut Desert, about 51,800 km², joined the World Heritage List on 17 July 2016. Its southeast is a sea of sand with dunes up to 300 m high, among the tallest in the world.",
+  "text_fa": "دشت لوت با حدود ۵۱٬۸۰۰ کیلومتر مربع پهنا، در ۱۷ ژوئیهٔ ۲۰۱۶ م. در فهرست میراث جهانی جای گرفت. جنوب‌خاوری آن دریایی از ماسه با تپه‌هایی تا ۳۰۰ متر بلندی است که از بلندترین‌های جهان‌اند.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Lut Desert",
+    "url": "https://en.wikipedia.org/wiki/Lut_Desert"
+   }
+  ],
+  "img": null
+ },
+ {
+  "id": "damavand",
+  "topic": "nature",
+  "title": "Damavand, Asia’s highest volcano",
+  "title_fa": "دماوند، بلندترین آتشفشان آسیا",
+  "text": "Mount Damavand, a dormant stratovolcano of 5,610 m in the Alborz, is the highest peak in Iran and the highest volcano in Asia. In Iranian legend the tyrant Zahhak was chained in a cave in the mountain after his defeat by Kaveh and Fereydun.",
+  "text_fa": "دماوند، آتشفشانی خفته به بلندی ۵٬۶۱۰ متر در البرز، بلندترین قلهٔ ایران و بلندترین آتشفشان آسیاست. در افسانه‌های ایرانی، ضحاک ستمگر پس از شکست از کاوه و فریدون در غاری در این کوه به بند کشیده شد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Mount Damavand",
+    "url": "https://en.wikipedia.org/wiki/Mount_Damavand"
+   }
+  ],
+  "img": {
+   "file": "981012-Damavand-South-IMG_9861-2.jpg",
+   "author": "Safa.daneshvar",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "persian-leopard",
+  "topic": "nature",
+  "title": "The Persian leopard",
+  "title_fa": "پلنگ ایرانی",
+  "text": "The Persian leopard lives from eastern Anatolia and the Caucasus to the Hindu Kush, and Iran is its stronghold in the region. The IUCN lists it as Endangered, with fewer than 1,000 mature individuals in the wild.",
+  "text_fa": "پلنگ ایرانی از خاور آناتولی و قفقاز تا هندوکش زندگی می‌کند و ایران پناهگاه اصلی آن در این پهنه است. اتحادیهٔ جهانی حفاظت از طبیعت آن را «در خطر انقراض» می‌شمارد و شمار بالغان آن در طبیعت را کمتر از ۱٬۰۰۰ می‌داند.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Persian leopard",
+    "url": "https://en.wikipedia.org/wiki/Persian_leopard"
+   }
+  ],
+  "img": {
+   "file": "Persian_Leopard_sitting.jpg",
+   "author": "Tamar Assaf",
+   "licence": "Public domain"
+  }
+ },
+ {
+  "id": "asiatic-cheetah",
+  "topic": "nature",
+  "title": "The last Asiatic cheetahs",
+  "title_fa": "واپسین یوزهای آسیایی",
+  "text": "The critically endangered Asiatic cheetah now survives only in Iran. About 200 were estimated in the 1970s; by December 2017 fewer than 50 were thought to remain, in three groups scattered over Iran’s central plateau.",
+  "text_fa": "یوز آسیایی که در خطر بسیار جدی انقراض است، امروز تنها در ایران زنده مانده است. شمار آن در دههٔ ۱۹۷۰ م. حدود ۲۰۰ برآورد می‌شد؛ در دسامبر ۲۰۱۷ م. گمان می‌رفت کمتر از ۵۰ یوز در سه گروه پراکنده در فلات مرکزی ایران مانده باشد.",
+  "link": "explore.html",
+  "careful": false,
+  "note": "",
+  "refs": [
+   {
+    "label": "Wikipedia — Asiatic cheetah",
+    "url": "https://en.wikipedia.org/wiki/Asiatic_cheetah"
+   }
+  ],
+  "img": {
+   "file": "Delbar_(Iranian_Cheetah)_01_(cropped).jpg",
+   "author": "Erfan Kouchari",
+   "licence": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "ali-sadr",
+  "topic": "nature",
+  "title": "A cave you explore by boat",
+  "title_fa": "غاری که با قایق دیده می‌شود",
+  "text": "Ali Sadr Cave in Hamadan province holds a network of channels, lakes and water passages several kilometres long and is visited by boat. Knowledge of the cave was lost, and Iranian mountaineers rediscovered it in 1963.",
+  "text_fa": "غار علی‌صدر در استان همدان شبکه‌ای از آبراهه‌ها، دریاچه‌ها و گذرگاه‌های آبی به درازای چند کیلومتر دارد و با قایق دیده می‌شود. آگاهی از این غار از یادها رفته بود و کوهنوردان ایرانی در ۱۹۶۳ م. آن را دوباره یافتند.",
+  "link": "explore.html",
+  "careful": true,
+  "note": "Wikipedia calls it “one of the largest navigable caves”; the superlative is left out because the figures given are not consistent.",
+  "refs": [
+   {
+    "label": "Wikipedia — Ali-Sadr Cave",
+    "url": "https://en.wikipedia.org/wiki/Ali-Sadr_Cave"
+   }
+  ],
+  "img": {
+   "file": "Ali_Sadr_Cave,_Hamadan_Province,_Iran,siamak_sabet.jpg",
+   "author": "Siamaksabet",
+   "licence": "CC BY-SA 3.0"
+  }
+ }
+]

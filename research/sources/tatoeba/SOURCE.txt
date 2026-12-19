@@ -1,0 +1,3 @@
+Tatoeba sentences per Iranian language, from https://downloads.tatoeba.org/exports/per_language/ , fetched 17 Dec 2026.
+Licence: CC BY 2.0 FR (some sentences CC0); credit Tatoeba and the sentence authors. Links to translations: the links export.
+Added 17 Dec 2026: <lang>-eng_links.tsv and <lang>-pes_links.tsv (translation links) from the same exports, and eng_sentences.tsv.bz2 (git-ignored; re-fetch from https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2).

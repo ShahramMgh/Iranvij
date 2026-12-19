@@ -1,0 +1,296 @@
+{
+ "source": "PARME (Ahmadi et al., ACL 2025), github.com/DOLMA-NLP/PARME",
+ "licence": "MIT",
+ "fetched": "2026-12-17",
+ "files": {
+  "en-fa-bqi.tsv": {
+   "language": "Bakhtiari Luri",
+   "iso": "bqi",
+   "sentences": 1998,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "1998\r"
+   ],
+   "varieties": {
+    "Luri Bakhtiari (Central)": {
+     "n": 1998,
+     "counties": {
+      "Masjedsoleyman / Kuhrang": 1998
+     },
+     "tree": null
+    }
+   },
+   "tree": "f96d7ee0 Bakhtiāri"
+  },
+  "en-fa-glk.tsv": {
+   "language": "Gilaki",
+   "iso": "glk",
+   "sentences": 5420,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety (Western Gilaki|Eastern Gilaki)",
+    "county",
+    "orthography",
+    "translator",
+    "5420\r"
+   ],
+   "varieties": {
+    "Western Gilaki": {
+     "n": 3197,
+     "counties": {
+      "Bandar Anzali": 991,
+      "Bandar Anzali / Abkenar": 35,
+      "Rasht": 2096,
+      "Fuman": 75
+     },
+     "tree": null
+    },
+    "Eastern Gilaki": {
+     "n": 2223,
+     "counties": {
+      "Kelachay": 248,
+      "Bandar Anzali / Abkenar": 1,
+      "Lasht-e Nesha": 7,
+      "Lahijan": 964,
+      "Siahkalrud": 5,
+      "Rudsar": 998
+     },
+     "tree": null
+    }
+   },
+   "tree": "f99f6907 Gilaki"
+  },
+  "en-fa-hac.tsv": {
+   "language": "Hawrami",
+   "iso": "hac",
+   "sentences": 7794,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety (Hawraman Takht|Lhon|Jawaru)",
+    "county",
+    "orthography",
+    "translator",
+    "7794\r"
+   ],
+   "varieties": {
+    "(none)": {
+     "n": 7794,
+     "counties": {
+      "Biyare": 2061,
+      "Dagaga": 1005,
+      "Zalm": 921,
+      "Nodesheh": 29,
+      "Tawella": 822,
+      "Tawella / Biyare": 1000,
+      "Tawella / Sosakan": 1915
+     },
+     "tree": null
+    }
+   },
+   "tree": "f99f866a Hōrāmi"
+  },
+  "en-fa-lki.tsv": {
+   "language": "Laki",
+   "iso": "lki",
+   "sentences": 3418,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "3418\r"
+   ],
+   "varieties": {
+    "Kakavandi": {
+     "n": 2791,
+     "counties": {
+      "Harsin": 2791
+     },
+     "tree": null
+    },
+    "Jalalvan / Hozmanvan": {
+     "n": 413,
+     "counties": {
+      "Kermanshah": 413
+     },
+     "tree": null
+    },
+    "Sahneyi": {
+     "n": 214,
+     "counties": {
+      "Sahna": 214
+     },
+     "tree": null
+    }
+   },
+   "tree": "f99e9a54 Laki"
+  },
+  "en-fa-mzn.tsv": {
+   "language": "Mazandarani",
+   "iso": "mzn",
+   "sentences": 4345,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "4345\r"
+   ],
+   "varieties": {
+    "Central Mazani": {
+     "n": 4345,
+     "counties": {
+      "Babol": 4148,
+      "Amol": 197
+     },
+     "tree": null
+    }
+   },
+   "tree": "f9a11f7a Māzandarāni"
+  },
+  "en-fa-sdh.tsv": {
+   "language": "Southern Kurdish",
+   "iso": "sdh",
+   "sentences": 9797,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "9797\r"
+   ],
+   "varieties": {
+    "Pehley": {
+     "n": 1480,
+     "counties": {
+      "Pahleh": 1001,
+      "Abdanan": 479
+     },
+     "tree": null
+    },
+    "Garusi": {
+     "n": 620,
+     "counties": {
+      "Bijar": 620
+     },
+     "tree": "3300ed47 Garūsi"
+    },
+    "Kalhori": {
+     "n": 200,
+     "counties": {
+      "Gelan": 200
+     },
+     "tree": "f99eb157 Kalhuri"
+    },
+    "Kirmashani": {
+     "n": 7414,
+     "counties": {
+      "Kermanshah": 6561,
+      "Kermanshah / Ilam": 853
+     },
+     "tree": null
+    },
+    "Badrei": {
+     "n": 83,
+     "counties": {
+      "Badreh": 83
+     },
+     "tree": "a60c3966 Bayray (alt. Badreyi)"
+    }
+   },
+   "tree": "f99ebb15 Southern Kurdish"
+  },
+  "en-fa-tly.tsv": {
+   "language": "Talysh",
+   "iso": "tly",
+   "sentences": 2106,
+   "columns": [
+    "en_sentence",
+    "fa_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "2106\r"
+   ],
+   "varieties": {
+    "Southern Talysh": {
+     "n": 2106,
+     "counties": {
+      "Fuman": 1039,
+      "Shaft": 1025,
+      "Rezvanshahr / Punel": 42
+     },
+     "tree": "f9a6d673 Southern Tāleshi"
+    }
+   },
+   "tree": "f9a5218a Tāleshi"
+  },
+  "en-kmr-zza.tsv": {
+   "language": "Zazaki",
+   "iso": "zza",
+   "sentences": 3331,
+   "columns": [
+    "en_sentence",
+    "kmr_sentence",
+    "translation",
+    "variety",
+    "county",
+    "orthography",
+    "translator",
+    "3331\r"
+   ],
+   "varieties": {
+    "Standard": {
+     "n": 3331,
+     "counties": {},
+     "tree": null
+    }
+   },
+   "tree": "f99e8d10 Zāzāki"
+  },
+  "en-zza-test.tsv": {
+   "language": "Zazaki",
+   "iso": "zza",
+   "sentences": 1070,
+   "columns": [
+    "en_sentence",
+    "translation",
+    "variety (Southern Zazaki|Central Zazak|Northern Zazaki|Standard)i",
+    "county",
+    "orthography",
+    "translator",
+    "1070\r"
+   ],
+   "varieties": {
+    "(none)": {
+     "n": 1070,
+     "counties": {},
+     "tree": null
+    }
+   },
+   "tree": "f99e8d10 Zāzāki"
+  }
+ },
+ "note": "tree = the variety's id in js/lang-tree-data.js; null where ALI has no matching node (Pehley, Kirmashani, Kakavandi…). multilingual-corpus.tsv aligns 21,235 sentences across EN, FA, GLK, MZN, TLY, LKI, BQI, HAC, SDH."
+}

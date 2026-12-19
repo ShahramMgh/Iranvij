@@ -1,0 +1,4 @@
+Wiktionary entries of the Iranian languages, from the kaikki.org extract (wiktextract) of English Wiktionary:
+https://kaikki.org/dictionary/rawdata.html — raw-wiktextract-data.jsonl.gz, fetched 17 Dec 2026, kept only entries whose
+lang_code is an Iranian language (one file per code; counts.json). Licence: CC BY-SA 4.0 and GFDL (Wiktionary).
+Quality varies: use for leads and etymology chains, and cite the primary sources Wiktionary cites.

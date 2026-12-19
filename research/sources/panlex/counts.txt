@@ -1,0 +1,58 @@
+150082 pes;Iranian Persian
+51840 oss;Ossetian
+37768 kmr;Northern Kurdish
+25057 tgk;Tajik
+22068 ckb;Central Kurdish
+5317 ave;Avestan
+4459 pbu;Northern Pashto
+3438 kfm;Khunsari
+3215 kiu;Kirmanjki (individual language)
+1869 bgn;Western Balochi
+1835 ttt;Muslim Tat
+1737 bcc;Southern Balochi
+1676 pbt;Southern Pashto
+1517 prs;Dari
+1400 mzn;Mazanderani
+1341 diq;Dimli (individual language)
+1290 isk;Ishkashimi
+1074 yai;Yagnobi
+ 989 bal;Baluchi
+ 747 pst;Central Pashto
+ 440 wbl;Wakhi
+ 387 lrc;Northern Luri
+ 312 jdt;Judeo-Tat
+ 186 tly;Talysh
+ 161 pal;Pahlavi
+ 125 peo;Old Persian (ca. 600-400 B.C.)
+  83 glk;Gilaki
+  80 bqi;Bakhtiari
+  73 sgh;Shughni
+  61 xpr;Parthian
+  52 bgp;Eastern Balochi
+  49 oru;Ormuri
+  46 vaf;Vafsi
+  44 ydg;Yidgha
+  44 ntz;Natanzi
+  44 mnj;Munji
+  43 esh;Eshtehardi
+  41 hac;Gurani
+  40 yah;Yazgulyam
+  36 smy;Semnani
+  31 sqo;Sorkhei
+  20 sog;Sogdian
+  17 srh;Sarikoli
+  16 sdh;Southern Kurdish
+  12 xco;Chorasmian
+  12 prc;Parachi
+  11 zum;Kumzari
+  11 lrl;Lari
+  11 gbz;Zoroastrian Dari
+  10 xbc;Bactrian
+   6 lki;Laki
+   5 nyq;Nayini
+   4 tks;Takestani
+   2 xsc;Scythian
+   2 kho;Khotanese
+   2 haz;Hazaragi
+   1 bsg;Bashkardi
+   1 639-3;639-3_english_name

@@ -1,0 +1,1 @@
+unimorph/sdh, https://github.com/unimorph/sdh , fetched 17 Dec 2026. Licence: see the repository (UniMorph data, mostly CC BY-SA from Wiktionary)

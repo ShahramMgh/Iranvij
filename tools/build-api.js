@@ -12,6 +12,8 @@
      beliefs.json, beliefs/<id>.json
      peoples.json, peoples/<id>.json
      eras.json, categories.json
+     festivals.json, festivals/<id>.json, calendar.json (this Iranian year and the next, with Gregorian dates)
+     facts.json, facts/<id>.json
    and the dialect glossary, once (its meanings are in Persian in both languages), under api/v1/glossary/:
      index.json, categories.json, dialects.json, dialects.geojson, dialects/<id>.json,
      meanings.json, meanings/<id>.json
@@ -23,6 +25,7 @@
 const fs = require("fs"), path = require("path");
 const atlas = require("./lib/atlas");
 const glossary = require("./lib/glossary");
+const fest = require("./lib/festivals");
 const OUT = path.resolve(process.argv[2] || atlas.ROOT);
 const { SITE, LICENCE } = atlas;
 const A = atlas.load();
@@ -45,6 +48,13 @@ const ENDPOINTS = [
   ["GET /api/v1/peoples/{id}.json", "One people in full, with its homeland outline"],
   ["GET /api/v1/eras.json", "The periods"],
   ["GET /api/v1/categories.json", "The categories of entries"],
+  ["GET /api/v1/festivals.json", "Every festival of the Iranian year, short form"],
+  ["GET /api/v1/festivals/{id}.json", "One festival in full: origins, customs, what is debated, pictures, sources, related pages"],
+  ["GET /api/v1/calendar.json", "Every festival with its Gregorian date in this Iranian year and the next"],
+  ["GET /api/v1/calendar/{year}", "The same for any Iranian (Solar Hijri) year, e.g. /api/v1/calendar/1406 (live)"],
+  ["GET /api/v1/facts.json", "Every fact about Iran, with its sources"],
+  ["GET /api/v1/facts/{id}.json", "One fact"],
+  ["GET /api/v1/facts/today", "The fact of the day, as on the home page (live)"],
   ["GET /api/v1/glossary/", "The dialect glossary: counts, categories, what the reading labels mean"],
   ["GET /api/v1/glossary/dialects.json", "Every dialect, with its book and map point"],
   ["GET /api/v1/glossary/dialects.geojson", "Every dialect as a GeoJSON point"],
@@ -70,7 +80,8 @@ for (const lang of ["en", "fa"]) {
   const S = A[lang];
   const byId = new Map(S.entries.map(e => [e.id, e]));
   const brief = id => { const e = byId.get(id); return e ? { id, title: e.title, date: e.date, year: e.year } : { id }; };
-  const counts = { entries: S.entries.length, dynasties: S.dynasties.length, beliefs: S.beliefs.length, peoples: S.peoples.length, eras: S.eras.length, categories: S.categories.length };
+  const counts = { entries: S.entries.length, dynasties: S.dynasties.length, beliefs: S.beliefs.length, peoples: S.peoples.length, eras: S.eras.length, categories: S.categories.length,
+    festivals: fest.load().festivals.length, facts: fest.load().facts.length };
 
   write("index.json", { name: "IranVij — The Iranian Heritage", version: "v1", counts, endpoints: ENDPOINTS }, lang);
   write("eras.json", S.eras, lang, { count: S.eras.length });
@@ -98,6 +109,16 @@ for (const lang of ["en", "fa"]) {
 
   write("peoples.json", S.peoples.map(p => pick(p, ["id", "name", "nameFa", "family", "branch", "status", "language", "languageStatus", "span", "since", "color", "labelAt", "summary", "picture", "atlas"])), lang, { count: S.peoples.length });
   S.peoples.forEach(p => write("peoples/" + p.id + ".json", p, lang));
+
+  /* festivals, their calendar, and the facts */
+  const FX = fest.load(), FL = fest.local(FX.festivals, lang), FA = fest.local(FX.facts, lang);
+  write("festivals.json", FL.map(f => Object.assign(pick(f, ["id", "name", "fa", "sub", "month", "day", "days", "eve", "greg", "kind", "named_for", "summary"]),
+    { picture: f.img || null, page: SITE + "/festival.html?id=" + f.id })), lang, { count: FL.length });
+  FL.forEach(f => write("festivals/" + f.id + ".json", Object.assign({}, f, { page: SITE + "/festival.html?id=" + f.id }), lang));
+  const y = fest.thisYear();
+  write("calendar.json", [fest.calendar(FX.festivals, y, lang), fest.calendar(FX.festivals, y + 1, lang)], lang);
+  write("facts.json", FA.map(f => Object.assign({}, f, { page: SITE + "/facts.html#" + f.id })), lang, { count: FA.length });
+  FA.forEach(f => write("facts/" + f.id + ".json", Object.assign({}, f, { page: SITE + "/facts.html#" + f.id }), lang));
 }
 /* ---------- the dialect glossary: one set of files, the same in both languages ---------- */
 const G = glossary.load();

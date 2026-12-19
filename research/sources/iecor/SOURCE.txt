@@ -1,0 +1,1 @@
+IE-CoR, Indo-European Cognate Relationships (Heggarty et al.), https://github.com/lexibank/iecor , CLDF; zip of master fetched 17 Dec 2026. Licence: CC BY 4.0. Cognate sets for 170 meanings incl. Old/Middle and ~22 modern Iranian languages.

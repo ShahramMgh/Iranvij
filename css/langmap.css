@@ -1,0 +1,14 @@
+/* histoviz — map of the languages (language-map.html, js/langmap.js) */
+.lm-main{padding:1.4rem 1.25rem 3rem}
+.lm-wrap{display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:1rem;align-items:start}
+@media (max-width:900px){.lm-wrap{grid-template-columns:1fr}}
+.lm-map{height:min(72vh,44rem);border-radius:var(--r-md);overflow:hidden;border:1px solid var(--rule)}
+.lm-side{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:.9rem}
+.lm-side h2{margin:0 0 .5rem;font:600 1rem/1.3 var(--ui)}
+.lm-leg{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+.lm-leg label{display:flex;gap:.5rem;align-items:center;font:500 .85rem/1.3 var(--ui);cursor:pointer;padding:.25rem .3rem;border-radius:var(--r-sm)}
+.lm-leg label:hover{background:var(--surface2)}
+.lm-leg i{width:.8rem;height:.8rem;border-radius:50%;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule)}
+.lm-leg span{margin-inline-start:auto;color:var(--muted);font-size:.75rem}
+.lm-src{margin:.8rem 0 0;font:400 .78rem/1.5 var(--ui);color:var(--muted)}
+.lm-tip b{font:600 .9rem/1.3 var(--ui)}.lm-tip span{display:block;font:400 .75rem/1.3 var(--ui);color:#555}

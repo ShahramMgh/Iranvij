@@ -1,0 +1,1 @@
+maxmerben/tsakorpus-shughni, https://github.com/maxmerben/tsakorpus-shughni , fetched 17 Dec 2026. Licence: MIT

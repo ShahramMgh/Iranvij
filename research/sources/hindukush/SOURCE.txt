@@ -1,0 +1,1 @@
+Hindu Kush Areal Typology (Liljegren et al.), CLDF, https://github.com/cldf-datasets/liljegrenhindukush (Zenodo 4534221), fetched 17 Dec 2026. Licence: CC BY 4.0.

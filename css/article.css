@@ -1,6 +1,6 @@
 /* histoviz — static article pages (a/*.html, built by tools/build-pages.js). Same palette as css/tile.css. */
 :root{--bg:#E7E8E4;--surface:#F2F2EE;--ink:#172440;--muted:#58617A;--rule:#CDD0CB;--lapis:#1E3F8A;--glaze:#142B63;--on-glaze:#EEF2FA;--gold:#9A6614;
-  --ui:"Vazirmatn","Segoe UI",system-ui,sans-serif;--read:"Literata","Iowan Old Style",Georgia,serif}
+  --ui:"Vazirmatn","Segoe UI",system-ui,sans-serif;--read:"Literata","Vazirmatn","Iowan Old Style",Georgia,serif}
 *{box-sizing:border-box}
 html{background:var(--bg);color:var(--ink)}
 body{margin:0;font:1.06rem/1.7 var(--read)}

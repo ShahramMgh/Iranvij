@@ -10,7 +10,7 @@ window.NEWS = [
   b:"Each page now ends with a discussion section for comments, questions and sources. For now posts stay in your own browser; a shared discussion that everyone can read is the next step.",
   bf:"اکنون هر برگه بخشی برای گفت‌وگو دارد تا دیدگاه، پرسش و سرچشمهٔ تازه بنویسید. فعلاً یادداشت‌ها در مرورگر خود شما می‌مانند؛ گام بعدی گفت‌وگویی همگانی است که همه بتوانند بخوانند."},
  {d:"2026-12-06", t:"The atlas in Persian",
-  tf:"اطلس به فارسی",
-  b:"All 909 pages, the peoples and languages, the kingdoms, the topic pages and the Elamite reference pages can now be read in Persian, written with native Persian words wherever a natural one exists. Switch with the فارسی button at the top.",
-  bf:"همهٔ ۹۰۹ برگه، مردمان و زبان‌ها، پادشاهی‌ها، برگه‌های زمینه و برگه‌های ایلامی را اکنون می‌توان به فارسی خواند؛ به فارسی‌ای که هر جا واژهٔ فارسیِ روانی هست، همان را به کار می‌برد. با دکمهٔ «English / فارسی» در بالای برگه زبان را عوض کنید."}
+  tf:"اطلس به پارسی",
+  b:"All 909 pages, the peoples and languages, the kingdoms, the topic pages and the Elamite reference pages can now be read in Persian, written with native Persian words wherever a natural one exists. Switch with the پارسی button at the top.",
+  bf:"همهٔ ۹۰۹ برگه، مردمان و زبان‌ها، پادشاهی‌ها، برگه‌های زمینه و برگه‌های ایلامی را اکنون می‌توان به پارسی خواند؛ به پارسی‌ای که هر جا واژهٔ پارسیِ روانی هست، همان را به کار می‌برد. با دکمهٔ «English / پارسی» در بالای برگه زبان را عوض کنید."}
 ];

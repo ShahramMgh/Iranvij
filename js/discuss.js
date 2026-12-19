@@ -11,20 +11,28 @@
    ============================================================ */
 (function () {
   "use strict";
-  var API = "/api/v1/comments", MINE = "hv-discuss-mine", ADMIN = "hv-comments-admin", NAME = "hv-discuss-name";
+  var API = "/api/v1/comments", MINE = "hv-discuss-mine", ADMIN = "hv-comments-admin", NAME = "hv-discuss-name", HELD = "hv-discuss-held", FLAGGED = "hv-discuss-flagged";
   var fa = window.HV_LANG === "fa";
   var T = fa ? {
     h: "گفت‌وگو", lead: "دیدگاه، پرسش یا سرچشمه‌ای دارید؟ اینجا بنویسید.",
     note: "یادداشت‌ها برای همه دیده می‌شوند. با مهربانی بنویسید؛ یادداشت‌های بی‌ربط یا ناشایست پاک می‌شوند.",
     fail: "فرستادن نشد. کمی بعد دوباره بیازمایید.", busy: "یادداشت‌های زیادی از شما رسیده است؛ کمی بعد دوباره بیازمایید.", off: "گفت‌وگو اکنون در دسترس نیست.", sending: "در حال فرستادن…",
     name: "نام شما", text: "یادداشت شما", post: "فرستادن", none: "هنوز یادداشتی نیست. نخستین نفر باشید.",
-    del: "پاک کردن", guest: "مهمان", count: function (n) { return n.toLocaleString("fa-IR") + " یادداشت"; }
+    del: "پاک کردن", guest: "مهمان", count: function (n) { return n.toLocaleString("fa-IR") + " یادداشت"; },
+    held: "یادداشت شما رسید و پس از نگاه گرداننده نشان داده می‌شود.", heldTag: "در انتظار بررسی",
+    spam: "این یادداشت مانند آگهی به نظر می‌رسد و فرستاده نشد. اگر آگهی نیست، آن را بی‌پیوند بنویسید.",
+    flag: "گزارش", flagT: "گزارش یادداشت ناشایست یا آگهی", flagged: "گزارش شد، سپاس",
+    edit: "می‌خواهید چیزی در این برگه را درست کنید یا بیفزایید؟", editA: "پیشنهاد دگرگونی ←"
   } : {
     h: "Discussion", lead: "A comment, a question or a source to add? Write it here.",
     note: "Posts are public. Please be kind; off-topic or abusive posts are removed.",
     fail: "Your post could not be sent. Please try again in a moment.", busy: "Many posts have come from you; please try again later.", off: "The discussion is not available right now.", sending: "Sending…",
     name: "Your name", text: "Your comment", post: "Post", none: "No comments yet. Be the first.",
-    del: "Delete", guest: "Guest", count: function (n) { return n + (n === 1 ? " comment" : " comments"); }
+    del: "Delete", guest: "Guest", count: function (n) { return n + (n === 1 ? " comment" : " comments"); },
+    held: "Your comment has arrived and will appear once a moderator has looked at it.", heldTag: "waiting for review",
+    spam: "This looks like advertising, so it was not posted. If it is not, please write it without links.",
+    flag: "Report", flagT: "Report an abusive post or advertising", flagged: "Reported, thank you",
+    edit: "Want to correct or add to this page?", editA: "Suggest a change →"
   };
   var json = function (k, d) { try { return JSON.parse(localStorage.getItem(k) || "null") || d; } catch (e) { return d; } };
   var mine = function () { return json(MINE, {}); };
@@ -37,7 +45,16 @@
     add: function (key, p) {
       return fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ page: key, author: p.author, text: p.text, hp: p.hp, ms: p.ms }) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { if (!r.ok) { var e = new Error(d.error || r.status); e.status = r.status; throw e; } return d; }); })
-        .then(function (d) { var m = mine(); m[d.post.id] = d.token; try { localStorage.setItem(MINE, JSON.stringify(m)); } catch (e) {} return d.post; });
+        .then(function (d) {
+          var m = mine(); m[d.post.id] = d.token; try { localStorage.setItem(MINE, JSON.stringify(m)); } catch (e) {}
+          if (d.post.st === "held") { var h = json(HELD, {}); h[d.post.id] = d.post; try { localStorage.setItem(HELD, JSON.stringify(h)); } catch (e) {} }
+          return d.post;
+        });
+    },
+    flag: function (id) {
+      return fetch(API + "/" + encodeURIComponent(id) + "/flag", { method: "POST" }).then(function () {
+        var f = json(FLAGGED, {}); f[id] = Date.now(); try { localStorage.setItem(FLAGGED, JSON.stringify(f)); } catch (e) {}
+      });
     },
     remove: function (key, id) {
       var h = {}, t = mine()[id], a = admin();
@@ -61,25 +78,45 @@
       '<label class="hvd-lab">' + T.name + '<input class="hvd-name" maxlength="60" autocomplete="nickname" value="' + esc(saved) + '"></label>' +
       '<label class="hvd-hp" aria-hidden="true">Website<input class="hvd-site" tabindex="-1" autocomplete="off"></label>' +
       '<label class="hvd-lab">' + T.text + '<textarea class="hvd-text" rows="3" maxlength="4000" required></textarea></label>' +
-      '<div class="hvd-row"><button class="btn primary hvd-post" type="submit">' + T.post + '</button><small class="hvd-note" aria-live="polite">' + T.note + '</small></div></form>';
+      '<div class="hvd-row"><button class="btn primary hvd-post" type="submit">' + T.post + '</button><small class="hvd-note" aria-live="polite">' + T.note + '</small></div></form>' +
+      '<p class="hvd-edit">' + T.edit + ' <a class="hvd-edit-a" href="#">' + T.editA + '</a></p>';
     host.appendChild(sec);
     var list = sec.querySelector(".hvd-list"), n = sec.querySelector(".hvd-n");
+    /* the "suggest a change" link: opens contribute.html with this page already named */
+    sec.querySelector(".hvd-edit-a").addEventListener("click", function (e) {
+      e.preventDefault();
+      var h1 = document.querySelector("#fullpage .fp-doc h1, #fullpage .fp-doc h2, main h1, header h1"), ttl = (h1 && (h1.innerText || "").trim().split("\n")[0].trim()) || document.title.split(" — ")[0];
+      var qs = "page=" + encodeURIComponent(key) + "&title=" + encodeURIComponent(ttl.slice(0, 200)) + "&url=" + encodeURIComponent(location.pathname + location.search + location.hash);
+      location.href = "contribute.html?" + qs + (fa ? "&lang=fa" : "");
+    });
     sec.querySelector(".hvd-form").addEventListener("focusin", function () { if (!t0) t0 = Date.now(); });
     function draw() {
       STORE.list(key).catch(function () { n.textContent = ""; list.innerHTML = '<li class="hvd-empty">' + T.off + '</li>'; return null; }).then(function (ps) {
         if (!ps) return;
-        var my = mine(), adm = !!admin();
+        var my = mine(), adm = !!admin(), fl = json(FLAGGED, {});
+        /* the writer's own posts that wait for the moderator: shown to them only, until they appear or a month has passed */
+        var held = json(HELD, {}), shownIds = {}, waiting = [];
+        ps.forEach(function (p) { shownIds[p.id] = 1; });
+        Object.keys(held).forEach(function (id) {
+          var h = held[id];
+          if (shownIds[id] || !my[id] || Date.now() - h.t > 30 * 864e5) delete held[id]; else if (h.page === key) waiting.push(h);
+        });
+        try { localStorage.setItem(HELD, JSON.stringify(held)); } catch (e) {}
         n.textContent = ps.length ? T.count(ps.length) : "";
-        list.innerHTML = ps.length ? ps.map(function (p) {
+        var all = ps.concat(waiting.map(function (h) { h.wait = 1; return h; }));
+        list.innerHTML = all.length ? all.map(function (p) {
           var own = adm || !!my[p.id];
-          return '<li class="hvd-post-item"><div class="hvd-meta"><b>' + esc(p.author || T.guest) + '</b> · <time>' + when(p.t) + '</time>' +
-            (own ? ' <button type="button" class="hvd-del" data-id="' + esc(p.id) + '">' + T.del + '</button>' : '') + '</div>' +
+          return '<li class="hvd-post-item' + (p.wait ? ' hvd-waiting' : '') + '"><div class="hvd-meta"><b>' + esc(p.author || T.guest) + '</b> · <time>' + when(p.t) + '</time>' +
+            (p.wait ? ' <span class="hvd-tag">' + T.heldTag + '</span>' : '') +
+            (own ? ' <button type="button" class="hvd-del" data-id="' + esc(p.id) + '">' + T.del + '</button>' :
+              fl[p.id] ? ' <span class="hvd-flagged">' + T.flagged + '</span>' : ' <button type="button" class="hvd-flag" data-id="' + esc(p.id) + '" title="' + T.flagT + '">' + T.flag + '</button>') + '</div>' +
             '<p class="hvd-body" dir="auto">' + esc(p.text).replace(/\n/g, "<br>") + '</p></li>';
         }).join("") : '<li class="hvd-empty">' + T.none + '</li>';
       });
     }
     list.addEventListener("click", function (e) {
       var b = e.target.closest(".hvd-del"); if (b) STORE.remove(key, b.getAttribute("data-id")).then(draw);
+      var f = e.target.closest(".hvd-flag"); if (f && STORE.flag) { f.disabled = true; STORE.flag(f.getAttribute("data-id")).then(draw, function () { f.disabled = false; }); }
     });
     sec.querySelector(".hvd-form").addEventListener("submit", function (e) {
       e.preventDefault();
@@ -89,8 +126,8 @@
       if (nm) try { localStorage.setItem(NAME, author); } catch (e2) {}
       btn.disabled = true; note.textContent = T.sending;
       STORE.add(key, { author: author, text: txt, hp: sec.querySelector(".hvd-site").value, ms: t0 ? Date.now() - t0 : 0 })
-        .then(function () { ta.value = ""; note.textContent = T.note; draw(); },
-              function (er) { note.textContent = er.status === 429 ? T.busy : T.fail; })
+        .then(function (p) { ta.value = ""; note.textContent = p && p.st === "held" ? T.held : T.note; draw(); },
+              function (er) { note.textContent = er.status === 429 ? T.busy : er.status === 422 ? T.spam : T.fail; })
         .then(function () { btn.disabled = false; });
     });
     draw();

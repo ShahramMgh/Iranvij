@@ -9,18 +9,26 @@
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var num = function (n) { return fa ? n.toLocaleString("fa-IR") : n.toLocaleString("en-GB"); };
   var day = function (d) { return new Date(d + "T12:00:00").toLocaleDateString(fa ? "fa-IR" : "en-GB", { year: "numeric", month: "long", day: "numeric" }); };
-  var K = fa ? { added: "افزوده", edited: "ویرایش", verified: "سنجیده و درست‌شده", translated: "برگردان فارسی" }
+  var K = fa ? { added: "افزوده", edited: "ویرایش", verified: "سنجیده و درست‌شده", translated: "برگردان پارسی" }
              : { added: "added", edited: "edited", verified: "checked and corrected", translated: "translated" };
-  var SUM = fa ? function (k, n) { return num(n) + " برگه " + { added: "افزوده شد", edited: "ویرایش شد", verified: "سنجیده و درست شد", translated: "به فارسی برگردانده شد" }[k]; }
+  var SUM = fa ? function (k, n) { return num(n) + " برگه " + { added: "افزوده شد", edited: "ویرایش شد", verified: "سنجیده و درست شد", translated: "به پارسی برگردانده شد" }[k]; }
                : function (k, n) { return num(n) + (n === 1 ? " page " : " pages ") + K[k]; };
   var SHOW = 6;
 
-  function news(el) {
-    var N = window.NEWS || []; if (!el || !N.length) return;
-    el.innerHTML = N.map(function (x) {
-      return '<article class="hv-news-item"><time datetime="' + esc(x.d) + '">' + day(x.d) + '</time>' +
-        '<h3>' + esc(fa ? x.tf || x.t : x.t) + '</h3><p>' + esc(fa ? x.bf || x.b : x.b) + '</p></article>';
-    }).join("");
+  // the timeline of updates (js/timeline-data.js, written by tools/timeline.js from main's history)
+  function timeline(el) {
+    // titles and the pages they lead to; no dates. On the Persian page, only updates that have a Persian title.
+    var L = (window.TIMELINE || []).filter(function (r) { return !fa || r.tf; }); if (!el || !L.length) return;
+    var SHOWN = 8;
+    el.innerHTML = '<ol class="hv-tl-list">' + L.map(function (r, i) {
+      var t = fa ? r.tf : r.t;
+      var links = (r.p || []).map(function (p) { return '<a href="' + esc(p.u) + '">' + esc(fa && p.tf ? p.tf : p.t) + '</a>'; }).join("");
+      return '<li class="hv-tl-row' + (i === 0 ? ' hv-tl-new' : '') + '"' + (i >= SHOWN ? ' hidden' : '') + '>' +
+        '<h3>' + esc(t) + '</h3>' + (links ? '<p class="hv-tl-links">' + links + '</p>' : '') + '</li>';
+    }).join("") + '</ol>' +
+      (L.length > SHOWN ? '<p class="hv-tl-all"><button type="button" class="cta ghost">' + (fa ? "همهٔ " + num(L.length) + " دگرگونی" : "All " + num(L.length) + " updates") + '</button></p>' : '');
+    var btn = el.querySelector(".hv-tl-all button");
+    if (btn) btn.addEventListener("click", function () { el.querySelectorAll(".hv-tl-row[hidden]").forEach(function (x) { x.hidden = false; }); btn.parentNode.remove(); });
   }
   function updates(el) {
     var U = window.UPDATES || []; if (!el || !U.length) return;
@@ -47,6 +55,6 @@
       b.remove();
     });
   }
-  var go = function () { news(document.getElementById("hvNews")); updates(document.getElementById("hvUpdates")); };
+  var go = function () { timeline(document.getElementById("hvTimeline")); updates(document.getElementById("hvUpdates")); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 })();

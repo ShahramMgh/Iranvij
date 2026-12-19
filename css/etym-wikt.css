@@ -1,0 +1,29 @@
+/* histoviz — Wiktionary older forms on the word-origins pages (js/etym-wikt.js) */
+.ew-chain{list-style:none;margin:.6rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:stretch}
+.ew-chain li{position:relative;display:flex;flex-direction:column;gap:.15rem;min-width:7.5rem;padding:.55rem .75rem;border-radius:var(--r-sm);background:var(--surface2);border:1px solid var(--rule);border-top:3px solid var(--turq)}
+.ew-chain li.is-loan{border-top-color:var(--ochre)}
+.ew-chain li.is-now{background:var(--glaze);color:var(--on-glaze);border-color:var(--glaze);border-top-color:var(--gold)}
+.ew-chain li+li::before{content:"→";position:absolute;inset-inline-start:-.5rem;top:50%;transform:translate(-50%,-50%);color:var(--muted);font-size:.85rem}
+.lang-fa .ew-chain li+li::before{content:"←";transform:translate(50%,-50%)}
+.ew-l{font:600 .7rem/1.3 var(--ui);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.is-now .ew-l{color:var(--glaze-turq,#9fd8d2)}
+.ew-l a{color:inherit}.ew-l i{font-style:normal;text-transform:none;color:var(--ochre)}
+.ew-chain b{font:600 1.05rem/1.35 var(--read)}
+.ew-chain em{font:italic 400 .85rem/1.3 var(--read);color:var(--muted)}
+.ew-src,.ew-none{margin:.6rem 0 0;font:400 .8rem/1.5 var(--ui);color:var(--muted)}
+.ew-form input{width:100%;max-width:26rem;font:500 1.05rem/1.3 var(--ui);padding:.6rem .8rem;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface2);color:var(--ink)}
+.ew-bars{list-style:none;margin:.4rem 0 0;padding:0;display:grid;gap:.3rem;max-width:34rem}
+.ew-bars li{display:grid;grid-template-columns:10rem 1fr 3.5rem;gap:.6rem;align-items:center;font:500 .85rem/1.3 var(--ui)}
+.ew-bars i{display:block;height:.7rem;border-radius:999px;background:var(--ochre)}
+.ew-bars li.is-ir i{background:var(--turq)}
+.ew-bars b{font-weight:600;text-align:end}
+/* glossary-word.html: the meaning in the IE-CoR languages (js/gloss-iecor.js) */
+.gi-sec{margin:1.6rem 0}.gi-sec h2{margin:0 0 .3rem}.gi-sec>p{color:var(--muted);font-size:.9rem;max-width:50rem}
+.gi-list{list-style:none;margin:.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:6px}
+.gi-list li{display:flex;flex-direction:column;gap:.1rem;padding:.5rem .7rem .5rem 1.5rem;position:relative;border:1px solid var(--rule);border-radius:var(--r-sm);background:var(--surface)}
+.lang-fa .gi-list li{padding:.5rem 1.5rem .5rem .7rem}
+.gi-dot{position:absolute;inset-inline-start:.6rem;top:.85rem;width:.5rem;height:.5rem;border-radius:50%}
+.gi-dot.is-same{background:var(--turq)}.gi-dot.is-diff{background:var(--ochre)}
+.gi-list b{font:600 1rem/1.3 var(--read)}.gi-list em{font:400 .78rem/1.3 var(--read);color:var(--muted)}
+.gi-l{font:500 .74rem/1.3 var(--ui);color:var(--muted)}.gi-l a{color:var(--lapis)}
+.gi-src{font-size:.78rem!important}

@@ -1,0 +1,1 @@
+UD Persian-Seraji treebank (dev and test files), github.com/UniversalDependencies/UD_Persian-Seraji, fetched 17 Dec 2026. Licence: CC BY-SA 4.0. Used for comparison in tools/ud-grammar.py.
