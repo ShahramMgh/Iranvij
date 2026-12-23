@@ -33,3 +33,4 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 | Wave | Entries | Status |
 |---|---|---|
 | 1 | e119 … e495 (Palaeolithic to the early Medes, 90) | 88 rewritten from 115 documents; 2 left (nothing better found); corrections applied separately |
+| 2 | e496 … e885 (Neo-Elamite to Achaemenid and after, 90) | 88 rewritten from 114 documents; corrections applied separately |
