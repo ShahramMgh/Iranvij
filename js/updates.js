@@ -1,6 +1,21 @@
 /* histoviz — latest updates, newest first. Written by tools/updates.js at each commit;
    d date · k added|edited|verified|translated · ref atlas page · t/tf title · n/nf note · c count (summary line). */
 window.UPDATES = [
+{"d":"2026-12-24","k":"edited","ref":"full=e642","t":"Anvari, master of the panegyric qasida","tf":"انوری، استاد قصیدهٔ ستایشی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e558","t":"Attar of Nishapur, poet of the Sufi quest","tf":"عطار نیشابوری، شاعر سلوک صوفیانه"},
+{"d":"2026-12-24","k":"edited","ref":"full=e649","t":"Ayn al-Quzat Hamadani, martyred mystic of Hamadan","tf":"عین‌القضات همدانی، عارف شهید همدان"},
+{"d":"2026-12-24","k":"edited","ref":"full=e650","t":"Baha al-Din Walad, 'Sultan of the Scholars'","tf":"بهاءالدین ولد، «سلطان‌العلما»"},
+{"d":"2026-12-24","k":"edited","ref":"full=e647","t":"Falaki Shirvani, court poet and habsiyat writer","tf":"فلکی شروانی، شاعر درباری و حبسیه‌سرا"},
+{"d":"2026-12-24","k":"edited","ref":"full=e656","t":"Hamid al-Din Balkhi, author of the Maqamat-i Hamidi","tf":"حمیدالدین بلخی، نویسندهٔ مقامات حمیدی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e645","t":"Jamal al-Din Isfahani, forerunner of the Iraqi-style ghazal","tf":"جمال‌الدین اصفهانی، پیشگام غزل سبک عراقی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e556","t":"Khaqani Shirvani, master of the qasida","tf":"خاقانی شروانی، استاد قصیده"},
+{"d":"2026-12-24","k":"edited","ref":"full=e672","t":"Mahsati Ganjavi, woman poet of the ruba'i","tf":"مهستی گنجوی، بانوی رباعی‌سرا"},
+{"d":"2026-12-24","k":"edited","ref":"full=e648","t":"Mojir al-Din Beylaqani, Khaqani's rival pupil","tf":"مجیرالدین بیلقانی، شاگرد ناسازگار خاقانی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e557","t":"Nizami Ganjavi, master of romance","tf":"نظامی گنجوی، استاد داستان عاشقانه"},
+{"d":"2026-12-24","k":"edited","ref":"full=e555","t":"Sana'i of Ghazna, founder of Persian mystical poetry","tf":"سنایی غزنوی، بنیان‌گذار شعر عرفانی پارسی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e644","t":"Sayyid Hasan Ghaznavi, 'Ashraf' of the Ghaznavid court","tf":"سید حسن غزنوی، «اشرف» دربار غزنوی"},
+{"d":"2026-12-24","k":"edited","ref":"full=e483","t":"Shams al-Din Eldiguz, Atabeg of Azerbaijan","tf":"شمس‌الدین ایلدگز، اتابک آذربایجان"},
+{"d":"2026-12-24","k":"edited","ref":"full=e641","t":"Suzani Samarqandi, master of satire","tf":"سوزنی سمرقندی، استاد هجو"},
 {"d":"2026-12-24","k":"edited","ref":"full=e880","t":"Abinergaos I, King of Characene","tf":"آبینرگائوس یکم، شاه میشان"},
 {"d":"2026-12-24","k":"edited","ref":"full=e895","t":"Abinergaos III, King of Characene","tf":"آبینرگائوس سوم، شاه میشان"},
 {"d":"2026-12-24","k":"edited","ref":"full=e293","t":"Agha Mohammad Khan Qajar, Shah of Iran","tf":"آقامحمدخان قاجار، شاه ایران"},
