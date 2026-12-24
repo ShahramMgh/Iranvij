@@ -36,4 +36,4 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 | 2 | e496 … e885 (Neo-Elamite to Achaemenid and after, 90) | 88 rewritten from 114 documents; corrections applied separately |
 | 3 | e863 … e354 (Persis, late Parthian, Sasanian, 90) | 90 rewritten from 99 documents; corrections applied separately |
 | 4 | e229 … e247 (Sasanian to modern, the last 158) | 158 rewritten from 226 documents; corrections applied separately |
-| 5 (phase 2) | 307 other atlas articles that are short or have fewer than two non-Wikipedia sources | 261 deepened from 228 more documents; 45 re-run (the computer slept); corrections applied separately |
+| 5 (phase 2) | 307 other atlas articles that are short or have fewer than two non-Wikipedia sources | all 306 deepened (261 + 45 re-run after the computer slept), from 303 more documents; corrections applied separately |
