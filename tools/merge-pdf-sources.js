@@ -7,7 +7,7 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const [file, note] = process.argv.slice(2);
-const unent = t => t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+const unent = t => t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '\\"').replace(/&#39;/g, "'");
 const waves = JSON.parse(unent(fs.readFileSync(file, "utf8"))).filter(Boolean);
 const en = {}, fa = {}, srcs = new Map(), used = new Map();
 for (const w of waves) {
