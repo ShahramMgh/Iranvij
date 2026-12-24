@@ -364,6 +364,7 @@ window.DYNASTIES = [
   ];
   function pick(ev){
     var i,j,d;
+    if(ev.dy!==undefined) return ev.dy||null;   // explicit dynasty (or "" for none) set in data.js wins over the guess
     for(i=0;i<DT.length;i++){ d=DT[i]; if(d.eras.indexOf(ev.e)<0) continue;
       for(j=0;j<d.kw.length;j++){ if(ev.t.indexOf(d.kw[j])>=0) return d.id; } }
     var best=null,bw=1e9;
