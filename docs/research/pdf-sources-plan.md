@@ -35,4 +35,4 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 | 1 | e119 … e495 (Palaeolithic to the early Medes, 90) | 88 rewritten from 115 documents; 2 left (nothing better found); corrections applied separately |
 | 2 | e496 … e885 (Neo-Elamite to Achaemenid and after, 90) | 88 rewritten from 114 documents; corrections applied separately |
 | 3 | e863 … e354 (Persis, late Parthian, Sasanian, 90) | 90 rewritten from 99 documents; corrections applied separately |
-| 4 | e229 … e247 (Sasanian to modern, the last 158) | running |
+| 4 | e229 … e247 (Sasanian to modern, the last 158) | 158 rewritten from 226 documents; corrections applied separately |
