@@ -237,7 +237,7 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
   // 3) ancient periods, each carrying its dynasty
   PERIOD_ERAS.forEach(id=>{const er=erById(id); if(er)html+=periodNode(er);});
   // 2b) Resistance to the Caliphate — the 8th–9th-century uprisings (a thread)
-  const resEvents=EV.filter(v=>v.c==="resistance").sort((a,b)=>a.y-b.y);
+  const resEvents=EV.filter(v=>v.c==="resistance"&&v.y>=640&&v.y<=900).sort((a,b)=>a.y-b.y);   // the post-conquest uprisings only; other revolts stay in their own period
   if(resEvents.length){
     html+=sectionNode("sec:resistance","Resistance to the Caliphate","8th–9th century CE",resEvents.length,
           'data-sec-cat="resistance" data-sec-year="820"',resEvents.map(v=>kingLeaf(v.id)).join(""));

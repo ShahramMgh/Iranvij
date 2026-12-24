@@ -1,6 +1,8 @@
 /* histoviz — latest updates, newest first. Written by tools/updates.js at each commit;
    d date · k added|edited|verified|translated · ref atlas page · t/tf title · n/nf note · c count (summary line). */
 window.UPDATES = [
+{"d":"2026-12-24","k":"edited","ref":"full=e985","t":"Revolt of the Zanj","tf":"خیزش زنگیان"},
+{"d":"2026-12-24","k":"edited","ref":"kingdom=tahirid","t":"Tahirid Dynasty","tf":"طاهریان"},
 {"d":"2026-12-24","k":"added","ref":"full=e922","t":"15 Khordad uprising","tf":"قیام ۱۵ خرداد"},
 {"d":"2026-12-24","k":"added","ref":"full=e992","t":"Abbas Mirza's New Army (Nezam-e Jadid)","tf":"نظام جدید عباس‌میرزا"},
 {"d":"2026-12-24","k":"added","ref":"full=e978","t":"Abyaneh","tf":"ابیانه"},
@@ -96,7 +98,6 @@ window.UPDATES = [
 {"d":"2026-12-24","k":"added","ref":"full=e1061","t":"Rabban Sawma's embassy to Europe","tf":"سفارت ربان صوما به اروپا"},
 {"d":"2026-12-24","k":"added","ref":"full=e1057","t":"Revolt of Hamza ibn Adharak","tf":"شورش حمزه بن آذرک"},
 {"d":"2026-12-24","k":"added","ref":"full=e1054","t":"Revolt of Seleucia on the Tigris","tf":"شورش سلوکیهٔ کنار دجله"},
-{"d":"2026-12-24","k":"added","ref":"full=e985","t":"Revolt of the Zanj","tf":"خیزش زنگیان"},
 {"d":"2026-12-24","k":"added","ref":"full=e1024","t":"Reza Shah's unveiling decree (Kashf-e hejab)","tf":"کشف حجاب رضاشاهی"},
 {"d":"2026-12-24","k":"added","ref":"full=e926","t":"Samanid Mausoleum (Tomb of Ismail Samani)","tf":"آرامگاه سامانیان (آرامگاه اسماعیل سامانی)"},
 {"d":"2026-12-24","k":"added","ref":"full=e994","t":"Sarazm","tf":"سارازم"},
@@ -288,7 +289,6 @@ window.UPDATES = [
 {"d":"2026-12-24","k":"edited","ref":"kingdom=samanid","t":"Samanid Empire","tf":"سامانیان"},
 {"d":"2026-12-24","k":"edited","ref":"people=sarmatians-alans","t":"Sarmatians & Alans","tf":"سرمت‌ها و آلان‌ها"},
 {"d":"2026-12-24","k":"edited","ref":"people=semnani","t":"Semnani group","tf":"سمنانی"},
-{"d":"2026-12-24","k":"edited","ref":"kingdom=tahirid","t":"Tahirid Dynasty","tf":"طاهریان"},
 {"d":"2026-12-24","k":"edited","ref":"people=talysh","t":"Talysh","tf":"تالش‌ها"},
 {"d":"2026-12-24","k":"edited","ref":"people=tati","t":"Tati","tf":"تاتی"},
 {"d":"2026-12-24","k":"edited","ref":"topic=indoiranian","t":"The shared Indo-Iranian heritage","tf":"یادگار مشترک هندوایرانی"},
