@@ -37,3 +37,4 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 | 3 | e863 … e354 (Persis, late Parthian, Sasanian, 90) | 90 rewritten from 99 documents; corrections applied separately |
 | 4 | e229 … e247 (Sasanian to modern, the last 158) | 158 rewritten from 226 documents; corrections applied separately |
 | 5 (phase 2) | 307 other atlas articles that are short or have fewer than two non-Wikipedia sources | all 306 deepened (261 + 45 re-run after the computer slept), from 303 more documents; corrections applied separately |
+| 6 (phase 2) | all 47 dynasties, all 56 peoples, 4 thin beliefs | all rewritten from 277 documents; dynasty pages now show their own references; corrections applied separately |
