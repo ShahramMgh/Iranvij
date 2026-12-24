@@ -397,7 +397,7 @@ function renderKingdom(){
      '<div><span>Period</span><b>'+esc(dyn.years)+'</b></div>'+
      '<div><span>Capital</span><b>'+esc(dyn.capital||"—")+'</b></div>'+
      '<div><span>Rulers here</span><b>'+kings.length+'</b></div></div>';
-  h+='<div class="fp-article">'+[].concat(dyn.body||[]).map(p=>"<p>"+esc(p)+"</p>").join("")+'</div>';
+  h+='<div class="fp-article">'+paras(dyn.body,dyn.refs)+'</div>';
   if(dyn.map){
     h+='<h3 class="fp-h">Historical map</h3><figure class="king-map"><img loading="lazy" src="'+
        esc(HV.commonsImg(dyn.map,1400))+'" data-full="'+esc(HV.commonsImg(dyn.map,2000))+
@@ -427,14 +427,15 @@ function renderKingdom(){
       '<button type="button" class="coin-cell" data-ci="'+i+'" title="'+esc(x.v?x.v.t+' · '+x.v.d:(x.im.credit||dyn.name))+'"><img loading="lazy" src="'+
       esc(imgSrc(x.im,240))+'" alt="'+esc(x.im.alt||(x.v?x.v.t:dyn.name)+" coin")+'"><span>'+esc(x.v?x.v.t.split(/[,—(]/)[0].trim():(x.n||"Coinage"))+'</span></button>').join("")+'</div>';
   }
-  h+='<h3 class="fp-h">References</h3><ul class="refs"><li><a href="'+esc(dyn.url)+'" target="_blank" rel="noopener">Wikipedia — '+esc(dyn.name)+'</a></li></ul>';
+  if(dyn.refs&&dyn.refs.length)h+=refList(dyn.refs);
+  else h+='<h3 class="fp-h">References</h3><ul class="refs"><li><a href="'+esc(dyn.url)+'" target="_blank" rel="noopener">Wikipedia — '+esc(dyn.name)+'</a></li></ul>';
   h+='<div class="fp-savebar"><button class="btn primary" id="fpKMap">Show on the map ↗</button></div>';
   h+='</article></div>';
   root.innerHTML=h;
   const heroEl=root.querySelector(".fp-hero");
   if(heroEl){const c=dyn.color;heroEl.style.backgroundImage="linear-gradient(140deg,"+c+",color-mix(in srgb,"+c+" 42%,#000))";}
   root.querySelector("#fpBack").onclick=close;
-  root.querySelector("#fpClose").onclick=close;
+  root.querySelector("#fpClose").onclick=close; wireCites();
   root.querySelectorAll(".king-card,.ftree [data-king]").forEach(c=>c.onclick=()=>open(c.dataset.king));
   const km=root.querySelector("#fpKMap"); if(km)km.onclick=()=>{const d=curDyn;close();HV.focusDynasty&&HV.focusDynasty(d);};
   root.querySelectorAll(".coin-wall [data-ci]").forEach(c=>c.onclick=()=>{
