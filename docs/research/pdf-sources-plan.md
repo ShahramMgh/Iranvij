@@ -24,6 +24,7 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 |---|---|---|
 | 1 | Atlas articles resting on Wikipedia alone or with no source | 428 entries, oldest first, in waves of 90 |
 | 2 | The other atlas articles; dynasties, beliefs, peoples | deepen sources, fill short articles |
+| 2b | **Pre-Achaemenid dynasties, deep cover** | Elam (Awan, Shimashki, Sukkalmah, Middle and Neo-Elamite), Marhashi, the Gutians, the Medes, the kings of Anshan before Cyrus, and their neighbours (Mannaeans, Lullubi, Kassites, Hurrians, Urartu, Jiroft): first a shared library of the key works (king lists, royal inscriptions, chronicles, excavation reports and the standard histories), read in full; then every dynasty page, people page and pre-550 BCE entry deepened from it; then the missing kings, sites and events added as new entries |
 | 3 | New entries | sites, rulers, events and finds met in the documents (each wave lists them) |
 | 4 | Language pages | grammars, text editions, sign lists for Old Persian, Avestan, Elamite, Parthian… |
 | 5 | Dialect glossary | further dialect books, under the rules of `research/PLAN-dialect-books.md` |
@@ -38,3 +39,4 @@ scanned books, excavation reports, open-access articles), reads them in full, an
 | 4 | e229 … e247 (Sasanian to modern, the last 158) | 158 rewritten from 226 documents; corrections applied separately |
 | 5 (phase 2) | 307 other atlas articles that are short or have fewer than two non-Wikipedia sources | all 306 deepened (261 + 45 re-run after the computer slept), from 303 more documents; corrections applied separately |
 | 6 (phase 2) | all 47 dynasties, all 56 peoples, 4 thin beliefs | all rewritten from 277 documents; dynasty pages now show their own references; corrections applied separately |
+| 7 (phase 3) | 200 ranked candidates for new entries | 186 new entries (e910 … e1095) written and fact-checked, EN + FA, from 134 new documents; 14 already covered |
