@@ -8,7 +8,7 @@ const CATS=window.CATS, ERAS=window.ERAS, EV=window.EV;
 const byId={}; EV.forEach(v=>byId[v.id]=v);
 /* Enrichment (photos, article text, references, related links; js/enrich.js, ~1 MB) is loaded after the
    first render and merged into the events; HV.enrichReady resolves then (see the end of this file). */
-const ENRICH_SRC="js/enrich.js?v=39";
+const ENRICH_SRC="js/enrich.js?v=40";
 function mergeEnrich(){const E=window.ENRICH||{};Object.keys(E).forEach(id=>{if(byId[id])Object.assign(byId[id],E[id]);});}
 const enrichPreloaded=!!window.ENRICH; if(enrichPreloaded)mergeEnrich();
 const HV=(window.HV=window.HV||{});   // shared API for the other view modules
@@ -351,7 +351,7 @@ function filterEraSet(key,label,eras,year){
   const test=v=>eras.indexOf(v.e)>=0;
   applyFilter({key,label,test,year,fit:ptsForTest(test)});}
 function filterCat(key,label,cat,year){
-  const test=v=>v.c===cat;
+  const test=v=>v.c===cat&&v.y>=640&&v.y<=900;   // the Resistance section's uprisings only, as listed in the sidebar
   applyFilter({key,label,test,year,fit:ptsForTest(test)});}
 function filterRange(key,label,start,end,year){
   const test=v=>v.c!=="museum"&&v.y>=start&&v.y<=end;

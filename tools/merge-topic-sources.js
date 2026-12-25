@@ -23,6 +23,7 @@ for (const w of waves) {
     const K = KIND[e.kind];
     if (!K || e.status !== "improved" || !/^(ok|fixed)$/.test(e.verdict || "")) continue;
     const en = pick(e.en, K.en); if (!Object.keys(en).length) continue;
+    if (en.refs) en.refs = en.refs.map(r => { if (typeof r !== "string") return r; const i = r.lastIndexOf(" | "); return { label: r.slice(0, i), url: r.slice(i + 3) }; });
     (out[e.kind] = out[e.kind] || { en: {}, fa: {} }).en[e.id] = en;
     const fa = fixFa(pick(e.fa, K.faKeys)); if (Object.keys(fa).length) out[e.kind].fa[e.id] = fa;
     for (const f of e.facts || []) { if (!used.has(f.sourceKey)) used.set(f.sourceKey, new Set()); used.get(f.sourceKey).add(e.kind + ":" + e.id); }

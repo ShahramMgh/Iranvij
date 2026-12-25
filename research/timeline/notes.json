@@ -1,6 +1,16 @@
 {
  "_about": "Short descriptions for the home-page timeline (tools/timeline.js), keyed by the first 7 characters of the update's commit on main. Optional: without one, the timeline uses the update's commit subjects. fa is the Persian text; pages gives Persian names of the pages.",
  "updates": {
+  "d6bd49b": {
+   "en": {
+    "t": "Atlas articles rewritten from scholarly sources; 186 new entries",
+    "b": "Hundreds of atlas articles, from the Palaeolithic to the 20th century, were rewritten or expanded from scholarly works such as the Encyclopaedia Iranica and the Cambridge History of Iran, with their references. Dates, places and summaries were corrected where those works differ. 186 new entries were added, and the pages of all 47 dynasties, 56 peoples and 4 beliefs were rewritten from the same kind of sources."
+   },
+   "fa": {
+    "t": "جستارهای اطلس از نو بر پایهٔ نوشته‌های پژوهشی؛ ۱۸۶ مدخل تازه",
+    "b": "صدها جستار اطلس، از دیرینه‌سنگی تا سدهٔ بیستم، بر پایهٔ نوشته‌های پژوهشی چون دانشنامهٔ ایرانیکا و تاریخ ایران کمبریج از نو نوشته یا گسترده شدند و سرچشمه‌هایشان آمده است. تاریخ‌ها، جاها و چکیده‌ها هر جا با این نوشته‌ها نمی‌خواند درست شدند. ۱۸۶ مدخل تازه افزوده شد و برگه‌های هر ۴۷ دودمان، ۵۶ مردم و ۴ باور نیز بر پایهٔ همین گونه سرچشمه‌ها از نو نوشته شدند."
+   }
+  },
   "c36b9ed": {
    "en": {
     "t": "The redesigned atlas, in English and Persian",

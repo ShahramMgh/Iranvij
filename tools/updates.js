@@ -51,6 +51,7 @@ let old = [];
 try { const w = {}; vm.runInNewContext(fs.readFileSync(OUT, "utf8"), { window: w }); old = w.UPDATES || []; } catch (e) {}
 const rank = { added: 3, verified: 2, edited: 1, translated: 0 };
 const seen = new Set(fresh.map(o => o.d + o.k + o.ref));
+fresh.forEach(f => { if (f.k === "edited" && old.some(o => o.d === f.d && o.ref === f.ref && o.k === "added")) f.k = "added"; });   // a page added and corrected the same day stays "added"
 const merged = fresh.sort((x, y) => y.d.localeCompare(x.d) || (rank[y.k] || 0) - (rank[x.k] || 0) || String(x.t).localeCompare(String(y.t)))
   .concat(old.filter(o => !seen.has(o.d + o.k + o.ref) && !fresh.some(f => f.d === o.d && f.ref && f.ref === o.ref))).slice(0, MAX);
 const now = load("");   // Persian titles for lines logged before their page was translated

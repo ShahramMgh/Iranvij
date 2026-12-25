@@ -113,6 +113,7 @@ DYN.forEach(d => {
   (d.kingIds || []).forEach(k => { if (!byId.has(k)) err("dynasties", d.id + " lists unknown entry " + k); });
   if (!(d.kingIds || []).length) warn("dynasties", d.id + " has no rulers matched");
   if (d.url && !/^https?:\/\//.test(d.url)) err("dynasties", d.id + " has a bad url");
+  (d.refs || []).forEach((r, i) => { if (!r || !r.url || !/^https?:\/\//.test(r.url) || !r.label) err("dynasties", d.id + " reference " + (i + 1) + " is incomplete"); });
   if (d.map) noteImg({ file: d.map }, "dynasty " + d.id + " map");
   (d.coins || []).forEach(c => noteImg({ file: c }, "dynasty " + d.id + " coins"));
   if (d.pic) noteImg(d.pic, "dynasty " + d.id + " picture");
