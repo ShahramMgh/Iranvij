@@ -1,6 +1,7 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"99b7272","d":"2026-12-25","t":"Phone app: installable, offline, bottom tab bar on every page, atlas as full-screen map with swipe-up sheets","b":"","i":[],"more":0,"p":[]},
 {"h":"0c24950","d":"2026-12-25","t":"Pre-Achaemenid deep cover: 4 dynasty pages, 9 people pages and 48 entries rewritten from scholarly sources","b":"","i":[],"more":0,"p":[]},
 {"h":"3057117","d":"2026-12-25","t":"Updates list: the 29 new entries corrected on the day they were added show as added","b":"","i":[],"more":0,"p":[]},
 {"h":"1f76944","d":"2026-12-25","t":"Apply the verified review of the PDF-sources work","b":"","i":[],"more":0,"p":[]},
