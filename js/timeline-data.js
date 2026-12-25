@@ -1,6 +1,13 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"0c24950","d":"2026-12-25","t":"Pre-Achaemenid deep cover: 4 dynasty pages, 9 people pages and 48 entries rewritten from scholarly sources","b":"","i":[],"more":0,"p":[]},
+{"h":"3057117","d":"2026-12-25","t":"Updates list: the 29 new entries corrected on the day they were added show as added","b":"","i":[],"more":0,"p":[]},
+{"h":"1f76944","d":"2026-12-25","t":"Apply the verified review of the PDF-sources work","b":"","i":[],"more":0,"p":[]},
+{"h":"9b2820b","d":"2026-12-24","t":"tools/show.js: print entries, articles and topic pages, now and before, for reviews","b":"","i":[],"more":0,"p":[]},
+{"h":"6fe8ea5","d":"2026-12-24","t":"Placement audit of every entry added or changed in the PDF-sources work","b":"","i":[],"more":0,"p":[]},
+{"h":"03c771a","d":"2026-12-24","t":"Load the new app.js (cache version 53)","b":"","i":[],"more":0,"p":[]},
+{"h":"05ee882","d":"2026-12-24","t":"Keep only the 8th–9th-century uprisings in the 'Resistance to the Caliphate' section","b":"","i":[],"more":0,"p":[]},
 {"h":"e0ac5d7","d":"2026-12-24","t":"186 new atlas entries written from scholarly documents (e910–e1095)","b":"","i":[],"more":0,"p":[]},
 {"h":"701c546","d":"2026-12-24","t":"Dynasties start in their founding year, not the founder's birth year","b":"","i":[],"more":0,"p":[]},
 {"h":"d7e4f28","d":"2026-12-24","t":"Topic pages, PDF sources: years, capitals and language facts of 25 dynasties, 26 peoples and Khorramdin corrected from the documents read","b":"","i":[],"more":0,"p":[]},

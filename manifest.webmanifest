@@ -1,0 +1,25 @@
+{
+  "name": "IranVij — The Iranian Heritage",
+  "short_name": "IranVij",
+  "description": "A sourced atlas of the Iranian plateau: its history, languages and dialects.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101E48",
+  "theme_color": "#152A5E",
+  "lang": "en",
+  "dir": "auto",
+  "categories": ["education", "reference", "books"],
+  "icons": [
+    { "src": "assets/app/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/app/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Atlas", "url": "/explore.html", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Languages", "url": "/languages.html", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Dialect glossary", "url": "/glossary.html", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
