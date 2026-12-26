@@ -146,7 +146,7 @@ ERAS.forEach(er=>{
       const g=document.getElementById("tlera-"+er.id);
       if(g)$("#tlScroll").scrollTo({left:g.offsetLeft-8,behavior:"smooth"});
       const pts=EV.filter(v=>v.e===er.id&&isFinite(v.lat)&&isFinite(v.lng)).map(v=>[v.lat,v.lng]);
-      if(pts.length){try{map.fitBounds(pts,{padding:[45,45],maxZoom:7,animate:true});}catch(e){}}
+      if(pts.length){try{map.fitBounds(pts,fitOpts(45,7));}catch(e){}}
       const yr=ERA_YEAR[er.id];                  // show this era's political map
       if(yr!==undefined)loadPolitical(yr);
       toast("Filtered to "+eraShort(er.name)+" — click it again to show all");
@@ -323,6 +323,22 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
 function highlightTree(){
   const host=$("#navTree"); if(!host)return;
   host.querySelectorAll(".tnode").forEach(n=>n.classList.toggle("active",!!activeFilter&&n.dataset.key===activeFilter.key));
+  /* what the map is filtered to, on the map itself; tapping it shows everything again */
+  let chip=document.getElementById("activeChip");
+  if(!chip){const o=document.querySelector(".map-overlay"); if(!o)return;
+    chip=document.createElement("button"); chip.type="button"; chip.id="activeChip"; chip.className="active-chip";
+    chip.innerHTML='<span class="ac-l"></span><span class="ac-x" aria-hidden="true">×</span>';
+    chip.addEventListener("click",()=>{if(activeFilter)applyFilter(activeFilter);}); o.appendChild(chip);}
+  chip.hidden=!activeFilter;
+  if(activeFilter){chip.querySelector(".ac-l").textContent=activeFilter.label; chip.title=chip.ariaLabel=activeFilter.label+" — show all";}
+}
+/* fitting the map to markers keeps them clear of the controls floating over it (on phones the search bar spans the map) */
+function fitOpts(pad,maxZoom){
+  const M=document.getElementById("map").getBoundingClientRect(), o=document.querySelector(".map-overlay"), mp=document.querySelector(".map-panel");
+  let top=pad,bottom=pad;
+  if(o&&o.offsetParent){const r=o.getBoundingClientRect(); if(r.width>M.width*.6)top=Math.max(pad,r.bottom-M.top+12);}
+  if(mp&&mp.offsetParent){const r=mp.getBoundingClientRect(); if(r.top>M.top+M.height/2)bottom=Math.max(pad,M.bottom-r.top+12);}
+  return {paddingTopLeft:[pad,top],paddingBottomRight:[pad,bottom],maxZoom,animate:true};
 }
 function ptsForTest(test){return EV.filter(v=>test(v)&&isFinite(v.lat)&&isFinite(v.lng)).map(v=>[v.lat,v.lng]);}
 function scrollTimelineToFirstMatch(){
@@ -334,19 +350,19 @@ function applyFilter(f){
   highlightTree(); render();
   if(activeFilter){
     scrollTimelineToFirstMatch();
-    if(activeFilter.fit&&activeFilter.fit.length){try{map.fitBounds(activeFilter.fit,{padding:[45,45],maxZoom:7,animate:true});}catch(e){}}
+    if(activeFilter.fit&&activeFilter.fit.length){try{map.fitBounds(activeFilter.fit,fitOpts(45,7));}catch(e){}}
     else map.setView(HOME_CENTER,HOME_ZOOM);
     if(activeFilter.year!==undefined&&activeFilter.year!==null)loadPolitical(activeFilter.year);
-    toast(activeFilter.label+" — tap again to clear");
+    // the label on the map (activeChip) shows the filter and clears it
   }else{ map.setView(HOME_CENTER,HOME_ZOOM); toast("Showing all periods"); }
 }
 function filterEra(id){const er=ERAS.find(e=>e.id===id); if(!er)return;
   const test=v=>v.e===id;
   applyFilter({key:"era:"+id,label:eraShort(er.name),test,year:ERA_YEAR[id],fit:ptsForTest(test)});}
 function filterDynasty(d){if(!d)return;
-  const test=v=>v.c!=="museum"&&((v.y>=d.start&&v.y<=d.end)||(d.kingIds&&d.kingIds.indexOf(v.id)>=0));
-  const kp=ptsForTest(v=>d.kingIds&&d.kingIds.indexOf(v.id)>=0);
-  applyFilter({key:"dyn:"+d.id,label:d.name,test,year:d.eraYear,fit:kp.length?kp:ptsForTest(test)});}
+  // this dynasty's own entries (rulers, and what dynasties.js assigns to it), not everything else from the same years
+  const own=window.HV_dynastyOf, test=v=>v.c!=="museum"&&((d.kingIds&&d.kingIds.indexOf(v.id)>=0)||(own&&own(v)===d.id));
+  applyFilter({key:"dyn:"+d.id,label:d.name,test,year:d.eraYear,fit:ptsForTest(test)});}
 function filterEraSet(key,label,eras,year){
   const test=v=>eras.indexOf(v.e)>=0;
   applyFilter({key,label,test,year,fit:ptsForTest(test)});}
@@ -448,7 +464,7 @@ function focusPlace(lat,lng,zoom,label){
 function focusDynasty(dyn){
   if(!dyn)return;
   const pts=(dyn.kingIds||[]).map(id=>byId[id]).filter(v=>v&&isFinite(v.lat)&&isFinite(v.lng)).map(v=>[v.lat,v.lng]);
-  if(pts.length>1){try{map.fitBounds(pts,{padding:[55,55],maxZoom:6,animate:true});}catch(e){}}
+  if(pts.length>1){try{map.fitBounds(pts,fitOpts(55,6));}catch(e){}}
   else if(pts.length===1){map.flyTo(pts[0],Math.max(map.getZoom(),5));}
   else{map.setView(HOME_CENTER,HOME_ZOOM);}
   if(dyn.eraYear!==undefined)loadPolitical(dyn.eraYear);
@@ -1297,6 +1313,6 @@ HV.enrichReady=enrichPreloaded?Promise.resolve(true):new Promise(res=>{
 window.addEventListener("load",()=>map.invalidateSize());
 window.addEventListener("resize",()=>map.invalidateSize());
 const aliasId=id=>(window.EV_ALIAS||{})[id]||id;
-window.addEventListener("hashchange",()=>{const id=aliasId(location.hash.replace("#",""));if(byId[id])selectEvent(id);});
+window.addEventListener("hashchange",()=>{if(window.HV_skipHash)return;const id=aliasId(location.hash.replace("#",""));if(byId[id])selectEvent(id);});
 (function initHash(){const id=aliasId(location.hash.replace("#",""));if(byId[id])setTimeout(()=>selectEvent(id),300);})();
 })();

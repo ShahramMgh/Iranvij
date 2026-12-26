@@ -67,13 +67,37 @@ function build() {
 /* ---------- atlas: navigator and timeline as bottom sheets ---------- */
 function sheet(which) {
   var B = document.body;
+  document.querySelectorAll(".dash-left,.dash-bottom").forEach(function (x) { x.dataset.snap = ""; });   // sheets open at half height
   B.classList.toggle("m-left", which === "left"); B.classList.toggle("m-tl", which === "tl");
   var on = which === "left" ? "left" : which === "tl" ? "tl" : "map";
   document.querySelectorAll(".m-tabbar [data-act]").forEach(function (t) {
     t.removeAttribute("aria-current"); if (t.getAttribute("data-act") === on) t.setAttribute("aria-current", "page");
   });
   if (which === "tl") setTimeout(function () { dispatchEvent(new Event("resize")); }, 340);   // the timeline lays itself out on resize
+  syncBack();
 }
+/* the phone's Back button closes what is open (sheet, details, More) instead of leaving the page */
+var held = false, keepUrl = null, holdUrl = null;   // keepUrl: the address the page wrote meanwhile (filters, open entry) survives the step back
+function anyOpen() {
+  var B = document.body, pn = document.getElementById("panel");
+  return B.classList.contains("m-left") || B.classList.contains("m-tl") || !!document.querySelector(".m-more") || !!(pn && pn.classList.contains("show") && narrow());
+}
+function syncBack() {
+  if (anyOpen() && !held) { held = true; holdUrl = location.href; try { history.pushState({ mApp: 1 }, ""); } catch (e) {} }
+  else if (!anyOpen() && held) {   // step back over our entry; same address on both sides, so no hashchange reopens anything
+    held = false; keepUrl = location.href;
+    try { history.replaceState(null, "", holdUrl); history.back(); } catch (e) {}
+  }
+}
+addEventListener("popstate", function () {
+  if (keepUrl) { try { history.replaceState(null, "", keepUrl); } catch (e) {} keepUrl = null; return; }
+  if (!held) return; held = false;
+  window.HV_skipHash = true; setTimeout(function () { window.HV_skipHash = false; }, 300);   // Back only closes; it does not reopen an older entry
+  var m = document.querySelector(".m-more"); if (m) m.remove();
+  var pn = document.getElementById("panel"), x = document.getElementById("panelClose");
+  if (pn && pn.classList.contains("show") && x) x.click();
+  if (document.body.classList.contains("m-left") || document.body.classList.contains("m-tl")) sheet(null);
+});
 function setupAtlas() {
   var top = document.querySelector(".dash-top");
   var fit = function () { if (top) doc.style.setProperty("--m-top", top.getBoundingClientRect().bottom + "px"); };
@@ -81,14 +105,42 @@ function setupAtlas() {
   [".dash-left", ".dash-bottom"].forEach(function (sel) {
     var s = document.querySelector(sel); if (!s) return;
     var g = document.createElement("div"); g.className = "m-grab"; g.setAttribute("aria-hidden", "true"); s.insertBefore(g, s.firstChild);
-    var y0 = null;
-    s.addEventListener("touchstart", function (e) { if (e.target === g || e.target.closest(".leftnav-head,.tl-head,.m-grab")) y0 = e.touches[0].clientY; }, { passive: true });
-    s.addEventListener("touchmove", function (e) { if (y0 !== null) { var d = Math.max(0, e.touches[0].clientY - y0); s.style.transform = "translateY(" + d + "px)"; s.style.transition = "none"; } }, { passive: true });
+    /* drag the handle or header: the sheet follows the finger, then rests at half height, full height or closes */
+    var y0 = null, t0 = 0, base = 0, last = 0;
+    var set = function (v) { if (v === null) s.style.removeProperty("transform"); else s.style.setProperty("transform", "translateY(" + v + "px)", "important"); };
+    s.addEventListener("touchstart", function (e) {
+      if (!e.target.closest(".leftnav-head,.tl-head,.m-grab") || e.target.closest("button:not(.m-grab),a,input,select")) return;
+      y0 = last = e.touches[0].clientY; t0 = e.timeStamp; base = s.dataset.snap === "full" ? 0 : s.offsetHeight * 0.42;
+      s.classList.add("m-dragging");
+    }, { passive: true });
+    s.addEventListener("touchmove", function (e) {
+      if (y0 === null) return; last = e.touches[0].clientY;
+      var v = base + last - y0; set(v < 0 ? v / 4 : v);            // resists above full height
+      if (e.cancelable) e.preventDefault();
+    }, { passive: false });
     s.addEventListener("touchend", function (e) {
-      if (y0 === null) return; var d = e.changedTouches[0].clientY - y0; y0 = null; s.style.transform = ""; s.style.transition = "";
-      if (d > 70) sheet(null);
+      if (y0 === null) return;
+      var d = last - y0, h = s.offsetHeight, v = d / Math.max(1, e.timeStamp - t0), pos = base + d;   // v in px per ms
+      y0 = null; s.classList.remove("m-dragging"); set(null);
+      if (Math.abs(d) < 8) { s.dataset.snap = s.dataset.snap === "full" ? "" : "full"; return; }   // a tap on the handle toggles
+      if (v > 0.6 || pos > h * 0.72) sheet(null);
+      else s.dataset.snap = (v < -0.4 || pos < h * 0.21) ? "full" : "";
+      if (navigator.vibrate) navigator.vibrate(6);
     });
   });
+  /* an entry's details: pull the header down to close */
+  var pn = document.getElementById("panel"), ph = pn && pn.querySelector(".panel-head");
+  if (pn) new MutationObserver(function () { syncBack(); }).observe(pn, { attributes: true, attributeFilter: ["class"] });
+  if (ph) {
+    var py = null, pl = 0, pt = 0;
+    ph.addEventListener("touchstart", function (e) { if (!narrow() || e.target.closest("button")) return; py = pl = e.touches[0].clientY; pt = e.timeStamp; pn.style.transition = "none"; }, { passive: true });
+    ph.addEventListener("touchmove", function (e) { if (py === null) return; pl = e.touches[0].clientY; pn.style.setProperty("transform", "translateY(" + Math.max(0, pl - py) + "px)", "important"); }, { passive: true });
+    ph.addEventListener("touchend", function (e) {
+      if (py === null) return; var d = pl - py, v = d / Math.max(1, e.timeStamp - pt); py = null;
+      pn.style.transition = ""; pn.style.removeProperty("transform");
+      if (d > 110 || v > 0.6) { var x = document.getElementById("panelClose"); if (x) x.click(); }
+    });
+  }
   /* choosing a period, dynasty or king filters the map: show the map */
   var tree = document.getElementById("navTree");
   if (tree) tree.addEventListener("click", function (e) {
@@ -99,7 +151,7 @@ function narrow() { return matchMedia("(max-width:760px)").matches; }
 
 /* ---------- "More": every section, language, install ---------- */
 function openMore() {
-  var old = document.querySelector(".m-more"); if (old) { old.remove(); return; }
+  var old = document.querySelector(".m-more"); if (old) { old.remove(); syncBack(); return; }
   var w = document.createElement("div"); w.className = "m-more no-i18n"; w.setAttribute("role", "dialog"); w.setAttribute("aria-modal", "true");
   var ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   w.innerHTML = '<div class="m-more-bg"></div><div class="m-more-sheet"><div class="m-grab"></div>' +
@@ -112,7 +164,8 @@ function openMore() {
     }).join("") + "</ul></div>";
   document.body.appendChild(w);
   requestAnimationFrame(function () { w.classList.add("show"); });
-  var close = function () { w.classList.remove("show"); setTimeout(function () { w.remove(); }, 260); };
+  var close = function () { w.classList.remove("show"); setTimeout(function () { w.remove(); syncBack(); }, 260); };
+  syncBack();
   w.querySelector(".m-more-bg").onclick = close; w.querySelector(".m-more-x").onclick = close;
   w.querySelector("[data-lang]").onclick = function () {
     try { localStorage.setItem("hv-lang", fa ? "en" : "fa"); } catch (e) {}
@@ -125,7 +178,7 @@ function openMore() {
   };
   if (ios && inst && !installEvt) inst.textContent = T("Add to Home Screen", "افزودن به صفحهٔ اصلی");
 }
-document.addEventListener("keydown", function (e) { if (e.key === "Escape") { var m = document.querySelector(".m-more"); if (m) m.remove(); } });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") { var m = document.querySelector(".m-more"); if (m) { m.remove(); syncBack(); } } });
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build); else build();
 })();

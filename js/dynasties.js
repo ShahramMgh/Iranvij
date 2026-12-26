@@ -373,6 +373,7 @@ window.DYNASTIES = [
       if(ev.y>=d.s && ev.y<=d.e){ var w=d.e-d.s; if(w<bw){bw=w;best=d.id;} } }
     return best;
   }
+  window.HV_dynastyOf=pick;   // which dynasty an entry belongs to (used by the atlas filter)
   var byId={}; window.DYNASTIES.forEach(function(x){ byId[x.id]=x; x.kingIds=[]; });
   EV.filter(function(v){return v.c==="state";}).sort(function(a,b){return a.y-b.y;}).forEach(function(ev){
     var id=pick(ev); if(id && byId[id]) byId[id].kingIds.push(ev.id);

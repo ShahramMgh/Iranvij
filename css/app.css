@@ -1,7 +1,21 @@
+/* pages fade into each other instead of flashing (browsers that support it) */
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){*,::view-transition-group(*){animation-duration:.01ms!important;transition-duration:.01ms!important}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+.m-tabbar{view-transition-name:tabbar}
+
 /* IranVij on phones (js/app-shell.js): bottom tab bar, "More" sheet, and the atlas as a
    full-screen map with the navigator and timeline as swipe-up sheets. Wider screens are unchanged. */
 :root{--tabbar-h:58px;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px)}
 .m-tabbar,.m-more,.m-grab{display:none}
+.active-chip{align-self:flex-start;display:inline-flex;align-items:center;gap:.45rem;max-width:100%;min-height:36px;padding:0 .5rem 0 .9rem;
+  border:0;border-radius:999px;background:var(--lapis,#23408E);color:#fff;font:600 .86rem var(--ui,system-ui);box-shadow:0 4px 14px rgba(20,36,72,.25);cursor:pointer;
+  animation:acIn .25s cubic-bezier(.2,.9,.25,1)}
+.active-chip[hidden]{display:none}
+.active-chip .ac-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.active-chip .ac-x{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);font-size:1rem;line-height:1}
+:root[data-theme="dark"] .active-chip{color:#0B1229}
+@keyframes acIn{from{opacity:0;transform:translateY(-6px) scale(.96)}}
 
 @media (max-width:760px){
   html,body{overflow-x:clip}
@@ -23,6 +37,11 @@
   .m-tab[aria-current]{color:var(--lapis,#23408E)}
   .m-tab[aria-current] .m-ico{background:color-mix(in srgb,var(--lapis,#23408E) 15%,transparent)}
   .m-tab:active .m-ico{transform:scale(.92)}
+  /* pressed things answer the finger at once */
+  a,button,.tlabel,.tl-item,.m-links a{touch-action:manipulation}
+  button:active,.tlabel:active,.m-links a:active,.m-chip:active,.active-chip:active{transform:scale(.97);transition:transform .08s}
+  .tlabel:active,.m-links a:active{background:rgba(35,64,142,.08)}
+  body.dash .tl-scroll,body.dash .panel,body.dash .panel *{overscroll-behavior:contain}
   :lang(fa) .m-tab,[dir="rtl"] .m-tab{font-family:var(--fa,inherit),system-ui;font-size:.72rem}
 
   /* things fixed to the bottom of the page sit above the tab bar */
@@ -75,13 +94,19 @@
 
   /* navigator and timeline: sheets that slide up above the tab bar */
   body.dash .dash-left,body.dash .dash-bottom{position:fixed!important;left:0;right:0;bottom:calc(var(--tabbar-h) + var(--safe-b));
-    top:auto!important;width:auto!important;height:min(72dvh,660px)!important;margin:0!important;z-index:440;
+    top:calc(var(--m-top,64px) + 6px)!important;width:auto!important;height:auto!important;max-height:none!important;margin:0!important;z-index:440;
     display:flex!important;flex-direction:column;border-radius:22px 22px 0 0!important;
     background:var(--surface2,#fff);box-shadow:0 -12px 36px rgba(8,14,32,.28)!important;
     transform:translateY(calc(100% + var(--tabbar-h) + 40px))!important;opacity:1!important;pointer-events:auto!important;
-    transition:transform .32s cubic-bezier(.22,1,.36,1)!important;visibility:hidden}
-  body.dash.m-left .dash-left,body.dash.m-tl .dash-bottom{transform:none!important;visibility:visible}
-  body.dash .dash-left .m-grab,body.dash .dash-bottom .m-grab{display:block;flex:none;margin:8px auto 2px}
+    transition:transform .38s cubic-bezier(.2,.9,.25,1)!important;visibility:hidden;will-change:transform;touch-action:pan-y}
+  /* open sheets rest at half height (map still visible above) or full height */
+  body.dash.m-left .dash-left,body.dash.m-tl .dash-bottom{transform:translateY(42%)!important;visibility:visible}
+  body.dash.m-left .dash-left[data-snap="full"],body.dash.m-tl .dash-bottom[data-snap="full"]{transform:none!important}
+  body.dash .dash-left.m-dragging,body.dash .dash-bottom.m-dragging{transition:none!important}
+  /* at half height the list must end where the screen does */
+  body.dash .dash-left:not([data-snap="full"]) .leftnav,body.dash .dash-bottom:not([data-snap="full"]) .tl-scroll{margin-bottom:calc(.42 * (100dvh - var(--m-top,64px) - 6px - var(--tabbar-h) - var(--safe-b)))}
+  body.dash .dash-left .leftnav-head,body.dash .dash-bottom .tl-head{cursor:grab;touch-action:none}
+  body.dash .dash-left .m-grab,body.dash .dash-bottom .m-grab{display:block;flex:none;margin:0 auto;padding:9px 30px 5px;background-clip:content-box;box-sizing:content-box;touch-action:none;cursor:grab}
   body.dash .dash-left .leftnav{flex:1 1 auto;min-height:0}
   body.dash .nav-tree{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   body.dash .nav-tree .trow{min-height:44px}
@@ -95,12 +120,15 @@
   body.dash .filter-panel{max-height:calc(100dvh - var(--m-top,64px) - var(--tabbar-h) - 160px);overflow:auto}
   body.dash .map-panel{top:auto!important;right:auto!important;bottom:12px!important;left:10px!important}
   .leaflet-touch .leaflet-bar a{width:40px;height:40px;line-height:40px}
+  .toast{bottom:calc(var(--tabbar-h) + var(--safe-b) + 14px)!important;max-width:calc(100vw - 32px)}
   /* an entry's details: a full-width sheet rising from the bottom */
   body.dash .panel{left:0!important;right:0!important;width:auto!important;max-width:none!important;
     top:calc(var(--safe-t) + 10px)!important;bottom:0;height:auto!important;border-radius:22px 22px 0 0!important;
     padding-bottom:var(--safe-b);box-shadow:0 -14px 40px rgba(8,14,32,.3)!important}
   body.dash .panel:not(.show){transform:translateY(105%)!important}
   body.dash .panel.show{transform:none!important}
+  body.dash .panel .panel-head{position:relative;padding-top:20px;touch-action:none}
+  body.dash .panel .panel-head::before{content:"";position:absolute;top:7px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:rgba(20,36,72,.22)}
   /* fingers pinch to zoom: keep only the basemap switch, small */
   body.dash .map-panel{width:auto!important;padding:4px!important;border-radius:999px}
   body.dash .map-panel .mp-zoom{display:none}
