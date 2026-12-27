@@ -236,12 +236,6 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
   {const bz=erById("bronze"); if(bz)html+=periodNode(bz);}
   // 3) ancient periods, each carrying its dynasty
   PERIOD_ERAS.forEach(id=>{const er=erById(id); if(er)html+=periodNode(er);});
-  // 2b) Resistance to the Caliphate — the 8th–9th-century uprisings (a thread)
-  const resEvents=EV.filter(v=>v.c==="resistance"&&v.y>=640&&v.y<=900).sort((a,b)=>a.y-b.y);   // the post-conquest uprisings only; other revolts stay in their own period
-  if(resEvents.length){
-    html+=sectionNode("sec:resistance","Resistance to the Caliphate","8th–9th century CE",resEvents.length,
-          'data-sec-cat="resistance" data-sec-year="820"',resEvents.map(v=>kingLeaf(v.id)).join(""));
-  }
   // 3) the later dynasties, grouped into sections (no "Later heritage" umbrella)
   const later=DYN.filter(d=>d.era==="later");
   const groups=[]; later.forEach(d=>{if(groups.indexOf(d.group)<0)groups.push(d.group);});
@@ -252,6 +246,24 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
           count(v=>v.c!=="museum"&&v.y>=start&&v.y<=end),
           'data-sec-range="'+start+","+end+'" data-sec-year="'+mid+'"',ds.map(dynNode).join(""));
   });
+  // Revolts & uprisings — every entry of the "resistance" category, across all periods, in subsections
+  {const RES=EV.filter(v=>v.c==="resistance").sort((a,b)=>a.y-b.y);
+   const CONST_REV=["e1022","e1023","e1044"];   // Constitutional Revolution (Sattar Khan's entry is dated by his birth)
+   const SUBS=[
+     ["ancient","Against Assyria, the Great King and Alexander","672–327 BCE",v=>v.y<=-329],
+     ["parsas","Under the Seleucids, Parthians and Sasanians","222 BCE – 451 CE",v=>v.y>-329&&v.y<640],
+     ["caliphate","Resistance to the Caliphate","8th–9th century CE",v=>v.y>=640&&v.y<=900],
+     ["constitution","The Constitutional Revolution","1905–1911",v=>CONST_REV.indexOf(v.id)>=0],
+     ["modern","Popular risings of modern Iran","1709–1963",v=>v.y>900&&CONST_REV.indexOf(v.id)<0]];
+   const subNode=(k,label,sub,evs)=>{const mid=evs[Math.floor(evs.length/2)].y;
+     return '<div class="tnode grp-node res-sub" data-key="res:'+k+'" role="treeitem">'
+      +'<div class="trow grp-row"><button type="button" class="tcaret" aria-label="Expand">▸</button><span class="tbar" style="background:'+CATS.resistance.color+'"></span>'
+      +'<button type="button" class="tlabel" data-filter-sec="1" data-sec-key="res:'+k+'" data-sec-label="'+esc(label)+'" data-sec-ids="'+evs.map(v=>v.id).join(",")+'" data-sec-year="'+mid+'">'
+      +'<span class="tname">'+esc(label)+'</span><span class="tmeta">'+esc(sub)+'</span></button>'
+      +'<span class="tcount">'+evs.length+'</span></div><div class="tchildren" role="group">'+evs.map(v=>kingLeaf(v.id)).join("")+'</div></div>';};
+   if(RES.length)html+=sectionNode("sec:resistance","Revolts & uprisings","from the Medes to 1963",RES.length,'data-sec-cat="resistance"',
+     SUBS.map(([k,l,sub,t])=>{const evs=RES.filter(t);return evs.length?subNode(k,l,sub,evs):"";}).join(""));
+  }
   // Cities, themes, inscriptions, people — topic pages (js/topics.js), pinned under Peoples & languages
   {const TP=window.TOPICS||[], TK=window.TOPIC_KINDS||[];
    if(TP.length){
@@ -306,7 +318,8 @@ const yrLbl=y=>y<0?(Math.abs(y)+" BCE"):(y+" CE");
   host.querySelectorAll("[data-filter-sec]").forEach(b=>b.addEventListener("click",()=>{
     const n=b.closest(".tnode"); if(n)n.classList.add("open");
     const key=b.dataset.secKey,label=b.dataset.secLabel,year=b.dataset.secYear?+b.dataset.secYear:undefined;
-    if(b.dataset.secCat)filterCat(key,label,b.dataset.secCat,year);
+    if(b.dataset.secIds){const ids=b.dataset.secIds.split(",");const test=v=>ids.indexOf(v.id)>=0;applyFilter({key,label,test,year,fit:ptsForTest(test)});}
+    else if(b.dataset.secCat)filterCat(key,label,b.dataset.secCat,year);
     else if(b.dataset.secEras)filterEraSet(key,label,b.dataset.secEras.split(","),year);
     else{const r=(b.dataset.secRange||"").split(",");filterRange(key,label,+r[0],+r[1],year);}}));
   host.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",e=>{
@@ -367,7 +380,7 @@ function filterEraSet(key,label,eras,year){
   const test=v=>eras.indexOf(v.e)>=0;
   applyFilter({key,label,test,year,fit:ptsForTest(test)});}
 function filterCat(key,label,cat,year){
-  const test=v=>v.c===cat&&v.y>=640&&v.y<=900;   // the Resistance section's uprisings only, as listed in the sidebar
+  const test=v=>v.c===cat;
   applyFilter({key,label,test,year,fit:ptsForTest(test)});}
 function filterRange(key,label,start,end,year){
   const test=v=>v.c!=="museum"&&v.y>=start&&v.y<=end;

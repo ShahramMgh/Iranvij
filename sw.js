@@ -1,6 +1,6 @@
 /* IranVij offline support: pages and files are fetched from the network first and kept,
    so anything opened once still opens without a connection. Only this site's own files are kept. */
-const CACHE = "iranvij-v3";
+const CACHE = "iranvij-v4";
 const SHELL = ["/", "/index.html", "/explore.html", "/manifest.json", "/assets/app/icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener("activate", e => {

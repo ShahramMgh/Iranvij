@@ -3,7 +3,7 @@
    The tab bar and sheets show only on narrow screens (css/app.css). */
 (function () {
 "use strict";
-var fa = window.HV_LANG === "fa", T = function (en, f) { return fa ? f : en; };
+var fa = (window.HV_LANG || document.documentElement.lang) === "fa", T = function (en, f) { return fa ? f : en; };
 var doc = document.documentElement, page = location.pathname.split("/").pop() || "index.html";
 var isApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 if (isApp) doc.classList.add("is-app");
@@ -42,7 +42,7 @@ function build() {
   var bar = document.createElement("nav");
   bar.className = "m-tabbar no-i18n"; bar.setAttribute("aria-label", T("App navigation", "پیمایش"));
   var tab = function (k, label, href, on, act) {
-    return (href ? '<a class="m-tab" href="' + href + '"' : '<button type="button" class="m-tab" data-act="' + act + '"') +
+    return (href ? '<a class="m-tab" href="/' + href + '"' : '<button type="button" class="m-tab" data-act="' + act + '"') +
       (on ? ' aria-current="page"' : "") + ">" + svg(k) + "<span>" + label + "</span>" + (href ? "</a>" : "</button>");
   };
   bar.innerHTML = atlas
@@ -160,7 +160,7 @@ function openMore() {
     (isApp ? "" : '<button type="button" class="m-chip m-install">' + T("Install the app", "نصب برنامه") + "</button>") + "</div>" +
     '<p class="m-ios" hidden>' + T("On iPhone: tap the Share button, then “Add to Home Screen”.", "در آیفون: دکمهٔ «اشتراک‌گذاری» را بزنید و سپس «افزودن به صفحهٔ اصلی» را.") + "</p>" +
     '<ul class="m-links">' + SECTIONS.map(function (s) {
-      return '<li><a href="' + s[0] + '"' + (s[0] === page ? ' aria-current="page"' : "") + ">" + (fa ? s[2] : s[1]) + "</a></li>";
+      return '<li><a href="/' + s[0] + '"' + (s[0] === page ? ' aria-current="page"' : "") + ">" + (fa ? s[2] : s[1]) + "</a></li>";
     }).join("") + "</ul></div>";
   document.body.appendChild(w);
   requestAnimationFrame(function () { w.classList.add("show"); });
@@ -169,6 +169,8 @@ function openMore() {
   w.querySelector(".m-more-bg").onclick = close; w.querySelector(".m-more-x").onclick = close;
   w.querySelector("[data-lang]").onclick = function () {
     try { localStorage.setItem("hv-lang", fa ? "en" : "fa"); } catch (e) {}
+    var alt = /^\/a\//.test(location.pathname) && document.querySelector('link[rel="alternate"][hreflang="' + (fa ? "en" : "fa") + '"]');
+    if (alt) { location.href = new URL(alt.href).pathname; return; }   // article pages: the same article in the other language
     var u = new URL(location.href); u.searchParams.delete("lang"); location.replace(u.toString());
   };
   var inst = w.querySelector(".m-install");

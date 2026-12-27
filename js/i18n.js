@@ -37,6 +37,11 @@ var D = {
  /* navigator */
  "Pre-Elam":"پیش از ایلام","deep prehistory · to 3200 BCE":"روزگاران پیش از نوشتار · تا ۳۲۰۰ پ.م.",
  "Resistance to the Caliphate":"ایستادگی در برابر چیرگی تازیان","8th–9th century CE":"سده‌های هشتم و نهم م.",
+ "Revolts & uprisings":"شورش‌ها و خیزش‌ها","from the Medes to 1963":"از مادها تا ۱۹۶۳ م.",
+ "Against Assyria, the Great King and Alexander":"در برابر آشور، شاهنشاه و اسکندر","672–327 BCE":"۶۷۲ تا ۳۲۷ پ.م.",
+ "Under the Seleucids, Parthians and Sasanians":"در روزگار سلوکیان، اشکانیان و ساسانیان","222 BCE – 451 CE":"۲۲۲ پ.م. تا ۴۵۱ م.",
+ "The Constitutional Revolution":"جنبش مشروطه","1905–1911":"۱۹۰۵ تا ۱۹۱۱ م.",
+ "Popular risings of modern Iran":"خیزش‌های مردمی ایران نو","1709–1963":"۱۷۰۹ تا ۱۹۶۳ م.",
  "Peoples & languages":"مردمان و زبان‌ها","ethnolinguistic groups · all Iranian":"گروه‌های تیره‌ای و زبانی · همه ایرانی",
  "About — one heritage, many branches":"دربارهٔ این بخش: یک یادگار، شاخه‌های بسیار",
  "Cities & themes":"شهرها و زمینه‌ها","places, ideas and inscriptions":"جاها، اندیشه‌ها و سنگ‌نبشته‌ها",

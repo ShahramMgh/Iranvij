@@ -104,7 +104,11 @@ function shell(o) {
     (o.ld ? '<script type="application/ld+json">' + JSON.stringify(o.ld).replace(/</g, "\\u003c") + "</script>\n" : "") +
     '\n' +
     '<link rel="stylesheet" href="/css/fonts.css?v=1">\n' +
-    '<link rel="stylesheet" href="/css/article.css?v=3">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=2" defer></script>\n</head>\n<body>\n' +
+    '<link rel="stylesheet" href="/css/article.css?v=3">\n<script src="/js/to-top.js?v=1" defer></script><script src="/js/give.js?v=2" defer></script>\n' +
+    // the phone app: home-screen install, offline, bottom tab bar (same as the site's own pages)
+    '<link rel="manifest" href="/manifest.json">\n<meta name="theme-color" content="#152A5E">\n<meta name="apple-mobile-web-app-capable" content="yes">\n' +
+    '<meta name="apple-mobile-web-app-title" content="IranVij">\n<link rel="icon" href="/assets/app/favicon-32.png" sizes="32x32">\n<link rel="apple-touch-icon" href="/assets/app/apple-touch-icon.png">\n' +
+    '<link rel="stylesheet" href="/css/app.css?v=4">\n<script src="/js/app-shell.js?v=5" defer></script>\n</head>\n<body>\n' +
     '<header class="ar-top"><a class="ar-brand" href="' + (fa ? "/?lang=fa" : "/") + '">' + esc(L.site) + "</a>" +
     '<nav><a href="' + (fa ? "/a/index-fa.html" : "/a/") + '">' + esc(L.all) + "</a>" +
     (o.other ? '<a href="' + esc(o.other) + '" lang="' + (fa ? "en" : "fa") + '">' + esc(L.other) + "</a>" : "") + "</nav></header>\n" +
