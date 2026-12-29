@@ -1,6 +1,8 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"bf82e12","d":"2026-12-27","t":"Atlas: Revolts & uprisings section in five subsections; phone tab bar on article pages","b":"","i":[],"more":0,"p":[]},
+{"h":"b8dd764","d":"2026-12-26","t":"Atlas: dynasty filter shows that dynasty's own entries; smoother phone app","b":"","i":[],"more":0,"p":[]},
 {"h":"379863a","d":"2026-12-25","t":"Serve the app manifest as manifest.json so phones read it as JSON","b":"","i":[],"more":0,"p":[]},
 {"h":"99b7272","d":"2026-12-25","t":"Phone app: installable, offline, bottom tab bar on every page, atlas as full-screen map with swipe-up sheets","b":"","i":[],"more":0,"p":[]},
 {"h":"0c24950","d":"2026-12-25","t":"Pre-Achaemenid deep cover: 4 dynasty pages, 9 people pages and 48 entries rewritten from scholarly sources","b":"","i":[],"more":0,"p":[]},
