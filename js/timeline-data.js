@@ -1,6 +1,8 @@
 /* histoviz — the timeline of updates on the home page, newest first. Written by tools/timeline.js; do not edit.
    h commit · d date · t/tf title · b/bf description · i commit subjects (when there is no description) · p pages added {u, t, tf}. */
 window.TIMELINE = [
+{"h":"ecf68e9","d":"2026-12-30","t":"Atlas: 120 more articles deepened, 29 new entries (Middle Elam, late Achaemenids, Sasanian 300s), pictures for 27 entries","b":"","i":[],"more":0,"p":[]},
+{"h":"aa2bdeb","d":"2026-12-29","t":"Atlas: 105 thin articles deepened, 35 new entries for thin periods, pictures for 258 entries","b":"","i":[],"more":0,"p":[]},
 {"h":"bf82e12","d":"2026-12-27","t":"Atlas: Revolts & uprisings section in five subsections; phone tab bar on article pages","b":"","i":[],"more":0,"p":[]},
 {"h":"b8dd764","d":"2026-12-26","t":"Atlas: dynasty filter shows that dynasty's own entries; smoother phone app","b":"","i":[],"more":0,"p":[]},
 {"h":"379863a","d":"2026-12-25","t":"Serve the app manifest as manifest.json so phones read it as JSON","b":"","i":[],"more":0,"p":[]},
